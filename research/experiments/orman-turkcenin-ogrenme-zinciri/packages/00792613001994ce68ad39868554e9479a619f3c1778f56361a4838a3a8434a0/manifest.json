@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Türkçenin Öğrenme Zinciri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkcenin-ogrenme-zinciri/packages/00792613001994ce68ad39868554e9479a619f3c1778f56361a4838a3a8434a0/part-0001.zip",
+      "sha256": "00792613001994ce68ad39868554e9479a619f3c1778f56361a4838a3a8434a0",
+      "size": 9213
+    }
+  ],
+  "schema": 1,
+  "sha256": "00792613001994ce68ad39868554e9479a619f3c1778f56361a4838a3a8434a0",
+  "size": 9213
+}
