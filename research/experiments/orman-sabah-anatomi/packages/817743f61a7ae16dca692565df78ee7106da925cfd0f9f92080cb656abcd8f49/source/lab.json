@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "sabah-anatomi-3",
+  "label": "Sabah Vardiyası · Öğrenmenin Anatomisi (Süre sınırı yok)",
+  "entrypoint": "run.py",
+  "report": "orman-sabah-anatomi.json",
+  "steps": 100000,
+  "total": 192
+}

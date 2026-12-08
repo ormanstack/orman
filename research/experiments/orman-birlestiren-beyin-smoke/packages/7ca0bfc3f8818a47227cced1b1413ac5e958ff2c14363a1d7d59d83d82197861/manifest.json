@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Birleştiren Beyin — İki İş Bir Arada",
+  "parts": [
+    {
+      "path": "research/experiments/orman-birlestiren-beyin-smoke/packages/7ca0bfc3f8818a47227cced1b1413ac5e958ff2c14363a1d7d59d83d82197861/part-0001.zip",
+      "sha256": "7ca0bfc3f8818a47227cced1b1413ac5e958ff2c14363a1d7d59d83d82197861",
+      "size": 15197
+    }
+  ],
+  "schema": 1,
+  "sha256": "7ca0bfc3f8818a47227cced1b1413ac5e958ff2c14363a1d7d59d83d82197861",
+  "size": 15197
+}

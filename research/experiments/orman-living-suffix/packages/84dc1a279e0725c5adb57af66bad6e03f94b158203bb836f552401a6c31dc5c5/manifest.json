@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Eklerin Dünyası · Geniş Lab",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-suffix/packages/84dc1a279e0725c5adb57af66bad6e03f94b158203bb836f552401a6c31dc5c5/part-0001.zip",
+      "sha256": "84dc1a279e0725c5adb57af66bad6e03f94b158203bb836f552401a6c31dc5c5",
+      "size": 47830
+    }
+  ],
+  "schema": 1,
+  "sha256": "84dc1a279e0725c5adb57af66bad6e03f94b158203bb836f552401a6c31dc5c5",
+  "size": 47830
+}

@@ -1,0 +1,12 @@
+{
+  "train": {
+    "rows": 1440,
+    "groups": 480,
+    "sha256": "2824df6b905b37e9b035f38fdff763c1b8680a72c4b643f518983f7cc76c4868"
+  },
+  "dev": {
+    "rows": 144,
+    "groups": 48,
+    "sha256": "0c9792a725f3030229c1829dd393d2fe58a2c69dc063d6747742e4aa4f6891ee"
+  }
+}

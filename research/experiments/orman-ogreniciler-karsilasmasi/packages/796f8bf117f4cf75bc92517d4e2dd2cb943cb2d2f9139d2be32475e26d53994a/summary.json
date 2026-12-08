@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "ogreniciler-karsilasmasi-1",
+  "label": "Öğrenicilerin Karşılaşması",
+  "report": "orman-ogreniciler-karsilasmasi.json",
+  "steps": 4,
+  "total": 36
+}

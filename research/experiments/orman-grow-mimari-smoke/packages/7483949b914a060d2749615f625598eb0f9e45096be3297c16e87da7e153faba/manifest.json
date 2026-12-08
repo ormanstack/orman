@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow — Yeni Mimari / Hızlı Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-mimari-smoke/packages/7483949b914a060d2749615f625598eb0f9e45096be3297c16e87da7e153faba/part-0001.zip",
+      "sha256": "7483949b914a060d2749615f625598eb0f9e45096be3297c16e87da7e153faba",
+      "size": 57900
+    }
+  ],
+  "schema": 1,
+  "sha256": "7483949b914a060d2749615f625598eb0f9e45096be3297c16e87da7e153faba",
+  "size": 57900
+}

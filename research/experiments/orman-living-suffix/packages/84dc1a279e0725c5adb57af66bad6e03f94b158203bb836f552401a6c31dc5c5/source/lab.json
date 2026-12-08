@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "living-suffix-1",
+  "label": "Yaşayan Türkçe · Eklerin Dünyası · Geniş Lab",
+  "entrypoint": "run.py",
+  "report": "orman-living-suffix.json",
+  "steps": 1600,
+  "total": 144
+}

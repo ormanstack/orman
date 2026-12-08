@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Merakın Zinciri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-dream-question-chain/packages/75c3755fd19937d3d8799595701945cb4e5cfa577c5f25df471b8caab8292152/part-0001.zip",
+      "sha256": "75c3755fd19937d3d8799595701945cb4e5cfa577c5f25df471b8caab8292152",
+      "size": 59941
+    }
+  ],
+  "schema": 1,
+  "sha256": "75c3755fd19937d3d8799595701945cb4e5cfa577c5f25df471b8caab8292152",
+  "size": 59941
+}

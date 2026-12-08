@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "grow-mimari-smoke",
+  "label": "Grow — Yeni Mimari / Hızlı Smoke",
+  "entrypoint": "smoke.py",
+  "report": "orman-grow-mimari-smoke.json",
+  "steps": 60,
+  "total": 7
+}

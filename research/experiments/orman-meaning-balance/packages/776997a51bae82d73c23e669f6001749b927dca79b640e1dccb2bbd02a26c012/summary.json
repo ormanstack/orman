@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "meaning_balance_run.py",
+  "id": "meaning-balance-1",
+  "label": "Anlamın Dengesi Operasyonu · Smoke",
+  "report": "orman-meaning-balance.json",
+  "steps": 3000,
+  "total": 12
+}

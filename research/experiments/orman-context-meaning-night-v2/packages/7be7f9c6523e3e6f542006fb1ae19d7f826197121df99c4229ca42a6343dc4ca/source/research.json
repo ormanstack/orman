@@ -1,0 +1,6 @@
+{
+  "title": "Gece Vardiyası · Anlamın On Bir Yolu",
+  "question": "1–2 hedef öğrenimi, bir nesneye çoklu özellik, örtük grup sorgusu ve insan dersleri nasıl genellenir?",
+  "experiment": "11 bağımsız blok × 2 kol × 3 seed; 8.933.760 gösterim; ayrı JSON ve ana rapor. 1–14 kontrollü hedef, yeni insan dersleri tek blokta.",
+  "next": "Eşleşmiş kontrol farklarını, doğru hedef oracle, doğal ve atomik sınavları birlikte değerlendir."
+}

@@ -1,0 +1,5 @@
+# Grow — Yeni Mimari / Hızlı Smoke
+Orman 0.9.15, Lab API 1. Labs → Import → Start. Durdurulan eski araştırmayı yeniden çalıştırmaz.
+7 koşul: standart kontrol, çağrı tokenı ağırlığı, yardımcı araç/işlem başları, dört bağımsız katman, iki paylaşımlı katmanın iki döngüsü, üretim/kopya kapısı, sayısal aday filtresi + kapı. Genişlik 160, seed 42, 60 adım, batch 8; toplam 3360 örnek gösterimi. Her koşul aynı örnek sırasıyla başlar. Parametre ve FLOP maliyetleri eşit değildir. Sayısal aday filtresi deterministiktir; aday seçimi öğrenilir. 
+Mevcut insan kaynaklı 296 eğitim yanıtı havuzu korunur; örneklem eski dersler ve anlam ailelerinden gelir. 146 matematik yanıtında harness gidiş-dönüş ve loss maskesi kontrolü. 16 eski + 20 aile doğrulama sorusu (yeniden kullanılan teşhis); modelin görünür cevapları raporlanır. Sohbet anlamı otomatik puanlanmaz.
+Python exception durumunda koşulun hatası raporlanır ve sıradaki koşul denenir. Her koşu sonunda atomik rapor; sert işlem/GPU çökmesi tüm süreci durdurabilir. Kalıcı ağırlık yok. MLX GPU eğitimi Mac'te henüz doğrulanmadı. Bu paketin amacı teknik çalışma, süre ve hata ölçümüdür; mimari üstünlük kararı değildir.

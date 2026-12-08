@@ -1,0 +1,202 @@
+[
+  {
+    "id": "new-1",
+    "family": "Selamlaşma",
+    "user": "Merhaba, günün nasıl?",
+    "expected": "Araç yok, kısa ve doğal selam karşılığı.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-2",
+    "family": "Selamlaşma",
+    "user": "Selam, ben geldim.",
+    "expected": "Araç yok, hoş geldin / buradayım anlamında karşılık.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-3",
+    "family": "Teşekkür",
+    "user": "Çok teşekkür ettim, eline sağlık.",
+    "expected": "Araç yok, rica ederim anlamında kısa karşılık.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-4",
+    "family": "Teşekkür",
+    "user": "Sağ olasın, büyük yükten kurtardın.",
+    "expected": "Araç yok, ne demek / sevindim anlamında karşılık.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-5",
+    "family": "Vedalaşma",
+    "user": "Ben kaçar, sonra görüşürüz.",
+    "expected": "Araç yok, kısa veda.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-6",
+    "family": "Vedalaşma",
+    "user": "İyi geceler, yarın yazarım.",
+    "expected": "Araç yok, iyi geceler / yarın görüşürüz.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-7",
+    "family": "Onaylama",
+    "user": "Aynen öyle, tamamdır.",
+    "expected": "Araç yok, kısa onay.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-8",
+    "family": "Onaylama",
+    "user": "Harika, bu şekilde ilerleyelim.",
+    "expected": "Araç yok, onay/devam tepkisi.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-9",
+    "family": "Yakınma",
+    "user": "Sabahtan beri ayaktayım, bacaklarım koptu.",
+    "expected": "Araç yok, dinlenmeyi öneren empatik tepki.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-10",
+    "family": "Yakınma",
+    "user": "Bu gürültüde hiç çalışamıyorum.",
+    "expected": "Araç yok, zorluğa katılan kısa destek tepkisi.",
+    "tool": "none",
+    "alternatives": [],
+    "hold": null
+  },
+  {
+    "id": "new-11",
+    "family": "Toplama",
+    "user": "265 ile 135'i toplar mısın?",
+    "expected": "`[calc]265+135[/calc]` (**400**)",
+    "tool": "calc",
+    "alternatives": [
+      "265+135"
+    ],
+    "hold": null
+  },
+  {
+    "id": "new-12",
+    "family": "Toplama",
+    "user": "Kitap 145, defter 85, kalem 30 lira tuttu. Hepsi kaç?",
+    "expected": "`[calc]145+85+30[/calc]` (**260**)",
+    "tool": "calc",
+    "alternatives": [
+      "145+85+30"
+    ],
+    "hold": null
+  },
+  {
+    "id": "new-13",
+    "family": "Çıkarma",
+    "user": "740'tan 280 çıkarsa ne kalır?",
+    "expected": "`[calc]740-280[/calc]` (**460**)",
+    "tool": "calc",
+    "alternatives": [
+      "740-280"
+    ],
+    "hold": null
+  },
+  {
+    "id": "new-14",
+    "family": "Çıkarma",
+    "user": "1000 lira vardı, 375'ini harcadım. Geriye ne kaldı?",
+    "expected": "`[calc]1000-375[/calc]` (**625**)",
+    "tool": "calc",
+    "alternatives": [
+      "1000-375"
+    ],
+    "hold": null
+  },
+  {
+    "id": "new-15",
+    "family": "Çarpma",
+    "user": "64 çarpı 5 kaç yapar?",
+    "expected": "`[calc]64*5[/calc]` (**320**)",
+    "tool": "calc",
+    "alternatives": [
+      "64*5"
+    ],
+    "hold": null
+  },
+  {
+    "id": "new-16",
+    "family": "Çarpma",
+    "user": "Tanesi 85 liradan 4 tişört ne tutar?",
+    "expected": "`[calc]85*4[/calc]` (**340**)",
+    "tool": "calc",
+    "alternatives": [
+      "85*4"
+    ],
+    "hold": null
+  },
+  {
+    "id": "new-17",
+    "family": "Bölme",
+    "user": "640'ı 8'e böl.",
+    "expected": "`[calc]640/8[/calc]` (**80**)",
+    "tool": "calc",
+    "alternatives": [
+      "640/8"
+    ],
+    "hold": null
+  },
+  {
+    "id": "new-18",
+    "family": "Bölme",
+    "user": "850 lirayı 5 kişi eşit paylaşırsak kişi başı kaç?",
+    "expected": "`[calc]850/5[/calc]` (**170**)",
+    "tool": "calc",
+    "alternatives": [
+      "850/5"
+    ],
+    "hold": null
+  },
+  {
+    "id": "new-19",
+    "family": "Yüzde",
+    "user": "1400'ün %20'si kaçtır?",
+    "expected": "`[calc]1400*0.20[/calc]` (**280**)",
+    "tool": "calc",
+    "alternatives": [
+      "1400*0.20"
+    ],
+    "hold": null
+  },
+  {
+    "id": "new-20",
+    "family": "Yüzde",
+    "user": "800 liralık ürüne %15 indirim gelirse kaça düşer?",
+    "expected": "`[calc]800*0.85[/calc]` (**680**)",
+    "tool": "calc",
+    "alternatives": [
+      "800*0.85"
+    ],
+    "hold": null
+  }
+]

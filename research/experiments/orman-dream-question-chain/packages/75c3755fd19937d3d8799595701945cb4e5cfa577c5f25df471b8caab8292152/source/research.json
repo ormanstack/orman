@@ -1,0 +1,48 @@
+{
+  "title": "Merakın Zinciri",
+  "question": "Birden çok soruyu planlamak hedef bilgiyi daha az maliyetle öğrenmeyi sağlar mı?",
+  "experiment": "8 senaryo × 12 seed × 40 vaka; tek adım, sabit zincir, uyarlanan zincir. Altı eski altı yeni seed.",
+  "next": "Dolaylı kanıt, karar doğruluğu, maliyet, çekimserlik ve ortak yanılgı; sonra doğal Türkçe köprü pilotu.",
+  "runners": [
+    {
+      "method": "direct",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "indirect",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "cost_tradeoff",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "missing_answers",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "copies",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "unverified",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "unidentifiable",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "shared_error",
+      "expected": 12,
+      "guided": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Gece Vardiyası II · Öğrenmenin Sınırları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-night-mini-2/packages/81fe4e536bb5c5c7d4d1c3940ff5fbd09b5189af6780cd9783ce76f5a137a2f9/part-0001.zip",
+      "sha256": "81fe4e536bb5c5c7d4d1c3940ff5fbd09b5189af6780cd9783ce76f5a137a2f9",
+      "size": 94905
+    }
+  ],
+  "schema": 1,
+  "sha256": "81fe4e536bb5c5c7d4d1c3940ff5fbd09b5189af6780cd9783ce76f5a137a2f9",
+  "size": 94905
+}

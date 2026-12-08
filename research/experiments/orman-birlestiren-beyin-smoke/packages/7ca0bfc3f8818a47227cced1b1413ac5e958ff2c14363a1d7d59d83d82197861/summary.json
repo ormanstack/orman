@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "birlestiren-beyin-smoke",
+  "label": "Birleştiren Beyin — İki İş Bir Arada",
+  "report": "orman-birlestiren-beyin-smoke.json",
+  "steps": 540,
+  "total": 2
+}

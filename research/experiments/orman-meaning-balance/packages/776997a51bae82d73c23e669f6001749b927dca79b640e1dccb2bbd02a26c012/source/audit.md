@@ -1,0 +1,8 @@
+# Seçim Operasyonu — kaynak denetimi
+- Eski ve yeni model kaynakları aynı. Başlangıç atom hashleri seed başına aynı, ön eğitim ve tam başlangıç hashleri deneyler arasında farklı; aynı deney içinde eşleşiyor. Nedeni burada doğrulanmadı.
+- Aday listesi, hedef konumları, soru maskesi, eşleşmiş eğitim örneği sayıları, bağımsız dünya bölümleri ve mevcut testler incelendi. Her iki raporda 12/12 koşu tamamlandı. Tek modelin devam eğitimi değil; eski model unutması ölçülmedi.
+- Seçici yerel kelime temsillerinden +/-2 pencereyle kaynak skoru üretiyor; renk +3, değil +4. Soru temsili bağlamsal olduğu için bu mutlak erişimsizlik değildir. Okuyucu ayrı bağlamsal temsil kullanır. Sınırları deneyle sınamak gerekir.
+- İnsan örneklerinde zayıf hedef kaybı sadece soru konumlarını denetler; yapay örnekler kaynak konumlarını denetler. Önceki atomik replay, eski seçim görevlerini yeniden öğretmez. İki optimizatör ortak atom ağırlıklarını günceller; bunun etkisi henüz ölçülmedi.
+- 960 yeni örneğin 800'ü lamba adı seçimi, 160'ı özellik değeri okuma. Eski lab 960 özellik satırı. Eski beceri aktarımı karşılaştırması aynı sınavlar üzerinde yapılır.
+- Smoke A/B sadece yeni D verisi, C/D 480 yeni + 480 eski D satırı, aynı toplam bütçe. B/D ileri pencere (0..4), A/C mevcut (-2..2). Tek seed, 600 görev adımı, aynı atom ön eğitimi. Eğitim probu ortak 64 yeni satır; bağımsız geliştirme ve final sınavları ayrı. Karışım hedef sayısını da değiştirir; bu yalnız teşhistir.
+- Mevcut Mac checkpoint'leri rapor ZIP'lerinde yok; gerçek MLX eğitimi burada çalıştırılmadı. Smoke sonuçlarına göre daha uzun, çok seed'li kontrollü deney tasarlanmalı.

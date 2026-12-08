@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Binbir Anlatım Operasyonu",
+  "parts": [
+    {
+      "path": "research/experiments/orman-binbir-anlatim/packages/77174cc45953e3773c56b4bcec8cc902cacd601d150281ae46a7ca3d706975bb/part-0001.zip",
+      "sha256": "77174cc45953e3773c56b4bcec8cc902cacd601d150281ae46a7ca3d706975bb",
+      "size": 15566
+    }
+  ],
+  "schema": 1,
+  "sha256": "77174cc45953e3773c56b4bcec8cc902cacd601d150281ae46a7ca3d706975bb",
+  "size": 15566
+}

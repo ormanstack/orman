@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "kim-kirdi-smoke",
+  "label": "Kim Kırdı? — Bilgi Köprüsü / Smoke",
+  "report": "orman-kim-kirdi-smoke.json",
+  "steps": 320,
+  "total": 3
+}

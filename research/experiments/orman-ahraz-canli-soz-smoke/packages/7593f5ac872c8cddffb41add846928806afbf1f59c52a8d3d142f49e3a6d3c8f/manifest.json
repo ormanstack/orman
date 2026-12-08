@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Ahraz — Canlı Söz",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-canli-soz-smoke/packages/7593f5ac872c8cddffb41add846928806afbf1f59c52a8d3d142f49e3a6d3c8f/part-0001.zip",
+      "sha256": "7593f5ac872c8cddffb41add846928806afbf1f59c52a8d3d142f49e3a6d3c8f",
+      "size": 16188
+    }
+  ],
+  "schema": 1,
+  "sha256": "7593f5ac872c8cddffb41add846928806afbf1f59c52a8d3d142f49e3a6d3c8f",
+  "size": 16188
+}

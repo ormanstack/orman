@@ -1,0 +1,6 @@
+{
+  "title": "Bağlamın Anatomisi II — Canlı Bağlar / Ana Araştırma",
+  "question": "Bellek yuvaları ve güncelleme kapıları genellemeye katkı sağlıyor mu? Çoklu değerlerde erken durmanın payı nedir?",
+  "experiment": "A/B/C/D aynı veri, 5 eşleştirilmiş başlangıç, 240/1200/2400 adım. Normal seçim, doğru cevap sayısı dışarıdan verilen teşhis ve C/D bellek okuması sıfırlama karşılaştırması.",
+  "next": "Normal doğruluk ile teşhis farkını incele; bağımsız yeni sınav ve gerekirse seçim başını ayrı araştır."
+}

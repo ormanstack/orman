@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kim Kırdı? — Bilgi Köprüsü / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kim-kirdi-smoke/packages/6cc14438e5c94cb629134c8701a0d8e931ad7fcaa6e8cda8d09e1b2184637050/part-0001.zip",
+      "sha256": "6cc14438e5c94cb629134c8701a0d8e931ad7fcaa6e8cda8d09e1b2184637050",
+      "size": 17664
+    }
+  ],
+  "schema": 1,
+  "sha256": "6cc14438e5c94cb629134c8701a0d8e931ad7fcaa6e8cda8d09e1b2184637050",
+  "size": 17664
+}

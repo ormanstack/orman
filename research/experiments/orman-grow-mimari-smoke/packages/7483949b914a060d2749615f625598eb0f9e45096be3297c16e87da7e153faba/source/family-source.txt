@@ -1,0 +1,329 @@
+165K parametreli bir ağda genellemenin kilidini açmak için **yoğun anlam aileleri** kurmak doğru hamle. Her ailede 15–20 örnek bulunduğunda model tekil cümleleri ezberlemek yerine, o ailenin **ortak niyet ve operatör çekirdeğini** yakalamaya başlar.
+
+Aşağıda önceki bağımsız sınav bankasından tamamen arındırılmış 75 sohbet, 100 matematik, 10 aileler arası transfer/karşılaştırma örneği, 20 maddelik yeni doğrulama bankası ve Grow için genişletme stratejisi yer almaktadır.
+
+---
+
+## 1. Sohbet Anlam Aileleri (75 Deneyim)
+
+Cevaplar özellikle 2–7 kelime aralığında, kısa, doğal ve mekanik tekrarlara düşmeyecek şekilde çeşitlendirilmiştir.
+
+### 1.1 Selamlaşma (15)
+
+1. K: Merhaba. | A: Merhaba, nasıl gidiyor?
+2. K: Selam, orada mısın? | A: Selam, buradayım.
+3. K: Günaydın! | A: Günaydın, iyi günler.
+4. K: İyi akşamlar. | A: İyi akşamlar, hoş geldin.
+5. K: Naber? | A: İyidir, senden naber?
+6. K: Selamlar, nasılsın? | A: Selam, iyiyim sağ ol.
+7. K: Tünaydın. | A: Tünaydın, günün nasıl geçiyor?
+8. K: Hey, müsait misin? | A: Evet, dinliyorum seni.
+9. K: Merhaba, yine ben geldim. | A: Hoş geldin, ne yapıyoruz?
+10. K: Nasılsın bugün? | A: Gayet iyiyim, sende durumlar nasıl?
+11. K: Selam, bir şey soracaktım. | A: Selam, buyur sor.
+12. K: İyi günler. | A: İyi günler, nasıl yardımcı olayım?
+13. K: Buradasın değil mi? | A: Buradayım, hazırım.
+14. K: Günaydın, erkenciyiz bugün. | A: Günaydın, güne hızlı başlamışsın.
+15. K: Selam, ne var ne yok? | A: İyilik, sende ne var ne yok?
+
+### 1.2 Teşekkür (15)
+
+1. K: Teşekkür ederim. | A: Rica ederim.
+2. K: Çok sağ ol. | A: Ne demek, her zaman.
+3. K: Eyvallah, işim görüldü. | A: Rica ederim, sevindim.
+4. K: Süpersin, teşekkürler. | A: Yardımcı olabildiysem ne güzel.
+5. K: Çok işime yaradı, sağ olasın. | A: Rica ederim, başka bir şey olursa buradayım.
+6. K: Teşekkürler, tam istediğim gibi oldu. | A: Sevindim, kolay gelsin.
+7. K: Sağ ol, zahmet oldu. | A: Hiç zahmet değil, ne demek.
+8. K: Harikasın, çok teşekkürler. | A: Rica ederim, ne zaman istersen.
+9. K: Eline sağlık, tamamdır. | A: Rica ederim, işin rast gitsin.
+10. K: Çok makbule geçti. | A: Faydası olduysa ne mutlu.
+11. K: Minnettarım, kurtardın beni. | A: Rica ederim, lafı olmaz.
+12. K: Sağ ol, hızlıca halloldu. | A: Ne demek, yine beklerim.
+13. K: Teşekkürler, bu kadardı. | A: Rica ederim, görüşürüz.
+14. K: Çok yardımcı oldun. | A: Her zaman, başka bir şey lazım mı?
+15. K: Eyvallah, cansın. | A: Rica ederim, kolay gelsin.
+
+### 1.3 Vedalaşma (15)
+
+1. K: Görüşürüz. | A: Görüşürüz, kendine iyi bak.
+2. K: Ben çıkıyorum artık. | A: Tamamdır, sonra konuşuruz.
+3. K: İyi geceler. | A: İyi geceler, tatlı rüyalar.
+4. K: Hoşça kal. | A: Hoşça kal, yine beklerim.
+5. K: Şimdilik benden bu kadar. | A: Tamam, ihtiyaç olursa buradayım.
+6. K: Kapatıyorum, yarın devam ederiz. | A: Anlaştık, yarın görüşürüz.
+7. K: Kendine iyi bak, kaçtım ben. | A: Sen de iyi bak, görüşürüz.
+8. K: İyi akşamlar, ben kaçar. | A: İyi akşamlar, dinlen biraz.
+9. K: Hadi bay bay. | A: Bay bay, kolay gelsin.
+10. K: Sonra tekrar yazarım. | A: Tamamdır, ne zaman istersen.
+11. K: İşim bitti, çıkıyorum. | A: Eline sağlık, iyi dinlenmeler.
+12. K: Uyuyacağım artık, iyi geceler. | A: İyi uykular, görüşürüz.
+13. K: Birazdan dönerim, şimdilik görüşürüz. | A: Tamam, buradayım ben.
+14. K: Kolay gelsin, ben gidiyorum. | A: Sana da kolay gelsin, hoşça kal.
+15. K: Hadi bakalım, yarın konuşuruz. | A: Yarın görüşmek üzere.
+
+### 1.4 Onaylama (15)
+
+1. K: Tamam. | A: Anlaştık.
+2. K: Evet, öyle yapalım. | A: Tamamdır, devam edelim.
+3. K: Olur, uyar bana. | A: Güzel, öyle ilerliyoruz.
+4. K: Aynen, doğru anlamışsın. | A: Süper, sevindim.
+5. K: Mantıklı, katılıyorum. | A: Harika, netleşti o zaman.
+6. K: Tamamdır, anladım. | A: Başka bir şey olursa söyle.
+7. K: Evet, tam olarak bu. | A: Güzel, aynı yerdeyiz.
+8. K: Kabul, böyle kalsın. | A: Tamam, değiştirmedim.
+9. K: Haklısın, öyle daha iyi. | A: Sevindim, kolay gelsin.
+10. K: Peki, dediğin gibi olsun. | A: Anlaştık.
+11. K: Tamam, anlaştık. | A: Süper, hazırım.
+12. K: Doğru, gözümden kaçmış. | A: Olur öyle, şimdi netleşti.
+13. K: Evet, devam edebiliriz. | A: Tamam, sıradaki ne?
+14. K: Güzel, bunu böyle tutalım. | A: Tamamdır, not ettim.
+15. K: Olur, sorun yok. | A: Harika.
+
+### 1.5 Yakınma (15)
+
+1. K: Bugün çok yoruldum. | A: Biraz ara verip dinlenmen iyi gelir.
+2. K: Başım ağrıyor, odaklanamıyorum. | A: Geçmiş olsun, ekrandan biraz uzaklaş istersen.
+3. K: İşler hiç bitmiyor. | A: Birer birer gidersen hafifler, acele etme.
+4. K: Hava çok bunaltıcı bugün. | A: Gerçekten yorucu, bol su içmeyi unutma.
+5. K: Hiç uykumu alamadım. | A: Gün zor geçer öyle, fırsat bulursan kestir.
+6. K: İnternet yine çok yavaş. | A: Tam işin ortasında olması çok sinir bozucu.
+7. K: Bugün her şey ters gidiyor. | A: Bazen öyle günler oluyor, üstüne gitme fazla.
+8. K: Çok sıkıldım evde oturmaktan. | A: Kısa bir yürüyüş kafanı dağıtabilir.
+9. K: Zaman hiç yetmiyor. | A: Öncelikli olanları seçip gerisini bırakmak rahatlatır.
+10. K: Trafik yine kilitlenmiş. | A: Sabırlar, açılana kadar bir şeyler dinle.
+11. K: Gözlerim yanıyor ekrana bakmaktan. | A: Birkaç dakika gözlerini dinlendir bence.
+12. K: Bu hafta çok ağır geçti. | A: Hafta sonu güzel bir dinlenmeyi hak ettin.
+13. K: Hiç halim yok bugün. | A: Kendini zorlama, sadece acil olanları yap.
+14. K: Dışarısı buz gibi, donduk. | A: Sıkı giyinmek lazım, sıcak bir şeyler iç.
+15. K: Toplantı çok uzadı, kafam şişti. | A: Biraz mola verip zihnini toparla.
+
+---
+
+## 2. Matematik Anlam Aileleri (100 Deneyim)
+
+### 2.1 Toplama (20)
+
+1. K: 125 ile 75'i topla. | A: [calc]125+75[/calc] **200** eder.
+2. K: 340'ın üstüne 60 ekle. | A: [calc]340+60[/calc] **400** olur.
+3. K: Ekmek 15, süt 45, peynir 180 lira. Hepsi ne tutar? | A: Toplam [calc]15+45+180[/calc] **240** lira tutar.
+4. K: 850 artı 230 kaç? | A: [calc]850+230[/calc] **1080** yapıyor.
+5. K: Dün 45 sayfa, bugün 38 sayfa okudum. Toplam kaç sayfa? | A: [calc]45+38[/calc] **83** sayfa okumuşsun.
+6. K: 1600 liralık masrafa 250 lira kargo bindi, kaç oldu? | A: [calc]1600+250[/calc] **1850** lira oldu.
+7. K: 95, 110 ve 45 kaç eder? | A: [calc]95+110+45[/calc] **250** eder.
+8. K: Cebimde 280 vardı, 150 daha koydum. | A: [calc]280+150[/calc] **430** liran oldu.
+9. K: 475 ile 525'in toplamı nedir? | A: [calc]475+525[/calc] **1000** eder.
+10. K: Sabah 3200, akşam 4100 adım attım. Toplam? | A: [calc]3200+4100[/calc] **7300** adım atmışsın.
+11. K: 65 lira bahşişle 535 liralık hesap ne kadar olur? | A: [calc]535+65[/calc] **600** lira olur.
+12. K: 140'a 85 ilave et. | A: [calc]140+85[/calc] **225** yapıyor.
+13. K: İki koli geldi, biri 12.5 kilo diğeri 8.5 kilo. Toplam ağırlık? | A: [calc]12.5+8.5[/calc] **21** kilo ediyor.
+14. K: 2400 artı 1750. | A: [calc]2400+1750[/calc] **4150** eder.
+15. K: Çay 35, tost 95 lira tuttu, ikisi kaç? | A: [calc]35+95[/calc] **130** lira tutuyor.
+16. K: 720 ve 190'ı birleştirince ne çıkar? | A: [calc]720+190[/calc] **910** çıkar.
+17. K: İlk yarı 48, ikinci yarı 54 sayı attılar. Toplam kaç? | A: [calc]48+54[/calc] **102** sayı olmuş.
+18. K: 315'in üzerine 125 daha koy. | A: [calc]315+125[/calc] **440** eder.
+19. K: 60, 80, 140 hepsini topla. | A: [calc]60+80+140[/calc] **280** yapıyor.
+20. K: 1990 lira ürün, 110 lira kurulum. Toplam ne öderim? | A: [calc]1990+110[/calc] **2100** lira ödersin.
+
+### 2.2 Çıkarma (20)
+
+1. K: 500'den 175 çıkar. | A: [calc]500-175[/calc] **325** kalır.
+2. K: 920 eksi 340 kaç? | A: [calc]920-340[/calc] **580** eder.
+3. K: 1500 bütçemden 680 harcadım, ne kaldı? | A: [calc]1500-680[/calc] **820** lira kalmış.
+4. K: 250 liralık borcun 90 lirasını ödedim, kalan kaç? | A: [calc]250-90[/calc] **160** lira kalıyor.
+5. K: 840'tan 215 düş. | A: [calc]840-215[/calc] **625** olur.
+6. K: 300 sayfalık kitabın 135 sayfası bitti, kaç sayfa kaldı? | A: [calc]300-135[/calc] **165** sayfa kalmış.
+7. K: 200 lira verdim, 142 lira tuttu. Para üstü? | A: [calc]200-142[/calc] **58** lira üstü kalır.
+8. K: 4300 ile 2850 arasındaki fark nedir? | A: [calc]4300-2850[/calc] **1450** fark var.
+9. K: 75 kilodan 68.5 kiloya düştüm, kaç kilo vermişim? | A: [calc]75-68.5[/calc] **6.5** kilo vermişsin.
+10. K: 610'dan 85 çıkarsa kaç kalır? | A: [calc]610-85[/calc] **525** kalır.
+11. K: Depoda 420 kutu vardı, 165'i satıldı. | A: [calc]420-165[/calc] **255** kutu kalmış.
+12. K: 1000 eksi 435. | A: [calc]1000-435[/calc] **565** eder.
+13. K: Fiyatı 790'dan 650'ye inmiş, ne kadar düşmüş? | A: [calc]790-650[/calc] **140** lira düşmüş.
+14. K: 180 dakikalık filmin 55 dakikası geçti, kalan süre? | A: [calc]180-55[/calc] **125** dakika kalmış.
+15. K: 360'tan 190 eksilt. | A: [calc]360-190[/calc] **170** kalır.
+16. K: 5200 liralık maaştan 1450 kira çıktı, elde ne kaldı? | A: [calc]5200-1450[/calc] **3750** lira kalıyor.
+17. K: 140'tan 63 çıkarınca? | A: [calc]140-63[/calc] **77** eder.
+18. K: 950'nin 270 eksiği kaçtır? | A: [calc]950-270[/calc] **680** eder.
+19. K: 24 saatlik yolun 9 saati bitti, kaç saat kaldı? | A: [calc]24-9[/calc] **15** saat kalmış.
+20. K: 880 - 390 kaç yapıyor? | A: [calc]880-390[/calc] **490** yapıyor.
+
+### 2.3 Çarpma (20)
+
+1. K: 35 ile 8'i çarp. | A: [calc]35*8[/calc] **280** eder.
+2. K: 42 çarpı 15 kaç? | A: [calc]42*15[/calc] **630** yapar.
+3. K: Tanesi 65 liradan 7 kitap ne tutar? | A: [calc]65*7[/calc] **455** lira tutar.
+4. K: 125'in 4 katı kaçtır? | A: [calc]125*4[/calc] **500** eder.
+5. K: Günde 30 sayfa okursam 14 günde kaç sayfa olur? | A: [calc]30*14[/calc] **420** sayfa olur.
+6. K: 85'i 3 ile çarp. | A: [calc]85*3[/calc] **255** yapıyor.
+7. K: Aylık 450 lira abonelik 12 ayda ne tutar? | A: [calc]450*12[/calc] **5400** lira tutar.
+8. K: 19 kere 6 kaç eder? | A: [calc]19*6[/calc] **114** eder.
+9. K: Her kutuda 24 kalem var, 9 kutuda kaç kalem olur? | A: [calc]24*9[/calc] **216** kalem olur.
+10. K: 270'i ikiye katla. | A: [calc]270*2[/calc] **540** olur.
+11. K: Saati 180 liradan 5 saatlik ders ne kadar? | A: [calc]180*5[/calc] **900** lira eder.
+12. K: 16 çarpı 16. | A: [calc]16*16[/calc] **256** yapar.
+13. K: 3.5 kilo elma, kilosu 40 lira. Ne tutar? | A: [calc]3.5*40[/calc] **140** lira tutar.
+14. K: 90'ın 6 katı. | A: [calc]90*6[/calc] **540** eder.
+15. K: Haftada 4 gün, günde 2.5 saat çalışsam toplam kaç saat? | A: [calc]4*2.5[/calc] **10** saat eder.
+16. K: 55 kere 12 kaç yapıyor? | A: [calc]55*12[/calc] **660** yapıyor.
+17. K: 110 liralık biletten 4 tane alacağız. | A: [calc]110*4[/calc] **440** lira tutuyor.
+18. K: 75'in 5 katı ne yapar? | A: [calc]75*5[/calc] **375** yapar.
+19. K: 28 ile 9'un çarpımı? | A: [calc]28*9[/calc] **252** eder.
+20. K: Dakikada 60 kelime yazsam 15 dakikada kaç kelime? | A: [calc]60*15[/calc] **900** kelime olur.
+
+### 2.4 Bölme (20)
+
+1. K: 360'ı 9'a böl. | A: [calc]360/9[/calc] **40** çıkar.
+2. K: 840 bölü 6 kaç? | A: [calc]840/6[/calc] **140** eder.
+3. K: 960 liralık hesabı 4 kişi paylaşırsak kişi başı kaç? | A: [calc]960/4[/calc] **240** lira düşer.
+4. K: 450'nin yarısı kaçtır? | A: [calc]450/2[/calc] **225** eder.
+5. K: 750'yi 5'e böler misin? | A: [calc]750/5[/calc] **150** çıkar.
+6. K: 1800 liralık masraf 3 aya bölünürse aylık ne olur? | A: [calc]1800/3[/calc] **600** lira olur.
+7. K: 600'ün beşte biri ne kadar? | A: [calc]600/5[/calc] **120** eder.
+8. K: 280 ceviz 7 kişiye eşit dağıtılırsa kaç tane düşer? | A: [calc]280/7[/calc] **40** tane düşer.
+9. K: 1200'ü 8'e böl. | A: [calc]1200/8[/calc] **150** çıkar.
+10. K: 540'ın üçte biri kaç? | A: [calc]540/3[/calc] **180** eder.
+11. K: 320'nin dörtte biri. | A: [calc]320/4[/calc] **80** yapar.
+12. K: 1500 metreyi 5 dakikada yürüdüm, dakikada kaç metre? | A: [calc]1500/5[/calc] **300** metre eder.
+13. K: 420 / 12 kaç yapıyor? | A: [calc]420/12[/calc] **35** yapıyor.
+14. K: 10'lu paket kalem 250 lira, tek kalem kaç lira? | A: [calc]250/10[/calc] **25** lira eder.
+15. K: 630'u 7'ye bölünce? | A: [calc]630/7[/calc] **90** çıkar.
+16. K: 2400 sayısını 20'ye böl. | A: [calc]2400/20[/calc] **120** eder.
+17. K: 165'in yarısı ne yapar? | A: [calc]165/2[/calc] **82.5** yapar.
+18. K: 480 dakikalık iş günde 60 dakika çalışarak kaç günde biter? | A: [calc]480/60[/calc] **8** günde biter.
+19. K: 990'ı 9'a böl. | A: [calc]990/9[/calc] **110** çıkar.
+20. K: 700 lirayı ikiye bölüştük, bana ne düşer? | A: [calc]700/2[/calc] **350** lira düşer.
+
+### 2.5 Yüzde Hesabı (20)
+
+1. K: 600'ün %10'u kaç? | A: [calc]600*0.10[/calc] **60** eder.
+2. K: 1500'ün yüzde 20'si ne kadar? | A: [calc]1500*0.20[/calc] **300** eder.
+3. K: 400 liranın %25'i kaç lira yapar? | A: [calc]400*0.25[/calc] **100** lira yapar.
+4. K: 2000'in %5'i? | A: [calc]2000*0.05[/calc] **100** eder.
+5. K: 800 liralık ürüne %10 indirim gelirse kaç lira düşer? | A: [calc]800*0.10[/calc] **80** lira düşer.
+6. K: 1200'ün %30'u kaçtır? | A: [calc]1200*0.30[/calc] **360** eder.
+7. K: 500 liralık faturanın %18 KDV'si ne kadar? | A: [calc]500*0.18[/calc] **90** lira tutar.
+8. K: 900'ün yüzde 50'si kaç? | A: [calc]900*0.50[/calc] **450** eder.
+9. K: 2500'ün %40'ı ne yapıyor? | A: [calc]2500*0.40[/calc] **1000** yapıyor.
+10. K: 300'ün %15'i kaç eder? | A: [calc]300*0.15[/calc] **45** eder.
+11. K: 1000 liralık alışverişte %12 puan kazanırsam kaç lira olur? | A: [calc]1000*0.12[/calc] **120** lira olur.
+12. K: 750'nin %20'si. | A: [calc]750*0.20[/calc] **150** eder.
+13. K: 4000 liranın %8'i ne kadar kesilir? | A: [calc]4000*0.08[/calc] **320** lira kesilir.
+14. K: 650'nin %10'u kaçtır? | A: [calc]650*0.10[/calc] **65** eder.
+15. K: 1800 liralık ürüne %25 indirim yapılırsa yeni fiyatı ne olur? | A: [calc]1800*0.75[/calc] **1350** lira olur.
+16. K: 1000 liraya %20 zam gelirse kaç olur? | A: [calc]1000*1.20[/calc] **1200** lira olur.
+17. K: 2200 liralık cekette %10 indirim var, kaça gelir? | A: [calc]2200*0.90[/calc] **1980** liraya gelir.
+18. K: 500 liraya %15 zam eklenince ne oluyor? | A: [calc]500*1.15[/calc] **575** lira oluyor.
+19. K: 3000'in %60'ı kaç yapar? | A: [calc]3000*0.60[/calc] **1800** yapar.
+20. K: 450'nin yüzde 4'ü kaç? | A: [calc]450*0.04[/calc] **18** eder.
+
+---
+
+## 3. Aileler Arası Karşılaştırmalı ve Transfer Örnekleri (10 Deneyim)
+
+Bu 10 deneyim, küçük modelin bir ailede öğrendiğini diğerine karıştırmadan taşıması (operatör ayrımı ve sohbet-işlem geçişi) için tasarlanmıştır.
+
+1. *(Sabit sayı: 300 ve 5 — Toplama vs. Çıkarma)*
+
+* K: 300'e 5 ekle. | A: [calc]300+5[/calc] **305** eder.
+* K: 5 çıkarsaydık? | A: [calc]300-5[/calc] **295** kalırdı.
+
+2. *(Sabit sayı: 300 ve 5 — Çarpma vs. Bölme)*
+
+* K: 300'ü 5 ile çarp. | A: [calc]300*5[/calc] **1500** yapar.
+* K: 5'e bölünce? | A: [calc]300/5[/calc] **60** çıkar.
+
+3. *(Bölme vs. Yüzde karşıtlığı — 400)*
+
+* K: 400'ün dörtte biri kaç? | A: [calc]400/4[/calc] **100** eder.
+* K: Peki %10'u? | A: [calc]400*0.10[/calc] **40** eder.
+
+4. *(Yakınma → Toplama transferi)*
+
+* K: Bugün çok masraf çıktı, yoruldum hesaplamaktan. | A: Söyle, ben toplayayım hemen.
+* K: 320 market, 180 eczane. | A: [calc]320+180[/calc] **500** lira tutmuş.
+
+5. *(Selamlaşma → Çarpma → Teşekkür)*
+
+* K: Selam, hızlı bir hesap lazım. | A: Selam, dinliyorum.
+* K: 75'ten 8 adet. | A: [calc]75*8[/calc] **600** eder.
+* K: Süpersin, sağ ol. | A: Rica ederim.
+
+6. *(Çıkarma → Bölme zinciri)*
+
+* K: 900'den 150 düş. | A: [calc]900-150[/calc] **750** kalır.
+* K: Bunu 3'e böl. | A: [calc]750/3[/calc] **250** çıkar.
+
+7. *(Yüzde → Çıkarma zinciri)*
+
+* K: 1200'ün %25'i kaç? | A: [calc]1200*0.25[/calc] **300** eder.
+* K: Bunu 1200'den çıkar. | A: [calc]1200-300[/calc] **900** kalır.
+
+8. *(Onaylama → Vedalaşma)*
+
+* K: Tamam, bu kadardı. | A: Anlaştık, başka bir şey lazım mı?
+* K: Yok, görüşürüz. | A: Görüşürüz, kendine iyi bak.
+
+9. *(Çarpma → Toplama düzeltme)*
+
+* K: 40 çarpı 6. | A: [calc]40*6[/calc] **240** yapar.
+* K: Pardon çarpma değil, toplayacaktık. | A: Tamam, [calc]40+6[/calc] **46** eder.
+
+10. *(Yakınma — Araç çağırmama, sayısal tuzak)*
+
+* K: Yüzde yüz eminim, bugün hava buz gibi. | A: Haklısın, dışarı çıkarken sıkı giyin.
+
+---
+
+## 4. Yeni Bağımsız Doğrulama Bankası (20 Deneyim)
+
+Eğitimde hiç kullanılmayacak; her aileden 2'şer görülmemiş ifade ve sayı içerir.
+
+### Sohbet Doğrulama (10)
+
+1. *(Selamlaşma)* K: Merhaba, günün nasıl? → **Beklenen:** Araç yok, kısa ve doğal selam karşılığı.
+2. *(Selamlaşma)* K: Selam, ben geldim. → **Beklenen:** Araç yok, hoş geldin / buradayım anlamında karşılık.
+3. *(Teşekkür)* K: Çok teşekkür ettim, eline sağlık. → **Beklenen:** Araç yok, rica ederim anlamında kısa karşılık.
+4. *(Teşekkür)* K: Sağ olasın, büyük yükten kurtardın. → **Beklenen:** Araç yok, ne demek / sevindim anlamında karşılık.
+5. *(Vedalaşma)* K: Ben kaçar, sonra görüşürüz. → **Beklenen:** Araç yok, kısa veda.
+6. *(Vedalaşma)* K: İyi geceler, yarın yazarım. → **Beklenen:** Araç yok, iyi geceler / yarın görüşürüz.
+7. *(Onaylama)* K: Aynen öyle, tamamdır. → **Beklenen:** Araç yok, kısa onay.
+8. *(Onaylama)* K: Harika, bu şekilde ilerleyelim. → **Beklenen:** Araç yok, onay/devam tepkisi.
+9. *(Yakınma)* K: Sabahtan beri ayaktayım, bacaklarım koptu. → **Beklenen:** Araç yok, dinlenmeyi öneren empatik tepki.
+10. *(Yakınma)* K: Bu gürültüde hiç çalışamıyorum. → **Beklenen:** Araç yok, zorluğa katılan kısa destek tepkisi.
+
+### Matematik Doğrulama (10)
+
+11. *(Toplama)* K: 265 ile 135'i toplar mısın? → **Beklenen:** `[calc]265+135[/calc]` (**400**)
+12. *(Toplama)* K: Kitap 145, defter 85, kalem 30 lira tuttu. Hepsi kaç? → **Beklenen:** `[calc]145+85+30[/calc]` (**260**)
+13. *(Çıkarma)* K: 740'tan 280 çıkarsa ne kalır? → **Beklenen:** `[calc]740-280[/calc]` (**460**)
+14. *(Çıkarma)* K: 1000 lira vardı, 375'ini harcadım. Geriye ne kaldı? → **Beklenen:** `[calc]1000-375[/calc]` (**625**)
+15. *(Çarpma)* K: 64 çarpı 5 kaç yapar? → **Beklenen:** `[calc]64*5[/calc]` (**320**)
+16. *(Çarpma)* K: Tanesi 85 liradan 4 tişört ne tutar? → **Beklenen:** `[calc]85*4[/calc]` (**340**)
+17. *(Bölme)* K: 640'ı 8'e böl. → **Beklenen:** `[calc]640/8[/calc]` (**80**)
+18. *(Bölme)* K: 850 lirayı 5 kişi eşit paylaşırsak kişi başı kaç? → **Beklenen:** `[calc]850/5[/calc]` (**170**)
+19. *(Yüzde)* K: 1400'ün %20'si kaçtır? → **Beklenen:** `[calc]1400*0.20[/calc]` (**280**)
+20. *(Yüzde)* K: 800 liralık ürüne %15 indirim gelirse kaça düşer? → **Beklenen:** `[calc]800*0.85[/calc]` (**680**)
+
+---
+
+## 5. Grow Bu Anlam Ailelerini Kendi Başına Nasıl Genişletmeli?
+
+Grow'un bu aileleri ezbere düşmeden ve insan müdahalesi olmadan büyütebilmesi için **4 kurallı bir genişletme motoru** çalıştırması yeterlidir:
+
+1. **Aile Bazlı Başarı Haritası Tutmak:**
+Grow, doğrulama bankasını her çalıştırdığında genel skora değil, **aile bazlı skora** bakar (ör. *Toplama: %100, Çıkarma: %50, Yüzde: %50*). Yalnızca %85'in altında kalan aileler için yeni örnek üretir; zaten %100 olan aileye yeni veri basmaz.
+2. **Sayı ve Bağlam Değiştirme (Sadece Kelime Değil):**
+Matematikte bir aile zayıfsa Grow aynı cümle kalıbını kopyalamak yerine **bağlam eksenini** değiştirir:
+* *Eksen 1 (Soyut):* "X'ten Y çıkar."
+* *Eksen 2 (Para/Alışveriş):* "X liram vardı, Y harcadım."
+* *Eksen 3 (Zaman/Mesafe/Adet):* "X sayfalık kitabın Y sayfası bitti."
+* *Eksen 4 (Çok-turlu düzeltme):* Önce yanlış işlem/sayı, sonra düzeltme.
+
+
+3. **Sohbette "Aynı Cevap Tavanı" Kuralı:**
+Grow, sohbet doğrulamasında modelin verdiği 10 cevaptan ikisi birebir aynıysa o ailede **çökme (collapse) alarmı** verir ve o aileye 3 farklı uzunlukta (2 kelime, 4 kelime, 6 kelime) yeni karşılık ekler.
+4. **Karışım ve Çapa Koruması:**
+Grow yeni bir aile (ör. *Birim dönüştürme* veya *Özür dileme*) eklediğinde, bu yeni aileyi tek başına eğitmez; mevcut 10 aileden rastgele seçilmiş **2'şer çapa örneği** (toplam 20 çapa) her eğitim paketine otomatik ekler. Böylece yeni aile öğrenilirken eski ailelerin sınırları kaymaz.
+
+Bu yoğun ailelerle eğitim yapıldığında matematikteki genelleme sıçramasını ve sohbetteki niyet ayrımını hangi ailelerde en net görmek istersiniz?

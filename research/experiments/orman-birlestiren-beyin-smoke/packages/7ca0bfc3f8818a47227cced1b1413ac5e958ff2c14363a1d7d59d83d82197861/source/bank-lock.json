@@ -1,0 +1,56 @@
+{
+  "single_train": {
+    "rows": 4412,
+    "kinds": {
+      "single": 4412
+    },
+    "sha256": "488fc002686f6565b63cb3c845b13691e56cc7b84e0c74ac48315a81a2e86ae0"
+  },
+  "pair_train": {
+    "rows": 640,
+    "kinds": {
+      "MM": 160,
+      "OM": 160,
+      "OO": 160,
+      "MO": 160
+    },
+    "sha256": "2571a05c9e10425701aa35b7073ca9e8ff8fe216e519c590fe5209356b4649c6"
+  },
+  "single_dev": {
+    "rows": 1053,
+    "kinds": {
+      "single": 1053
+    },
+    "sha256": "d9c87f5f6af50da56d87232cf561f062eacb8f0938a95c4fad6d51fcfa0f16d9"
+  },
+  "pair_known": {
+    "rows": 192,
+    "kinds": {
+      "MO": 48,
+      "OM": 48,
+      "OO": 48,
+      "MM": 48
+    },
+    "sha256": "435076490102a41e541a23286dce350367308c9b3303326562e1e02aae452e7b"
+  },
+  "pair_dev": {
+    "rows": 256,
+    "kinds": {
+      "OO": 64,
+      "OM": 64,
+      "MO": 64,
+      "MM": 64
+    },
+    "sha256": "2d1dbc04487d7ba52226a33d056adfbee4853b9589a67066f44fe8bd2953d769"
+  },
+  "pair_diagnostic": {
+    "rows": 256,
+    "kinds": {
+      "MO": 64,
+      "OO": 64,
+      "MM": 64,
+      "OM": 64
+    },
+    "sha256": "d00cc90972f7727fdbcba3386154be601b692013ee5550949c1a38f9580599d0"
+  }
+}

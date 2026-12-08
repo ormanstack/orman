@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Anlamın Esnekliği",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-context-flex/packages/6ad85c9a53d573c18038265508cc0501d9b75b1d3bae9ee235a68c67cdaf1d3f/part-0001.zip",
+      "sha256": "6ad85c9a53d573c18038265508cc0501d9b75b1d3bae9ee235a68c67cdaf1d3f",
+      "size": 55625
+    }
+  ],
+  "schema": 1,
+  "sha256": "6ad85c9a53d573c18038265508cc0501d9b75b1d3bae9ee235a68c67cdaf1d3f",
+  "size": 55625
+}

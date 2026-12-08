@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "living-context-flex-1",
+  "label": "Yaşayan Türkçe · Anlamın Esnekliği",
+  "entrypoint": "run.py",
+  "report": "orman-living-context-flex.json",
+  "steps": 300,
+  "total": 320
+}

@@ -1,0 +1,134 @@
+Çok özellikli dünyalarda başarının %51,93'ten %71,74'e yükselmesi ilişkisel bağlamanın çalıştığına işaret etse de, sabit uzunluktaki metinde nesne başına özellik sayısını artırmak toplam nesne sayısını düşürerek rastgele seçim tabanını yükseltir. Bu karışıklığı tek adımda ayırmak için toplam aday hücre sayısını (`Nesne × Özellik`) sabit tutan iki dünyayı (örneğin `6 nesne × 1 özellik` ile `2 nesne × 3 özellik`) karşılaştırmak gerekir.
+
+Seçicilik, dışlama, bilinmeyen bilgi ve operatör birleşimi konularının dilbilimsel denetimi aşağıdadır.
+
+---
+
+## 1. Odak ve Seçicilik: `"Yalnızca"` Sözcüğünün Konumu
+
+Türkçede `"yalnızca / sadece"` odak zarfı, kural olarak **hemen sağındaki sözdizimsel kurucuyu** odaklar ve bağlamdaki alternatif kümesini yalnızca o kurucunun ait olduğu eksende kurar. Ancak verdiğiniz üç cümleden ikincisinde doğal Türkçe açısından kritik bir dizilim sorunu, birincisinde ise yapısal belirsizlik vardır:
+
+* **1. `"Yalnızca mutfaktaki ışıkları aç."` (Sıfat/Konum Odağı veya Geniş Öbek Odağı):**
+* **Dar odak okuması (varsayılan):** `[Yalnızca mutfaktaki] ışıkları aç.` Alternatif kümesi **diğer mekanlardır** (`salon, koridor`). Mutfak dışındaki ışıklara dokunulmaz.
+* **Geniş odak belirsizliği:** Türkçe ad öbekleri baş-sonlu olduğu için öbek başındaki `"yalnızca"`, odak yayılımı yoluyla tüm `[mutfaktaki ışıkları]` öbeğini de kapsayabilir (ne salondaki ışıkları ne de mutfaktaki klimayı aç).
+
+
+* **2. `"Mutfaktaki yalnızca ışıkları aç."` (Dilbilgisel Sorun — Yapay Dizilim):**
+* **Kesin dilbilimsel eleştiri:** `-ki` sıfatlaştıran ekiyle kurulan `[mutfaktaki ışıklar]` tamlamasının arasına `"yalnızca"` sokmak doğal Türkçede bozuk/yapay bir dizilimdir. Konumu sabit tutup **cihaz türünü** odaklamak istediğinizde doğal Türkçe, mekanı `-dA` bulunma çerçevesine veya `-dAn` ayrılma öbeğine taşır:
+* *Doğal Karşıt Örnek A:* **`"Mutfakta yalnızca ışıkları aç."`** (Mutfaktaki vantilatöre veya televizyona dokunma.)
+* *Doğal Karşıt Örnek B:* **`"Mutfaktakilerden yalnızca ışıkları aç."`**
+
+
+* **3. `"Mutfaktaki ışıkları yalnızca aç."` (Yüklem / Eylem Odağı):**
+* Eylem öncesi konum doğrudan yüklemi (`[yalnızca aç]`) odaklar. Hedef nesne kümesi (`mutfaktaki ışıklar`) sabittir; dışlanan alternatifler **aynı nesne üzerindeki diğer eylemler veya parametre değişimleridir**.
+* *Kritik dünya gereksinimi:* Eğer eğitim dünyanızda ışıklar yalnızca `açık/kapalı` ikili durumuna sahipse, `"ışıkları aç"` ile `"ışıkları yalnızca aç"` arasında hiçbir durum farkı oluşmaz ve model 3. konumu etkisiz gürültü sanır. Bu cümlenin anlam kazanması için dünyada çok boyutlu eylemler bulunmalıdır (*"Mutfaktaki ışıkları yalnızca aç; rengini veya parlaklığını değiştirme"*).
+
+
+
+| Doğal Cümle Yapısı | Odaklanan Kurucu | Bastırılan Alternatif Ekseni | Dokunulmayacak Tanık Hedef |
+| --- | --- | --- | --- |
+| **Yalnızca mutfaktaki** ışıkları aç. | Konum (`mutfaktaki`) | Diğer odalardaki ışıklar | Salondaki ışıklar |
+| Mutfakta **yalnızca ışıkları** aç. | Nesne türü (`ışıkları`) | Aynı odadaki diğer cihazlar | Mutfaktaki klima / priz |
+| Mutfaktaki ışıkları **yalnızca aç**. | Eylem (`aç`) | Aynı cihazdaki ek işlemler | Işığın rengini/parlaklığını değiştirme |
+
+---
+
+## 2. Dışlama: Ortak Mekanizma ve Metonimik İzdüşüm
+
+Verdiğiniz üç dışlama örneği yüzeyde farklı türleri dışlıyor gibi görünse de, altta **tek bir iki aşamalı anlamsal işlem** paylaşır: **Taban Küme Üretimi ($T$) ve Boyut Hizalamalı Küme Farkı ($T \setminus \pi_T(D)$)**.
+
+Buradaki kilit nokta **$\pi_T(D)$ hizalama (izdüşüm) adımıdır**:
+
+1. **`"Termosun fiyatı dışındaki özelliklerini söyle."` (Doğrudan Tür Uyumu):**
+Taban küme `Termosun özellikleri`, dışlanan öğe ise `fiyat`tır. İkisi de **özellik** türündedir; doğrudan küme farkı alınır (`{Renk, Boyut, Fiyat} − {Fiyat}`).
+2. **`"Mutfak hariç bütün ışıkları aç."` (Metonimik Tür İzdüşümü):**
+Taban küme **cihazlardır** (`ışıklar`), dışlanan öğe ise bir **mekandır** (`mutfak`). Mekan kümesi cihaz kümesinden doğrudan çıkarılamaz; dil burada örtük bir ilişkisel izdüşüm yapar ve `"mutfak"` kelimesini `"konumu mutfak olan ışıklar"` alt kümesine genişletir.
+3. **`"Mutfak ve salon dışındaki ışıkları aç."` (Önce Birleşim, Sonra Dışlama):**
+Sözdizimsel hiyerarşi gereği `"ve"` bağlacı `"dışındaki"` operatörünün **iç kapsamındadır**: `[[Mutfak ve salon] dışındaki]`. Önce dışlanacak mekanların **birleşimi** (`Mutfak ∪ Salon`) kurulur, ardından bu birleşim taban kümeden düşülür.
+* *Karşıt Örnek (Kapsam Değişimi):* `"Mutfak dışındaki ışıkları ve salondaki klimayı aç."` Burada `"ve"` bağlacı dışlama operatörünün **üst kapsamındadır**; iki ayrı hedef kümesini birleştirir.
+
+
+
+---
+
+## 3. Bilinmeyen ve Olumsuz Bilgi: Dört Durumu Ayıran Dünya Tasarımı
+
+Verdiğiniz dört örnekte çok önemli bir **tasarım tuzağı** var: Dört farklı bilgi durumunu **üç farklı özellik** üzerinde (`renk`, `kapak`, `fiyat`) örneklemişsiniz. Eğitim verisinde `"yok"` kelimesi hep `kapak` ile, `"ücretsiz"` hep `fiyat` ile, `"değil"` hep `renk` ile geçerse, model bilgi durumlarını değil **özellik adlarını** ezberler. Ayrıca bağlam metnine açıkça **`"Kutunun rengi belirtilmemiş."`** cümlesini yazarsanız, model `"belirtilmemiş"` kelimesini tıpkı `"mavi"` veya `"yeşil"` gibi sıradan bir **sözcüksel değer** olarak kopyalar! Gerçek bilinmeyen bilgi, bağlamda o özellikten **hiç söz edilmemesiyle** (veya *"etiketi okunmuyor / bakmadım"* gibi bilgisel belirsizlik ifadeleriyle) temsil edilmelidir.
+
+Dört durumu birbirinden kesin olarak ayırmak için **aynı özellik ekseninde** (örneğin hem nesne parçası/özelliği hem de maliyet ekseninde) dört durumun tamamını karşıt sorularla sınayan bir matris kurmalısınız:
+
+* **Durum 1 – Bilgisel Eksiklik (Açık Dünya Bilinmeyeni):** *(Kutunun fiyatından metinde hiç söz edilmez.)* → Bir fiyatı olabilir ama veri yok.
+* **Durum 2 – Kısmi Olumsuzlama:** `"Kutunun fiyatı 100 lira değil."` → Fiyatı var, kümesi daraltılmış (`≠ 100`), kesin değeri hâlâ bilinmiyor.
+* **Durum 3 – Varlıksal Yokluk / Uygulanamazlık:** `"Kutu satılık değil (vitrin dekoru)."` veya `"Kutunun kapağı yok."` → İlgili özellik/parça bu nesne için **tanımsızdır (`∅`)**; *"Kapağının rengi ne?"* sorusunda önvarsayım çöküşü yaşanır.
+* **Durum 4 – Bilinen Sıfır Değer:** `"Kutu ücretsiz."` (`Fiyat = 0 lira`) veya `"Kutunun üzeri desensiz (düz)."` → Özellik tanımlıdır ve değeri **kesin olarak sıfırdır**.
+
+**Dört Durumu Birbirinden Ayıran Karşıt Soru Tablosu (Maliyet Ekseninde 4 Kutu):**
+*(Bağlam: Kutu-1'in fiyatından söz edilmez. Kutu-2'nin fiyatı 100 lira değil. Kutu-3 satılık değil. Kutu-4 ücretsiz.)*
+
+| Tanılayıcı Soru | Kutu-1 (Belirtilmemiş) | Kutu-2 (100 TL Değil) | Kutu-3 (Satılık Değil / Yok) | Kutu-4 (Ücretsiz = 0 TL) |
+| --- | --- | --- | --- | --- |
+| **Fiyat durumu bilinen kutular hangileri?** | Hayır | Kısmen (≠100) | Evet (Satılık değil) | **Evet (0 TL)** |
+| **Fiyatı belirtilmeyen satılık kutu hangisi?** | **Evet** | Evet (kesin değer yok) | Hayır | **Hayır** *(biliniyor: 0 TL)* |
+| **Para ödenmeden alınabilecek kutu hangisi?** | Hayır *(paralı olabilir)* | Hayır *(50 TL olabilir)* | **Hayır** *(alınamaz)* | **Evet** |
+| **Fiyatı 100 lira olmayan satılık kutular hangileri?** | **Hayır** *(100 TL olabilir!)* | **Evet** | Hayır *(satılık değil)* | **Evet** *(0 ≠ 100)* |
+
+Son satıra dikkat edin: **Bilgisel eksiklik (Kutu-1)**, `"100 lira olmayan"` kümesine **girmemelidir**; çünkü Kutu-1 gerçekte 100 lira olabilir!
+
+---
+
+## 4. Operatörlerin Birleşimi ve Eğitimde Görülmemiş Birleşimlere Genelleme
+
+Verdiğiniz üç komut birlikte incelendiğinde derin bir mantıksal etkileşim ortaya çıkar:
+
+1. `"Mutfak hariç yalnızca kırmızı ışıkları aç."` → `Konum ≠ Mutfak` **VE** `Renk == Kırmızı` → `AÇ`; diğer her şey → `DOKUNMA`.
+2. `"Kırmızı olmayan ışıkları kapat."` → **Kritik Tuzak:** Rengi **bilinmeyen** bir ışık `"kırmızı olmayan"` kümesine dahil midir? Kleene üç değerli mantığı çerçevesinde bir ışığın rengi bilinmiyorsa `"kırmızı"` önermesi `Bilinmiyor` üretir; dolayısıyla `"kırmızı olmayan"` önermesi de `Doğru` değil **`Bilinmiyor`** üretir! Yani 3. cümle (`"Rengi bilinmeyen ışıklara dokunma"`) hiç söylenmese bile, model `"Kırmızı olmayan ışıkları kapat"` komutunda yalnızca **renginin kırmızı dışında bir renk olduğu bilinen** (`mavi, sarı, beyaz`) ışıkları kapatmalı, rengi bilinmeyen ışıklara zaten dokunmamalıdır. 3. cümle ise bu kuralı açık bir **öncelikli kısıt (override)** olarak pekiştirir.
+
+**Ezberi Kıran Sistematik Birleşim (Compositional Split) Sınav Tasarımı:**
+Modelin birleşimleri ezberlemediğini kanıtlamak için eğitim ve sınav kümelerini şu **üç yapısal ayrılıkla** kurgulayın:
+
+* **1. Operatör Derinliği Ayrımı (1 Operatör Eğitim → 2 Operatör Sınav):** Eğitimde `hariç`, `yalnızca`, `olmayan` ve `bilinmeyen` operatörlerini **tek başlarına** öğretin (`"Mutfak hariç ışıkları aç"`, `"Yalnızca kırmızı ışıkları aç"`). İkisinin aynı cümlede kesiştiği `"Mutfak hariç yalnızca kırmızı ışıkları aç"` kalıbını **yalnızca bağımsız sınavda** ilk kez gösterin.
+* **2. Eksen Çaprazlama (Rol Takası):** Eğitimde `hariç` operatörünü yalnızca **mekanlarla** (`Mutfak hariç...`), `yalnızca` operatörünü yalnızca **renklerle** (`Yalnızca kırmızı...`) gösterin. Sınavda rolleri ters çevirin: **`"Kırmızı olanlar hariç yalnızca mutfaktaki ışıkları aç."`** Kalıp ezberleyen model burada çöker; bileşimsel model doğrudan çözer.
+* **3. Özellik–Nesne Çapraz Dışlama (Görülmemiş Soyutlama):** Eğitimde `"Termosun fiyatı dışındaki özelliklerini söyle"` ve `"Mutfak hariç bütün ışıkları aç"` yapılarını ayrı ayrı gören modele, sınavda tüm nesneler üzerinden sütun dışlayan şu birleşimi sorun: **`"Mutfaktaki nesnelerin fiyatları dışındaki bilinen özelliklerini söyle."`**
+
+---
+
+## 5. Gizli Kısayollar: Modelin Anlam Öğrenmeden Sınavı Geçme Yolları
+
+Bu sınavlarda yüksek puan alıp gerçekte anlam kurmayan modellerin kullandığı **beş tehlikeli yüzeysel ipucu** vardır:
+
+1. **Başlangıç Durumu Sızıntısı (`Kapalı` Başlangıç Tuzağı — En Kritik Hata):**
+Dünyadaki tüm ışıklar başlangıçta **`kapalı`** ise, `"Mutfak hariç ışıkları aç"` komutunda mutfak ışığına **`DOKUNMA`** uygulamak ile mutfak ışığını `KAPAT`mak **%100 aynı son durumu (`kapalı`)** üretir! Benzer şekilde rengi bilinmeyen ışık zaten kapalıysa, model `"dokunma"` yerine `"kapat"` öğrendiğinde sınavdan tam puan alır.
+* *Karşıt Önlem:* Dışlanan (`hariç`), odak dışı kalan (`yalnızca` dışı) ve `dokunma` kapsamındaki her hedef, sınavda hem **başlangıçta `açık**` (açık kalmalı!) hem **başlangıçta `kapalı**` (kapalı kalmalı!) durumlarıyla çiftlenmelidir.
+
+
+2. **Eksik Tanık Kümesi (İşlevsiz Operatör Kısayolu):**
+`"Mutfak hariç yalnızca kırmızı ışıkları aç"` sınavında eğer mutfakta zaten **hiç kırmızı ışık yoksa**, model `"Mutfak hariç"` kısmını tamamen yok saysa bile doğru cevabı verir!
+* *Karşıt Önlem (Minimum Tanık Kuralı):* İki operatörlü her soruda bağlamda en az **4 tanık nesne** bulunmalıdır: `(Mutfak, Kırmızı)` [hariç eler], `(Salon, Mavi)` [yalnızca eler], `(Salon, Kırmızı)` [seçilir], `(Salon, Bilinmiyor)` [bilinmezlik eler]. Herhangi bir operatör silindiğinde hedef kümesi mutlaka değişmelidir.
+
+
+3. **Olumsuzluk – Eylem Kutup Uyumu (Valence Harmony):**
+Örneklerinize dikkat edin: Olumlu odak (`yalnızca kırmızı`) → **`aç`**; olumsuz sıfat (`kırmızı olmayan`) → **`kapat`**; bilinmezlik (`bilinmeyen`) → **`dokunma`**. Model kapsam hesabı yapmadan *"olumsuz ek (`-mAyAn`) gördüğünde `kapat` seç, olumlu gördüğünde `aç` seç"* kısayolunu öğrenir.
+* *Karşıt Önlem:* Tüm kutupları çaprazlayın: **`"Kırmızı olmayan ışıkları aç"`**, **`"Yalnızca kırmızı ışıkları kapat"`**, **`"Mutfaktaki kırmızı ışıklara dokunma"`**.
+
+
+4. **Söz Dizimsel Sıra Sabitliği:**
+`"Mutfak hariç yalnızca kırmızı..."` diziliminde dışlama hep başta, odak hep ortada verilirse model konumsal şablon ezberler. Sınavda devrik ve iç içe eşdeğerlerini sorun: **`"Yalnızca kırmızı ışıkları, mutfaktakiler hariç aç."`**
+
+---
+
+## 6. Kesin Dilbilimsel Tespitler ile Deneysel Hipotezlerin Ayrımı
+
+Araştırma tasarımınızda sabit kabul edebileceğiniz dilbilimsel kurallar ile laboratuvarda sınamanız gereken öğrenme hipotezlerinin net sınırı şöyledir:
+
+**Kesin Dilbilimsel Tespitler (Veri Tasarımında Doğrudan Uygulanmalı):**
+
+* `"Mutfaktaki yalnızca ışıkları aç"` dizilimi Türkçede `-ki` sıfat tamlamasının bütünlüğünü bozar; nesne odağı için doğal yapı `"Mutfakta yalnızca ışıkları aç"` biçimindedir.
+* `"Işıkları yalnızca aç"` ifadesi yüklem odağıdır; anlamlı olabilmesi için eylem uzayında `aç/kapat` dışında alternatif işlemler (renk/parlaklık değişimi) bulunması zorunludur.
+* `"Ücretsiz"` (`0 TL` bilinen değer), `"satılık değil / kapağı yok"` (`∅` varlıksal yokluk), `"mavi değil"` (kısmi olumsuzlama) ve `"belirtilmemiş"` (bilgisel eksiklik) mantıksal olarak birbirine indirgenemez dört ayrı durumdur; `"belirtilmemiş"` olan bir nesne `"X olmayan"` kümesine dahil edilemez.
+* Dışlama ve `dokunma` semantiği son durum eşitliğiyle değil, **durum koruma (`son_durum == başlangıç_durumu`)** koşuluyla tanımlanır.
+
+**Deneysel Olarak Sınanması Gereken Hipotezler (Model Davranışına Bağlı):**
+
+* **Hipotez 1 (Tekil Operatörlerden Kesişime Sıfır-Atış Genelleme):** Sabit mimaride `hariç` ve `yalnızca` operatörlerini yalnızca tek operatörlü cümlelerle öğrenen bir model, ek eğitim almadan ikisinin aynı cümledeki kesişimini (`Mutfak hariç yalnızca kırmızı...`) doğru birleştirebilir mi, yoksa operatörler arası etkileşim için az sayıda iki operatörlü köprü örneği şart mıdır?
+* **Hipotez 2 (Metonimik İzdüşümün Kendiliğinden Öğrenilmesi):** Özellik dışlamayı (`Termosun fiyatı dışındaki...`) ve tam ad öbeği dışlamayı (`Mutfaktaki ışıklar dışındaki...`) öğrenen model, tür uyuşmazlığı içeren metonimik dışlamaya (`Mutfak hariç bütün ışıkları...`) kendiliğinden genelleyebilir mi?
+* **Hipotez 3 (Üç Değerli Olumsuzlama Davranışı):** Bağlamda renginden söz edilmeyen nesneler varken modele yalnızca olumlu ve olumsuz örnekler gösterildiğinde, model `"kırmızı olmayan"` ifadesinde rengi bilinmeyenleri kendiliğinden dışarıda mı bırakır, yoksa kapalı dünya varsayımına kayıp onları da mı seçer?

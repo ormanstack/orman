@@ -1,0 +1,13 @@
+{
+  "title": "Anlamın Karşıtları",
+  "question": "Aynı konuşmada yalnızca ve hariç gibi karşıt isteklerde kapsamı doğru seçmeyi öğrenebilir miyiz?",
+  "hypothesis": "Her kaynak konumunun soru kelimelerine ayrı dikkat etmesi ve karşıt soru kaybı kapsam seçimini iyileştirebilir.",
+  "controls": [
+    "L local source",
+    "LC local source + paired loss",
+    "A local source + per-source question attention",
+    "AC attention + paired loss"
+  ],
+  "primary": "Exact source selection; scope F1; oracle read; paired joint; prior group and atomic retention.",
+  "limitations": "Controlled 1–2 training targets; single named exclusion, no null or negative information; explicit/implicit synthetic sources; reused human exams diagnostic; matched examples not active compute."
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Öğrenicilerin Karşılaşması",
+  "question": "Aynı örneklerden hangi öğrenici yeni durumları ayırt edebilir?",
+  "experiment": "Altı yöntem, dört Türkçe dünya, aynı destek örnekleri. Yeni varlıkları ve kökleri ayrı tutuyoruz. Karşıt çiftin iki üyesi de doğru olmalı.",
+  "next": "Hangi yöntem neyi öğrenemedi? Sonuçtan hareketle ilişki bağlama ve kural aktarımı deneyi.",
+  "live": {
+    "api": 1,
+    "primary": "time",
+    "metrics": [
+      {
+        "id": "role",
+        "label": "Kim yaptı? · çift"
+      },
+      {
+        "id": "time",
+        "label": "Olay sırası · çift"
+      },
+      {
+        "id": "scope",
+        "label": "Olumsuzluk kapsamı · çift"
+      },
+      {
+        "id": "plural",
+        "label": "Yeni kökte çoğul · çift"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "Ham prototip",
+      "guided": false,
+      "expected": 6
+    },
+    {
+      "method": "Konumlu prototip",
+      "guided": false,
+      "expected": 6
+    },
+    {
+      "method": "HDC konum bağlama",
+      "guided": false,
+      "expected": 6
+    },
+    {
+      "method": "Konumlu ridge",
+      "guided": false,
+      "expected": 6
+    },
+    {
+      "method": "Sıralı ağ",
+      "guided": false,
+      "expected": 6
+    },
+    {
+      "method": "Durum-operatör adayı",
+      "guided": false,
+      "expected": 6
+    }
+  ]
+}

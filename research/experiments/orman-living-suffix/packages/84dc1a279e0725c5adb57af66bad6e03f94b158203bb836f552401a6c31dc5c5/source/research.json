@@ -1,0 +1,42 @@
+{
+  "title": "Eklerin Dünyası · Geniş Lab",
+  "question": "Türkçe eklerin işlevini öğrenip yeni köklere taşıyabilir mi?",
+  "experiment": "Üç temsil, sekiz başlangıç, iki model genişliği, üç veri bütçesi; eşit sıra ve 38.400 gösterim/koşu. Gerçek ve uydurma yeni kökler ayrı sınanır.",
+  "next": "Yeni kökler, bütün ek biçimleri ve model kapasitesi; sonra çok işlevli ekler.",
+  "runners": [
+    {
+      "method": "Düz Karakter",
+      "expected": 48
+    },
+    {
+      "method": "Sözcük Uçları",
+      "expected": 48
+    },
+    {
+      "method": "Sıralı Uçlar",
+      "expected": 48
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "all",
+    "metrics": [
+      {
+        "id": "all",
+        "label": "Tümü"
+      },
+      {
+        "id": "case",
+        "label": "Yer ve yön"
+      },
+      {
+        "id": "presence",
+        "label": "Varlık ve yokluk"
+      },
+      {
+        "id": "verb",
+        "label": "Eylem biçimi"
+      }
+    ]
+  }
+}

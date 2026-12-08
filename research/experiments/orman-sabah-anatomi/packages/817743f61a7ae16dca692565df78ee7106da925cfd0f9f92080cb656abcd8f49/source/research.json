@@ -1,0 +1,24 @@
+{
+  "title": "Sabah Vardiyası · Öğrenmenin Anatomisi",
+  "question": "Küçük ağ öğrenirken yararlı bilgiyi kaybediyor mu, yoksa bilgiyi yanlış mı okuyoruz?",
+  "experiment": "Ham ve rastgele kontroller, erken ve geç temsil teşhisi, farklı öğrenme amaçları, geliştirme sonuçlarına göre aday seçimi, bilgi onarımı ve bağımsız tutulan final örnekleri.",
+  "next": "Ölçümlerin birlikte gösterdiği nedenleri ayır; sonraki bağımsız Türkçe anlama sınavını tasarla.",
+  "live": {
+    "api": 1,
+    "primary": "learned",
+    "metrics": [
+      {
+        "id": "learned",
+        "label": "Ağın tanıdığı örnekler"
+      },
+      {
+        "id": "raw",
+        "label": "Ham karakter bilgisi"
+      },
+      {
+        "id": "old",
+        "label": "Eski kategoriler"
+      }
+    ]
+  }
+}

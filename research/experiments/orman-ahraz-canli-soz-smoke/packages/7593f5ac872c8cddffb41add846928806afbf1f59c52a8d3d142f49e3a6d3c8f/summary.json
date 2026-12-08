@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "ahraz-canli-soz-smoke",
+  "label": "Ahraz — Canlı Söz",
+  "report": "orman-ahraz-canli-soz-smoke.json",
+  "steps": 800,
+  "total": 1
+}

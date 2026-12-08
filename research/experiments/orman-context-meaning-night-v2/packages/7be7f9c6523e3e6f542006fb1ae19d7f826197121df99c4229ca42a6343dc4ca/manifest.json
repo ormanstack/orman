@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Gece Vardiyası · Anlamın On Bir Yolu",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-night-v2/packages/7be7f9c6523e3e6f542006fb1ae19d7f826197121df99c4229ca42a6343dc4ca/part-0001.zip",
+      "sha256": "7be7f9c6523e3e6f542006fb1ae19d7f826197121df99c4229ca42a6343dc4ca",
+      "size": 186236
+    }
+  ],
+  "schema": 1,
+  "sha256": "7be7f9c6523e3e6f542006fb1ae19d7f826197121df99c4229ca42a6343dc4ca",
+  "size": 186236
+}

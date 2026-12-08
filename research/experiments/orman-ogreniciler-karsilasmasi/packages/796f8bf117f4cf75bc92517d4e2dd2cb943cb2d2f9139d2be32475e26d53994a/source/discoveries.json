@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Anlamın Kanıtı · Smoke",
+    "source": "orman-anlam-kaniti-smoke.json.zip",
+    "sha256": "034c29615ad1b0932a80cbd7e3d48836c3334cd56346166d55c0304bbb7cfacc",
+    "report_sha256": "30e5bdf6aba1ccf1020bcca10fe179d019cddfd55bea62d6671917ccad493d23",
+    "research_kind": "derinleştirme",
+    "id": "anlam-kaniti-smoke-audit",
+    "title": "Dört sınav dünyasının kayıtları tutarlı",
+    "summary": "30 koşunun tekil ve karşıt çift sayıları kayıtlı tahminlerden yeniden hesaplandı.",
+    "evidence": "30/30 koşu; 120 dünya kaydında tekil ve çift doğru sayısı tutarlı. Hazır kural kontrolü her dünyada 192/192 çift.",
+    "limitation": "Kural kontrolü üretici yapısını biliyor; öğrenme kanıtı değil. Sentetik geliştirme sınavı.",
+    "research_area": "audit"
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Kanıtı · Smoke",
+    "source": "orman-anlam-kaniti-smoke.json.zip",
+    "sha256": "034c29615ad1b0932a80cbd7e3d48836c3334cd56346166d55c0304bbb7cfacc",
+    "report_sha256": "30e5bdf6aba1ccf1020bcca10fe179d019cddfd55bea62d6671917ccad493d23",
+    "research_kind": "derinleştirme",
+    "id": "anlam-kaniti-smoke-order",
+    "title": "Sırasız temsil olay sırasını ayırt edemiyor",
+    "summary": "Aynı olayların farklı sıraları ham karakter ve kelime torbasında çakıştı.",
+    "evidence": "192/192 karşıt çiftte tam temsil çakışması; iki sırasız yöntem 0/192 çift. Konumlu karakter 21/192.",
+    "limitation": "Sadece mevcut kodlama ve şablonlar için; sıralı öğrenme başarısı ölçülmedi.",
+    "research_area": "transfer"
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Kanıtı · Smoke",
+    "source": "orman-anlam-kaniti-smoke.json.zip",
+    "sha256": "034c29615ad1b0932a80cbd7e3d48836c3334cd56346166d55c0304bbb7cfacc",
+    "report_sha256": "30e5bdf6aba1ccf1020bcca10fe179d019cddfd55bea62d6671917ccad493d23",
+    "research_kind": "derinleştirme",
+    "id": "anlam-kaniti-smoke-shortcuts",
+    "title": "Olumsuzluk ve çoğul sınavlarında yüzey ipuçları sürüyor",
+    "summary": "Karakter kontrolü bazı dünyalarda çiftleri çözebiliyor.",
+    "evidence": "Ham karakter: rol 27/192, sıra 0/192, kapsam 97/192, çoğul 72/192. Konumlu: 38/192, 21/192, 108/192, 74/192.",
+    "limitation": "6 başlangıç, aynı üretici; genelleme veya anlamayı tek başına kanıtlamaz.",
+    "research_area": "transfer"
+  }
+]

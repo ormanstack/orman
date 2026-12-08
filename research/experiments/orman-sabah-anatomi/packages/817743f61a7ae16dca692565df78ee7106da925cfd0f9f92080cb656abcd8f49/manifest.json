@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Sabah Vardiyası · Öğrenmenin Anatomisi (Süre sınırı yok)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-sabah-anatomi/packages/817743f61a7ae16dca692565df78ee7106da925cfd0f9f92080cb656abcd8f49/part-0001.zip",
+      "sha256": "817743f61a7ae16dca692565df78ee7106da925cfd0f9f92080cb656abcd8f49",
+      "size": 105448
+    }
+  ],
+  "schema": 1,
+  "sha256": "817743f61a7ae16dca692565df78ee7106da925cfd0f9f92080cb656abcd8f49",
+  "size": 105448
+}

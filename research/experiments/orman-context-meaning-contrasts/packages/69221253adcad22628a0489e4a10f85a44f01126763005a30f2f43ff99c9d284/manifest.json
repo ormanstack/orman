@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Karşıtları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-contrasts/packages/69221253adcad22628a0489e4a10f85a44f01126763005a30f2f43ff99c9d284/part-0001.zip",
+      "sha256": "69221253adcad22628a0489e4a10f85a44f01126763005a30f2f43ff99c9d284",
+      "size": 232249
+    }
+  ],
+  "schema": 1,
+  "sha256": "69221253adcad22628a0489e4a10f85a44f01126763005a30f2f43ff99c9d284",
+  "size": 232249
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Dengesi Operasyonu · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-balance/packages/776997a51bae82d73c23e669f6001749b927dca79b640e1dccb2bbd02a26c012/part-0001.zip",
+      "sha256": "776997a51bae82d73c23e669f6001749b927dca79b640e1dccb2bbd02a26c012",
+      "size": 359906
+    }
+  ],
+  "schema": 1,
+  "sha256": "776997a51bae82d73c23e669f6001749b927dca79b640e1dccb2bbd02a26c012",
+  "size": 359906
+}

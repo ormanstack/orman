@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Öğrenicilerin Karşılaşması",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogreniciler-karsilasmasi/packages/796f8bf117f4cf75bc92517d4e2dd2cb943cb2d2f9139d2be32475e26d53994a/part-0001.zip",
+      "sha256": "796f8bf117f4cf75bc92517d4e2dd2cb943cb2d2f9139d2be32475e26d53994a",
+      "size": 11259
+    }
+  ],
+  "schema": 1,
+  "sha256": "796f8bf117f4cf75bc92517d4e2dd2cb943cb2d2f9139d2be32475e26d53994a",
+  "size": 11259
+}

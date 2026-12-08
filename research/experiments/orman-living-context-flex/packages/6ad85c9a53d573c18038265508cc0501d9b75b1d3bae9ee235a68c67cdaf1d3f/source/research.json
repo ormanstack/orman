@@ -1,0 +1,72 @@
+{
+  "title": "Anlamın Esnekliği",
+  "question": "Bağlamı birlikte öğrenmek ve etkileşimli temsil, çelişen bilgilerin öğrenilmesini ve korunmasını kolaylaştırıyor mu?",
+  "experiment": "20 başlangıç × dört mimari × dört öğrenme biçimi. Dört bağlam, sekiz işaret, iki yön. Her bağlamda iki işaret eğitimden saklanır. Birlikte, sıralı, eşit toplam bütçeli hatırlatma, eşit yeni maruziyetli ek hatırlatma.",
+  "next": "Bilinen çift ve yeni birleşim başarısını, eski bağlamların kaybını, birlikte eğitim ile sıralı eğitim farkını ayrı yorumla. Türkçe veya kaynak güveni kanıtı değil.",
+  "runners": [
+    {
+      "method": "Doğrusal · Birlikte",
+      "expected": 20
+    },
+    {
+      "method": "Doğrusal · Sıralı",
+      "expected": 20
+    },
+    {
+      "method": "Doğrusal · Dengeli Hatırlatma",
+      "expected": 20
+    },
+    {
+      "method": "Doğrusal · Ek Hatırlatma",
+      "expected": 20
+    },
+    {
+      "method": "Düz MLP · Birlikte",
+      "expected": 20
+    },
+    {
+      "method": "Düz MLP · Sıralı",
+      "expected": 20
+    },
+    {
+      "method": "Düz MLP · Dengeli Hatırlatma",
+      "expected": 20
+    },
+    {
+      "method": "Düz MLP · Ek Hatırlatma",
+      "expected": 20
+    },
+    {
+      "method": "Hazır Etkileşim · Birlikte",
+      "expected": 20
+    },
+    {
+      "method": "Hazır Etkileşim · Sıralı",
+      "expected": 20
+    },
+    {
+      "method": "Hazır Etkileşim · Dengeli Hatırlatma",
+      "expected": 20
+    },
+    {
+      "method": "Hazır Etkileşim · Ek Hatırlatma",
+      "expected": 20
+    },
+    {
+      "method": "Öğrenilen Etkileşim · Birlikte",
+      "expected": 20
+    },
+    {
+      "method": "Öğrenilen Etkileşim · Sıralı",
+      "expected": 20
+    },
+    {
+      "method": "Öğrenilen Etkileşim · Dengeli Hatırlatma",
+      "expected": 20
+    },
+    {
+      "method": "Öğrenilen Etkileşim · Ek Hatırlatma",
+      "expected": 20
+    }
+  ]
+}

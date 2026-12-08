@@ -1,0 +1,2 @@
+# Eklerin Dünyası · Geniş Lab
+Orman 0.9.26 · Import → Start. NumPy CPU. 144 koşu, 5.529.600 gösterim. 8/32/96 senaryo/aile; 64/128 gizli genişlik. Her senaryoda tüm karşıt biçimler. 8 sınıf, hedef sözcük belirtilir; kök/ek etiketleri verilmez. Eğitim, geliştirme, bilinen kök yeni cümle, yeni gerçek kök ve uydurma kök panelleri ayrıdır. Uydurma biçimler kontrollü oluşturulur; tüm Türkçe morfoloji ve eklerin çok işlevliliği kapsam dışı. Collect/Brain kullanılmaz. Tam koşu kullanıcıda; burada 5 birim testi ve 3 kısaltılmış koşu. Yapay bekleme yok.

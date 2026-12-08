@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "dream-question-chain-1",
+  "label": "Yaşayan Türkçe · Merakın Zinciri",
+  "entrypoint": "run.py",
+  "report": "orman-dream-question-chain.json",
+  "steps": 40,
+  "total": 96
+}

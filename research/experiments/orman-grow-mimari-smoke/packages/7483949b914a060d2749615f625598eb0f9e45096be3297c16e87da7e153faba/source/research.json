@@ -1,0 +1,6 @@
+{
+  "title": "Grow — Yeni Mimari / Hızlı Smoke",
+  "question": "Yeni öğrenme hedefleri, paylaşımlı derinlik ve kopyalama kapısı MLX üzerinde teknik olarak çalışıyor mu?",
+  "experiment": "Tek seed, 7 koşul, 60 adım × 8 örnek. Mevcut eğitim bankası, aynı örnek sırası. 36 tekrar kullanılan teşhis sorusu; teknik smoke, bilimsel üstünlük karşılaştırması değil.",
+  "next": "Teknik sonuçları incele, başarısız koşulları düzelt; sonra Gece Vardiyası ile ana mimari deneylerini tek sıralı pakette birleştir."
+}

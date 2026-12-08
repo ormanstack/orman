@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Eklerin Sınırları · Geniş Lab",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-suffix-boundaries/packages/7663c204758bb0ad5b1af9ee811c0ba736b6484febef320c36fefed3a729eeb7/part-0001.zip",
+      "sha256": "7663c204758bb0ad5b1af9ee811c0ba736b6484febef320c36fefed3a729eeb7",
+      "size": 48928
+    }
+  ],
+  "schema": 1,
+  "sha256": "7663c204758bb0ad5b1af9ee811c0ba736b6484febef320c36fefed3a729eeb7",
+  "size": 48928
+}

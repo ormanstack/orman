@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bağlamın Anatomisi II — Canlı Bağlar / Ana Araştırma",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-live-links-main/packages/66e0272b5e3831a5ddf15776948ad0804e21185a6e106f3b9282391002100ea4/part-0001.zip",
+      "sha256": "66e0272b5e3831a5ddf15776948ad0804e21185a6e106f3b9282391002100ea4",
+      "size": 36546
+    }
+  ],
+  "schema": 1,
+  "sha256": "66e0272b5e3831a5ddf15776948ad0804e21185a6e106f3b9282391002100ea4",
+  "size": 36546
+}
