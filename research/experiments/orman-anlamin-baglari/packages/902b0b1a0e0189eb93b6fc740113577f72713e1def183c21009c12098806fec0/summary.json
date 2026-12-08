@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "anlamin-baglari-1",
+  "label": "Anlamın Bağları Vardiyası",
+  "report": "orman-anlamin-baglari.json",
+  "steps": 3,
+  "total": 768
+}

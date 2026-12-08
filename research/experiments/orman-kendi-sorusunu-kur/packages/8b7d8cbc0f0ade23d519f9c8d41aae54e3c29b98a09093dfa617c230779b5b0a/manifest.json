@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kendi Sorusunu Kur — Rakip Kurallar",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kendi-sorusunu-kur/packages/8b7d8cbc0f0ade23d519f9c8d41aae54e3c29b98a09093dfa617c230779b5b0a/part-0001.zip",
+      "sha256": "8b7d8cbc0f0ade23d519f9c8d41aae54e3c29b98a09093dfa617c230779b5b0a",
+      "size": 8019
+    }
+  ],
+  "schema": 1,
+  "sha256": "8b7d8cbc0f0ade23d519f9c8d41aae54e3c29b98a09093dfa617c230779b5b0a",
+  "size": 8019
+}

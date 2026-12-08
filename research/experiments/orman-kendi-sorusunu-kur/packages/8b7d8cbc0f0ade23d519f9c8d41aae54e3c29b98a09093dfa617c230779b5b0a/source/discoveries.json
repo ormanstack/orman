@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Merakın Tuzakları — Öğrenmeye Değer mi?",
+    "source": "orman-merakin-tuzaklari.json.zip",
+    "sha256": "46040a8e876a79b0c2f85b8d4627991521e930216bed5b92927434acd83a2dac",
+    "report_sha256": "cbf76bd219918fe6d698c5ea86754731f20033cbbc2ade11d221318b3a14fff2",
+    "research_kind": "derinleştirme",
+    "id": "merak-tuzaklari-evi-noise",
+    "research_area": "curiosity",
+    "title": "Gelecekteki faydayı seçmek rastgele gürültüye harcanan soruları azaltıyor",
+    "summary": "EVI, tahmin entropisi ve rastgele politikadan daha az gürültü sorguladı.",
+    "evidence": "Önceden belirlenen 32 sorgu noktasında EVI gürültü %12,97, entropi %32,24, rastgele %25,34. Eşleştirilmiş farklar −19,27 puan [%95 GA −23,88; −14,53] ve −12,37 [−15,86; −8,54]. 64 sorguda EVI %10,30, entropi %38,79. 2.880 checkpoint tahmin sayımı yeniden doğrulandı.",
+    "limitation": "120 sentetik dünya (20 seed × 3 aile × 2 hata oranı); son özellik birleşimleri sorgu ve proxy dışında. Ortak 102 kural ve 12 kanal ataması, bilinen hata oranı, hazır aday panelleri; eşit sorgu sayısı, eşit işlem/bellek değil. Seed bloklu %95 yüzdelik bootstrap, 10.000 yeniden örnekleme; çoklu karşılaştırma düzeltmesi yok, gerçek dil veya bağımsız korpus doğrulaması değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Merakın Tuzakları — Öğrenmeye Değer mi?",
+    "source": "orman-merakin-tuzaklari.json.zip",
+    "sha256": "46040a8e876a79b0c2f85b8d4627991521e930216bed5b92927434acd83a2dac",
+    "report_sha256": "cbf76bd219918fe6d698c5ea86754731f20033cbbc2ade11d221318b3a14fff2",
+    "research_kind": "derinleştirme",
+    "id": "merak-tuzaklari-evi-accuracy",
+    "research_area": "transfer",
+    "title": "Fayda odaklı sorgu rastgele seçime göre yeni birleşimleri daha iyi öğretiyor",
+    "summary": "EVI avantajı 32 sorguda rastgeleye karşı pozitif; entropiye karşı belirsiz.",
+    "evidence": "32 sorguda EVI %87,29, entropi %84,30, rastgele %83,05; EVI−rastgele +4,25 [%95 GA +0,42; +8,15], EVI−entropi +3,00 [−1,12; +7,08]. 64 sorguda EVI %95,89, entropi %90,16, rastgele %91,28; farklar +5,73 [1,95;9,48] ve +4,61 [2,42;6,95].",
+    "limitation": "120 sentetik dünya (20 seed × 3 aile × 2 hata oranı); son özellik birleşimleri sorgu ve proxy dışında. Ortak 102 kural ve 12 kanal ataması, bilinen hata oranı, hazır aday panelleri; eşit sorgu sayısı, eşit işlem/bellek değil. Seed bloklu %95 yüzdelik bootstrap, 10.000 yeniden örnekleme; çoklu karşılaştırma düzeltmesi yok, gerçek dil veya bağımsız korpus doğrulaması değil. Yalnız gerçek kural kanallarında doğruluk ölçülür."
+  },
+  {
+    "status": "measured",
+    "experiment": "Merakın Tuzakları — Öğrenmeye Değer mi?",
+    "source": "orman-merakin-tuzaklari.json.zip",
+    "sha256": "46040a8e876a79b0c2f85b8d4627991521e930216bed5b92927434acd83a2dac",
+    "report_sha256": "cbf76bd219918fe6d698c5ea86754731f20033cbbc2ade11d221318b3a14fff2",
+    "research_kind": "derinleştirme",
+    "id": "merak-tuzaklari-joint-eig",
+    "research_area": "curiosity",
+    "title": "Kural ile kaynak türünü birlikte araştırmak farklı bir bilgi maliyeti yaratıyor",
+    "summary": "Joint EIG daha fazla gürültü sorgulasa da EVI ile benzer final doğruluğu aldı.",
+    "evidence": "64 sorguda joint EIG %97,32, EVI %95,89; fark +1,43 [%95 GA −1,02; +3,91]. Gürültü sorgusu %22,02 vs %10,30; fark +11,72 [8,82;14,86]. 32 sorguda joint EIG − rastgele doğruluk +5,94 [2,63;9,27]. Kural kimliği 64 sorguda joint %94,17, EVI %91,67.",
+    "limitation": "120 sentetik dünya (20 seed × 3 aile × 2 hata oranı); son özellik birleşimleri sorgu ve proxy dışında. Ortak 102 kural ve 12 kanal ataması, bilinen hata oranı, hazır aday panelleri; eşit sorgu sayısı, eşit işlem/bellek değil. Seed bloklu %95 yüzdelik bootstrap, 10.000 yeniden örnekleme; çoklu karşılaştırma düzeltmesi yok, gerçek dil veya bağımsız korpus doğrulaması değil. Kaynak türü araştırması için gürültü ve istisna sorguları faydalı olabilir; harcanan gürültü oranı tek başına kalite ölçütü değil."
+  }
+]

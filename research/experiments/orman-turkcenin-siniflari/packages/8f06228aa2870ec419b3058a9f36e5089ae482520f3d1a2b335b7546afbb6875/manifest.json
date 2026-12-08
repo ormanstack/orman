@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Türkçenin Sınıfları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkcenin-siniflari/packages/8f06228aa2870ec419b3058a9f36e5089ae482520f3d1a2b335b7546afbb6875/part-0001.zip",
+      "sha256": "8f06228aa2870ec419b3058a9f36e5089ae482520f3d1a2b335b7546afbb6875",
+      "size": 8438
+    }
+  ],
+  "schema": 1,
+  "sha256": "8f06228aa2870ec419b3058a9f36e5089ae482520f3d1a2b335b7546afbb6875",
+  "size": 8438
+}

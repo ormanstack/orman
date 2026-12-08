@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bilginin Pusulası — Ne Bildiğimi Biliyor muyum?",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-pusulasi/packages/979d6950df28cdbc0909e37220144261fd1eb45b37c3a6715cf0d036d3ea8b4c/part-0001.zip",
+      "sha256": "979d6950df28cdbc0909e37220144261fd1eb45b37c3a6715cf0d036d3ea8b4c",
+      "size": 8696
+    }
+  ],
+  "schema": 1,
+  "sha256": "979d6950df28cdbc0909e37220144261fd1eb45b37c3a6715cf0d036d3ea8b4c",
+  "size": 8696
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "kimin-nesi-v3-smoke",
+  "label": "Kimin Nesi? — Bağ Avcısı III (Kısa Kontrol)",
+  "report": "orman-kimin-nesi-v3-smoke.json",
+  "steps": 10,
+  "total": 3
+}

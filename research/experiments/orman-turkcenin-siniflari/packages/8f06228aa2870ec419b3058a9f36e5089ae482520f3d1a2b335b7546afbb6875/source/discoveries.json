@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Türkçenin Ekleri",
+    "source": "orman-turkcenin-ekleri.json.zip",
+    "sha256": "62ac15aef1c0cfe18e3bece3c1683e458ce57cab910ecda6062ae9df932fd531",
+    "report_sha256": "6c838a38548a8afd1e9f672d1335e7f29d96aa1afa8702c793b5f70769b87f79",
+    "research_kind": "derinleştirme",
+    "id": "ekler-sinif-bilgisi",
+    "research_area": "learning",
+    "title": "Hazır ses sınıflarıyla bileşim yeni köklere taşındı",
+    "summary": "Türkçenin sınırlı düzenli ad çekimi dünyasında ses sınıfları hazır verildiğinde öğrenilen ek kuralları yeni yapay köklerde başarılı birleşti.",
+    "evidence": "192 dünya, 64 eşli tohum ×3 koşul; 4.608 checkpoint ve grup doğruluk/güven sayıları yeniden hesaplandı. Düzenli koşul 16 tekil/2 zincir desteğinde nonce bileşim: compose-features %99,54 vs compose-char %51,59; fark +47,949 yüzde puan, 10.000 tohum eşli bootstrap %95 GA [42,676;53,027]. 32/4 desteğinde %100 vs %60,25.",
+    "limitation": "Ünlü envanteri, hazır kalınlık/sertlik sınıfları, kök sınırı, işlem kimlikleri ve sırası sağlandı. Kökler elle seçildi; altın etiketler kural motorundan. Doğal Türkçe anlama veya sınıf keşfi kanıtı değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Türkçenin Ekleri",
+    "source": "orman-turkcenin-ekleri.json.zip",
+    "sha256": "62ac15aef1c0cfe18e3bece3c1683e458ce57cab910ecda6062ae9df932fd531",
+    "report_sha256": "6c838a38548a8afd1e9f672d1335e7f29d96aa1afa8702c793b5f70769b87f79",
+    "research_kind": "derinleştirme",
+    "id": "ekler-sira-ve-bilesim",
+    "research_area": "transfer",
+    "title": "İkinci işlemi güncellenmiş köke uygulamak kritik",
+    "summary": "Ardışık temsil, ikinci ekin ilk ekle değişen yüzeye göre seçilmesini sağladı.",
+    "evidence": "Düzenli koşul 16/2 destek: nonce compose-features %99,54 vs compose-static %61,21; fark +38,330 puan [%36,181;%40,479]. 32/4 destek: nonce %100 vs direct-features %88,96, +11,035 [7,642;14,673]; gerçek kök %100 vs %90,31, +9,692 [6,835;12,817].",
+    "limitation": "Bileşim sırası hazır; doğrudan yöntem az sayıda zincir örneği, bileşim yöntemleri çok sayıda tekil örneği kullanıyor. Aynı erişilebilir havuz ancak farklı kullanım; eşit etkili bilgi bütçesi iddiası yok."
+  },
+  {
+    "status": "measured",
+    "experiment": "Türkçenin Ekleri",
+    "source": "orman-turkcenin-ekleri.json.zip",
+    "sha256": "62ac15aef1c0cfe18e3bece3c1683e458ce57cab910ecda6062ae9df932fd531",
+    "report_sha256": "6c838a38548a8afd1e9f672d1335e7f29d96aa1afa8702c793b5f70769b87f79",
+    "research_kind": "derinleştirme",
+    "id": "ekler-gurultu-istisna",
+    "research_area": "uncertainty",
+    "title": "Yapay istisnalar altında düzenli çekim başarısı düştü",
+    "summary": "Hazır sınıflı bileşim gürültüye kısmen dayanıklı fakat köke özel istisnaları genelleyemiyor.",
+    "evidence": "32/4 desteğinde nonce bileşim: düzenli %100, %15 gözlem bozulması %92,29, %18 yapay kök-işlem istisnası %73,80. Gerçek kökler sırasıyla %100, %93,60, %73,46. Tüm rapor 19,110 sn.",
+    "limitation": "İstisnalar rastgele sentetik, gerçek Türkçe düzensizlik dağılımı değil. Olasılık değerleri kalibre edilmiş güven değildir; koşullar arası farklar tanısal."
+  }
+]

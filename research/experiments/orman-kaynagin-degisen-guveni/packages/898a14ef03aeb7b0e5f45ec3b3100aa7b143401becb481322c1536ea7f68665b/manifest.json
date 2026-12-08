@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kaynağın Değişen Güveni",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kaynagin-degisen-guveni/packages/898a14ef03aeb7b0e5f45ec3b3100aa7b143401becb481322c1536ea7f68665b/part-0001.zip",
+      "sha256": "898a14ef03aeb7b0e5f45ec3b3100aa7b143401becb481322c1536ea7f68665b",
+      "size": 9432
+    }
+  ],
+  "schema": 1,
+  "sha256": "898a14ef03aeb7b0e5f45ec3b3100aa7b143401becb481322c1536ea7f68665b",
+  "size": 9432
+}

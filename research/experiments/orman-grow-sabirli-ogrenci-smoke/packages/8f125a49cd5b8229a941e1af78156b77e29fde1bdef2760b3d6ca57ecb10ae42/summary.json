@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "grow-sabirli-ogrenci-smoke",
+  "label": "Grow — Sabırlı Öğrenci (Smoke)",
+  "report": "orman-grow-sabirli-ogrenci-smoke.json",
+  "steps": 2400,
+  "total": 1
+}

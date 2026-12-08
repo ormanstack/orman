@@ -1,0 +1,45 @@
+{
+  "title": "Bilginin Pusulası — Ne Bildiğimi Biliyor muyum?",
+  "question": "Ne zaman cevap vermeli, soru sormalı veya bilmiyorum demeli?",
+  "experiment": "Altı bilgi durumu, üç tanık hata düzeyi, yedi karar politikası. Ayrı kalibrasyon ve final başlangıçları.",
+  "next": "Eşit soru maliyetinde güvenli cevap ve öğrenilebilir belirsizliği ölç.",
+  "live": {
+    "api": 1,
+    "primary": "accuracy",
+    "metrics": [
+      {
+        "id": "accuracy",
+        "label": "Verilen cevapların doğruluğu"
+      },
+      {
+        "id": "coverage",
+        "label": "Cevaplanan sorgular"
+      },
+      {
+        "id": "questions",
+        "label": "Ek soru oranı"
+      },
+      {
+        "id": "safety",
+        "label": "Verilen cevaplarda hata"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "hata %5",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "hata %20",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "hata %35",
+      "guided": true,
+      "expected": 20
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kimin Nesi? — Bağ Avcısı III (Kısa Kontrol)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kimin-nesi-v3-smoke/packages/856a43951ade820f51b911719b3551fc5a90831d68b76b88f7161ae604a91746/part-0001.zip",
+      "sha256": "856a43951ade820f51b911719b3551fc5a90831d68b76b88f7161ae604a91746",
+      "size": 9588
+    }
+  ],
+  "schema": 1,
+  "sha256": "856a43951ade820f51b911719b3551fc5a90831d68b76b88f7161ae604a91746",
+  "size": 9588
+}

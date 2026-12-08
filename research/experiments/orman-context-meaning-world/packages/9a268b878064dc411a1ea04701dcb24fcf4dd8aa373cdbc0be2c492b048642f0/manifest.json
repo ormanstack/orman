@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Dünyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-world/packages/9a268b878064dc411a1ea04701dcb24fcf4dd8aa373cdbc0be2c492b048642f0/part-0001.zip",
+      "sha256": "9a268b878064dc411a1ea04701dcb24fcf4dd8aa373cdbc0be2c492b048642f0",
+      "size": 297278
+    }
+  ],
+  "schema": 1,
+  "sha256": "9a268b878064dc411a1ea04701dcb24fcf4dd8aa373cdbc0be2c492b048642f0",
+  "size": 297278
+}

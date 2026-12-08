@@ -1,0 +1,1 @@
+{"api": 1, "id": "relation-transfer-smoke-1", "label": "Öğrenmenin Yolculuğu", "entrypoint": "run.py", "report": "orman-relation-transfer.json", "steps": 128, "total": 30}

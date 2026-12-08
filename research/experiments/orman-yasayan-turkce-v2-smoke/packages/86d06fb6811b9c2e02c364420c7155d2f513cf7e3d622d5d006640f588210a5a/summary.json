@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "yasayan-turkce-v2-smoke",
+  "label": "Yaşayan Türkçe — Dört Öğretmen",
+  "report": "orman-yasayan-turkce-v2-smoke.json",
+  "steps": 600,
+  "total": 4
+}

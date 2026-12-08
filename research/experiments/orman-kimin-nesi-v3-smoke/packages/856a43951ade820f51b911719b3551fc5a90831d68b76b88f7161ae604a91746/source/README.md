@@ -1,0 +1,6 @@
+# Kimin Nesi? — Bağ Avcısı III (Kısa Kontrol)
+Orman Research API 1. 3 koşu, 10 adım/koşu, seed 42. Önceki model ve eğitim ayarları korunmuştur. Hedef açık doğrudan dilbilgisel tamlayan; gerçek mülkiyet veya söylemsel gönderim değil. Aday ve hedef işaretleri üç modele de verilir.
+
+Train/dev/test: 2880/1440/1440 cümle, 1920 karşıt üçlü. A/B aynı kelime torbası, aynı karakter konumları (aday başlangıçları, hedef başlangıcı, toplam uzunluk), aynı adayların hemen sağındaki sözcükler. Her üçlüde aynı kelime sayısı, aday ve hedef kelime indeksleri, noktalama. İsim sırası iki yönde dengeli. Dev/test anlatım eksenleri öğrenilmiş blokların farklı birleşimleridir, tamamen yeni dilbilgisel yapı değildir. Aynı üçlünün tüm üyeleri aynı splitte tutulur. Banka hashleri kilitlidir.
+
+Geliştirme sınavı makro üçlü başarısı: kelime torbası %0, sağ komşu %0, karakter konumu %0, kelime konumu %0, eski kapanma %0, yakınlık %0, harf n-gram %62.5, daha güçlü kısa blok taraması %95.8333. Bu son kontrol veri bankasının hâlâ yüzeysel bir kestirmeye açık olduğunu gösterir. Bu paket tanısaldır, soyut bağlama kanıtı değildir. Dilbilimsel etiketler ve doğallık bağımsız denetim bekliyor. Ana paket oluşturulmadı. MLX GPU testi kullanıcının Mac'inde yapılacak.

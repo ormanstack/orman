@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "bilginin-pusulasi-1",
+  "label": "Bilginin Pusulası — Ne Bildiğimi Biliyor muyum?",
+  "entrypoint": "run.py",
+  "report": "orman-bilginin-pusulasi.json",
+  "steps": 7,
+  "total": 60
+}

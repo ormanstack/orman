@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "composition_smoke_run.py",
+  "id": "meaning-composition-1",
+  "label": "Anlamın Bileşimi · Smoke",
+  "report": "orman-meaning-composition.json",
+  "steps": 1200,
+  "total": 15
+}

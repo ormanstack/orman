@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Seçim Operasyonu · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-selection-audit-smoke/packages/a26d5ad24841fe55ce9d0be2caee1e20fbdb6503a773025ec4536053a09b5868/part-0001.zip",
+      "sha256": "a26d5ad24841fe55ce9d0be2caee1e20fbdb6503a773025ec4536053a09b5868",
+      "size": 312539
+    }
+  ],
+  "schema": 1,
+  "sha256": "a26d5ad24841fe55ce9d0be2caee1e20fbdb6503a773025ec4536053a09b5868",
+  "size": 312539
+}

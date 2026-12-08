@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "bicimden-anlama-1",
+  "label": "Biçimden Anlama Vardiyası",
+  "report": "orman-bicimden-anlama.json",
+  "steps": 3,
+  "total": 576
+}

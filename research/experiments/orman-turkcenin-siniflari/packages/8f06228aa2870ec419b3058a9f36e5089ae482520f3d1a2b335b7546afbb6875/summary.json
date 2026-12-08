@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "turkcenin-siniflari-1",
+  "label": "Türkçenin Sınıfları",
+  "report": "orman-turkcenin-siniflari.json",
+  "steps": 4,
+  "total": 384
+}

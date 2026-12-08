@@ -1,0 +1,35 @@
+{
+  "title": "Kaynağın Değişen Güveni",
+  "question": "Bir kaynak önce doğru, sonra yanlış bilgi verirse Orman bunu fark edip güvenini değiştirebilir mi?",
+  "experiment": "6 senaryo × 64 bağımsız tohum, 6 yöntem, 5 checkpoint; 16 temiz kalibrasyon ve her 6 gözlemde 1 temiz denetim. Kaynakların gerçek değişim zamanı öğreniciye verilmez.",
+  "next": "Doğru kuralı bulma, kaynak hata oranını kestirme ve yanlış güveni ayrı değerlendir. Sıradaki mini öğrenicide yalnız doğrulanmış bileşenleri birleştir.",
+  "runners": [
+    {
+      "method": "Kaynak güveni karşılaştırması",
+      "guided": true,
+      "expected": 384
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "new",
+    "metrics": [
+      {
+        "id": "new",
+        "label": "Güncel güven ile doğruluk"
+      },
+      {
+        "id": "static",
+        "label": "Sabit güven ile doğruluk"
+      },
+      {
+        "id": "copy",
+        "label": "Bağımlılık tanısı"
+      },
+      {
+        "id": "falseaccept",
+        "label": "Yüksek güvenli yanlışlar"
+      }
+    ]
+  }
+}

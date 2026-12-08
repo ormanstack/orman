@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "selection-anatomy",
+  "label": "Seçimin Anatomisi",
+  "report": "orman-context-selection-anatomy.json",
+  "steps": 2520,
+  "total": 12
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Hipotez Operasyonu · Grow Smoke",
+  "question": "Orman geçmiş deneyimlerinden hangi öğrenme müdahalesinin faydalı olacağını tahmin edebilir mi?",
+  "experiment": "Dört planlayıcı, beş başlangıç, kırk tur; üç tekrar müdahalesi, eşit eğitim bütçesi, geçici kopya, kaynak ve kabul denetimi.",
+  "next": "Tahmin hatasını, eski bilgileri ve bağımsız sınavı karşılaştır; sonra birleşik Grow döngüsü ve Dream.",
+  "runners": [
+    {
+      "method": "Rastgele Deneme",
+      "expected": 5
+    },
+    {
+      "method": "Eksik Odaklı",
+      "expected": 5
+    },
+    {
+      "method": "İlerleme Odaklı",
+      "expected": 5
+    },
+    {
+      "method": "Hipotez Defteri",
+      "expected": 5
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "learn",
+    "metrics": [
+      {
+        "id": "learn",
+        "label": "Yeni dersler"
+      },
+      {
+        "id": "old",
+        "label": "Eski dersler"
+      },
+      {
+        "id": "chosen",
+        "label": "Seçilen ders"
+      }
+    ]
+  }
+}

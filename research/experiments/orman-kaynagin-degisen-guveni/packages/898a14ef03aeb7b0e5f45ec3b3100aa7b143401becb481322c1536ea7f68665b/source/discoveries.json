@@ -1,0 +1,72 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Geniş Vardiya · Öğrenmenin Mimarisi",
+    "source": "orman-ogrenmenin-mimarisi.json.zip",
+    "sha256": "fbd65cc7ec1ff6f3a06f039cf60fa635e41a0239329a4b7e6448f882c8a6ec39",
+    "report_sha256": "e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509",
+    "research_kind": "derinleştirme",
+    "id": "mimari-rol-kesfi",
+    "research_area": "learning",
+    "title": "Etiketsiz roller kontrollü komut dünyasında ayırt edildi",
+    "summary": "Rol etiketleri yerine durum geçişleri üzerinden nesne/eylem ayrımı öğrenildi.",
+    "evidence": "128 tohum × 4 senaryo, 48 gözlem. flex-active 6/6 rol doğruluğu tüm senaryolarda %100; bank-breadth ve flex-breadth de %100. Flex-active held komut çiftleri temiz %97,69, gürültülü %97,61, kalıcı hata %97,34, banka dışı %98,87. Bağımsız çiftler kontrolü sırasıyla %14,14, %14,14, %14,14, %16,84.",
+    "limitation": "Aday atamalar, üç cihaz ve üç eylem varsayımı, ternary durum ve geçersiz komut etiketi hazır; doğal sözcük rolleri keşfi değil. Rapor tamamlandı: 1760 dünya, 83840 checkpoint; 41600 saklanan tahmin grubu tekrar hesaplandı (ara tahmin dizileri yok, bu yüzden bütün ara checkpointler yeniden hesaplanmadı). "
+  },
+  {
+    "status": "measured",
+    "experiment": "Geniş Vardiya · Öğrenmenin Mimarisi",
+    "source": "orman-ogrenmenin-mimarisi.json.zip",
+    "sha256": "fbd65cc7ec1ff6f3a06f039cf60fa635e41a0239329a4b7e6448f882c8a6ec39",
+    "report_sha256": "e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509",
+    "research_kind": "derinleştirme",
+    "id": "mimari-birlesim-aktif",
+    "research_area": "curiosity",
+    "title": "Geniş kural uzayında aktif gözlem özellikle faydalıydı",
+    "summary": "Aktif seçimin katkısı hazır dar bankada değil, daha geniş olasılık ailesinde ölçüldü.",
+    "evidence": "Final komut birleşimi doğruluğu (flex-breadth → flex-active): clean %93,03→97,49, noisy %89,32→97,44, persistent %82,59→97,00, outside %88,82→98,73. Dar bankalı çeşitlilik outside %70,81, clean %97,94. Her senaryo 128 tohum × 64 birleşim.",
+    "limitation": "48 eşit destek gözlemi, 44 ek audit gözlemi her yöntem için aynı; aktif aday tarama daha pahalı. 27 ternary işlev hazır; dış banka geniş bankanın içinde. Birleşim posterior örneklemeyle yaklaşık; güven aralığı henüz hesaplanmadı."
+  },
+  {
+    "status": "measured",
+    "experiment": "Geniş Vardiya · Öğrenmenin Mimarisi",
+    "source": "orman-ogrenmenin-mimarisi.json.zip",
+    "sha256": "fbd65cc7ec1ff6f3a06f039cf60fa635e41a0239329a4b7e6448f882c8a6ec39",
+    "report_sha256": "e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509",
+    "research_kind": "derinleştirme",
+    "id": "mimari-aktarim-kapisi",
+    "research_area": "transfer",
+    "title": "Yeni kanıtla aktarım seçmek ilgisiz bilgi zararını azalttı",
+    "summary": "Reset/rol/tüm bilgi alternatiflerini birlikte değerlendirmek, hatalı önbilginin baskısını giderebildi.",
+    "evidence": "32 yeni gözlem sonrası 256 ilgili dünyada reset %92,83, rol-only %93,26, reuse-all %72,96, gated %93,32. 256 ilgisiz dünyada reset %93,37, rol-only %32,18, reuse-all %25,31, gated %93,39. İlgili dünyada 0 gözlem reset %40,00, gated %60,17; ilgisizde gated %23,26.",
+    "limitation": "Bağlam kimliği hazır, eski model salt okunur; bu gerçek sinir ağı unutması değil. Aynı destek bütçesi, gated üç model saklar. Finalde reset üstünlüğü/farkı istatistiksel olarak gösterilmedi. İlgili/ilgisiz ayrımı rol eşlemesine dayalı, eylemler değişebilir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Geniş Vardiya · Öğrenmenin Mimarisi",
+    "source": "orman-ogrenmenin-mimarisi.json.zip",
+    "sha256": "fbd65cc7ec1ff6f3a06f039cf60fa635e41a0239329a4b7e6448f882c8a6ec39",
+    "report_sha256": "e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509",
+    "research_kind": "derinleştirme",
+    "id": "mimari-kaynak-drift",
+    "research_area": "verification",
+    "title": "Kalibrasyondan sonra kaynak güveni değişince sabit güven başarısız oldu",
+    "summary": "Bir kaynağın geçmiş doğruluğu, gelecekteki doğruluğunu garanti etmez.",
+    "evidence": "Her senaryo 96 tohum ×128 final, 48 hedef kaynak çağrısı ve 16 gerçek etiketli kalibrasyon. Misleading: blind %51,70, reliability %98,52, correlation %99,49. Drift: blind %52,41, diverse %53,15, reliability %48,49, correlation %41,31; oracle %100. Drift Brier correlation 0,5111, reliability 0,4171, blind 0,3779.",
+    "limitation": "Drift kalibrasyondan sonra tek değişim; doğru kural banka içinde, kopya aday çifti verilmiş. Oracle değişen gerçek hata oranı ve kopya durumunu bilir. Kaynak hata oranı sabit tahmin, zaman içi audit yok. Yeni deneyde eşit maliyetli güncel doğrulama sınanacak."
+  },
+  {
+    "status": "measured",
+    "experiment": "Geniş Vardiya · Öğrenmenin Mimarisi",
+    "source": "orman-ogrenmenin-mimarisi.json.zip",
+    "sha256": "fbd65cc7ec1ff6f3a06f039cf60fa635e41a0239329a4b7e6448f882c8a6ec39",
+    "report_sha256": "e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509",
+    "research_kind": "derinleştirme",
+    "id": "mimari-delta-ridge",
+    "research_area": "retention",
+    "title": "Sabit temsilde Delta hızlı ağırlık ridge kontrolünü geçemedi",
+    "summary": "Delta örneksiz tahmin yapabiliyor ancak doğruluk ve sayısal hata açısından ridge daha iyi.",
+    "evidence": "864 dünya, 432 aynı/432 değişmiş görev. Aynı görev final yeni işaret doğruluğu Delta-shared %81,63 (NMSE 0,368), ridge-shared %96,50 (0,024). Değişmiş görev eski/yeni: Delta-shared %54,37/%74,50; Delta-separate %74,80/%76,03; ridge-shared %74,76/%74,22; ridge-separate %94,77/%94,70. Delta ve ridge saklanan parametrelerle destek silindikten sonra 864/864 dünyada iki tahmini korudu.",
+    "limitation": "Sabit rastgele temsiller, meta-eğitim yok, iki görev, 32+32 örnek. Ridge eğitimde destek saklar, Delta çevrimiçi günceller; zaman/bellek eşit değil. Ayrı bellek iki kat parametre ve açık görev kimliği kullanır. İşaret doğruluğu tam vektör doğruluğu değildir. Sonuç Delta ailesinin tamamını reddetmez."
+  }
+]

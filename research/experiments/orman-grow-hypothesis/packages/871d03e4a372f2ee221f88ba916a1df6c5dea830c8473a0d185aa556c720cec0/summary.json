@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "hypothesis_run.py",
+  "id": "grow-hypothesis-1",
+  "label": "Hipotez Operasyonu · Grow Smoke",
+  "report": "orman-grow-hypothesis.json",
+  "steps": 800,
+  "total": 20
+}

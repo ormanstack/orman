@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Öğrenmenin Yolculuğu",
+  "parts": [
+    {
+      "path": "research/experiments/orman-relation-transfer/packages/877086043dc22544d1947f6396bc8a00aa7691c36de8e98907827f7310b2b124/part-0001.zip",
+      "sha256": "877086043dc22544d1947f6396bc8a00aa7691c36de8e98907827f7310b2b124",
+      "size": 134147
+    }
+  ],
+  "schema": 1,
+  "sha256": "877086043dc22544d1947f6396bc8a00aa7691c36de8e98907827f7310b2b124",
+  "size": 134147
+}

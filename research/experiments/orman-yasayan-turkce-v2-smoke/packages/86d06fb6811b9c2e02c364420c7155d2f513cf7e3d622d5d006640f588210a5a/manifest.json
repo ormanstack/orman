@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe — Dört Öğretmen",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yasayan-turkce-v2-smoke/packages/86d06fb6811b9c2e02c364420c7155d2f513cf7e3d622d5d006640f588210a5a/part-0001.zip",
+      "sha256": "86d06fb6811b9c2e02c364420c7155d2f513cf7e3d622d5d006640f588210a5a",
+      "size": 14660
+    }
+  ],
+  "schema": 1,
+  "sha256": "86d06fb6811b9c2e02c364420c7155d2f513cf7e3d622d5d006640f588210a5a",
+  "size": 14660
+}

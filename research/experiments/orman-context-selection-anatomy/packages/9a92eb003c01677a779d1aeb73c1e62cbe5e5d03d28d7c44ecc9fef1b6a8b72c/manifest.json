@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Seçimin Anatomisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-selection-anatomy/packages/9a92eb003c01677a779d1aeb73c1e62cbe5e5d03d28d7c44ecc9fef1b6a8b72c/part-0001.zip",
+      "sha256": "9a92eb003c01677a779d1aeb73c1e62cbe5e5d03d28d7c44ecc9fef1b6a8b72c",
+      "size": 62519
+    }
+  ],
+  "schema": 1,
+  "sha256": "9a92eb003c01677a779d1aeb73c1e62cbe5e5d03d28d7c44ecc9fef1b6a8b72c",
+  "size": 62519
+}

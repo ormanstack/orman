@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "selection-audit-smoke-1",
+  "label": "Seçim Operasyonu · Smoke",
+  "report": "orman-selection-audit-smoke.json",
+  "steps": 2340,
+  "total": 4
+}

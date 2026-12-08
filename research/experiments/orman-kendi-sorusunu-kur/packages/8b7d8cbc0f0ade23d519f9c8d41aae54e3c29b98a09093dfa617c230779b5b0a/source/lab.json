@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "kendi-sorusunu-kur-1",
+  "label": "Kendi Sorusunu Kur — Rakip Kurallar",
+  "entrypoint": "run.py",
+  "report": "orman-kendi-sorusunu-kur.json",
+  "steps": 6,
+  "total": 160
+}

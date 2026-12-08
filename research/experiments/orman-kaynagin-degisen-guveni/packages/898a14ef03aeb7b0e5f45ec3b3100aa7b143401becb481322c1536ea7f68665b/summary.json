@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "kaynagin-degisen-guveni-1",
+  "label": "Kaynağın Değişen Güveni",
+  "report": "orman-kaynagin-degisen-guveni.json",
+  "steps": 6,
+  "total": 384
+}

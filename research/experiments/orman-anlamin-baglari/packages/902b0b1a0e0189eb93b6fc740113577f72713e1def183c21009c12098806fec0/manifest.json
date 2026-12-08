@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Bağları Vardiyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-baglari/packages/902b0b1a0e0189eb93b6fc740113577f72713e1def183c21009c12098806fec0/part-0001.zip",
+      "sha256": "902b0b1a0e0189eb93b6fc740113577f72713e1def183c21009c12098806fec0",
+      "size": 14393
+    }
+  ],
+  "schema": 1,
+  "sha256": "902b0b1a0e0189eb93b6fc740113577f72713e1def183c21009c12098806fec0",
+  "size": 14393
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Seçimin Temeli · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-selection-foundation/packages/9068b9fd7295bebc326f24dc42dc01a1f50582468b0c262bc23aec74c5a8fa5f/part-0001.zip",
+      "sha256": "9068b9fd7295bebc326f24dc42dc01a1f50582468b0c262bc23aec74c5a8fa5f",
+      "size": 319226
+    }
+  ],
+  "schema": 1,
+  "sha256": "9068b9fd7295bebc326f24dc42dc01a1f50582468b0c262bc23aec74c5a8fa5f",
+  "size": 319226
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow — Sabırlı Öğrenci (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-sabirli-ogrenci-smoke/packages/8f125a49cd5b8229a941e1af78156b77e29fde1bdef2760b3d6ca57ecb10ae42/part-0001.zip",
+      "sha256": "8f125a49cd5b8229a941e1af78156b77e29fde1bdef2760b3d6ca57ecb10ae42",
+      "size": 27650
+    }
+  ],
+  "schema": 1,
+  "sha256": "8f125a49cd5b8229a941e1af78156b77e29fde1bdef2760b3d6ca57ecb10ae42",
+  "size": 27650
+}

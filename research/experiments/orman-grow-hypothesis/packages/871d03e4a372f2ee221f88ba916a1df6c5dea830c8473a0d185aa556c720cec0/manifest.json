@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Hipotez Operasyonu · Grow Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-hypothesis/packages/871d03e4a372f2ee221f88ba916a1df6c5dea830c8473a0d185aa556c720cec0/part-0001.zip",
+      "sha256": "871d03e4a372f2ee221f88ba916a1df6c5dea830c8473a0d185aa556c720cec0",
+      "size": 47220
+    }
+  ],
+  "schema": 1,
+  "sha256": "871d03e4a372f2ee221f88ba916a1df6c5dea830c8473a0d185aa556c720cec0",
+  "size": 47220
+}

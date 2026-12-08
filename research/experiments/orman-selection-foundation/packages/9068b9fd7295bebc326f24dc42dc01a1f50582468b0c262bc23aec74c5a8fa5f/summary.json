@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "foundation_run.py",
+  "id": "selection-foundation-1",
+  "label": "Seçimin Temeli · Smoke",
+  "report": "orman-selection-foundation.json",
+  "steps": 240,
+  "total": 33
+}

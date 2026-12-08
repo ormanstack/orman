@@ -1,0 +1,70 @@
+{
+  "title": "Kendi Sorusunu Kur — Rakip Kurallar",
+  "question": "İki olası kuralı ayıran kendi sorumuzu kurabilir miyiz?",
+  "experiment": "20 başlangıç, dört gizli kural ailesi, iki tanık hata oranı, altı politika.",
+  "next": "Yanlışını Düzelt ve Geleceğe Yatırım.",
+  "live": {
+    "api": 1,
+    "primary": "accuracy",
+    "metrics": [
+      {
+        "id": "accuracy",
+        "label": "Yeni birleşim doğruluğu"
+      },
+      {
+        "id": "positive",
+        "label": "Nadir doğru durumları bulma"
+      },
+      {
+        "id": "unique",
+        "label": "Farklı sorular"
+      },
+      {
+        "id": "informative",
+        "label": "Ayırt edici sorular"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "xor2 / %1",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "xor2 / %10",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "and2 / %1",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "and2 / %10",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "and3 / %1",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "and3 / %10",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "and4 / %1",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "and4 / %10",
+      "guided": true,
+      "expected": 20
+    }
+  ]
+}

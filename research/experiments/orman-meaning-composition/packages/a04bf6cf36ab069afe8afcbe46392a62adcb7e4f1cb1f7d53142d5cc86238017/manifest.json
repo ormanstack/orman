@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Bileşimi · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-composition/packages/a04bf6cf36ab069afe8afcbe46392a62adcb7e4f1cb1f7d53142d5cc86238017/part-0001.zip",
+      "sha256": "a04bf6cf36ab069afe8afcbe46392a62adcb7e4f1cb1f7d53142d5cc86238017",
+      "size": 45432
+    }
+  ],
+  "schema": 1,
+  "sha256": "a04bf6cf36ab069afe8afcbe46392a62adcb7e4f1cb1f7d53142d5cc86238017",
+  "size": 45432
+}

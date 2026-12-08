@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Biçimden Anlama Vardiyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bicimden-anlama/packages/8d9b9fad2c2b2df592c36b60527430bec245a54785ff6dc19db5e7ff5f110e97/part-0001.zip",
+      "sha256": "8d9b9fad2c2b2df592c36b60527430bec245a54785ff6dc19db5e7ff5f110e97",
+      "size": 14116
+    }
+  ],
+  "schema": 1,
+  "sha256": "8d9b9fad2c2b2df592c36b60527430bec245a54785ff6dc19db5e7ff5f110e97",
+  "size": 14116
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Bilginin Mahkemesi — Kusurlu Tanıklar",
+    "source": "orman-bilginin-mahkemesi.json.zip",
+    "sha256": "754b60c525f53ec87f66f0d2a17dc65b592bfdf8ef2271f6b81336a1137a389d",
+    "report_sha256": "3b67a785e02686f6d3c14398150aff2d1c1b5d7481f67ee83fb9c430f91ff533",
+    "research_kind": "derinleştirme",
+    "id": "mahkeme-correlated-witness",
+    "research_area": "verification",
+    "title": "Tekrarlanan tanık hatası bağımsız kanıt değildir",
+    "summary": "Korelasyonlu hatanın hesaba katılması, kör tekrarın yol açtığı doğruluk kaybını azaltıyor.",
+    "evidence": "240 koşu, 20 seed × 3 dünya × 4 hata oranı; her koşuda iki hata yapısı ve dört politika. %20 hata, rho=0,8, 32 sorgu: rastgele benzersiz %95,30; aktif benzersiz %99,14; bağımsızlık varsayımıyla tekrar %86,83; korelasyonu bilen tekrar %98,57. Her kol 60 eşleştirilmiş dünya-seed ölçümü; eşit sorgu bütçesi. Seed bloklu eşleştirilmiş bootstrap (10.000 tekrar; üç dünya ortalaması, 20 blok): aware−naive +11,73 pp [%95 GA +7,91; +15,53]; aware−active −0,57 pp [−2,60; +1,07].",
+    "limitation": "Tanık hata oranı tüm kollara, korelasyon parametresi yalnız aware kola verildi. Sonuçlar sentetik sonlu hipotez aileleriyle sınırlı. rho=0,8 karışım parametresi; gözlenen çift hata korelasyonu doğrudan 0,8 olmak zorunda değil. Hesaplama bütçesi eşit değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Mahkemesi — Kusurlu Tanıklar",
+    "source": "orman-bilginin-mahkemesi.json.zip",
+    "sha256": "754b60c525f53ec87f66f0d2a17dc65b592bfdf8ef2271f6b81336a1137a389d",
+    "report_sha256": "3b67a785e02686f6d3c14398150aff2d1c1b5d7481f67ee83fb9c430f91ff533",
+    "research_kind": "derinleştirme",
+    "id": "mahkeme-query-diversity",
+    "research_area": "curiosity",
+    "title": "Benzersiz soru seçimi gürültü düzeyine bağlı olarak faydalı",
+    "summary": "Aktif benzersiz sorgu orta hata oranında güçlü, yüksek hata oranında her zaman üstün değil.",
+    "evidence": "%20 bağımsız hata: aktif benzersiz %98,04, rastgele %92,98. %30 rho=0,8: aktif %81,48, rastgele %83,01, korelasyonu bilen tekrar %87,08. Her karşılaştırma 60 dünya-seed; 32 sorgu/kol. %20 bağımsız hata aktif−rastgele +5,06 pp [%95 GA +1,32; +8,85]; %30 rho=0,8 aktif−rastgele −1,53 pp [−6,06; +2,64]. Seed bloklu bootstrap, 10.000 tekrar. Üç dünya aynı seed bloğunda ortalandı.",
+    "limitation": "Hazır 128 adaylık havuzdan seçme; kendi sorusunu üretme değil. Öğretmenin hata oranı biliniyor. Yeni dünyalara genelleme ölçülmedi."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Mahkemesi — Kusurlu Tanıklar",
+    "source": "orman-bilginin-mahkemesi.json.zip",
+    "sha256": "754b60c525f53ec87f66f0d2a17dc65b592bfdf8ef2271f6b81336a1137a389d",
+    "report_sha256": "3b67a785e02686f6d3c14398150aff2d1c1b5d7481f67ee83fb9c430f91ff533",
+    "research_kind": "derinleştirme",
+    "id": "mahkeme-change-detection",
+    "research_area": "verification",
+    "title": "Değişim şüphesi eski kanıtı körlemesine biriktirmekten daha faydalı",
+    "summary": "Değişim modeli gerçekten değişen kurallarda eski bilgiye takılı kalmayı azaltıyor, fakat değişimi güvenilir biçimde her zaman yakalamıyor.",
+    "evidence": "1920 değişen ve 1920 değişmeyen koşul-politika ölçümü. 0,95 alarm eşiği: değişenlerin %61,72, değişmeyenlerin %0 alarmı. Değişen kuralda son sorgu doğruluğu: donuk %54,44, baştan öğrenme %89,25, biriktirme %61,64, değişim karışımı %86,56. Sabit durumda sırasıyla %94,33, %88,08, %97,12, %95,95. %20 hata düzeyinde değişim alarmı %53,33; %30 düzeyinde %2,29.",
+    "limitation": "Sabit eşit değişim önseli, bağımsız ikinci dönem hataları, 16 yeni sorgu. Bilinen sonlu aileden bir başka kural seçiliyor. Bağlamsal istisna/gerçek dünya kaynak güveni ölçülmedi; 1920 sonuç bağımsız seed değildir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Mahkemesi — Kusurlu Tanıklar",
+    "source": "orman-bilginin-mahkemesi.json.zip",
+    "sha256": "754b60c525f53ec87f66f0d2a17dc65b592bfdf8ef2271f6b81336a1137a389d",
+    "report_sha256": "3b67a785e02686f6d3c14398150aff2d1c1b5d7481f67ee83fb9c430f91ff533",
+    "research_kind": "derinleştirme",
+    "id": "mahkeme-acceptance-coverage",
+    "research_area": "uncertainty",
+    "title": "Yüksek güven eşiğinin kapsaması gürültüde azalıyor",
+    "summary": "Yanlış kesin kabul az olsa da yüksek hata oranında çoğu kural kabul edilmiyor.",
+    "evidence": "%30 hata, rho=0,8, 32 sorgu: rastgele 1/60 kabul; aktif benzersiz 12/60; kör tekrar 1/60; korelasyon bilen 12/60. Bu dört kolda yanlış kabul 0; doğru kural bulma sırasıyla %53,33, %50, %41,67, %66,67.",
+    "limitation": "0,95 posterior eşiği kalibre edilmiş seçici risk garantisi değildir; gerçek hipotez aile içinde, hata oranı biliniyor. Düşük kapsama nedeniyle sıfır yanlış kabul tek başına başarı sayılmaz."
+  }
+]
