@@ -1,0 +1,218 @@
+{
+  "config": {
+    "arms": [
+      "random",
+      "uncertainty",
+      "diversity",
+      "distance",
+      "shuffled"
+    ],
+    "checkpoints": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "domains": [
+      "digits",
+      "wine"
+    ],
+    "limitations": "Gerçek ölçümler, ancak aynı/farklı sınıf ilişkisi araştırmacı tarafından seçildi; özellik farkı ve soru biçimi hazır. Etiketler yalnız sorgulanan çiftlere oracle geri bildirimi verir; test etiketleri değerlendirme içindir. Sınıf keşfi, doğal dil anlama, nedensellik veya otonom soru üretimi kanıtı değildir. Seed tekrarları aynı iki veri kümesinde; yazar/üretim partisi kimliği yok; yalnız örnek/aynı özellik ayrımı. Sınıf dengesi ağırlığı sorgulanan örneklerden; aktif örnekleme dağılımı değiştirir, olasılıklar kalibre kabul edilmez. Test sonuçları sorgu seçimine geri verilmez.",
+    "query_budget": 128,
+    "seeds": [
+      9201,
+      9202,
+      9203
+    ]
+  },
+  "display_name": "Merakın İlk Adımı",
+  "run_count": 30,
+  "state": "complete",
+  "summary": {
+    "digits": {
+      "distance": {
+        "128": {
+          "mean_balanced_accuracy": 0.7645248073597637,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.6845417011839877,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.7716664697515735,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.7672615474444943,
+          "n": 3
+        }
+      },
+      "diversity": {
+        "128": {
+          "mean_balanced_accuracy": 0.6384487191434493,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.6651501058914813,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.6470019485948433,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.640138097551006,
+          "n": 3
+        }
+      },
+      "random": {
+        "128": {
+          "mean_balanced_accuracy": 0.7736437889514026,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.6651501058914813,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.6861906219012569,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.7686211783160752,
+          "n": 3
+        }
+      },
+      "shuffled": {
+        "128": {
+          "mean_balanced_accuracy": 0.4797759161051407,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.5292631138501817,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.48114894899490673,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.5340645650935134,
+          "n": 3
+        }
+      },
+      "uncertainty": {
+        "128": {
+          "mean_balanced_accuracy": 0.7706228627500836,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.6651501058914813,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.7078092735664275,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.7698701516024128,
+          "n": 3
+        }
+      }
+    },
+    "wine": {
+      "distance": {
+        "128": {
+          "mean_balanced_accuracy": 0.814863028630184,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.8205964875789403,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.817025867093604,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.8192394446857643,
+          "n": 3
+        }
+      },
+      "diversity": {
+        "128": {
+          "mean_balanced_accuracy": 0.8395055751355956,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.7568796069424701,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.807378838099222,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.8299074435503672,
+          "n": 3
+        }
+      },
+      "random": {
+        "128": {
+          "mean_balanced_accuracy": 0.852485809706241,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.7568796069424701,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.7674114391687187,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.8442515728907719,
+          "n": 3
+        }
+      },
+      "shuffled": {
+        "128": {
+          "mean_balanced_accuracy": 0.555748847566628,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.452135756532996,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.4958568409189226,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.5326801635165984,
+          "n": 3
+        }
+      },
+      "uncertainty": {
+        "128": {
+          "mean_balanced_accuracy": 0.8659070626695954,
+          "n": 3
+        },
+        "16": {
+          "mean_balanced_accuracy": 0.7568796069424701,
+          "n": 3
+        },
+        "32": {
+          "mean_balanced_accuracy": 0.8200920127672919,
+          "n": 3
+        },
+        "64": {
+          "mean_balanced_accuracy": 0.8589552257175003,
+          "n": 3
+        }
+      }
+    }
+  },
+  "version": "experience-discovery-1"
+}

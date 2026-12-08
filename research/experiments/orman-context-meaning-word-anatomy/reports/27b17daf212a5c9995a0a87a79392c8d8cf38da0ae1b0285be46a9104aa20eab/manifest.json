@@ -1,0 +1,31 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-word-anatomy.json",
+  "kind": "report",
+  "name": "orman-context-meaning-word-anatomy.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-word-anatomy/reports/27b17daf212a5c9995a0a87a79392c8d8cf38da0ae1b0285be46a9104aa20eab/part-0001.bin",
+      "sha256": "c7485d1295b4b09c07d5a9ede8dc50c652889e789983d6ed249aca4cd443ce42",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-word-anatomy/reports/27b17daf212a5c9995a0a87a79392c8d8cf38da0ae1b0285be46a9104aa20eab/part-0002.bin",
+      "sha256": "f1378a003f2e061bb862c2a805db503f3a5af9f8fa1a52d13a68ab0d462eeb84",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-word-anatomy/reports/27b17daf212a5c9995a0a87a79392c8d8cf38da0ae1b0285be46a9104aa20eab/part-0003.bin",
+      "sha256": "28db244c9cfbf02eb45dae716a4edce51f038f2663e9e604a89cdf5fed338995",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-word-anatomy/reports/27b17daf212a5c9995a0a87a79392c8d8cf38da0ae1b0285be46a9104aa20eab/part-0004.bin",
+      "sha256": "87b532f81375dcc33ddba8a741ebdbbd5fe8b02b6883ae28632d1fa6f1c76281",
+      "size": 7614360
+    }
+  ],
+  "schema": 1,
+  "sha256": "27b17daf212a5c9995a0a87a79392c8d8cf38da0ae1b0285be46a9104aa20eab",
+  "size": 231990136
+}

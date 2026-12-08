@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-boundaries.json",
+  "kind": "report",
+  "name": "orman-context-meaning-boundaries.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-boundaries/reports/101b97409b2d6bb931794260d5411591c095c676439df0d4948e0f8e84c3a33c/part-0001.gz",
+      "sha256": "84f5a77e6ec63f20c211682578e8958884562743900d2393db4df2c665467eb2",
+      "size": 1469229
+    }
+  ],
+  "schema": 1,
+  "sha256": "101b97409b2d6bb931794260d5411591c095c676439df0d4948e0f8e84c3a33c",
+  "size": 43229840
+}

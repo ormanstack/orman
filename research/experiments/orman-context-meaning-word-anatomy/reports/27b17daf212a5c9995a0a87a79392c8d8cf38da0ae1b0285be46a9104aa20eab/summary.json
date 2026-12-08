@@ -1,0 +1,89 @@
+{
+  "config": {
+    "arms": {
+      "E": [
+        "L",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ],
+      "L": [
+        "L",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ],
+      "R": [
+        "L",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ],
+      "RE": [
+        "L",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ]
+    },
+    "auxiliary_weight": 0.2,
+    "bank_seed": 2026120803,
+    "batch": 8,
+    "contrast_arity": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_arity": [
+      1,
+      2,
+      3,
+      5,
+      9,
+      10
+    ],
+    "interventions": {
+      "E": [
+        false,
+        true
+      ],
+      "L": [
+        false,
+        false
+      ],
+      "R": [
+        true,
+        false
+      ],
+      "RE": [
+        true,
+        true
+      ]
+    },
+    "limitation": "48 words; 1–2 training targets, paired synthetic batches; controlled all/only/exclude, mixed explicit/implicit source; gold focus oracle only; no null or updates in new bank. Reused human exams diagnostic. Equal semantic example counts, active compute differs. Right vs left position; auxiliary random letter reconstruction from disjoint train/held strings. Auxiliary head unused at inference; gold focus only post hoc.",
+    "natural_steps": 2700,
+    "planned_examples": 527040,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "replay_updates": 1350,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5490,
+    "train_arity": [
+      1,
+      2
+    ]
+  },
+  "display_name": "Kelimenin Anatomisi",
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-word-anatomy-1"
+}

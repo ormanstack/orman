@@ -1,0 +1,19 @@
+{
+  "config": {
+    "batch": 32,
+    "max_output_tokens": 48,
+    "output_vocabulary": 45,
+    "runs": 12,
+    "seeds": [
+      42,
+      73,
+      113,
+      197
+    ],
+    "steps": 1000
+  },
+  "display_name": "Ahraz — Sayıyı Gören",
+  "run_count": 12,
+  "state": "complete",
+  "version": "ahraz-canli-soz-ana"
+}

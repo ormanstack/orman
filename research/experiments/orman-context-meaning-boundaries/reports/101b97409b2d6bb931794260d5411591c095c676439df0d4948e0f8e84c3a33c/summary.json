@@ -1,0 +1,51 @@
+{
+  "config": {
+    "arms": {
+      "A": [
+        false,
+        false
+      ],
+      "B": [
+        true,
+        false
+      ],
+      "C": [
+        false,
+        true
+      ],
+      "D": [
+        true,
+        true
+      ]
+    },
+    "bank_seed": 2026120618,
+    "batch": 8,
+    "eval_arity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "limitations": "Synthetic name/source selection only; no tool calls. Factors replace question types on identical source worlds; exact target cardinality matched per row. Bridge and knowledge vocabulary/frequency necessarily differ; legacy common replay can contain related operators so zero-shot refers to these new synthetic conjunction templates. Shape grid changes evaluation difficulty, not training causality. Price-state and home examples are diagnostic. Ordered answers by explicit source order. Two independent development probes are not used for model selection. All arms receive common legacy replay.",
+    "natural_steps": 2700,
+    "planned_examples": 527040,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5490,
+    "train_arity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "display_name": "Anlamın Sınırları",
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-boundaries-1"
+}

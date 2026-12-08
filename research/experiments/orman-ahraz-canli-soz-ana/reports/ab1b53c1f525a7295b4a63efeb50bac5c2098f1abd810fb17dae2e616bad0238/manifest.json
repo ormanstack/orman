@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-canli-soz-ana.json",
+  "kind": "report",
+  "name": "orman-ahraz-canli-soz-ana.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-canli-soz-ana/reports/ab1b53c1f525a7295b4a63efeb50bac5c2098f1abd810fb17dae2e616bad0238/part-0001.gz",
+      "sha256": "3ffcdb13b4d623b944dea48127ec3962ca9c6d8bed971ff0b1682cb6db49b9dc",
+      "size": 70194
+    }
+  ],
+  "schema": 1,
+  "sha256": "ab1b53c1f525a7295b4a63efeb50bac5c2098f1abd810fb17dae2e616bad0238",
+  "size": 594203
+}

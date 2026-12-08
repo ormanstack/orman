@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kimin-nesi-smoke.json",
+  "kind": "report",
+  "name": "orman-kimin-nesi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kimin-nesi-smoke/reports/fd0147d753b5bbdcfe7dd8f8192a3ac80aae3ca4e2b16b793097e98e5546227d/part-0001.gz",
+      "sha256": "5231336de0556da642f77a25add4008473665be4cbcbc6391b25361e6956a5e9",
+      "size": 2133
+    }
+  ],
+  "schema": 1,
+  "sha256": "fd0147d753b5bbdcfe7dd8f8192a3ac80aae3ca4e2b16b793097e98e5546227d",
+  "size": 22982
+}
