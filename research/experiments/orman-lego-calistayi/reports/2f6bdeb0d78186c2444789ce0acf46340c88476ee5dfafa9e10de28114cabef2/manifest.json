@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-lego-calistayi.json",
+  "kind": "report",
+  "name": "orman-lego-calistayi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-lego-calistayi/reports/2f6bdeb0d78186c2444789ce0acf46340c88476ee5dfafa9e10de28114cabef2/part-0001.gz",
+      "sha256": "396435059a84aaee5d1cf8aa7ee61b274c081b287128885df3174ed334da6a45",
+      "size": 286649
+    }
+  ],
+  "schema": 1,
+  "sha256": "2f6bdeb0d78186c2444789ce0acf46340c88476ee5dfafa9e10de28114cabef2",
+  "size": 4328058
+}

@@ -1,0 +1,21 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-error-anatomy.json",
+  "kind": "report",
+  "name": "orman-context-meaning-error-anatomy.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-error-anatomy/reports/8ed754ebc05faec5c6986103565c1c1c04e65659561d99471fd02987afa5f8f1/part-0001.bin",
+      "sha256": "4d5dd7279f477183e7b624bde9e3309d1a1c33269ea8b3f28b26257dedeec7fd",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-error-anatomy/reports/8ed754ebc05faec5c6986103565c1c1c04e65659561d99471fd02987afa5f8f1/part-0002.bin",
+      "sha256": "6d602a91984b4c937c4aadcb9220c2f9f6fbfbc7d7ca05bf265c0c98cf0ea1ea",
+      "size": 4968392
+    }
+  ],
+  "schema": 1,
+  "sha256": "8ed754ebc05faec5c6986103565c1c1c04e65659561d99471fd02987afa5f8f1",
+  "size": 46352011
+}

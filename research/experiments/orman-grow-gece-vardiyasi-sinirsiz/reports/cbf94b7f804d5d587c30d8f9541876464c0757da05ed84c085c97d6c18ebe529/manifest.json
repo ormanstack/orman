@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-gece-vardiyasi-sinirsiz.json",
+  "kind": "report",
+  "name": "orman-grow-gece-vardiyasi-sinirsiz.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-gece-vardiyasi-sinirsiz/reports/cbf94b7f804d5d587c30d8f9541876464c0757da05ed84c085c97d6c18ebe529/part-0001.gz",
+      "sha256": "49f35d4b84953e1ddd0b5f8d02abb5d1158b5d1101e15172f44ecf7ee48cdcc2",
+      "size": 1861651
+    }
+  ],
+  "schema": 1,
+  "sha256": "cbf94b7f804d5d587c30d8f9541876464c0757da05ed84c085c97d6c18ebe529",
+  "size": 15121601
+}

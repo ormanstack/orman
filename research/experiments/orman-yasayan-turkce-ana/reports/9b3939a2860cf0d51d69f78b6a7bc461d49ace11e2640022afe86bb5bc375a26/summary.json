@@ -1,0 +1,19 @@
+{
+  "config": {
+    "batch": 24,
+    "output_tokens": 48,
+    "runs": 16,
+    "seeds": [
+      42,
+      123,
+      314,
+      777
+    ],
+    "source_words": 40,
+    "steps": 600
+  },
+  "display_name": "Yaşayan Türkçe — Karma Öğretmen",
+  "run_count": 16,
+  "state": "complete",
+  "version": "yasayan-turkce-ana"
+}

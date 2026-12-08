@@ -1,0 +1,28 @@
+{
+  "config": {
+    "base_steps_per_seed": 300,
+    "batch": 64,
+    "eval_per_task": 512,
+    "gate": "paired target lower approx > .02; each old task observed delta >= -.03",
+    "limitations": "CPU NumPy MLP; explicit task IDs, synthetic binary classification; fixed independent forks, not a continual autonomous Grow loop. Gate tested once per fork; gate split shared within seed; audit evaluated only after all decisions fixed, not used for acceptance. Approximate paired bound, no multiple comparison guarantee. No-op consumes zero gradient updates. No real Collect or persistent model changed.",
+    "planned_runs": 25,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "split_ids": {
+      "audit": 4,
+      "development": 2,
+      "gate": 3,
+      "train": "1000+step / 101000+step"
+    },
+    "steps": 120
+  },
+  "display_name": "Güven Operasyonu · Grow Smoke",
+  "run_count": 25,
+  "state": "complete",
+  "version": "grow-trust-1"
+}

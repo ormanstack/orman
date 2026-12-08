@@ -1,0 +1,193 @@
+{
+  "config": {
+    "base_hash": "2609f430abab4af30e4799d702ae30cdb4ff05346589ca84053721de884eb16e",
+    "base_steps": 400,
+    "batch": 16,
+    "families": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "ks": [
+      1,
+      10
+    ],
+    "limitations": "Kontrollü iki ilişki, dört ifade ailesi; dış kör sınav veya uzman onayı yok. Gate olayları önceki geliştirme/denetim kümelerinden; son audit 16 yeni elle yazılmış olaydır, aynı şablonları kullanır. Gate ve audit olayları eğitim ve birbirinden ayrık. Yeni cümlelerin doğallığı doğrulanmadı. Replay toplam gösterim ve adım eşit, yeni örnek gösterimi yarı yarıya; bu yüzden replay farkı yeni gösterim miktarını da içerir. Dondurma yalnız yeni giriş satırlarını günceller; normalizasyon ve yeni özellikler nedeniyle eski tahminler değişebilir. Her yöntemin 2 karıştırılmış etiketli eşit bütçeli null çocuğu vardır; sonlu null dağılımı. Gate pilot: sabit ifade ailesinde olay-küme bootstrap alt sınırları, sonlu adaylar için Bonferroni düzeltmesi; küçük küme sayısı ve önceki panel kullanımı nedeniyle kesin güvence değil. Son audit kararda kullanılmaz. Kaynak güvenilirliği, gerçek sohbet, sürekli otonom Grow ölçülmez; Collect ve çalışan Grow değişmez.",
+    "nulls": 2,
+    "panel_hashes": {
+      "6": {
+        "continuity_audit": {
+          "new": "e86a5b15db7df45159c8045d56ffc0c702f0c215f93b1cdcbc948887963004e8",
+          "old": "d9f6588f8c3ed9045686194b4bffa9aa083d767b664d279dc23e3003613ae187"
+        },
+        "gate": {
+          "new": "9ace5b290da0883fff485180f0c328c310fde2d578cb878f4f07269b13a2680e",
+          "old": "4b8cdce6d82017041580ca69c0827a0ae92a39dbf4c85b95572535d6b0458673"
+        }
+      },
+      "7": {
+        "continuity_audit": {
+          "new": "830cefdae05b7c9f32b38b1947c523a9386642e1243583161a9c6e375d2c9323",
+          "old": "d9f6588f8c3ed9045686194b4bffa9aa083d767b664d279dc23e3003613ae187"
+        },
+        "gate": {
+          "new": "fe7ee7d2375b301432c2db61344cc681d1442e7fb1af99f9843bb43cda1d2763",
+          "old": "4b8cdce6d82017041580ca69c0827a0ae92a39dbf4c85b95572535d6b0458673"
+        }
+      },
+      "8": {
+        "continuity_audit": {
+          "new": "e34a9395746c2928e6487c50778d48bb3701ec705283e6d6d4e96744ca85d67a",
+          "old": "d9f6588f8c3ed9045686194b4bffa9aa083d767b664d279dc23e3003613ae187"
+        },
+        "gate": {
+          "new": "08a436f94c77a611026919f0563430e5dfe10d641c111fb33edf9ba464e3198b",
+          "old": "4b8cdce6d82017041580ca69c0827a0ae92a39dbf4c85b95572535d6b0458673"
+        }
+      },
+      "9": {
+        "continuity_audit": {
+          "new": "af3b659aff358d8a2949fb95d864e06bf90050a9c0566ee6325593f7f6984317",
+          "old": "d9f6588f8c3ed9045686194b4bffa9aa083d767b664d279dc23e3003613ae187"
+        },
+        "gate": {
+          "new": "52d3d43db095fade48ea820e7b51ebd4697717066a93e98f8b3cb7824b22dd7a",
+          "old": "4b8cdce6d82017041580ca69c0827a0ae92a39dbf4c85b95572535d6b0458673"
+        }
+      }
+    },
+    "planned_runs": 970,
+    "seeds": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310
+    ],
+    "steps": 100
+  },
+  "display_name": "Öğrenmenin Sürekliliği",
+  "run_count": 960,
+  "state": "complete",
+  "summary": {
+    "both": {
+      "1": {
+        "accepted": 39,
+        "accepted_audit_old_regression_gt_3pp": 0,
+        "committed_new_joint": 0.9302734375,
+        "committed_old_joint": 0.8989062499999999,
+        "count": 40,
+        "new_joint": 0.9333984375,
+        "new_relation": 0.9361328125,
+        "new_scene_all": 0.7515625,
+        "null_joint": 0.4662109375,
+        "old_delta": -0.0003125000000000017,
+        "old_joint": 0.8989062499999999
+      },
+      "10": {
+        "accepted": 40,
+        "accepted_audit_old_regression_gt_3pp": 0,
+        "committed_new_joint": 0.94765625,
+        "committed_old_joint": 0.8988671875000002,
+        "count": 40,
+        "new_joint": 0.94765625,
+        "new_relation": 0.9494140625,
+        "new_scene_all": 0.7984375,
+        "null_joint": 0.5306640625,
+        "old_delta": -0.000351562500000005,
+        "old_joint": 0.8988671875000002
+      }
+    },
+    "freeze": {
+      "1": {
+        "accepted": 39,
+        "accepted_audit_old_regression_gt_3pp": 0,
+        "committed_new_joint": 0.977734375,
+        "committed_old_joint": 0.8990625,
+        "count": 40,
+        "new_joint": 0.980859375,
+        "new_relation": 0.9810546875,
+        "new_scene_all": 0.915625,
+        "null_joint": 0.43056640625,
+        "old_delta": -0.00015625000000000223,
+        "old_joint": 0.8990625
+      },
+      "10": {
+        "accepted": 40,
+        "accepted_audit_old_regression_gt_3pp": 0,
+        "committed_new_joint": 0.9927734375,
+        "committed_old_joint": 0.899140625,
+        "count": 40,
+        "new_joint": 0.9927734375,
+        "new_relation": 0.99296875,
+        "new_scene_all": 0.96875,
+        "null_joint": 0.48046875,
+        "old_delta": -7.812500000000389e-05,
+        "old_joint": 0.899140625
+      }
+    },
+    "full": {
+      "1": {
+        "accepted": 3,
+        "accepted_audit_old_regression_gt_3pp": 1,
+        "committed_new_joint": 0.6111328125,
+        "committed_old_joint": 0.89765625,
+        "count": 40,
+        "new_joint": 0.991015625,
+        "new_relation": 0.9923828125,
+        "new_scene_all": 0.95,
+        "null_joint": 0.30576171875,
+        "old_delta": -0.03898437500000001,
+        "old_joint": 0.8602343749999999
+      },
+      "10": {
+        "accepted": 0,
+        "accepted_audit_old_regression_gt_3pp": 0,
+        "committed_new_joint": 0.5703125,
+        "committed_old_joint": 0.89921875,
+        "count": 40,
+        "new_joint": 0.9998046875,
+        "new_relation": 1.0,
+        "new_scene_all": 0.9984375,
+        "null_joint": 0.303515625,
+        "old_delta": -0.04187500000000001,
+        "old_joint": 0.8573437499999998
+      }
+    },
+    "replay": {
+      "1": {
+        "accepted": 23,
+        "accepted_audit_old_regression_gt_3pp": 0,
+        "committed_new_joint": 0.820703125,
+        "committed_old_joint": 0.9041406249999999,
+        "count": 40,
+        "new_joint": 0.9830078125,
+        "new_relation": 0.9861328125,
+        "new_scene_all": 0.9,
+        "null_joint": 0.36650390625,
+        "old_delta": 0.004960937499999996,
+        "old_joint": 0.9041796874999999
+      },
+      "10": {
+        "accepted": 19,
+        "accepted_audit_old_regression_gt_3pp": 1,
+        "committed_new_joint": 0.7884765625,
+        "committed_old_joint": 0.9024999999999999,
+        "count": 40,
+        "new_joint": 0.9947265625,
+        "new_relation": 0.995703125,
+        "new_scene_all": 0.9625,
+        "null_joint": 0.45419921875,
+        "old_delta": -0.0019921875000000143,
+        "old_joint": 0.8972265624999999
+      }
+    }
+  },
+  "version": "living-continuity-1"
+}

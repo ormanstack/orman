@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-five-learning-studies.json",
+  "kind": "report",
+  "name": "orman-five-learning-studies.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-five-learning-studies/reports/d8b1e7d9203ddaede42c07f4699eea6ef4caf204b774975458f61e9f757b3736/part-0001.gz",
+      "sha256": "a6142b75c273e73791ed5387e419a9b8000c5aea7ff5b32697e32fe0d2a1dede",
+      "size": 127956
+    }
+  ],
+  "schema": 1,
+  "sha256": "d8b1e7d9203ddaede42c07f4699eea6ef4caf204b774975458f61e9f757b3736",
+  "size": 996704
+}

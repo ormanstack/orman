@@ -1,0 +1,23 @@
+{
+  "config": {
+    "checkpoints": [
+      0,
+      100,
+      400,
+      800,
+      1200,
+      1600
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "steps": 1600
+  },
+  "display_name": "Lego Çalıştayı",
+  "run_count": 8,
+  "state": "complete",
+  "version": "lego-binding-01"
+}

@@ -1,0 +1,14 @@
+{
+  "config": {
+    "actual_optimizer_steps": 2200,
+    "extra_replay_batch": 8,
+    "new_batch": 32,
+    "pretrain_steps": 600,
+    "seed": 42,
+    "target_steps": 400
+  },
+  "display_name": "Unutmayan Beyin — İkinci Alet",
+  "run_count": 4,
+  "state": "complete",
+  "version": "unutmayan-beyin-smoke"
+}

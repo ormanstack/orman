@@ -1,0 +1,31 @@
+{
+  "config": {
+    "arms": [
+      "Doğrudan seçim",
+      "Yardımcı durum öğrenimi",
+      "Öğrenilen durumla seçim"
+    ],
+    "aux_weight": 0.35,
+    "batch": 8,
+    "checkpoints": [
+      240,
+      1200,
+      2400
+    ],
+    "planned_runs": 15,
+    "seeds": [
+      42,
+      17,
+      73,
+      101,
+      202
+    ],
+    "steps": 2400,
+    "task": "ordered source-span selection; no natural answer decoder, no tool execution",
+    "width": 48
+  },
+  "display_name": "Bağlamın Anatomisi I — Canlı Bilgi / Ana araştırma",
+  "run_count": 15,
+  "state": "complete",
+  "version": "context-live-state-main-1"
+}

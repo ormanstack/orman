@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-trust.json",
+  "kind": "report",
+  "name": "orman-grow-trust.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-trust/reports/70dbc0616e7deeed7d20a6d96453afdc6ae57eef6d57c3d4a1b513fdfbf45b3f/part-0001.gz",
+      "sha256": "ec22bad1d9b7c07defa47fdda92ab54df2ec764b0a8769c6ca159cee53304a72",
+      "size": 5854
+    }
+  ],
+  "schema": 1,
+  "sha256": "70dbc0616e7deeed7d20a6d96453afdc6ae57eef6d57c3d4a1b513fdfbf45b3f",
+  "size": 78247
+}

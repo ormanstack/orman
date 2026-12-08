@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-open-dictionary.json",
+  "kind": "report",
+  "name": "orman-open-dictionary.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-open-dictionary/reports/dcee51b004230f201b37a8442441f4574f2faab3763a8493e68edcfb6c8811f4/part-0001.gz",
+      "sha256": "14b58438e557a763cda5d691dacd26c4eef18b50a5324b0e2a2105c1a14cdfee",
+      "size": 118021
+    }
+  ],
+  "schema": 1,
+  "sha256": "dcee51b004230f201b37a8442441f4574f2faab3763a8493e68edcfb6c8811f4",
+  "size": 2564416
+}

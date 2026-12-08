@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-continuity.json",
+  "kind": "report",
+  "name": "orman-living-continuity.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-continuity/reports/0ce71616da307a0bbf095741c69ccc302773f3ea21407ac538e26e81f2da6c93/part-0001.gz",
+      "sha256": "5df775f46bb8218a2cce4efb032d61c10894a04d322f538fc40b72daa4e886d6",
+      "size": 1096132
+    }
+  ],
+  "schema": 1,
+  "sha256": "0ce71616da307a0bbf095741c69ccc302773f3ea21407ac538e26e81f2da6c93",
+  "size": 36806295
+}

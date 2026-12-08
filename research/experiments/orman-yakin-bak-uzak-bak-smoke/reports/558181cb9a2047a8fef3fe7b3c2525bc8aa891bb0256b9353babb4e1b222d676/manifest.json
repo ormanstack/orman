@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-yakin-bak-uzak-bak-smoke.json",
+  "kind": "report",
+  "name": "orman-yakin-bak-uzak-bak-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yakin-bak-uzak-bak-smoke/reports/558181cb9a2047a8fef3fe7b3c2525bc8aa891bb0256b9353babb4e1b222d676/part-0001.gz",
+      "sha256": "7f576ef3f4bbcf15cc18b3ca9d29b16d3c0c359ddf77368e1a3e7b885acdf0cf",
+      "size": 2148
+    }
+  ],
+  "schema": 1,
+  "sha256": "558181cb9a2047a8fef3fe7b3c2525bc8aa891bb0256b9353babb4e1b222d676",
+  "size": 18198
+}

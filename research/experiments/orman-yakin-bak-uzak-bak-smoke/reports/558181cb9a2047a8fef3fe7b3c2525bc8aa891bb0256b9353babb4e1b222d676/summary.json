@@ -1,0 +1,16 @@
+{
+  "config": {
+    "checkpoints": [
+      0,
+      10
+    ],
+    "seeds": [
+      42
+    ],
+    "steps": 10
+  },
+  "display_name": "Yakın Bak, Uzak Bak Çalıştayı",
+  "run_count": 3,
+  "state": "complete",
+  "version": "yakin-uzak-01"
+}

@@ -1,0 +1,16 @@
+{
+  "config": {
+    "checkpoints": [
+      0,
+      10
+    ],
+    "seeds": [
+      42
+    ],
+    "steps": 10
+  },
+  "display_name": "Gece Vardiyası I — Türkçenin Şifresi",
+  "run_count": 16,
+  "state": "complete",
+  "version": "gece-vardiyasi-01"
+}

@@ -1,0 +1,108 @@
+{
+  "config": {
+    "arms": {
+      "A": [
+        "near",
+        "center",
+        "original",
+        true,
+        false,
+        false
+      ],
+      "B": [
+        "near",
+        "center",
+        "hard",
+        true,
+        false,
+        false
+      ],
+      "C": [
+        "near",
+        "forward",
+        "original",
+        true,
+        false,
+        false
+      ],
+      "D": [
+        "near",
+        "forward",
+        "hard",
+        true,
+        false,
+        false
+      ],
+      "E": [
+        "far",
+        "center",
+        "original",
+        true,
+        false,
+        false
+      ],
+      "F": [
+        "far",
+        "center",
+        "hard",
+        true,
+        false,
+        false
+      ],
+      "G": [
+        "far",
+        "forward",
+        "original",
+        true,
+        false,
+        false
+      ],
+      "H": [
+        "far",
+        "forward",
+        "hard",
+        true,
+        false,
+        false
+      ],
+      "I": [
+        "far",
+        "forward",
+        "hard",
+        false,
+        false,
+        false
+      ],
+      "J": [
+        "far",
+        "forward",
+        "hard",
+        false,
+        true,
+        false
+      ],
+      "K": [
+        "far",
+        "forward",
+        "hard",
+        false,
+        true,
+        true
+      ]
+    },
+    "batch": 8,
+    "limitations": "Fresh weights, no atom pretraining, auxiliary reconstruction, human data or replay; diagnostic only, not direct reproduction of Selection Audit. Both losses use identical nonpadding masks to isolate negative mining. Fixed decoder; oracle rank is diagnostic only. J/K label control is balanced but not a random-label generalization benchmark. Held colors and names evaluated only at end; train live metrics not independent.",
+    "planned_examples": 63360,
+    "planned_runs": 33,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 240
+  },
+  "display_name": "Seçimin Temeli",
+  "run_count": 33,
+  "state": "complete",
+  "version": "selection-foundation-1"
+}

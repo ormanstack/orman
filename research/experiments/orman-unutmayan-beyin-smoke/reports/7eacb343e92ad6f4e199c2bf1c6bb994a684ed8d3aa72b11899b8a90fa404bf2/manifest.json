@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-unutmayan-beyin-smoke.json",
+  "kind": "report",
+  "name": "orman-unutmayan-beyin-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-unutmayan-beyin-smoke/reports/7eacb343e92ad6f4e199c2bf1c6bb994a684ed8d3aa72b11899b8a90fa404bf2/part-0001.gz",
+      "sha256": "a85d90dd356ce1852d32fc6d3073b15b1e0d7f80c07f7ffd417f8b3546b4f777",
+      "size": 14737
+    }
+  ],
+  "schema": 1,
+  "sha256": "7eacb343e92ad6f4e199c2bf1c6bb994a684ed8d3aa72b11899b8a90fa404bf2",
+  "size": 127790
+}

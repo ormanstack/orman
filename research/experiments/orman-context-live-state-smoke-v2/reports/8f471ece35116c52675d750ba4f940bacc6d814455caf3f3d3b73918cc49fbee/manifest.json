@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-live-state-smoke-v2.json",
+  "kind": "report",
+  "name": "orman-context-live-state-smoke-v2.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-live-state-smoke-v2/reports/8f471ece35116c52675d750ba4f940bacc6d814455caf3f3d3b73918cc49fbee/part-0001.gz",
+      "sha256": "8b17960b00dfab722fe822ae8643b228095a445baa75231914e9944773c076e0",
+      "size": 13102
+    }
+  ],
+  "schema": 1,
+  "sha256": "8f471ece35116c52675d750ba4f940bacc6d814455caf3f3d3b73918cc49fbee",
+  "size": 261310
+}

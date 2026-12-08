@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-learning-ladder.json",
+  "kind": "report",
+  "name": "orman-learning-ladder.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-learning-ladder/reports/81699ea5391afeaa4f613e1bfea1b1bc3b9c3a0356e8c6d1e0207d99f47e12dd/part-0001.gz",
+      "sha256": "fdf3c7fd7c6aa92b83d1d8cb56dd54758ba89ba147d6bdfe46661a6a92830819",
+      "size": 509599
+    }
+  ],
+  "schema": 1,
+  "sha256": "81699ea5391afeaa4f613e1bfea1b1bc3b9c3a0356e8c6d1e0207d99f47e12dd",
+  "size": 8730545
+}

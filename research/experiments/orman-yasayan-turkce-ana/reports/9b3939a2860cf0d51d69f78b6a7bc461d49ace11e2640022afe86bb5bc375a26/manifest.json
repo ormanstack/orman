@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-yasayan-turkce-ana.json",
+  "kind": "report",
+  "name": "orman-yasayan-turkce-ana.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yasayan-turkce-ana/reports/9b3939a2860cf0d51d69f78b6a7bc461d49ace11e2640022afe86bb5bc375a26/part-0001.gz",
+      "sha256": "3209453546e5af19174783cf7e29e2a87f955f1c387ff96b22cdf0904ef005f6",
+      "size": 323835
+    }
+  ],
+  "schema": 1,
+  "sha256": "9b3939a2860cf0d51d69f78b6a7bc461d49ace11e2640022afe86bb5bc375a26",
+  "size": 4513898
+}

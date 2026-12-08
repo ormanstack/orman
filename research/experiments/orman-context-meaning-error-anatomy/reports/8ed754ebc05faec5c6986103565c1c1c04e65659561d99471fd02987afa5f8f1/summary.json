@@ -1,0 +1,24 @@
+{
+  "config": {
+    "batch": 8,
+    "blocks": 2,
+    "independent": "Each block starts new models; no learned weights or result-dependent decisions pass between blocks. Same seed/pretraining within each comparison.",
+    "limitation": "Exact old training protocol reruns; no new learning intervention. Scores, norms and oracle spans are post-training diagnostics only. Reproduction hash mismatches reported, not hidden.",
+    "natural_steps": 2700,
+    "planned_examples": 360720,
+    "planned_runs": 9,
+    "pre_steps_per_stage": 480,
+    "replay_steps": 1350,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5490
+  },
+  "display_name": "Hatanın Anatomisi",
+  "elapsed_seconds": 1409.953841917013,
+  "run_count": 9,
+  "state": "complete",
+  "version": "meaning-error-anatomy-1"
+}

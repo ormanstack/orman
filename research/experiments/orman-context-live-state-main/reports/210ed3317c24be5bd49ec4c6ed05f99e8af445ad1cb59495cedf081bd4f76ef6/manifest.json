@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-live-state-main.json",
+  "kind": "report",
+  "name": "orman-context-live-state-main.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-live-state-main/reports/210ed3317c24be5bd49ec4c6ed05f99e8af445ad1cb59495cedf081bd4f76ef6/part-0001.gz",
+      "sha256": "41aa1cf18a0196225bdc325a92f6e365433b3c48fcf536e602554e475782dbd6",
+      "size": 239148
+    }
+  ],
+  "schema": 1,
+  "sha256": "210ed3317c24be5bd49ec4c6ed05f99e8af445ad1cb59495cedf081bd4f76ef6",
+  "size": 5840839
+}
