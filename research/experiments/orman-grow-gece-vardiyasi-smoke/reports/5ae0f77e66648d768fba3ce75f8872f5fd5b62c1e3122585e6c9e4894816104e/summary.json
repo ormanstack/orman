@@ -1,0 +1,75 @@
+{
+  "config": {
+    "arms": [
+      "48 — Eski dersler",
+      "48 — Karma aileler",
+      "48 — Aile + Transfer",
+      "96 — Karma aileler",
+      "160 — Karma aileler",
+      "320 — Karma aileler",
+      "96 — Kademeli / tekrarsız",
+      "96 — Kademeli / çapa",
+      "96 — Hedefli öğretmen"
+    ],
+    "base_slots": 4,
+    "batch": 8,
+    "calc_slots": 2,
+    "chat_slots": 2,
+    "conditions": [
+      [
+        "48 — Eski dersler",
+        48,
+        "old"
+      ],
+      [
+        "48 — Karma aileler",
+        48,
+        "family"
+      ],
+      [
+        "48 — Aile + Transfer",
+        48,
+        "transfer"
+      ],
+      [
+        "96 — Karma aileler",
+        96,
+        "family"
+      ],
+      [
+        "160 — Karma aileler",
+        160,
+        "family"
+      ],
+      [
+        "320 — Karma aileler",
+        320,
+        "family"
+      ],
+      [
+        "96 — Kademeli / tekrarsız",
+        96,
+        "staged_no_replay"
+      ],
+      [
+        "96 — Kademeli / çapa",
+        96,
+        "staged_replay"
+      ],
+      [
+        "96 — Hedefli öğretmen",
+        96,
+        "adaptive"
+      ]
+    ],
+    "loss_normalization": "per_response",
+    "practice_probe_only": true,
+    "seed": 42,
+    "steps": 60,
+    "transfer_fraction_of_lesson_slots": 0.1
+  },
+  "display_name": "Grow — Gece Vardiyası (Teknik Smoke)",
+  "run_count": 9,
+  "state": "complete",
+  "version": "grow-gece-vardiyasi-smoke"
+}

@@ -1,0 +1,46 @@
+{
+  "config": {
+    "batch": 8,
+    "held_groups": {
+      "combine": 64,
+      "five": 64,
+      "location": 64,
+      "new_colors": 64,
+      "new_names": 64,
+      "nine": 64,
+      "novel": 64,
+      "old": 64,
+      "varied": 64,
+      "zero": 64
+    },
+    "limitations": "Fresh initial weights; phases base -> varied -> two branches (new only, replay) use exact previous checkpoints; optimizer reset each phase. Replay replaces half of new examples with old varied examples, equal total not equal new exposures. Window vs direct vs hybrid use identical parameter shapes but different active paths; direct attention is question-conditioned and learns relative positions. Reader, residual and other question pooling unchanged. All training has 0–2 targets, fixed zero threshold; no gold candidate mask at inference. Combined color/location questions never trained; four witness objects each. Final held sets fixed and reported after each stage, never used for selection, stopping or schedule. Tokenizer strips punctuation; surface changes also vary words/casing and question wording. No real devices or unrestricted Turkish. Branch checkpoints saved locally, not report ZIP.",
+    "modes": {
+      "direct": "Doğrudan Bağ",
+      "hybrid": "Birleşik Bağ",
+      "window": "Yakın Bakış"
+    },
+    "phases": {
+      "base": "Temel",
+      "new": "Yeni Bilgi",
+      "replay": "Tekrarla Öğren",
+      "varied": "Çeşitlilik"
+    },
+    "planned_examples": 864000,
+    "planned_runs": 36,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 3000,
+    "train_rows": {
+      "base": 576,
+      "new": 576,
+      "varied": 768
+    }
+  },
+  "display_name": "Anlam Bağları · Gece Vardiyası",
+  "run_count": 36,
+  "state": "complete",
+  "version": "relation-chain-1"
+}

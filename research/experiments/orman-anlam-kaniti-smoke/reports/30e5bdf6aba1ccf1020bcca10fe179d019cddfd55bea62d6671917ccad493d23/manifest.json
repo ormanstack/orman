@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-anlam-kaniti-smoke.json",
+  "kind": "report",
+  "name": "orman-anlam-kaniti-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlam-kaniti-smoke/reports/30e5bdf6aba1ccf1020bcca10fe179d019cddfd55bea62d6671917ccad493d23/part-0001.gz",
+      "sha256": "0bb5fd767c356167dd6aaa904b915ca184891c546511c2a45489f5418d38b54c",
+      "size": 98323
+    }
+  ],
+  "schema": 1,
+  "sha256": "30e5bdf6aba1ccf1020bcca10fe179d019cddfd55bea62d6671917ccad493d23",
+  "size": 1936437
+}

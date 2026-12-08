@@ -1,0 +1,60 @@
+{
+  "config": {
+    "arms": [
+      "Bağımsız kodlar",
+      "İlişkili kodlar"
+    ],
+    "candidate_count_capacity": 256,
+    "correlated_code": "25% shared coordinates independently per codebook",
+    "dimensions": [
+      256,
+      1024,
+      4096
+    ],
+    "limitations": [
+      "Explicit role IDs and candidate dictionaries; not learned from Turkish.",
+      "Shared bipolar multiplicative transformation is the true generator; strong inductive bias, not general relation discovery.",
+      "Noise flips support output bits, not human label errors.",
+      "Correlated synthetic vectors are not n-gram vectors.",
+      "Seed-paired exploratory synthetic diagnostic; no architecture promotion."
+    ],
+    "loads": [
+      1,
+      4,
+      16,
+      64,
+      128
+    ],
+    "noise_rates": [
+      0,
+      0.3
+    ],
+    "seeds": [
+      29001,
+      29002,
+      29003,
+      29004,
+      29005,
+      29006,
+      29007,
+      29008,
+      29009,
+      29010,
+      29011,
+      29012
+    ],
+    "support_counts": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "elapsed_seconds": 1.4083452920312993,
+  "experiment": "İlişkilerin Matematiği",
+  "run_count": 24,
+  "state": "complete",
+  "version": "iliski-matematigi-1"
+}

@@ -1,0 +1,26 @@
+{
+  "config": {
+    "checkpoints": [
+      0,
+      50,
+      100,
+      150,
+      200,
+      250,
+      300,
+      350,
+      400
+    ],
+    "seeds": [
+      42,
+      71,
+      103,
+      211
+    ],
+    "steps": 400
+  },
+  "display_name": "Bağ Okulu — Hatırlayan Öğrenci",
+  "run_count": 24,
+  "state": "complete",
+  "version": "bag-okulu-02"
+}

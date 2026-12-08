@@ -1,0 +1,153 @@
+{
+  "config": {
+    "arms": [
+      "family-active",
+      "table-active",
+      "mix-passive",
+      "mix-entropy",
+      "mix-eig",
+      "mix-eig-limited",
+      "mix-eig-known-noise"
+    ],
+    "checkpoints": [
+      0,
+      4,
+      8,
+      16,
+      24
+    ],
+    "costs": [
+      1,
+      1,
+      1,
+      3
+    ],
+    "limitations": [
+      "Artificial four-state device world. Six aliases, explicit role and state indices, known device invariance, given sequential composition; no Turkish language understanding or role discovery claim. Full map hypothesis space (256 functions) is supplied, not autonomously invented. Two outside-family functions replace known ones; hidden exceptions match a supplied function on initial states 0–2.",
+      "All arms share potential responses by alias, initial state and repetition. State 3 costs 3, other states cost 1; equal cost per alias, unequal query count and compute. Limited arm cannot query state 3; budget checkpoints constrain affordable choices. Noise model is specified (uniform replacement); unknown-noise arms infer one of four supplied levels independently per alias, known-noise oracle knows true level. No source correlation model.",
+      "Active selector computes mutual information about mapping, marginalizing noise; entropy arm uses predictive entropy; both divide by cost. Prior mixture has 50% known-family mass and 50% other maps; table arm uniform all maps. Conditional information about map excludes nuisance noise. Inference not neural.",
+      "Primary comparisons: mix-eig vs mix-eig-limited on state 3 exact output at budget 16 in outside-hidden; mix-eig vs family-active on full-map exact at budget 24 in outside scenarios; mix-eig vs mix-passive on full-map exact at budget 8 across scenarios. Seed-cluster paired bootstrap, no test feedback or tuning, no independent natural corpus. Full-map evaluation includes observed entries; unobserved entries reported separately. Composition evaluated on new random sequences, supplied execute-order semantics, not learned."
+    ],
+    "noise_candidates": [
+      0.0,
+      0.1,
+      0.2,
+      0.35
+    ],
+    "rules": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "scenarios": [
+      "known-clean",
+      "known-noisy",
+      "outside-hidden",
+      "outside-visible"
+    ],
+    "seeds": [
+      57001,
+      57002,
+      57003,
+      57004,
+      57005,
+      57006,
+      57007,
+      57008,
+      57009,
+      57010,
+      57011,
+      57012,
+      57013,
+      57014,
+      57015,
+      57016,
+      57017,
+      57018,
+      57019,
+      57020,
+      57021,
+      57022,
+      57023,
+      57024,
+      57025,
+      57026,
+      57027,
+      57028,
+      57029,
+      57030,
+      57031,
+      57032,
+      57033,
+      57034,
+      57035,
+      57036,
+      57037,
+      57038,
+      57039,
+      57040,
+      57041,
+      57042,
+      57043,
+      57044,
+      57045,
+      57046,
+      57047,
+      57048,
+      57049,
+      57050,
+      57051,
+      57052,
+      57053,
+      57054,
+      57055,
+      57056,
+      57057,
+      57058,
+      57059,
+      57060,
+      57061,
+      57062,
+      57063,
+      57064
+    ]
+  },
+  "elapsed_seconds": 23.83337066700915,
+  "experiment": "Ayırt Edici Deney",
+  "run_count": 256,
+  "state": "complete",
+  "version": "ayirt-edici-deney-1"
+}

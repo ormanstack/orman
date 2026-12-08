@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-scope.json",
+  "kind": "report",
+  "name": "orman-context-meaning-scope.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-scope/reports/4d21915cfe8ad7a6f6cda54e48320b788668ab31fe2c670c200ad559ca9f6f88/part-0001.gz",
+      "sha256": "fb09d8516856407d8910b5f4b60d0fd7041bc0511081a5db4fbad73200fa8c98",
+      "size": 182238
+    }
+  ],
+  "schema": 1,
+  "sha256": "4d21915cfe8ad7a6f6cda54e48320b788668ab31fe2c670c200ad559ca9f6f88",
+  "size": 1510538
+}

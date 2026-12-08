@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-relation-chain.json",
+  "kind": "report",
+  "name": "orman-relation-chain.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-relation-chain/reports/e806355862f66a1c6dfa4ecffa60a97b4172fc8f86701740439cc0007f99d09b/part-0001.gz",
+      "sha256": "cc47a412e13b3cc1e100f13f0caa2e5d5f175c64cbb980755e69b80cfc9fa6ff",
+      "size": 1874265
+    }
+  ],
+  "schema": 1,
+  "sha256": "e806355862f66a1c6dfa4ecffa60a97b4172fc8f86701740439cc0007f99d09b",
+  "size": 24002658
+}

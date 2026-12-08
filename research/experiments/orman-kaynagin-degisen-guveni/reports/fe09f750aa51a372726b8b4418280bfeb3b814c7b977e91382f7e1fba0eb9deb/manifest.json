@@ -1,0 +1,21 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kaynagin-degisen-guveni.json",
+  "kind": "report",
+  "name": "orman-kaynagin-degisen-guveni.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kaynagin-degisen-guveni/reports/fe09f750aa51a372726b8b4418280bfeb3b814c7b977e91382f7e1fba0eb9deb/part-0001.bin",
+      "sha256": "2f9a400630979bec2ddf289cbe2742e0736c851dc1b1f65c7a4d1adf0c284b6c",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-kaynagin-degisen-guveni/reports/fe09f750aa51a372726b8b4418280bfeb3b814c7b977e91382f7e1fba0eb9deb/part-0002.bin",
+      "sha256": "5f2cae9496588a1b737fab3e9ce351dfe845bc9a090f53008c96e00b2e280011",
+      "size": 3508449
+    }
+  ],
+  "schema": 1,
+  "sha256": "fe09f750aa51a372726b8b4418280bfeb3b814c7b977e91382f7e1fba0eb9deb",
+  "size": 44756051
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-atom-natural.json",
+  "kind": "report",
+  "name": "orman-context-atom-natural.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-atom-natural/reports/29c237a3eaa4b2802db0f83684fa5a965cce2e6f2a21643c9e054438e8b40a06/part-0001.gz",
+      "sha256": "9a74d3cbc4d085a632e4ed3d8cdf0f076fd4e57218d8904cb44b76562b62a4e0",
+      "size": 32416
+    }
+  ],
+  "schema": 1,
+  "sha256": "29c237a3eaa4b2802db0f83684fa5a965cce2e6f2a21643c9e054438e8b40a06",
+  "size": 706773
+}

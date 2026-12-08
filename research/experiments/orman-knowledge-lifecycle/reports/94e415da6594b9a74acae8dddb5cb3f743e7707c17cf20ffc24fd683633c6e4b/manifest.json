@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-knowledge-lifecycle.json",
+  "kind": "report",
+  "name": "orman-knowledge-lifecycle.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-knowledge-lifecycle/reports/94e415da6594b9a74acae8dddb5cb3f743e7707c17cf20ffc24fd683633c6e4b/part-0001.gz",
+      "sha256": "5161fd5bd2709f64793c7aeaadb49c732cf3addee7fc83d0e8b62cf3024d072a",
+      "size": 11177
+    }
+  ],
+  "schema": 1,
+  "sha256": "94e415da6594b9a74acae8dddb5cb3f743e7707c17cf20ffc24fd683633c6e4b",
+  "size": 177476
+}

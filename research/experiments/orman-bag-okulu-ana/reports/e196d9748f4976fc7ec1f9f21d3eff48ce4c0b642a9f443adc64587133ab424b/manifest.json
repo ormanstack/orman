@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-bag-okulu-ana.json",
+  "kind": "report",
+  "name": "orman-bag-okulu-ana.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bag-okulu-ana/reports/e196d9748f4976fc7ec1f9f21d3eff48ce4c0b642a9f443adc64587133ab424b/part-0001.gz",
+      "sha256": "91d7ec75980e76a2106e364381cfec6d95493ebcd3ee01bab8176ae134978270",
+      "size": 29104
+    }
+  ],
+  "schema": 1,
+  "sha256": "e196d9748f4976fc7ec1f9f21d3eff48ce4c0b642a9f443adc64587133ab424b",
+  "size": 722875
+}

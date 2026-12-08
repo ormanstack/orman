@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-meaning-gates.json",
+  "kind": "report",
+  "name": "orman-meaning-gates.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-gates/reports/4c2ef49d5101b05434f6d25db1e1c77f8fdb632f44876fecb49c6baf0d42932b/part-0001.gz",
+      "sha256": "34306d0228d7bc40ae7dbe071ace4660a082f29ac47af98611d25fbc46db721b",
+      "size": 312936
+    }
+  ],
+  "schema": 1,
+  "sha256": "4c2ef49d5101b05434f6d25db1e1c77f8fdb632f44876fecb49c6baf0d42932b",
+  "size": 5049477
+}

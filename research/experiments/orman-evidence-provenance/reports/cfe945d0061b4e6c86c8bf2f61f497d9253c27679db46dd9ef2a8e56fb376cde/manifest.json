@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-evidence-provenance.json",
+  "kind": "report",
+  "name": "orman-evidence-provenance.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-evidence-provenance/reports/cfe945d0061b4e6c86c8bf2f61f497d9253c27679db46dd9ef2a8e56fb376cde/part-0001.gz",
+      "sha256": "b759a187f2b0f430feffcefbf92d3eb0f5ce5015699f1c2dd70782f27a0c7d93",
+      "size": 7142
+    }
+  ],
+  "schema": 1,
+  "sha256": "cfe945d0061b4e6c86c8bf2f61f497d9253c27679db46dd9ef2a8e56fb376cde",
+  "size": 237275
+}

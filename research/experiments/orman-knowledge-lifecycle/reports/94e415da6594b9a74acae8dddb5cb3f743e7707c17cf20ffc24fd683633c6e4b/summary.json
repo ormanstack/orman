@@ -1,0 +1,346 @@
+{
+  "config": {
+    "limitations": "Sentetik, başlangıçta geçerli destek grafiği ve doğrulanmış bildirimler hazır. Gerçek köken çıkarımı, güvenilirlik keşfi, anlamsal doğrulama, ağırlıklardan bilgi silme, disk çökmesi ve üretim Brain yok. Gizli gerçeklik yalnız sonradan puanlamada kullanılır. Bağımsızlık varsayımı grafiğe kodlanmıştır; aynı dünyadaki kararlar bağımsız örnekler değildir.",
+    "methods": [
+      "direct_only",
+      "cascade_latch",
+      "support_aware"
+    ],
+    "planned_runs": 96,
+    "scenarios": [
+      "withdrawal",
+      "alternative",
+      "diamond",
+      "unknown_cause",
+      "restoration",
+      "false_alarm",
+      "version_change",
+      "shared_error"
+    ],
+    "seeds": [
+      5201,
+      5202,
+      5203,
+      5204,
+      5205,
+      5206,
+      5207,
+      5208,
+      5209,
+      5210,
+      5211,
+      5212
+    ],
+    "steps": 30
+  },
+  "display_name": "Bilginin Ömrü",
+  "run_count": 96,
+  "state": "complete",
+  "summary": {
+    "alternative": {
+      "cascade_latch": {
+        "active": 1558,
+        "events": 360,
+        "exact": 0,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 4409,
+        "valid_active": 1558,
+        "valid_inactive": 6993,
+        "valid_inactive_rate": 0.8177990878259853,
+        "valid_total": 8551
+      },
+      "direct_only": {
+        "active": 11880,
+        "events": 360,
+        "exact": 0,
+        "invalid_active": 3329,
+        "invalid_active_rate": 0.7550464958040372,
+        "invalid_total": 4409,
+        "valid_active": 8551,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 8551
+      },
+      "support_aware": {
+        "active": 8551,
+        "events": 360,
+        "exact": 360,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 4409,
+        "valid_active": 8551,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 8551
+      }
+    },
+    "diamond": {
+      "cascade_latch": {
+        "active": 966,
+        "events": 360,
+        "exact": 176,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 11675,
+        "valid_active": 966,
+        "valid_inactive": 319,
+        "valid_inactive_rate": 0.2482490272373541,
+        "valid_total": 1285
+      },
+      "direct_only": {
+        "active": 11520,
+        "events": 360,
+        "exact": 0,
+        "invalid_active": 10235,
+        "invalid_active_rate": 0.8766595289079229,
+        "invalid_total": 11675,
+        "valid_active": 1285,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 1285
+      },
+      "support_aware": {
+        "active": 1285,
+        "events": 360,
+        "exact": 360,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 11675,
+        "valid_active": 1285,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 1285
+      }
+    },
+    "false_alarm": {
+      "cascade_latch": {
+        "active": 3050,
+        "events": 720,
+        "exact": 0,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 1440,
+        "valid_active": 3050,
+        "valid_inactive": 21430,
+        "valid_inactive_rate": 0.8754084967320261,
+        "valid_total": 24480
+      },
+      "direct_only": {
+        "active": 24120,
+        "events": 720,
+        "exact": 360,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 1440,
+        "valid_active": 24120,
+        "valid_inactive": 360,
+        "valid_inactive_rate": 0.014705882352941176,
+        "valid_total": 24480
+      },
+      "support_aware": {
+        "active": 16411,
+        "events": 720,
+        "exact": 360,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 1440,
+        "valid_active": 16411,
+        "valid_inactive": 8069,
+        "valid_inactive_rate": 0.3296160130718954,
+        "valid_total": 24480
+      }
+    },
+    "restoration": {
+      "cascade_latch": {
+        "active": 3156,
+        "events": 720,
+        "exact": 0,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 9667,
+        "valid_active": 3156,
+        "valid_inactive": 13097,
+        "valid_inactive_rate": 0.8058204639143542,
+        "valid_total": 16253
+      },
+      "direct_only": {
+        "active": 24120,
+        "events": 720,
+        "exact": 360,
+        "invalid_active": 7867,
+        "invalid_active_rate": 0.8137995241543395,
+        "invalid_total": 9667,
+        "valid_active": 16253,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 16253
+      },
+      "support_aware": {
+        "active": 16253,
+        "events": 720,
+        "exact": 720,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 9667,
+        "valid_active": 16253,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 16253
+      }
+    },
+    "shared_error": {
+      "cascade_latch": {
+        "active": 13214,
+        "events": 720,
+        "exact": 171,
+        "invalid_active": 10892,
+        "invalid_active_rate": 0.46899758870134345,
+        "invalid_total": 23224,
+        "valid_active": 2322,
+        "valid_inactive": 374,
+        "valid_inactive_rate": 0.1387240356083086,
+        "valid_total": 2696
+      },
+      "direct_only": {
+        "active": 23760,
+        "events": 720,
+        "exact": 0,
+        "invalid_active": 21064,
+        "invalid_active_rate": 0.9069927661040303,
+        "invalid_total": 23224,
+        "valid_active": 2696,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 2696
+      },
+      "support_aware": {
+        "active": 13588,
+        "events": 720,
+        "exact": 360,
+        "invalid_active": 10892,
+        "invalid_active_rate": 0.46899758870134345,
+        "invalid_total": 23224,
+        "valid_active": 2696,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 2696
+      }
+    },
+    "unknown_cause": {
+      "cascade_latch": {
+        "active": 936,
+        "events": 720,
+        "exact": 0,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 17828,
+        "valid_active": 936,
+        "valid_inactive": 7156,
+        "valid_inactive_rate": 0.8843302026693031,
+        "valid_total": 8092
+      },
+      "direct_only": {
+        "active": 23040,
+        "events": 720,
+        "exact": 0,
+        "invalid_active": 15668,
+        "invalid_active_rate": 0.8788422705855957,
+        "invalid_total": 17828,
+        "valid_active": 7372,
+        "valid_inactive": 720,
+        "valid_inactive_rate": 0.08897676717745921,
+        "valid_total": 8092
+      },
+      "support_aware": {
+        "active": 4676,
+        "events": 720,
+        "exact": 360,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 17828,
+        "valid_active": 4676,
+        "valid_inactive": 3416,
+        "valid_inactive_rate": 0.42214532871972316,
+        "valid_total": 8092
+      }
+    },
+    "version_change": {
+      "cascade_latch": {
+        "active": 2270,
+        "events": 360,
+        "exact": 0,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 8244,
+        "valid_active": 2270,
+        "valid_inactive": 2446,
+        "valid_inactive_rate": 0.518659881255301,
+        "valid_total": 4716
+      },
+      "direct_only": {
+        "active": 12240,
+        "events": 360,
+        "exact": 0,
+        "invalid_active": 7884,
+        "invalid_active_rate": 0.9563318777292577,
+        "invalid_total": 8244,
+        "valid_active": 4356,
+        "valid_inactive": 360,
+        "valid_inactive_rate": 0.07633587786259542,
+        "valid_total": 4716
+      },
+      "support_aware": {
+        "active": 4716,
+        "events": 360,
+        "exact": 360,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 8244,
+        "valid_active": 4716,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 4716
+      }
+    },
+    "withdrawal": {
+      "cascade_latch": {
+        "active": 1504,
+        "events": 360,
+        "exact": 0,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 8884,
+        "valid_active": 1504,
+        "valid_inactive": 2572,
+        "valid_inactive_rate": 0.6310107948969578,
+        "valid_total": 4076
+      },
+      "direct_only": {
+        "active": 11880,
+        "events": 360,
+        "exact": 0,
+        "invalid_active": 7804,
+        "invalid_active_rate": 0.8784331382260243,
+        "invalid_total": 8884,
+        "valid_active": 4076,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 4076
+      },
+      "support_aware": {
+        "active": 4076,
+        "events": 360,
+        "exact": 360,
+        "invalid_active": 0,
+        "invalid_active_rate": 0.0,
+        "invalid_total": 8884,
+        "valid_active": 4076,
+        "valid_inactive": 0,
+        "valid_inactive_rate": 0.0,
+        "valid_total": 4076
+      }
+    }
+  },
+  "version": "knowledge-lifecycle-1"
+}

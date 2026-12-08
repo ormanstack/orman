@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-iliskilerin-matematigi.json",
+  "kind": "report",
+  "name": "orman-iliskilerin-matematigi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-iliskilerin-matematigi/reports/70f01a911cbf97a9d2d184fe717f438a6af8470b0222a8b72b45e1f586a4e62b/part-0001.gz",
+      "sha256": "15d1515636b965771a40a419f97f34f98a48b203b182e2f8a525db46093799c2",
+      "size": 45046
+    }
+  ],
+  "schema": 1,
+  "sha256": "70f01a911cbf97a9d2d184fe717f438a6af8470b0222a8b72b45e1f586a4e62b",
+  "size": 3334121
+}

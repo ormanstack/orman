@@ -1,0 +1,51 @@
+{
+  "config": {
+    "code_sha256": "1b1c0a360aaf36efae679a4729c90b6065f8c29e02605e21fcbf473ab26b0777",
+    "final_used": false,
+    "limitations": [
+      "Synthetic diagnostic development sets; no independent final and no neural training.",
+      "Word/char/prototype feature comparisons are controls, not proof of comprehension.",
+      "Rule control sees generator structure; artificial plural roots only regular harmony.",
+      "All metrics describe each run and world; pair random baseline expectation 25%."
+    ],
+    "methods": [
+      "Rastgele karar",
+      "Kelime torbası",
+      "Ham karakter",
+      "Konumlu karakter",
+      "Hazır kural kontrolü"
+    ],
+    "pairs_per_world_per_split": 32,
+    "seeds": [
+      26001,
+      26002,
+      26003,
+      26004,
+      26005,
+      26006
+    ],
+    "worlds": [
+      [
+        "role",
+        "Kim yaptı?"
+      ],
+      [
+        "time",
+        "Olay sırası"
+      ],
+      [
+        "scope",
+        "Olumsuzluk kapsamı"
+      ],
+      [
+        "plural",
+        "Yeni kökte çoğul"
+      ]
+    ]
+  },
+  "elapsed_seconds": 2.34089595801197,
+  "experiment": "Anlamın Kanıtı · Smoke",
+  "run_count": 30,
+  "state": "complete",
+  "version": "anlam-kaniti-smoke-1"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-dream-question-selection.json",
+  "kind": "report",
+  "name": "orman-dream-question-selection.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-dream-question-selection/reports/e0f974a38e70940ff3eef91d79bb9de0414054e980a121c640b825b7bc33ebf1/part-0001.gz",
+      "sha256": "63fc3c8c2ffdd4c14605d1d07398f9e522a77ed0e2f613934ce44def612018dd",
+      "size": 28071
+    }
+  ],
+  "schema": 1,
+  "sha256": "e0f974a38e70940ff3eef91d79bb9de0414054e980a121c640b825b7bc33ebf1",
+  "size": 868598
+}

@@ -1,0 +1,26 @@
+{
+  "config": {
+    "arms": {
+      "B": "Soru odaklı kontrol",
+      "C": "Hizalama · sıfırdan",
+      "P": "Hizalama · atomik ön eğitim"
+    },
+    "batch": 8,
+    "limitation": "Repeated 32-case diagnostic; unequal total compute, natural training matched; wider positional tables than previous atomic run",
+    "natural_steps": 1200,
+    "planned_runs": 9,
+    "pre_steps": 480,
+    "pretraining": "P only: synthetic training stages 2,4,5 with 50% replay; no extra natural sentences; fresh natural optimizer and matched head init",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 2640,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Anlamın Atomları — Türkçeye Dönüş",
+  "run_count": 9,
+  "state": "complete",
+  "version": "atom-natural-1"
+}

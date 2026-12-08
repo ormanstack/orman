@@ -1,0 +1,32 @@
+{
+  "config": {
+    "arms": {
+      "B": "Soru odaklı kontrol",
+      "C": "Öğrenilen hizalama",
+      "D": "Hizalama + yardımcı hedef"
+    },
+    "batch": 16,
+    "closed_world_negation": "denying another value does not change asserted value",
+    "diagnostic_only": true,
+    "planned_runs": 27,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "stages": [
+      "Ayırma",
+      "Güncelleme",
+      "Koruma"
+    ],
+    "steps": 480,
+    "synthetic_source": "linguist-proposed templates, programmatic substitutions; no Grow ingestion",
+    "task": "single word source copy; no answer count/grammar oracle; question boundary only",
+    "test_metric": "unique context-question accuracy; pair counts separate",
+    "training": "fresh stage 2; stage 4 and 5: half current, half earlier selected stages; D only auxiliary stage-2 anchor labels, inference uses learned content similarity; exact-template diagnostic not a model input"
+  },
+  "display_name": "Anlamın Atomları — Bağın Peşinde",
+  "run_count": 27,
+  "state": "complete",
+  "version": "atom-binding-1"
+}

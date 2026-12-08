@@ -1,0 +1,40 @@
+{
+  "config": {
+    "arms": {
+      "fixed": "Sabit Pencere",
+      "learned": "Öğrenilen Sınır",
+      "oracle": "Hazır Sınır (Oracle)",
+      "punct": "Nokta Sınırı"
+    },
+    "batch": 8,
+    "development_rows": 48,
+    "held_groups": {
+      "known_cross_sentence": 32,
+      "known_joined": 32,
+      "known_normal": 32,
+      "known_unpunctuated": 32,
+      "new_colors_cross_sentence": 32,
+      "new_colors_joined": 32,
+      "new_colors_normal": 32,
+      "new_colors_unpunctuated": 32,
+      "new_names_cross_sentence": 32,
+      "new_names_joined": 32,
+      "new_names_normal": 32,
+      "new_names_unpunctuated": 32
+    },
+    "limitations": "Fresh weights, fixed threshold with 12.5% empty targets; same seven-token forward window, same hard-negative objective and reader in all arms. Gold fact boundaries enter only oracle control, including at inference; not a deployable method. Learned gate receives raw punctuation and neighboring position-free word features; no boundary supervision. Products may attenuate distant evidence; gate statistics diagnostic only. Shared contextual attention and residual can bypass local mask. Punctuation is retained in separate raw features; original tokenization strips it. Cross-sentence case also changes casing. Final groups pair identical worlds across surface forms; no general daily-language claim. All valid tokens eligible for selection, no gold count. Live results are independent development probes.",
+    "planned_examples": 46080,
+    "planned_runs": 12,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 480,
+    "train_rows": 384
+  },
+  "display_name": "Anlam Sınırlarını Keşfetmek",
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-gates-1"
+}

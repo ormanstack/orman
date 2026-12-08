@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-gece-vardiyasi-smoke.json",
+  "kind": "report",
+  "name": "orman-grow-gece-vardiyasi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-gece-vardiyasi-smoke/reports/5ae0f77e66648d768fba3ce75f8872f5fd5b62c1e3122585e6c9e4894816104e/part-0001.gz",
+      "sha256": "0830fdd914c3d0a91ca7aa4dda6934843e6a8333a0b565556ceeae4bdf9f8454",
+      "size": 126728
+    }
+  ],
+  "schema": 1,
+  "sha256": "5ae0f77e66648d768fba3ce75f8872f5fd5b62c1e3122585e6c9e4894816104e",
+  "size": 1136055
+}

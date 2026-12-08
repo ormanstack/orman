@@ -1,0 +1,31 @@
+{
+  "config": {
+    "arms": [
+      "Doğrudan seçim",
+      "Soruya özel dikkat",
+      "Dört bellek yuvası",
+      "Tur bazlı kapılı bellek"
+    ],
+    "aux_weight": 0.0,
+    "batch": 8,
+    "checkpoints": [
+      60,
+      240
+    ],
+    "decoder": "contextual span access retained",
+    "max_turns": 8,
+    "memory_slots": 4,
+    "memory_write_input": "local word embeddings; no future turn mixing",
+    "planned_runs": 4,
+    "seeds": [
+      42
+    ],
+    "steps": 240,
+    "task": "ordered source-span selection; no natural answer decoder, no tool execution",
+    "width": 48
+  },
+  "display_name": "Bağlamın Anatomisi II — Canlı Bağlar / Smoke",
+  "run_count": 4,
+  "state": "complete",
+  "version": "context-live-links-smoke-1"
+}

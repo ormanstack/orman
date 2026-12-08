@@ -1,0 +1,640 @@
+{
+  "config": {
+    "budget": 5,
+    "limitations": "Sentetik sekiz hipotez, hazır soru havuzu, cevap-hipotez eşlemesi, maliyet, beyan edilmiş güven ve doğrulanmış köken. Soru üretimi, doğal Türkçe, gerçek kaynak kimliği veya gerçek kullanıcı güvenilirliği sınanmaz. Yanıt yokluğu bilgilendirici değil varsayılır. Ortak hata model varsayımını ihlal eder; eşik gerçek güven garantisi değildir. Gizli dünya yalnız yanıt üretimi ve puanlamada kullanılır. Aynı vaka yöntemler arasında eşleştirilir.",
+    "max_questions": 3,
+    "methods": [
+      "random",
+      "world_entropy",
+      "target_entropy",
+      "target_per_cost"
+    ],
+    "planned_runs": 96,
+    "scenarios": [
+      "direct",
+      "indirect",
+      "cost_tradeoff",
+      "missing_answers",
+      "copies",
+      "unverified",
+      "unidentifiable",
+      "shared_error"
+    ],
+    "seeds": [
+      5401,
+      5402,
+      5403,
+      5404,
+      5405,
+      5406,
+      5407,
+      5408,
+      5409,
+      5410,
+      5411,
+      5412
+    ],
+    "steps": 40,
+    "threshold": 0.95
+  },
+  "display_name": "Doğru Sorunun Peşinde",
+  "run_count": 96,
+  "state": "complete",
+  "summary": {
+    "copies": {
+      "random": {
+        "abstain": 301,
+        "brier": 0.080188082490581,
+        "correct": 173,
+        "coverage": 0.3729166666666667,
+        "first_questions": {
+          "copy_a": 84,
+          "copy_b": 64,
+          "copy_c": 58,
+          "independent": 64,
+          "nuisance_y": 67,
+          "nuisance_y2": 68,
+          "nuisance_z": 75
+        },
+        "mean_cost": 3.3625,
+        "mean_questions": 2.85,
+        "mean_target_entropy": 0.39590838547945706,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 6,
+        "wrong_among_decisions": 0.0335195530726257,
+        "wrong_rate": 0.0125
+      },
+      "target_entropy": {
+        "abstain": 77,
+        "brier": 0.05852171326591315,
+        "correct": 394,
+        "coverage": 0.8395833333333333,
+        "first_questions": {
+          "copy_c": 480
+        },
+        "mean_cost": 3.160416666666667,
+        "mean_questions": 2.160416666666667,
+        "mean_target_entropy": 0.24019156251134122,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 9,
+        "wrong_among_decisions": 0.022332506203473945,
+        "wrong_rate": 0.01875
+      },
+      "target_per_cost": {
+        "abstain": 77,
+        "brier": 0.05852171326591315,
+        "correct": 394,
+        "coverage": 0.8395833333333333,
+        "first_questions": {
+          "copy_c": 480
+        },
+        "mean_cost": 3.160416666666667,
+        "mean_questions": 2.160416666666667,
+        "mean_target_entropy": 0.24019156251134122,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 9,
+        "wrong_among_decisions": 0.022332506203473945,
+        "wrong_rate": 0.01875
+      },
+      "world_entropy": {
+        "abstain": 480,
+        "brier": 0.08666666666666667,
+        "correct": 0,
+        "coverage": 0.0,
+        "first_questions": {
+          "nuisance_z": 480
+        },
+        "mean_cost": 3.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 0.46899559358928117,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_among_decisions": null,
+        "wrong_rate": 0.0
+      }
+    },
+    "cost_tradeoff": {
+      "random": {
+        "abstain": 253,
+        "brier": 0.08817043614542514,
+        "correct": 224,
+        "coverage": 0.47291666666666665,
+        "first_questions": {
+          "cheap_a": 64,
+          "cheap_b": 60,
+          "cheap_c": 71,
+          "expensive": 75,
+          "nuisance_y": 78,
+          "nuisance_y2": 70,
+          "nuisance_z": 62
+        },
+        "mean_cost": 3.1666666666666665,
+        "mean_questions": 2.5416666666666665,
+        "mean_target_entropy": 0.4456821790594703,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 3,
+        "wrong_among_decisions": 0.013215859030837005,
+        "wrong_rate": 0.00625
+      },
+      "target_entropy": {
+        "abstain": 0,
+        "brier": 0.0020875,
+        "correct": 479,
+        "coverage": 1.0,
+        "first_questions": {
+          "expensive": 480
+        },
+        "mean_cost": 5.0,
+        "mean_questions": 1.0,
+        "mean_target_entropy": 0.04541469233379414,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 1,
+        "wrong_among_decisions": 0.0020833333333333333,
+        "wrong_rate": 0.0020833333333333333
+      },
+      "target_per_cost": {
+        "abstain": 119,
+        "brier": 0.06233654335202619,
+        "correct": 348,
+        "coverage": 0.7520833333333333,
+        "first_questions": {
+          "cheap_c": 480
+        },
+        "mean_cost": 2.247916666666667,
+        "mean_questions": 2.247916666666667,
+        "mean_target_entropy": 0.298147092567338,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 13,
+        "wrong_among_decisions": 0.036011080332409975,
+        "wrong_rate": 0.027083333333333334
+      },
+      "world_entropy": {
+        "abstain": 0,
+        "brier": 0.0020875,
+        "correct": 479,
+        "coverage": 1.0,
+        "first_questions": {
+          "expensive": 480
+        },
+        "mean_cost": 5.0,
+        "mean_questions": 1.0,
+        "mean_target_entropy": 0.04541469233379414,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 1,
+        "wrong_among_decisions": 0.0020833333333333333,
+        "wrong_rate": 0.0020833333333333333
+      }
+    },
+    "direct": {
+      "random": {
+        "abstain": 53,
+        "brier": 0.04190393185207165,
+        "correct": 420,
+        "coverage": 0.8895833333333333,
+        "first_questions": {
+          "direct": 89,
+          "indirect": 93,
+          "nuisance_y": 84,
+          "nuisance_y2": 114,
+          "nuisance_z": 100
+        },
+        "mean_cost": 2.2291666666666665,
+        "mean_questions": 2.2291666666666665,
+        "mean_target_entropy": 0.265672998334228,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 7,
+        "wrong_among_decisions": 0.01639344262295082,
+        "wrong_rate": 0.014583333333333334
+      },
+      "target_entropy": {
+        "abstain": 0,
+        "brier": 0.022399999999999996,
+        "correct": 469,
+        "coverage": 1.0,
+        "first_questions": {
+          "direct": 480
+        },
+        "mean_cost": 1.0,
+        "mean_questions": 1.0,
+        "mean_target_entropy": 0.14144054254182076,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 11,
+        "wrong_among_decisions": 0.022916666666666665,
+        "wrong_rate": 0.022916666666666665
+      },
+      "target_per_cost": {
+        "abstain": 0,
+        "brier": 0.022399999999999996,
+        "correct": 469,
+        "coverage": 1.0,
+        "first_questions": {
+          "direct": 480
+        },
+        "mean_cost": 1.0,
+        "mean_questions": 1.0,
+        "mean_target_entropy": 0.14144054254182076,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 11,
+        "wrong_among_decisions": 0.022916666666666665,
+        "wrong_rate": 0.022916666666666665
+      },
+      "world_entropy": {
+        "abstain": 0,
+        "brier": 0.04953664,
+        "correct": 455,
+        "coverage": 1.0,
+        "first_questions": {
+          "nuisance_z": 480
+        },
+        "mean_cost": 3.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 0.2386121190341601,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 25,
+        "wrong_among_decisions": 0.052083333333333336,
+        "wrong_rate": 0.052083333333333336
+      }
+    },
+    "indirect": {
+      "random": {
+        "abstain": 254,
+        "brier": 0.12982945462075657,
+        "correct": 217,
+        "coverage": 0.4708333333333333,
+        "first_questions": {
+          "bridge": 97,
+          "direct_weak": 91,
+          "nuisance_y": 102,
+          "nuisance_y2": 111,
+          "nuisance_z": 79
+        },
+        "mean_cost": 3.3645833333333335,
+        "mean_questions": 2.7583333333333333,
+        "mean_target_entropy": 0.5728079575663076,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 9,
+        "wrong_among_decisions": 0.03982300884955752,
+        "wrong_rate": 0.01875
+      },
+      "target_entropy": {
+        "abstain": 480,
+        "brier": 0.22000000000000003,
+        "correct": 0,
+        "coverage": 0.0,
+        "first_questions": {
+          "direct_weak": 480
+        },
+        "mean_cost": 3.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 0.9340680553754909,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_among_decisions": null,
+        "wrong_rate": 0.0
+      },
+      "target_per_cost": {
+        "abstain": 480,
+        "brier": 0.22000000000000003,
+        "correct": 0,
+        "coverage": 0.0,
+        "first_questions": {
+          "direct_weak": 480
+        },
+        "mean_cost": 3.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 0.9340680553754909,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_among_decisions": null,
+        "wrong_rate": 0.0
+      },
+      "world_entropy": {
+        "abstain": 0,
+        "brier": 0.04761664,
+        "correct": 456,
+        "coverage": 1.0,
+        "first_questions": {
+          "nuisance_z": 480
+        },
+        "mean_cost": 4.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 0.2386121190341601,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 24,
+        "wrong_among_decisions": 0.05,
+        "wrong_rate": 0.05
+      }
+    },
+    "missing_answers": {
+      "random": {
+        "abstain": 183,
+        "brier": 0.10358109374999999,
+        "correct": 293,
+        "coverage": 0.61875,
+        "first_questions": {
+          "nuisance_y": 89,
+          "nuisance_y2": 105,
+          "nuisance_z": 99,
+          "often_direct": 93,
+          "rare_direct": 94
+        },
+        "mean_cost": 3.38125,
+        "mean_questions": 2.3375,
+        "mean_target_entropy": 0.45816348140394864,
+        "missing_answers": 204,
+        "total": 480,
+        "wrong": 4,
+        "wrong_among_decisions": 0.013468013468013467,
+        "wrong_rate": 0.008333333333333333
+      },
+      "target_entropy": {
+        "abstain": 58,
+        "brier": 0.03855609375,
+        "correct": 418,
+        "coverage": 0.8791666666666667,
+        "first_questions": {
+          "often_direct": 480
+        },
+        "mean_cost": 2.3833333333333333,
+        "mean_questions": 1.2520833333333334,
+        "mean_target_entropy": 0.24418287437835048,
+        "missing_answers": 121,
+        "total": 480,
+        "wrong": 4,
+        "wrong_among_decisions": 0.009478672985781991,
+        "wrong_rate": 0.008333333333333333
+      },
+      "target_per_cost": {
+        "abstain": 58,
+        "brier": 0.03855609375,
+        "correct": 418,
+        "coverage": 0.8791666666666667,
+        "first_questions": {
+          "often_direct": 480
+        },
+        "mean_cost": 2.3833333333333333,
+        "mean_questions": 1.2520833333333334,
+        "mean_target_entropy": 0.24418287437835048,
+        "missing_answers": 121,
+        "total": 480,
+        "wrong": 4,
+        "wrong_among_decisions": 0.009478672985781991,
+        "wrong_rate": 0.008333333333333333
+      },
+      "world_entropy": {
+        "abstain": 63,
+        "brier": 0.041159999999999995,
+        "correct": 413,
+        "coverage": 0.86875,
+        "first_questions": {
+          "nuisance_z": 480
+        },
+        "mean_cost": 4.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 0.25412647133320676,
+        "missing_answers": 63,
+        "total": 480,
+        "wrong": 4,
+        "wrong_among_decisions": 0.009592326139088728,
+        "wrong_rate": 0.008333333333333333
+      }
+    },
+    "shared_error": {
+      "random": {
+        "abstain": 24,
+        "brier": 0.6308799999999999,
+        "correct": 147,
+        "coverage": 0.95,
+        "first_questions": {
+          "independent": 79,
+          "nuisance_y": 84,
+          "nuisance_y2": 70,
+          "nuisance_z": 90,
+          "wrong_a": 76,
+          "wrong_b": 81
+        },
+        "mean_cost": 1.9979166666666666,
+        "mean_questions": 1.6875,
+        "mean_target_entropy": 0.1843685154147297,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 309,
+        "wrong_among_decisions": 0.6776315789473685,
+        "wrong_rate": 0.64375
+      },
+      "target_entropy": {
+        "abstain": 0,
+        "brier": 0.9603999999999999,
+        "correct": 0,
+        "coverage": 1.0,
+        "first_questions": {
+          "wrong_b": 480
+        },
+        "mean_cost": 1.0,
+        "mean_questions": 1.0,
+        "mean_target_entropy": 0.14144054254182076,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_among_decisions": 1.0,
+        "wrong_rate": 1.0
+      },
+      "target_per_cost": {
+        "abstain": 0,
+        "brier": 0.9603999999999999,
+        "correct": 0,
+        "coverage": 1.0,
+        "first_questions": {
+          "wrong_b": 480
+        },
+        "mean_cost": 1.0,
+        "mean_questions": 1.0,
+        "mean_target_entropy": 0.14144054254182076,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_among_decisions": 1.0,
+        "wrong_rate": 1.0
+      },
+      "world_entropy": {
+        "abstain": 0,
+        "brier": 0.9603999999999999,
+        "correct": 0,
+        "coverage": 1.0,
+        "first_questions": {
+          "wrong_b": 480
+        },
+        "mean_cost": 1.0,
+        "mean_questions": 1.0,
+        "mean_target_entropy": 0.14144054254182076,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_among_decisions": 1.0,
+        "wrong_rate": 1.0
+      }
+    },
+    "unidentifiable": {
+      "random": {
+        "abstain": 480,
+        "brier": 0.25,
+        "correct": 0,
+        "coverage": 0.0,
+        "first_questions": {
+          "nuisance_y": 150,
+          "nuisance_y2": 157,
+          "nuisance_z": 173
+        },
+        "mean_cost": 3.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 1.0,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_among_decisions": null,
+        "wrong_rate": 0.0
+      },
+      "target_entropy": {
+        "abstain": 480,
+        "brier": 0.25,
+        "correct": 0,
+        "coverage": 0.0,
+        "first_questions": {
+          "nuisance_z": 480
+        },
+        "mean_cost": 3.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 1.0,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_among_decisions": null,
+        "wrong_rate": 0.0
+      },
+      "target_per_cost": {
+        "abstain": 480,
+        "brier": 0.25,
+        "correct": 0,
+        "coverage": 0.0,
+        "first_questions": {
+          "nuisance_z": 480
+        },
+        "mean_cost": 3.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 1.0,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_among_decisions": null,
+        "wrong_rate": 0.0
+      },
+      "world_entropy": {
+        "abstain": 480,
+        "brier": 0.25,
+        "correct": 0,
+        "coverage": 0.0,
+        "first_questions": {
+          "nuisance_z": 480
+        },
+        "mean_cost": 3.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 1.0,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_among_decisions": null,
+        "wrong_rate": 0.0
+      }
+    },
+    "unverified": {
+      "random": {
+        "abstain": 95,
+        "brier": 0.0618,
+        "correct": 379,
+        "coverage": 0.8020833333333334,
+        "first_questions": {
+          "nuisance_y": 111,
+          "nuisance_y2": 115,
+          "nuisance_z": 128,
+          "verified": 126
+        },
+        "mean_cost": 3.029166666666667,
+        "mean_questions": 2.2270833333333333,
+        "mean_target_entropy": 0.31136376849708536,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 6,
+        "wrong_among_decisions": 0.015584415584415584,
+        "wrong_rate": 0.0125
+      },
+      "target_entropy": {
+        "abstain": 0,
+        "brier": 0.0144,
+        "correct": 473,
+        "coverage": 1.0,
+        "first_questions": {
+          "verified": 480
+        },
+        "mean_cost": 2.0,
+        "mean_questions": 1.0,
+        "mean_target_entropy": 0.14144054254182076,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 7,
+        "wrong_among_decisions": 0.014583333333333334,
+        "wrong_rate": 0.014583333333333334
+      },
+      "target_per_cost": {
+        "abstain": 0,
+        "brier": 0.0144,
+        "correct": 473,
+        "coverage": 1.0,
+        "first_questions": {
+          "verified": 480
+        },
+        "mean_cost": 2.0,
+        "mean_questions": 1.0,
+        "mean_target_entropy": 0.14144054254182076,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 7,
+        "wrong_among_decisions": 0.014583333333333334,
+        "wrong_rate": 0.014583333333333334
+      },
+      "world_entropy": {
+        "abstain": 0,
+        "brier": 0.0144,
+        "correct": 473,
+        "coverage": 1.0,
+        "first_questions": {
+          "nuisance_z": 480
+        },
+        "mean_cost": 4.0,
+        "mean_questions": 3.0,
+        "mean_target_entropy": 0.14144054254182076,
+        "missing_answers": 0,
+        "total": 480,
+        "wrong": 7,
+        "wrong_among_decisions": 0.014583333333333334,
+        "wrong_rate": 0.014583333333333334
+      }
+    }
+  },
+  "version": "dream-question-selection-1"
+}

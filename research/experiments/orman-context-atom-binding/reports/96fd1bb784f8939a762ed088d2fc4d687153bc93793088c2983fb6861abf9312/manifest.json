@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-atom-binding.json",
+  "kind": "report",
+  "name": "orman-context-atom-binding.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-atom-binding/reports/96fd1bb784f8939a762ed088d2fc4d687153bc93793088c2983fb6861abf9312/part-0001.gz",
+      "sha256": "e0546052a4773d9c647e4b29d933a09ea3eaa1ec820fe7f9491c2755965f64b3",
+      "size": 486536
+    }
+  ],
+  "schema": 1,
+  "sha256": "96fd1bb784f8939a762ed088d2fc4d687153bc93793088c2983fb6861abf9312",
+  "size": 16445405
+}

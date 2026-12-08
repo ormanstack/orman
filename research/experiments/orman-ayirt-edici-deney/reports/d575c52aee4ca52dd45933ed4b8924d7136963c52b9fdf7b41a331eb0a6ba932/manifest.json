@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ayirt-edici-deney.json",
+  "kind": "report",
+  "name": "orman-ayirt-edici-deney.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ayirt-edici-deney/reports/d575c52aee4ca52dd45933ed4b8924d7136963c52b9fdf7b41a331eb0a6ba932/part-0001.gz",
+      "sha256": "2aafe7087c3ad9ce64d35003e6417677e29e570f579d1a244a89939453b1bc5a",
+      "size": 8110007
+    }
+  ],
+  "schema": 1,
+  "sha256": "d575c52aee4ca52dd45933ed4b8924d7136963c52b9fdf7b41a331eb0a6ba932",
+  "size": 44907676
+}
