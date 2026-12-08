@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "ayirt-edici-deney-1",
+  "label": "Ayırt Edici Deney",
+  "report": "orman-ayirt-edici-deney.json",
+  "steps": 7,
+  "total": 256
+}

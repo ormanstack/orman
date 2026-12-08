@@ -1,0 +1,48 @@
+{
+  "title": "Bilginin Ayrımı",
+  "question": "Bağlamsal istisnayı yanlış bilgiden nasıl ayırabiliriz?",
+  "experiment": "12 yeni dünya, iki kural, yapısal/rastgele bozulma, bağlamlı/bağlamsız eş bütçeli iki aday; aynı gözlemler için iki alternatif doğru dünya. Ayrı karar ve audit panelleri.",
+  "next": "Bağlamsal istisna genellemesi, bağımsız kanıt ile seçim ve kopya kanıttan doğan yanlış kararları ayrı incele.",
+  "runners": [
+    {
+      "method": "xor / structured / context",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / structured / invariant",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / random / context",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / random / invariant",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / structured / context",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / structured / invariant",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / random / context",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / random / invariant",
+      "expected": 12,
+      "guided": false
+    }
+  ]
+}

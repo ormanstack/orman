@@ -1,0 +1,48 @@
+{
+  "title": "Bilginin Ömrü",
+  "question": "Bir bilgi geri çekilince bağlı bilgiler nasıl korunur veya karantinaya alınır?",
+  "experiment": "8 senaryo, 12 seed, 30 grafik; üç yöntem. Eğitim yok.",
+  "next": "Yanlış aktif kayıtları, gereksiz karantinayı ve yeniden onayı ayrı ölç.",
+  "runners": [
+    {
+      "method": "withdrawal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "alternative",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "diamond",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "unknown_cause",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "restoration",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "false_alarm",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "version_change",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "shared_error",
+      "expected": 12,
+      "guided": false
+    }
+  ]
+}

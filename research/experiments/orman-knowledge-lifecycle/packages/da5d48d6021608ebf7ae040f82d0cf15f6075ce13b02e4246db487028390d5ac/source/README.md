@@ -1,0 +1,1 @@
+Bilginin Ömrü — 96 grup, 2880 sentetik grafik, 4320 olay, 12960 yöntem-olay değerlendirmesi. AND/OR destek grafiği hazır; doğrulanmış bildirimler dışında gizli gerçeklik karar vericiye verilmez. Bu bir tasarım simülasyonudur, gerçek Brain veya model ağırlıklarına dokunmaz. Doğrulanmış destek grafiği olmadan sonuç aktarılmaz. Import → Start.

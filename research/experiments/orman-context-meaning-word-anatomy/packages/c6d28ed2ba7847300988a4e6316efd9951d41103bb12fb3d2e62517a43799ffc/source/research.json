@@ -1,0 +1,13 @@
+{
+  "title": "Kelimenin Anatomisi",
+  "question": "Sondan hizalama ve rastgele karakter dizisini koruma, yeni kelimelerde kapsam ve okuma genellemesini iyileştirir mi?",
+  "hypothesis": "Karakter konumunun yönü ve yardımcı öz-kodlama ayrı etkiler gösterebilir.",
+  "controls": [
+    "L left/no auxiliary",
+    "R right/no auxiliary",
+    "E left/auxiliary",
+    "RE right/auxiliary"
+  ],
+  "primary": "new_words:1 exact, top1, oracle reading; both and explicit_new_words, previous tasks retention",
+  "limitations": "Same semantic data, same initial parameter snapshots per seed, independent pretraining; auxiliary random letters are extra supervision and compute. No natural morphology rules, no calibration intervention, reused human exams diagnostic."
+}

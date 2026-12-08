@@ -1,0 +1,117 @@
+{
+  "source": "Danışman: kullanıcı tarafından iletilen Mikro-Ders A, B, C",
+  "chat": [
+    [
+      "Merhaba, orada mısın?",
+      "Merhaba, buradayım."
+    ],
+    [
+      "Günaydın.",
+      "Günaydın, nasılsın?"
+    ],
+    [
+      "Çok sağ ol, hallettim.",
+      "Rica ederim, ne demek."
+    ],
+    [
+      "Ben çıkıyorum artık, görüşürüz.",
+      "Görüşürüz, kendine iyi bak."
+    ],
+    [
+      "Bugün hiç enerjim kalmadı.",
+      "Biraz dinlenip ara vermen iyi olur."
+    ],
+    [
+      "Sonunda projeyi teslim ettim.",
+      "Harika, gözün aydın."
+    ]
+  ],
+  "math": [
+    [
+      [
+        "240'ın üstüne 4 ekle.",
+        "240+4",
+        "244",
+        " eder."
+      ]
+    ],
+    [
+      [
+        "240'tan 4 düş.",
+        "240-4",
+        "236",
+        " kalır."
+      ]
+    ],
+    [
+      [
+        "240'ı 4 ile çarp.",
+        "240*4",
+        "960",
+        " yapar."
+      ]
+    ],
+    [
+      [
+        "240'ı 4'e böl.",
+        "240/4",
+        "60",
+        " çıkar."
+      ]
+    ],
+    [
+      [
+        "180'in üç katı kaç yapar?",
+        "180*3",
+        "540",
+        " yapar."
+      ]
+    ],
+    [
+      [
+        "180'in üçte biri ne kadar?",
+        "180/3",
+        "60",
+        " eder."
+      ]
+    ],
+    [
+      [
+        "320'yi ikiye katlarsak ne olur?",
+        "320*2",
+        "640",
+        " olur."
+      ]
+    ],
+    [
+      [
+        "320'nin dörtte biri kaç?",
+        "320/4",
+        "80",
+        " eder."
+      ]
+    ],
+    [
+      [
+        "320'nin yüzde 10'u kaç?",
+        "320*0.10",
+        "32",
+        " eder."
+      ]
+    ],
+    [
+      [
+        "150'nin iki katı kaç?",
+        "150*2",
+        "300",
+        " eder."
+      ],
+      [
+        "Peki yarısı?",
+        "300/2",
+        "150",
+        " yapar."
+      ]
+    ]
+  ]
+}

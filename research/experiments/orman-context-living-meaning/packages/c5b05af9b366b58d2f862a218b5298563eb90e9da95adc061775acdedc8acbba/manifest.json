@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Anlam",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-living-meaning/packages/c5b05af9b366b58d2f862a218b5298563eb90e9da95adc061775acdedc8acbba/part-0001.zip",
+      "sha256": "c5b05af9b366b58d2f862a218b5298563eb90e9da95adc061775acdedc8acbba",
+      "size": 72373
+    }
+  ],
+  "schema": 1,
+  "sha256": "c5b05af9b366b58d2f862a218b5298563eb90e9da95adc061775acdedc8acbba",
+  "size": 72373
+}

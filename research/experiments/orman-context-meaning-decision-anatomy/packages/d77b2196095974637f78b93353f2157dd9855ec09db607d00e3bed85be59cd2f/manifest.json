@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kararın Anatomisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-decision-anatomy/packages/d77b2196095974637f78b93353f2157dd9855ec09db607d00e3bed85be59cd2f/part-0001.zip",
+      "sha256": "d77b2196095974637f78b93353f2157dd9855ec09db607d00e3bed85be59cd2f",
+      "size": 269094
+    }
+  ],
+  "schema": 1,
+  "sha256": "d77b2196095974637f78b93353f2157dd9855ec09db607d00e3bed85be59cd2f",
+  "size": 269094
+}

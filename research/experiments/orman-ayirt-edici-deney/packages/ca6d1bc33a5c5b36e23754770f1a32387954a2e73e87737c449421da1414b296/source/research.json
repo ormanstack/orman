@@ -1,0 +1,50 @@
+{
+  "title": "Ayırt Edici Deney",
+  "question": "Orman yanlış bildiği bir kuralı ayırt edecek doğru gözlemi seçebilir mi?",
+  "experiment": "64 tohum × dört dünya. Yedi yöntem aynı gözlem maliyetiyle gizli durum, kural ailesi dışı işlem, gürültü ve iki komut birleşimini sınar.",
+  "next": "Öğrenilebilir bilinmeyeni, eksik gözlem erişimini ve yanlış önseli ayrı değerlendir.",
+  "runners": [
+    {
+      "method": "known-clean",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "known-noisy",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "outside-hidden",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "outside-visible",
+      "guided": true,
+      "expected": 64
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "maps",
+    "metrics": [
+      {
+        "id": "maps",
+        "label": "Tam kural"
+      },
+      {
+        "id": "hidden",
+        "label": "Dördüncü durum"
+      },
+      {
+        "id": "chain",
+        "label": "İki komut"
+      },
+      {
+        "id": "confidence",
+        "label": "Güvenli tahmin"
+      }
+    ]
+  }
+}

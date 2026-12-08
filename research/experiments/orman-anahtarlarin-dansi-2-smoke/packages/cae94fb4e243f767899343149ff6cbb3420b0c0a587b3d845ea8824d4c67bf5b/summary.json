@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "anahtarlarin-dansi-2-smoke",
+  "label": "Anahtarların Dansı II — İkinci Şans / Smoke",
+  "report": "orman-anahtarlarin-dansi-2-smoke.json",
+  "steps": 1900,
+  "total": 5
+}

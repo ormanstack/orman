@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-word-anatomy-1",
+  "label": "Kelimenin Anatomisi",
+  "report": "orman-context-meaning-word-anatomy.json",
+  "steps": 5490,
+  "total": 12
+}

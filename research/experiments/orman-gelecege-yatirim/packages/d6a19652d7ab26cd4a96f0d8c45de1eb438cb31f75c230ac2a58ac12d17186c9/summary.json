@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "gelecege-yatirim-1",
+  "label": "Geleceğe Yatırım — Merakın Mirası",
+  "report": "orman-gelecege-yatirim.json",
+  "steps": 6,
+  "total": 128
+}

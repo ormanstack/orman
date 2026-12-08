@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Doğru Sorunun Peşinde",
+  "parts": [
+    {
+      "path": "research/experiments/orman-dream-question-selection/packages/dcf3f1c64ff95377b6820e3ed930effe12cecfc035d1ef860c7c2939af64ec45/part-0001.zip",
+      "sha256": "dcf3f1c64ff95377b6820e3ed930effe12cecfc035d1ef860c7c2939af64ec45",
+      "size": 58838
+    }
+  ],
+  "schema": 1,
+  "sha256": "dcf3f1c64ff95377b6820e3ed930effe12cecfc035d1ef860c7c2939af64ec45",
+  "size": 58838
+}

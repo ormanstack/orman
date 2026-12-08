@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "knowledge-lifecycle-1",
+  "label": "Yaşayan Türkçe · Bilginin Ömrü",
+  "report": "orman-knowledge-lifecycle.json",
+  "steps": 30,
+  "total": 96
+}

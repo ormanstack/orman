@@ -1,0 +1,6 @@
+# Aktarımın Kanıtı
+NumPy, Orman 0.9.27 Lab API 1. Import → Start.
+
+Kontrollü neden/zaman pilotu, bağımsız dilbilimci onayı ve kör sınav yok. 6/7 önceki paneldeki ifadeler, 8/9 yeni yazılmış; tümünde yeni 16 olay. k bir olay grubudur (8 etiketli cümle), tek cümle değildir. Aynı seed ve ailede iç içe k kümeleri. Tam sözlük yalnız temel ve k köprü girdisinden kurulur; yeni özelliklere sıfır ağırlık eklenir; normalizasyon değişebilir. Köprüye özgü sıfırdan kol aynı başlangıç ve k eğitimi alır ama temel eğitim almaz; toplam hesap eşit değil. Null, sahne içinde birleşik etiket permütasyonudur, üç gerçek yeniden eğitim/koşul; tüm null türlerinin üst sınırını kanıtlamaz. Güven aralıkları sabit ifade ailesi koşulludur. Marker referansı altın eğitim belirteçlerini kullanır, sinir ağı kullanmaz. Örtük bağ, koşul, doğal diyalog ve kaynak doğrulama ölçülmez. Collect değişmez.
+
+Her seed için 400 temel adım, her köprü için 100 adım (16 örnek/adım). k=0 yalnız değerlendirme; 160 gerçek köprü, 160 sıfırdan köprü, 480 karıştırılmış köprü ve 10 temel eğitim. Temel/köprü toplam 1.408.000 örnek gösterimi. Sınav: aile başına 128 cümle, 16 ayrı olay; eski ifade koruma paneli 256 cümle. Seed × olay bootstrap, aynı seed ve ailede eşleştirilmiş. Önceki MLP kodu proof_model.py olarak korunmuştur. Tam koşu burada yapılmadı.

@@ -1,0 +1,24 @@
+{
+  "title": "Aktarımın Kanıtı",
+  "question": "Önceden öğrenilen ilişkiler yeni ifadeyi az sayıda örnekle yeni olaylara taşımayı kolaylaştırıyor mu?",
+  "experiment": "10 seed; 4 ifade ailesi; 16 yeni olay; k=0,1,3,4,10 olay grubu (grup başına 8 cümle); temel MLP, köprü, sıfırdan, karıştırılmış köprü ve basit referanslar.",
+  "next": "Köprü kazancını sıfırdan, null ve basit referanslarla ayrı kıyasla; eski ifadeyi koruma ve yön tutarlılığını incele. Dış kör panel öncesi genelleme iddiası yok.",
+  "runners": [
+    {
+      "method": "Temel MLP",
+      "expected": 10
+    },
+    {
+      "method": "MLP Köprü",
+      "expected": 160
+    },
+    {
+      "method": "MLP Köprüden Sıfır",
+      "expected": 160
+    },
+    {
+      "method": "MLP Karıştırılmış Köprü",
+      "expected": 480
+    }
+  ]
+}

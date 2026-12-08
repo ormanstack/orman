@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "probe_run.py",
+  "id": "context-live-state-main",
+  "label": "Bağlamın Anatomisi I — Canlı Bilgi / Ana araştırma",
+  "report": "orman-context-live-state-main.json",
+  "steps": 2400,
+  "total": 15
+}

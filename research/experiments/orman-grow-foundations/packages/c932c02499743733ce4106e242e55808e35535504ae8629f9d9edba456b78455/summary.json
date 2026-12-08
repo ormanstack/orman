@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "grow_night_run.py",
+  "id": "grow-foundations-1",
+  "label": "Grow Temelleri · Gece Vardiyası",
+  "report": "orman-grow-foundations.json",
+  "steps": 9000,
+  "total": 72
+}

@@ -1,0 +1,9 @@
+# Grow Temelleri · Gece Vardiyası
+72 koşu, 9000 güncelleme, batch 8: 5.184.000 planlı örnek gösterimi. Teknik ön kontrol 3 tek güncelleme (24 ek gösterim, deney bütçesine dahil değil). Tahmini ~4–5 saat, önceki 9x3000 raporundan ölçeklenmiştir; kesin süre değil. Aynı küçük dünya ailesinde yeni ayrık bankalar. 6 mimari x3, 4 birleştirme x3, 10 hafıza x3, 4 müfredat x3. Her koşu rapor ve checkpoint kaydeder; teknik hata olursa durur. Checkpointler yerel rapor klasörünün altındadır. Import → Start. Core 0.9.26.
+
+- Mimari: ortak, hazır yön (oracle), serbest yön, 0.1/0.5/1.0 yönlendirme kaybı. Öğretilen yön yalnız eğitim sırasında eksen etiketi alır, sınavda sadece soruyu görür.
+- Birleştirme: hazır ve öğretilen yönün ağırlıklarından eşit güncelleme bütçesiyle tekil / yarı ikili ders. Üç ikili tür eğitimde; üçlü hiç eğitimde yok. Alt soruları dışarıdan veren kesişim teşhistir, özerk çözüm değildir.
+- Hafıza: iki yeni başlangıçtan eski renk/konum soruları öğrenilir; aynı ağırlıklardan 0,12.5,25,50% eski ders tekrarıyla durum sorularına geçilir. Eski öğrenmenin ölçümü başlangıç ve son gelişim/sınav verisinde. Toplam güncelleme eşit, yeni ders sayısı eşit değil; eğitim dünyalarında durum önceden metinde yer alır.
+- Grow provası: iki ikili ders checkpointinden eşit/eksik odaklı ders. Her güncellemede 2 ikili örnek, 6 tekil. Eksik odaklı oran yalnız development hata oranı +0.15 ile 1500 adımda yenilenir. Gerçek Grow değildir: örnek üretemez, dışarıdan sağlanan sınavlarla öğrenir. Confidence = en küçük mutlak kaynak seçim logiti, olasılık değil; development quantile eşikleri, held üzerinde kapsam/doğruluk eğrileri. Held hiçbir karar için kullanılmaz. Model kapasitesi aynı ayrılmış parametre sayısı, etkin kapasite aynı değil.
+
+Bu paket gerçek MLX eğitimi burada çalıştırılmadan hazırlanmıştır. Teknik pilot Mac'te tüm üç yolu birer güncelleme ile kontrol eder. Pilot başarı garantisi değildir. Önceki smoke gerçek ölçümleri Discoveries içinde.

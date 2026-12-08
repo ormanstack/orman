@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "İş Başında — İlk Alet Çantası / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-is-basinda-smoke/packages/d24f936815bf6cec3f4e465097895270f789cd46f288bafdf142ea31bbf212d9/part-0001.zip",
+      "sha256": "d24f936815bf6cec3f4e465097895270f789cd46f288bafdf142ea31bbf212d9",
+      "size": 8686
+    }
+  ],
+  "schema": 1,
+  "sha256": "d24f936815bf6cec3f4e465097895270f789cd46f288bafdf142ea31bbf212d9",
+  "size": 8686
+}

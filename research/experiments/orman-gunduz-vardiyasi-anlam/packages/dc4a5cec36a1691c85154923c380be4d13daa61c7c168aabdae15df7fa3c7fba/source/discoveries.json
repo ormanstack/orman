@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Anlamın Çapaları",
+    "source": "orman-anlamin-capalari.json.zip",
+    "sha256": "d3c0c4f54e70c6b9d4d3a6ab5101eca26d1214a49c716e6988699705eec1506d",
+    "report_sha256": "4fc347f29e8da9cdbb06fa4f3a82efc75fc795d066f45e51e8c102c8dfb6b818",
+    "research_kind": "derinleştirme",
+    "limitation": "32 bağımsız başlangıç × iki ifade bankası yönü; 64 kaynak cümle, aynı sayıda hedef etiket, hazır dört anlamsal alan ve nokta tabanlı parçalama. Hedef durumlar ek eğitimden ayrık; üçüncü bankanın ifadeleri ek eğitimde yok. Tek yazarın kontrollü ifade bankaları, bağımsız doğal korpus veya dilbilimci denetimi yok. 10.000 tohum-kümeli eşleştirilmiş bootstrap; iki yön aynı kümede; %95 yüzdelik aralıklar, çoklu karşılaştırma düzeltmesi yok. Sonuçlar yalnızca bu temsil ve veri düzenine aittir.",
+    "id": "anlam-capalari-contrast-target",
+    "research_area": "learning",
+    "title": "Karşıt fark denklemleri hedef bankada fayda sağladı",
+    "summary": "Aynı karşıt örneklerde fark denklemi eklenmesi hedef ifadelerde daha yüksek doğruluk verdi. Eşleştirme ile serbest örnekleme arasındaki fark ise kesin değil.",
+    "evidence": "8 çift (16 etiket): paired-contrast 1384/2048 (%67,58), paired-ordinary 1233/2048 (%60,21); +7,373 puan [%95 GA +4,932;+9,961]. Free-contrast 1253/2048 (%61,18); paired-contrast farkı +6,396 puan [−0,781;+13,623]. İkincil sonuçlar."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Çapaları",
+    "source": "orman-anlamin-capalari.json.zip",
+    "sha256": "d3c0c4f54e70c6b9d4d3a6ab5101eca26d1214a49c716e6988699705eec1506d",
+    "report_sha256": "4fc347f29e8da9cdbb06fa4f3a82efc75fc795d066f45e51e8c102c8dfb6b818",
+    "research_kind": "derinleştirme",
+    "limitation": "32 bağımsız başlangıç × iki ifade bankası yönü; 64 kaynak cümle, aynı sayıda hedef etiket, hazır dört anlamsal alan ve nokta tabanlı parçalama. Hedef durumlar ek eğitimden ayrık; üçüncü bankanın ifadeleri ek eğitimde yok. Tek yazarın kontrollü ifade bankaları, bağımsız doğal korpus veya dilbilimci denetimi yok. 10.000 tohum-kümeli eşleştirilmiş bootstrap; iki yön aynı kümede; %95 yüzdelik aralıklar, çoklu karşılaştırma düzeltmesi yok. Sonuçlar yalnızca bu temsil ve veri düzenine aittir.",
+    "id": "anlam-capalari-unseen-primary",
+    "research_area": "transfer",
+    "title": "Karşıt örnekler görülmemiş ifade bankasına aktarımı çözmedi",
+    "summary": "Önceden belirlenen birincil karşılaştırmada karşıt çiftler serbest çiftlere üstünlük göstermedi; başlangıca göre aktarım geriledi.",
+    "evidence": "8 çiftte görülmemiş banka: paired-contrast 352/2048 (%17,188), free-contrast 346/2048 (%16,895); +0,293 puan [%95 GA −1,270;+1,953]. Paired-contrast başlangıcı 548/2048 (%26,758); fark −9,570 puan [−12,402;−6,885]. Bu ikinci fark eğitim öncesi/sonrası kıyasıdır."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Çapaları",
+    "source": "orman-anlamin-capalari.json.zip",
+    "sha256": "d3c0c4f54e70c6b9d4d3a6ab5101eca26d1214a49c716e6988699705eec1506d",
+    "report_sha256": "4fc347f29e8da9cdbb06fa4f3a82efc75fc795d066f45e51e8c102c8dfb6b818",
+    "research_kind": "derinleştirme",
+    "limitation": "32 bağımsız başlangıç × iki ifade bankası yönü; 64 kaynak cümle, aynı sayıda hedef etiket, hazır dört anlamsal alan ve nokta tabanlı parçalama. Hedef durumlar ek eğitimden ayrık; üçüncü bankanın ifadeleri ek eğitimde yok. Tek yazarın kontrollü ifade bankaları, bağımsız doğal korpus veya dilbilimci denetimi yok. 10.000 tohum-kümeli eşleştirilmiş bootstrap; iki yön aynı kümede; %95 yüzdelik aralıklar, çoklu karşılaştırma düzeltmesi yok. Sonuçlar yalnızca bu temsil ve veri düzenine aittir.",
+    "id": "anlam-capalari-known-retention",
+    "research_area": "retention",
+    "title": "Bilinen ifade bankasındaki doğruluk korundu",
+    "summary": "Karşıt ve sıradan öğrenme kolları eski ifade bankasında tavan başarısını korudu; bu farklı bir dünyada unutmama garantisi değildir.",
+    "evidence": "64 dünya × 4 yöntem × 5 bütçe × 32 bilinen test cümlesi: 40.960/40.960 tam bağlam doğru. Aynı bankaya ait tekrarlı tahminler bağımsız gözlemler değildir. 8 çiftte paired-contrast hedef 1384/2048, başlangıç 501/2048; öğrenilmeyen banka ise 352/2048."
+  }
+]

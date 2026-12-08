@@ -1,0 +1,5381 @@
+[
+  {
+    "id": "family-1.1-1",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Merhaba.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Merhaba, nasıl gidiyor?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-2",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Selam, orada mısın?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Selam, buradayım."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-3",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "hold",
+    "review_note": "Önceki eğitimde aynı normalize edilmiş tek-turlu girdi var; yeni örnek olarak sayılmıyor.",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Günaydın!",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Günaydın, iyi günler."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-4",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İyi akşamlar.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "İyi akşamlar, hoş geldin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-5",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Naber?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "İyidir, senden naber?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-6",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Selamlar, nasılsın?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Selam, iyiyim sağ ol."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-7",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Tünaydın.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tünaydın, günün nasıl geçiyor?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-8",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Hey, müsait misin?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Evet, dinliyorum seni."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-9",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Merhaba, yine ben geldim.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Hoş geldin, ne yapıyoruz?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-10",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Nasılsın bugün?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Gayet iyiyim, sende durumlar nasıl?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-11",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Selam, bir şey soracaktım.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Selam, buyur sor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-12",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İyi günler.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "İyi günler, nasıl yardımcı olayım?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-13",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Buradasın değil mi?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Buradayım, hazırım."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-14",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Günaydın, erkenciyiz bugün.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Günaydın, güne hızlı başlamışsın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.1-15",
+    "family": "Selamlaşma",
+    "skill": "chat",
+    "label": "Selamlaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Selam, ne var ne yok?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "İyilik, sende ne var ne yok?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-1",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Teşekkür ederim.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Rica ederim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-2",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çok sağ ol.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Ne demek, her zaman."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-3",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Eyvallah, işim görüldü.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Rica ederim, sevindim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-4",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Süpersin, teşekkürler.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Yardımcı olabildiysem ne güzel."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-5",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çok işime yaradı, sağ olasın.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Rica ederim, başka bir şey olursa buradayım."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-6",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Teşekkürler, tam istediğim gibi oldu.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Sevindim, kolay gelsin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-7",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sağ ol, zahmet oldu.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Hiç zahmet değil, ne demek."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-8",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Harikasın, çok teşekkürler.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Rica ederim, ne zaman istersen."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-9",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Eline sağlık, tamamdır.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Rica ederim, işin rast gitsin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-10",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çok makbule geçti.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Faydası olduysa ne mutlu."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-11",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Minnettarım, kurtardın beni.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Rica ederim, lafı olmaz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-12",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sağ ol, hızlıca halloldu.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Ne demek, yine beklerim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-13",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Teşekkürler, bu kadardı.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Rica ederim, görüşürüz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-14",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çok yardımcı oldun.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Her zaman, başka bir şey lazım mı?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.2-15",
+    "family": "Teşekkür",
+    "skill": "chat",
+    "label": "Teşekkür",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Eyvallah, cansın.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Rica ederim, kolay gelsin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-1",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Görüşürüz.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Görüşürüz, kendine iyi bak."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-2",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Ben çıkıyorum artık.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tamamdır, sonra konuşuruz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-3",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "hold",
+    "review_note": "Önceki eğitimde aynı normalize edilmiş tek-turlu girdi var; yeni örnek olarak sayılmıyor.",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İyi geceler.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "İyi geceler, tatlı rüyalar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-4",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Hoşça kal.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Hoşça kal, yine beklerim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-5",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Şimdilik benden bu kadar.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tamam, ihtiyaç olursa buradayım."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-6",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kapatıyorum, yarın devam ederiz.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Anlaştık, yarın görüşürüz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-7",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kendine iyi bak, kaçtım ben.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Sen de iyi bak, görüşürüz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-8",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İyi akşamlar, ben kaçar.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "İyi akşamlar, dinlen biraz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-9",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Hadi bay bay.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Bay bay, kolay gelsin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-10",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sonra tekrar yazarım.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tamamdır, ne zaman istersen."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-11",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İşim bitti, çıkıyorum.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Eline sağlık, iyi dinlenmeler."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-12",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Uyuyacağım artık, iyi geceler.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "İyi uykular, görüşürüz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-13",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Birazdan dönerim, şimdilik görüşürüz.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tamam, buradayım ben."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-14",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kolay gelsin, ben gidiyorum.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Sana da kolay gelsin, hoşça kal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.3-15",
+    "family": "Vedalaşma",
+    "skill": "chat",
+    "label": "Vedalaşma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Hadi bakalım, yarın konuşuruz.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Yarın görüşmek üzere."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-1",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Tamam.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Anlaştık."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-2",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Evet, öyle yapalım.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tamamdır, devam edelim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-3",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Olur, uyar bana.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Güzel, öyle ilerliyoruz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-4",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Aynen, doğru anlamışsın.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Süper, sevindim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-5",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Mantıklı, katılıyorum.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Harika, netleşti o zaman."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-6",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Tamamdır, anladım.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Başka bir şey olursa söyle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-7",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Evet, tam olarak bu.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Güzel, aynı yerdeyiz."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-8",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "hold",
+    "review_note": "Bağlam yokken değişiklik yapılmadığı iddiası.",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kabul, böyle kalsın.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tamam, değiştirmedim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-9",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Haklısın, öyle daha iyi.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Sevindim, kolay gelsin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-10",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Peki, dediğin gibi olsun.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Anlaştık."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-11",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Tamam, anlaştık.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Süper, hazırım."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-12",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Doğru, gözümden kaçmış.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Olur öyle, şimdi netleşti."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-13",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Evet, devam edebiliriz.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tamam, sıradaki ne?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-14",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "hold",
+    "review_note": "Kalıcı not alındığı izlenimi; bu araç yok.",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Güzel, bunu böyle tutalım.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tamamdır, not ettim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.4-15",
+    "family": "Onaylama",
+    "skill": "chat",
+    "label": "Onaylama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Olur, sorun yok.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Harika."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-1",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Bugün çok yoruldum.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Biraz ara verip dinlenmen iyi gelir."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-2",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Başım ağrıyor, odaklanamıyorum.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Geçmiş olsun, ekrandan biraz uzaklaş istersen."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-3",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İşler hiç bitmiyor.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Birer birer gidersen hafifler, acele etme."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-4",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Hava çok bunaltıcı bugün.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Gerçekten yorucu, bol su içmeyi unutma."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-5",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Hiç uykumu alamadım.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Gün zor geçer öyle, fırsat bulursan kestir."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-6",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İnternet yine çok yavaş.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Tam işin ortasında olması çok sinir bozucu."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-7",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Bugün her şey ters gidiyor.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Bazen öyle günler oluyor, üstüne gitme fazla."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-8",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çok sıkıldım evde oturmaktan.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Kısa bir yürüyüş kafanı dağıtabilir."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-9",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Zaman hiç yetmiyor.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Öncelikli olanları seçip gerisini bırakmak rahatlatır."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-10",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Trafik yine kilitlenmiş.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Sabırlar, açılana kadar bir şeyler dinle."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-11",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Gözlerim yanıyor ekrana bakmaktan.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Birkaç dakika gözlerini dinlendir bence."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-12",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Bu hafta çok ağır geçti.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Hafta sonu güzel bir dinlenmeyi hak ettin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-13",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Hiç halim yok bugün.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Kendini zorlama, sadece acil olanları yap."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-14",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Dışarısı buz gibi, donduk.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Sıkı giyinmek lazım, sıcak bir şeyler iç."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-1.5-15",
+    "family": "Yakınma",
+    "skill": "chat",
+    "label": "Yakınma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Toplantı çok uzadı, kafam şişti.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Biraz mola verip zihnini toparla."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-1",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "125 ile 75'i topla.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "125+75"
+          },
+          {
+            "kind": "result",
+            "text": "200",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-2",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "340'ın üstüne 60 ekle.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "340+60"
+          },
+          {
+            "kind": "result",
+            "text": "400",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-3",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Ekmek 15, süt 45, peynir 180 lira. Hepsi ne tutar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Toplam "
+          },
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "15+45+180"
+          },
+          {
+            "kind": "result",
+            "text": "240",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira tutar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-4",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "850 artı 230 kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "850+230"
+          },
+          {
+            "kind": "result",
+            "text": "1080",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-5",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Dün 45 sayfa, bugün 38 sayfa okudum. Toplam kaç sayfa?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "45+38"
+          },
+          {
+            "kind": "result",
+            "text": "83",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " sayfa okumuşsun."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-6",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1600 liralık masrafa 250 lira kargo bindi, kaç oldu?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1600+250"
+          },
+          {
+            "kind": "result",
+            "text": "1850",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira oldu."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-7",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "hold",
+    "review_note": "İşlem açık değil; bağlamsız üç sayı.",
+    "turns": [
+      {
+        "role": "user",
+        "text": "95, 110 ve 45 kaç eder?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "95+110+45"
+          },
+          {
+            "kind": "result",
+            "text": "250",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-8",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Cebimde 280 vardı, 150 daha koydum.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "280+150"
+          },
+          {
+            "kind": "result",
+            "text": "430",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " liran oldu."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-9",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "475 ile 525'in toplamı nedir?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "475+525"
+          },
+          {
+            "kind": "result",
+            "text": "1000",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-10",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sabah 3200, akşam 4100 adım attım. Toplam?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "3200+4100"
+          },
+          {
+            "kind": "result",
+            "text": "7300",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " adım atmışsın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-11",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "65 lira bahşişle 535 liralık hesap ne kadar olur?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "535+65"
+          },
+          {
+            "kind": "result",
+            "text": "600",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-12",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "140'a 85 ilave et.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "140+85"
+          },
+          {
+            "kind": "result",
+            "text": "225",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-13",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İki koli geldi, biri 12.5 kilo diğeri 8.5 kilo. Toplam ağırlık?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "12.5+8.5"
+          },
+          {
+            "kind": "result",
+            "text": "21",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " kilo ediyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-14",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "2400 artı 1750.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "2400+1750"
+          },
+          {
+            "kind": "result",
+            "text": "4150",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-15",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çay 35, tost 95 lira tuttu, ikisi kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "35+95"
+          },
+          {
+            "kind": "result",
+            "text": "130",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira tutuyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-16",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "hold",
+    "review_note": "Birleştirme toplama veya metinsel birleştirme olabilir.",
+    "turns": [
+      {
+        "role": "user",
+        "text": "720 ve 190'ı birleştirince ne çıkar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "720+190"
+          },
+          {
+            "kind": "result",
+            "text": "910",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " çıkar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-17",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İlk yarı 48, ikinci yarı 54 sayı attılar. Toplam kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "48+54"
+          },
+          {
+            "kind": "result",
+            "text": "102",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " sayı olmuş."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-18",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "315'in üzerine 125 daha koy.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "315+125"
+          },
+          {
+            "kind": "result",
+            "text": "440",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-19",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "60, 80, 140 hepsini topla.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "60+80+140"
+          },
+          {
+            "kind": "result",
+            "text": "280",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.1-20",
+    "family": "Toplama",
+    "skill": "calc",
+    "label": "Toplama",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1990 lira ürün, 110 lira kurulum. Toplam ne öderim?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1990+110"
+          },
+          {
+            "kind": "result",
+            "text": "2100",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira ödersin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-1",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "500'den 175 çıkar.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "500-175"
+          },
+          {
+            "kind": "result",
+            "text": "325",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " kalır."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-2",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "920 eksi 340 kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "920-340"
+          },
+          {
+            "kind": "result",
+            "text": "580",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-3",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1500 bütçemden 680 harcadım, ne kaldı?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1500-680"
+          },
+          {
+            "kind": "result",
+            "text": "820",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira kalmış."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-4",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "250 liralık borcun 90 lirasını ödedim, kalan kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "250-90"
+          },
+          {
+            "kind": "result",
+            "text": "160",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira kalıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-5",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "840'tan 215 düş.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "840-215"
+          },
+          {
+            "kind": "result",
+            "text": "625",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-6",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "300 sayfalık kitabın 135 sayfası bitti, kaç sayfa kaldı?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "300-135"
+          },
+          {
+            "kind": "result",
+            "text": "165",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " sayfa kalmış."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-7",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "200 lira verdim, 142 lira tuttu. Para üstü?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "200-142"
+          },
+          {
+            "kind": "result",
+            "text": "58",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira üstü kalır."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-8",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "4300 ile 2850 arasındaki fark nedir?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "4300-2850"
+          },
+          {
+            "kind": "result",
+            "text": "1450",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " fark var."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-9",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "75 kilodan 68.5 kiloya düştüm, kaç kilo vermişim?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "75-68.5"
+          },
+          {
+            "kind": "result",
+            "text": "6.5",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " kilo vermişsin."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-10",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "610'dan 85 çıkarsa kaç kalır?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "610-85"
+          },
+          {
+            "kind": "result",
+            "text": "525",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " kalır."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-11",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Depoda 420 kutu vardı, 165'i satıldı.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "420-165"
+          },
+          {
+            "kind": "result",
+            "text": "255",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " kutu kalmış."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-12",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1000 eksi 435.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1000-435"
+          },
+          {
+            "kind": "result",
+            "text": "565",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-13",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Fiyatı 790'dan 650'ye inmiş, ne kadar düşmüş?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "790-650"
+          },
+          {
+            "kind": "result",
+            "text": "140",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira düşmüş."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-14",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "180 dakikalık filmin 55 dakikası geçti, kalan süre?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "180-55"
+          },
+          {
+            "kind": "result",
+            "text": "125",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " dakika kalmış."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-15",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "360'tan 190 eksilt.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "360-190"
+          },
+          {
+            "kind": "result",
+            "text": "170",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " kalır."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-16",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "5200 liralık maaştan 1450 kira çıktı, elde ne kaldı?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "5200-1450"
+          },
+          {
+            "kind": "result",
+            "text": "3750",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira kalıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-17",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "140'tan 63 çıkarınca?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "140-63"
+          },
+          {
+            "kind": "result",
+            "text": "77",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-18",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "950'nin 270 eksiği kaçtır?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "950-270"
+          },
+          {
+            "kind": "result",
+            "text": "680",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-19",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "24 saatlik yolun 9 saati bitti, kaç saat kaldı?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "24-9"
+          },
+          {
+            "kind": "result",
+            "text": "15",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " saat kalmış."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.2-20",
+    "family": "Çıkarma",
+    "skill": "calc",
+    "label": "Çıkarma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "880 - 390 kaç yapıyor?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "880-390"
+          },
+          {
+            "kind": "result",
+            "text": "490",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-1",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "35 ile 8'i çarp.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "35*8"
+          },
+          {
+            "kind": "result",
+            "text": "280",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-2",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "42 çarpı 15 kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "42*15"
+          },
+          {
+            "kind": "result",
+            "text": "630",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-3",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Tanesi 65 liradan 7 kitap ne tutar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "65*7"
+          },
+          {
+            "kind": "result",
+            "text": "455",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira tutar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-4",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "125'in 4 katı kaçtır?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "125*4"
+          },
+          {
+            "kind": "result",
+            "text": "500",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-5",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Günde 30 sayfa okursam 14 günde kaç sayfa olur?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "30*14"
+          },
+          {
+            "kind": "result",
+            "text": "420",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " sayfa olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-6",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "85'i 3 ile çarp.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "85*3"
+          },
+          {
+            "kind": "result",
+            "text": "255",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-7",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Aylık 450 lira abonelik 12 ayda ne tutar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "450*12"
+          },
+          {
+            "kind": "result",
+            "text": "5400",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira tutar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-8",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "19 kere 6 kaç eder?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "19*6"
+          },
+          {
+            "kind": "result",
+            "text": "114",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-9",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Her kutuda 24 kalem var, 9 kutuda kaç kalem olur?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "24*9"
+          },
+          {
+            "kind": "result",
+            "text": "216",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " kalem olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-10",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "270'i ikiye katla.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "270*2"
+          },
+          {
+            "kind": "result",
+            "text": "540",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-11",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Saati 180 liradan 5 saatlik ders ne kadar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "180*5"
+          },
+          {
+            "kind": "result",
+            "text": "900",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-12",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "16 çarpı 16.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "16*16"
+          },
+          {
+            "kind": "result",
+            "text": "256",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-13",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "3.5 kilo elma, kilosu 40 lira. Ne tutar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "3.5*40"
+          },
+          {
+            "kind": "result",
+            "text": "140",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira tutar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-14",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "90'ın 6 katı.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "90*6"
+          },
+          {
+            "kind": "result",
+            "text": "540",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-15",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Haftada 4 gün, günde 2.5 saat çalışsam toplam kaç saat?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "4*2.5"
+          },
+          {
+            "kind": "result",
+            "text": "10",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " saat eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-16",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "55 kere 12 kaç yapıyor?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "55*12"
+          },
+          {
+            "kind": "result",
+            "text": "660",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-17",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "110 liralık biletten 4 tane alacağız.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "110*4"
+          },
+          {
+            "kind": "result",
+            "text": "440",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira tutuyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-18",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "75'in 5 katı ne yapar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "75*5"
+          },
+          {
+            "kind": "result",
+            "text": "375",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-19",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "28 ile 9'un çarpımı?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "28*9"
+          },
+          {
+            "kind": "result",
+            "text": "252",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.3-20",
+    "family": "Çarpma",
+    "skill": "calc",
+    "label": "Çarpma",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Dakikada 60 kelime yazsam 15 dakikada kaç kelime?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "60*15"
+          },
+          {
+            "kind": "result",
+            "text": "900",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " kelime olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-1",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "360'ı 9'a böl.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "360/9"
+          },
+          {
+            "kind": "result",
+            "text": "40",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " çıkar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-2",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "840 bölü 6 kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "840/6"
+          },
+          {
+            "kind": "result",
+            "text": "140",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-3",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "960 liralık hesabı 4 kişi paylaşırsak kişi başı kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "960/4"
+          },
+          {
+            "kind": "result",
+            "text": "240",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira düşer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-4",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "450'nin yarısı kaçtır?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "450/2"
+          },
+          {
+            "kind": "result",
+            "text": "225",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-5",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "750'yi 5'e böler misin?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "750/5"
+          },
+          {
+            "kind": "result",
+            "text": "150",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " çıkar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-6",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1800 liralık masraf 3 aya bölünürse aylık ne olur?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1800/3"
+          },
+          {
+            "kind": "result",
+            "text": "600",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-7",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "600'ün beşte biri ne kadar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "600/5"
+          },
+          {
+            "kind": "result",
+            "text": "120",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-8",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "280 ceviz 7 kişiye eşit dağıtılırsa kaç tane düşer?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "280/7"
+          },
+          {
+            "kind": "result",
+            "text": "40",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " tane düşer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-9",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1200'ü 8'e böl.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1200/8"
+          },
+          {
+            "kind": "result",
+            "text": "150",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " çıkar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-10",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "540'ın üçte biri kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "540/3"
+          },
+          {
+            "kind": "result",
+            "text": "180",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-11",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "320'nin dörtte biri.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "320/4"
+          },
+          {
+            "kind": "result",
+            "text": "80",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-12",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1500 metreyi 5 dakikada yürüdüm, dakikada kaç metre?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1500/5"
+          },
+          {
+            "kind": "result",
+            "text": "300",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " metre eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-13",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "420 / 12 kaç yapıyor?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "420/12"
+          },
+          {
+            "kind": "result",
+            "text": "35",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-14",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "10'lu paket kalem 250 lira, tek kalem kaç lira?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "250/10"
+          },
+          {
+            "kind": "result",
+            "text": "25",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-15",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "630'u 7'ye bölünce?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "630/7"
+          },
+          {
+            "kind": "result",
+            "text": "90",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " çıkar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-16",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "2400 sayısını 20'ye böl.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "2400/20"
+          },
+          {
+            "kind": "result",
+            "text": "120",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-17",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "165'in yarısı ne yapar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "165/2"
+          },
+          {
+            "kind": "result",
+            "text": "82.5",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-18",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "480 dakikalık iş günde 60 dakika çalışarak kaç günde biter?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "480/60"
+          },
+          {
+            "kind": "result",
+            "text": "8",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " günde biter."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-19",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "990'ı 9'a böl.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "990/9"
+          },
+          {
+            "kind": "result",
+            "text": "110",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " çıkar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.4-20",
+    "family": "Bölme",
+    "skill": "calc",
+    "label": "Bölme",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "700 lirayı ikiye bölüştük, bana ne düşer?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "700/2"
+          },
+          {
+            "kind": "result",
+            "text": "350",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira düşer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-1",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "600'ün %10'u kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "600*0.10"
+          },
+          {
+            "kind": "result",
+            "text": "60",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-2",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1500'ün yüzde 20'si ne kadar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1500*0.20"
+          },
+          {
+            "kind": "result",
+            "text": "300",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-3",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "400 liranın %25'i kaç lira yapar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "400*0.25"
+          },
+          {
+            "kind": "result",
+            "text": "100",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira yapar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-4",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "2000'in %5'i?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "2000*0.05"
+          },
+          {
+            "kind": "result",
+            "text": "100",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-5",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "hold",
+    "review_note": "İndirim miktarı ile son fiyat karışabilir.",
+    "turns": [
+      {
+        "role": "user",
+        "text": "800 liralık ürüne %10 indirim gelirse kaç lira düşer?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "800*0.10"
+          },
+          {
+            "kind": "result",
+            "text": "80",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira düşer."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-6",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1200'ün %30'u kaçtır?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1200*0.30"
+          },
+          {
+            "kind": "result",
+            "text": "360",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-7",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "500 liralık faturanın %18 KDV'si ne kadar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "500*0.18"
+          },
+          {
+            "kind": "result",
+            "text": "90",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira tutar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-8",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "900'ün yüzde 50'si kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "900*0.50"
+          },
+          {
+            "kind": "result",
+            "text": "450",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-9",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "2500'ün %40'ı ne yapıyor?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "2500*0.40"
+          },
+          {
+            "kind": "result",
+            "text": "1000",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapıyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-10",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "300'ün %15'i kaç eder?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "300*0.15"
+          },
+          {
+            "kind": "result",
+            "text": "45",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-11",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1000 liralık alışverişte %12 puan kazanırsam kaç lira olur?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1000*0.12"
+          },
+          {
+            "kind": "result",
+            "text": "120",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-12",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "750'nin %20'si.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "750*0.20"
+          },
+          {
+            "kind": "result",
+            "text": "150",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-13",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "4000 liranın %8'i ne kadar kesilir?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "4000*0.08"
+          },
+          {
+            "kind": "result",
+            "text": "320",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira kesilir."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-14",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "650'nin %10'u kaçtır?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "650*0.10"
+          },
+          {
+            "kind": "result",
+            "text": "65",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-15",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1800 liralık ürüne %25 indirim yapılırsa yeni fiyatı ne olur?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1800*0.75"
+          },
+          {
+            "kind": "result",
+            "text": "1350",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-16",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "1000 liraya %20 zam gelirse kaç olur?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "1000*1.20"
+          },
+          {
+            "kind": "result",
+            "text": "1200",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-17",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "2200 liralık cekette %10 indirim var, kaça gelir?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "2200*0.90"
+          },
+          {
+            "kind": "result",
+            "text": "1980",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " liraya gelir."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-18",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "500 liraya %15 zam eklenince ne oluyor?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "500*1.15"
+          },
+          {
+            "kind": "result",
+            "text": "575",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " lira oluyor."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-19",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "3000'in %60'ı kaç yapar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "3000*0.60"
+          },
+          {
+            "kind": "result",
+            "text": "1800",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "family-2.5-20",
+    "family": "Yüzde Hesabı",
+    "skill": "calc",
+    "label": "Yüzde Hesabı",
+    "source": "consultant-families-03",
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "450'nin yüzde 4'ü kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "450*0.04"
+          },
+          {
+            "kind": "result",
+            "text": "18",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  }
+]

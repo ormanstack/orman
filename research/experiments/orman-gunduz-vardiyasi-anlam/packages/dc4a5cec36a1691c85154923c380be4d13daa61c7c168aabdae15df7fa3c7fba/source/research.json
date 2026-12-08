@@ -1,0 +1,50 @@
+{
+  "title": "Gündüz Vardiyası · Anlamın Dayanağı",
+  "question": "Orman kelimelerin anlamını gözlenen değişimlerden öğrenip yeni komutlarda kullanabilir mi?",
+  "experiment": "256 dünya: 64 başlangıç × dört koşul. Bağımsız durum öğrenme, kelime-rol keşfi, iki komutun birleşimi ve bağlam değişiminde bilgi aktarımı.",
+  "next": "Yeni birleşim, görülmemiş durum, sıra duyarlılığı ve yanlış aktarım sonuçlarını ayrı değerlendir.",
+  "runners": [
+    {
+      "method": "clean-stable",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "noisy-stable",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "noisy-change",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "outside-change",
+      "guided": true,
+      "expected": 64
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "atomic",
+    "metrics": [
+      {
+        "id": "atomic",
+        "label": "Tek komut"
+      },
+      {
+        "id": "compose",
+        "label": "İki komut"
+      },
+      {
+        "id": "revision",
+        "label": "Yeni bağlam"
+      },
+      {
+        "id": "retain",
+        "label": "Eski bağlam"
+      }
+    ]
+  }
+}

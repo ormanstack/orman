@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Aktarımın Kanıtı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-transfer-proof/packages/dbab8e5960d271ef995ac86ae6f5df2703bbfc3bbae880f85c3586d8f99dcc74/part-0001.zip",
+      "sha256": "dbab8e5960d271ef995ac86ae6f5df2703bbfc3bbae880f85c3586d8f99dcc74",
+      "size": 60092
+    }
+  ],
+  "schema": 1,
+  "sha256": "dbab8e5960d271ef995ac86ae6f5df2703bbfc3bbae880f85c3586d8f99dcc74",
+  "size": 60092
+}

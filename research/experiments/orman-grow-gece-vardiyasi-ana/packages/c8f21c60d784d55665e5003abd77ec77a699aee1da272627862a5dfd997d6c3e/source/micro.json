@@ -1,0 +1,526 @@
+[
+  {
+    "id": "micro-chat-01",
+    "skill": "chat",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 1,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Merhaba, orada mısın?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Merhaba, buradayım."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-chat-02",
+    "skill": "chat",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 2,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Günaydın.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Günaydın, nasılsın?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-chat-03",
+    "skill": "chat",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 3,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çok sağ ol, hallettim.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Rica ederim, ne demek."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-chat-04",
+    "skill": "chat",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 4,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Ben çıkıyorum artık, görüşürüz.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Görüşürüz, kendine iyi bak."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-chat-05",
+    "skill": "chat",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 5,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Bugün hiç enerjim kalmadı.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Biraz dinlenip ara vermen iyi olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-chat-06",
+    "skill": "chat",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 6,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sonunda projeyi teslim ettim.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "text",
+            "text": "Harika, gözün aydın."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-01",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 1,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "240'ın üstüne 4 ekle.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "240+4"
+          },
+          {
+            "kind": "result",
+            "text": "244",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-02",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 2,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "240'tan 4 düş.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "240-4"
+          },
+          {
+            "kind": "result",
+            "text": "236",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " kalır."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-03",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 3,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "240'ı 4 ile çarp.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "240*4"
+          },
+          {
+            "kind": "result",
+            "text": "960",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-04",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 4,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "240'ı 4'e böl.",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "240/4"
+          },
+          {
+            "kind": "result",
+            "text": "60",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " çıkar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-05",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 5,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "180'in üç katı kaç yapar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "180*3"
+          },
+          {
+            "kind": "result",
+            "text": "540",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-06",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 6,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "180'in üçte biri ne kadar?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "180/3"
+          },
+          {
+            "kind": "result",
+            "text": "60",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-07",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 7,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "320'yi ikiye katlarsak ne olur?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "320*2"
+          },
+          {
+            "kind": "result",
+            "text": "640",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " olur."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-08",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 8,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "320'nin dörtte biri kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "320/4"
+          },
+          {
+            "kind": "result",
+            "text": "80",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-09",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 9,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "320'nin yüzde 10'u kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "320*0.10"
+          },
+          {
+            "kind": "result",
+            "text": "32",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "micro-calc-10",
+    "skill": "calc",
+    "label": "Danışman mikro-dersi",
+    "source": "consultant-micro-02",
+    "source_number": 10,
+    "review": "candidate",
+    "review_note": "",
+    "turns": [
+      {
+        "role": "user",
+        "text": "150'nin iki katı kaç?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "150*2"
+          },
+          {
+            "kind": "result",
+            "text": "300",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " eder."
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "text": "Peki yarısı?",
+        "attachment": null
+      },
+      {
+        "role": "assistant",
+        "segments": [
+          {
+            "kind": "call",
+            "tool": "calc",
+            "argument": "300/2"
+          },
+          {
+            "kind": "result",
+            "text": "150",
+            "loss": false
+          },
+          {
+            "kind": "text",
+            "text": " yapar."
+          }
+        ]
+      }
+    ]
+  }
+]

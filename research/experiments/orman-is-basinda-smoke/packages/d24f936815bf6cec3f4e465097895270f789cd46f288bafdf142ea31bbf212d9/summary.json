@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "is-basinda-smoke",
+  "label": "İş Başında — İlk Alet Çantası / Smoke",
+  "report": "orman-is-basinda-smoke.json",
+  "steps": 240,
+  "total": 2
+}

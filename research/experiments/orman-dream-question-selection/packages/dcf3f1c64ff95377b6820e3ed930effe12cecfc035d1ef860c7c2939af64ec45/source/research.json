@@ -1,0 +1,48 @@
+{
+  "title": "Doğru Sorunun Peşinde",
+  "question": "Dream hedef belirsizliğini en az soruyla azaltabilir mi?",
+  "experiment": "8 senaryo × 12 seed × 40 vaka; eşleştirilmiş dört politika, hazır soru havuzu.",
+  "next": "Doğru ve yanlış kararlar, çekimserlik, soru maliyeti ve ortak yanılgıyı ayrı değerlendir.",
+  "runners": [
+    {
+      "method": "direct",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "indirect",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "cost_tradeoff",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "missing_answers",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "copies",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "unverified",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "unidentifiable",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "shared_error",
+      "expected": 12,
+      "guided": false
+    }
+  ]
+}

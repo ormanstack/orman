@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "gunduz-vardiyasi-anlam-1",
+  "label": "Gündüz Vardiyası · Anlamın Dayanağı",
+  "report": "orman-gunduz-vardiyasi-anlam.json",
+  "steps": 6,
+  "total": 256
+}

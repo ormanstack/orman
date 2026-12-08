@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Bilginin Ömrü",
+  "parts": [
+    {
+      "path": "research/experiments/orman-knowledge-lifecycle/packages/da5d48d6021608ebf7ae040f82d0cf15f6075ce13b02e4246db487028390d5ac/part-0001.zip",
+      "sha256": "da5d48d6021608ebf7ae040f82d0cf15f6075ce13b02e4246db487028390d5ac",
+      "size": 56656
+    }
+  ],
+  "schema": 1,
+  "sha256": "da5d48d6021608ebf7ae040f82d0cf15f6075ce13b02e4246db487028390d5ac",
+  "size": 56656
+}

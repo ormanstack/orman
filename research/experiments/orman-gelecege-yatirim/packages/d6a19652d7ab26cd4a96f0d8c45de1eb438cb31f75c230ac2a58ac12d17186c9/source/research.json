@@ -1,0 +1,50 @@
+{
+  "title": "Geleceğe Yatırım — Merakın Mirası",
+  "question": "Bugün öğrenilen ortak yapı yarın farklı bir kuralı daha az örnekle öğrenmeyi sağlıyor mu?",
+  "experiment": "32 başlangıç, iki ilişki durumu, iki gürültü düzeyi. Üç kaynak görevinde 8 sorgu; yeni görevde 1–32 eşlenmiş örnek. Altı yöntem.",
+  "next": "Bütünleşme: doğrulama, merak, aktarım ve kalıcılık birlikte sınanacak.",
+  "live": {
+    "api": 1,
+    "primary": "early",
+    "metrics": [
+      {
+        "id": "early",
+        "label": "8 örnekte başarı"
+      },
+      {
+        "id": "late",
+        "label": "32 örnekte başarı"
+      },
+      {
+        "id": "pair",
+        "label": "Ortak yapıyı bulma"
+      },
+      {
+        "id": "rule",
+        "label": "Tam kuralı bulma"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "shared / %5",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "shared / %20",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "unrelated / %5",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "unrelated / %20",
+      "guided": true,
+      "expected": 32
+    }
+  ]
+}

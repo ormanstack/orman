@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-decision-anatomy-1",
+  "label": "Kararın Anatomisi",
+  "report": "orman-context-meaning-decision-anatomy.json",
+  "steps": 5490,
+  "total": 12
+}

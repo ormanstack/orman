@@ -1,0 +1,84 @@
+768 sınavın 766'sında doğru okuma yapıp kendi başına hedef belirlemede sıfır çekmesi, sorunun **bellekten bilgi geri getirmede (retrieval)** değil, doğal dildeki sorguyu yapısal bir **hedef kümesine dönüştürmede (query-to-scope grounding)** olduğunu net biçimde kanıtlıyor. Sabit dilbilgisi kuralları yazmadan bu darboğazı aşmak için, modelin "hedef seçimi" ile "değer okumayı" birbirinden ayıran ve Türkçenin sondan eklemeli yapısını küme işlemleri olarak öğrenen bir mimariye ihtiyacı var.
+
+---
+
+## 1. Türkçede Kapsam Belirlemenin 5 Dilbilimsel Darboğazı
+
+Modelin doğal Türkçede hedef şaşırmasına yol açan ve sabit kural yazmadan yalnızca karşılaştırmalı verilerle öğrenilmesi gereken beş temel yapı şunlardır:
+
+* **Ortak Yüklemin Kapsamı (Geriye Doğru Yayılım):** Türkçe baş-sonlu bir dil olduğu için yüklem, ekfiil veya ilgi eki genellikle dizinin en sonuna gelir ve kendinden önceki tüm öbekleri kapsar. *"Çantanın rengini ve kalemin fiyatını **söyle**"* tümcesinde emir kipi iki nesne-özellik çiftini yönetirken; *"Çanta ve kalemin **fiyatını**"* ifadesinde sağdaki tamlanan olan *fiyatını* sözcüğü geriye doğru her iki nesneyi de kapsar. Bağlam içinde *"Defter 40, kalem 25 **liraydı**"* dendiğinde de sağdaki birim ve geçmiş zaman kipi sol taraftaki *40* değerine örtük olarak taşınır.
+* **Eksiltili İfadeler ve Grup Gönderimleri:** Türkçede ad öbeği düşmesi pro-drop ve iyelik tabanlı gönderimler çok sık görülür. *"Mavi olanı 300 lira"*, *"Diğerlerininki zamlandı"* veya *"İkisi de deri"* gibi ifadelerde model, `-ki` ilgi zamirini ve `-ı/-sı` iyelik eklerini konuşma geçmişindeki aktif nesne kümesine bağlamak zorundadır.
+* **Nesne–Özellik Eşleştirmesi (Belirtili Tamlama Bağlaması):** `Nesne + -(n)In` tamlayan eki ile `Özellik + -(s)I(n)` tamlanan eki arasındaki yapısal bağ, aralarına sıfatlar veya zaman zarfları girdiğinde kopabilir (*"çantanın geçen hafta değişen fiyatı"*). Ayrıca aynı konuşmada iki farklı nesne aynı değere sahipse (*çanta = 500 TL*, *ayakkabı = 500 TL*) veya bir nesnenin eski değeri geçersiz kılındıysa, salt değer benzerliği üzerinden dikkat attention kuran modeller yanlış nesneye kilitlenir.
+* **Dışlama, Seçicilik ve Olumsuzluk (Küme Cebiri):** *"Yalnızca / sadece"* odak zarfları evrensel kümeyi daraltır (kesişim); *"dışındakiler / hariç"* edatları tümleyen küme üretir (fark); *"fiyatı belirtilmeyen"* ortaç yapısı ise konuşmada geçen nesneler kümesi ile `(nesne, fiyat)` çifti tanımlanmış nesneler kümesi arasındaki farkı (yokluk denetimi) sorar. Standart dikkat mekanizmaları var olan simgelere odaklandığı için "olmayanı bulma" görevinde çuvallar.
+* **Dolaylı İstekler:** *"Çanta kaça?"*, *"Kaleme ne kadar dedin?"*, *"Hangisi bedelsiz?"* veya *"Etiketinde rakam yazmayan hangisi?"* gibi sorularda *"fiyat"* sözcüğü hiç geçmez. Modelin sözcük eşleştirmesi yerine anlamsal rol eşleştirmesi yapması gerekir.
+
+---
+
+## 2. Kural Yazmadan Kapsam Öğrenen Mimari Öneriler
+
+Model zaten 1 ve 2 bilgilik kontrollü örneklerden 14 bilgiyi birleştirmeyi öğrenebildiğine göre, birleştirme motorunuz sağlam çalışıyor. Eksik olan katman, doğal dil sorgusunu bu motorun anlayacağı **ayrık hedef işaretçilerine** çeviren ara mekanizmadır:
+
+1. **İki Aşamalı Örtük Hedef Seçici (Differentiable Scope Masking):**
+Modelin doğrudan yanıt üretmesini engelleyin. İlk aşamada, konuşma geçmişindeki her olası `(Nesne_i, Özellik_j)` çifti için `[0, 1]` aralığında bir **kapsam olasılığı maskesi** üreten hafif bir ikili sınıflandırıcı başlık pointer-grid head ekleyin. İkinci aşama (mevcut 766/768 başarılı okuma modülünüz), yalnızca bu maskenin aktif ettiği hedeflerin güncel değerlerini okusun. Böylece "hedef seçme" hatası ile "değer okuma" hatası gradyan düzeyinde tamamen ayrılır.
+2. **Sorgu–Kapsam Karşılaştırmalı Kayıp (Contrastive Scope Loss):**
+Aynı konuşma geçmişini sabit tutup yalnızca soruyu değiştirdiğiniz örnekleri **aynı mini-yığın (mini-batch)** içinde modele verin. *"Bütün nesnelerin fiyatları"* ile *"Çanta dışındakilerin fiyatları"* sorularının ürettiği kapsam vektörleri arasındaki farkın tam olarak `Çanta` düğümü olmasını zorlayan bir simetrik fark kaybı tanımlayın. Bu yöntemle model *"dışındakiler"*, *"yalnızca"* ve *"-meyen"* eklerinin küme çıkaran operatörler olduğunu hiçbir Türkçe kuralı yazılmadan doğrudan tensör cebiriyle öğrenir.
+3. **Sanal "YOK / Belirtilmemiş" (Null-Value) Düğümü:**
+*"Fiyatı belirtilmeyen nesne hangisi?"* sorusunu çözmek için her nesnenin her özelliğine başlangıçta varsayılan bir `<BELİRTİLMEDİ>` durum vektörü atayın. Konuşma ilerledikçe değer zikredilirse bu düğüm güncellenir, eski değer yeni değerle ezilir. Değer hiç geçmezse `<BELİRTİLMEDİ>` vektörü yerinde kalır. Böylece model "olmayan bir şeyi aramak" yerine, durumu hâlâ `<BELİRTİLMEDİ>` olan nesneyi pozitif bir hedef gibi seçebilir.
+4. **Alt-Sözcük Duyarlı Konumsal Bağlama:**
+Türkçede kapsamı belirleyen unsurlar çoğunlukla bağımsız sözcükler değil eklerdir (`-nın`, `-sı`, `-ki`, `-meyen`, `-dı`). Sözcükleri tek parça almak yerine ek sınırlarını koruyan bir alt-sözcük parçalayıcı kullanmak ve çapraz dikkat katmanlarında göreceli konum kodlaması RoPE / Relative Positional Encoding uygulamak, sağdaki ortak yüklemin veya tamlananın sola doğru hangi öbekleri kapsadığını doğal olarak yakalar.
+
+---
+
+## 3. Çoklu Soruyla Zenginleştirilmiş Eğitim Tasarımı (1 ve 2 Hedefli)
+
+Eğitim sırasında modelin tek veya en fazla iki hedef seçmesini sağlayacak şekilde, aktif nesne sayısını 2-3 ile sınırlandırıp içine **eski bilgi, ortak değer, eksiltili gönderim ve çeldirici** yerleştiriyoruz. Aynı konuşma geçmişine yöneltilen karşıt sorular, modelin ezber yapmasını imkânsız kılar.
+
+**Örnek Konuşma Geçmişi (Eğitim İçin):**
+
+> **K1:** "Masadaki deri çanta eskiden 600 liraydı ama bugün 450 liraya düştü, rengi de lacivert."
+> **K2:** "Yanındaki kalemle silginin rengi aynı, ikisi de lacivert; kalem 450 lira ama silgiye henüz etiket basmadık."
+> **K3:** "Bu arada vitrindeki saat sadece dekor, satılık değil." *(Çeldirici)*
+
+Bu tek konuşma geçmişi üzerinden üretilecek **1 ve 2 hedefli** eğitim çiftleri ve yapısal etiketleri:
+
+| Soru Türü ve Kapsam Becerisi | Yöneltilen Doğal Türkçe Soru | Hedef Sayısı | Yapısal Hedef Etiketi (`Nesne`, `Özellik`, `Değer`, `Tam Kaynak İfadesi`) |
+| --- | --- | --- | --- |
+| **Seçicilik + Güncel Bilgi** *(Eski değeri eleme)* | Yalnızca çantanın fiyatını söyle. | 1 | `nesne`: çanta | `özellik`: fiyat | `değer`: 450 lira | `kaynak`: *"deri çanta eskiden 600 liraydı ama bugün 450 liraya düştü"* |
+| **İkili Nesne–Özellik + Eş Değer** *(Aynı fiyata sahip iki nesneyi karıştırmama)* | Çantanın rengini ve kalemin fiyatını söyle. | 2 | **H1:** `nesne`: çanta | `özellik`: renk | `değer`: lacivert | `kaynak`: *"rengi de lacivert"*<br>
+
+<br>**H2:** `nesne`: kalem | `özellik`: fiyat | `değer`: 450 lira | `kaynak`: *"kalem 450 lira"* |
+| **Bütün Küme (Tanımlı Olanlar)** *(Çeldiriciyi ve fiyatsızı dışarıda bırakıp 2 hedef bulma)* | Fiyatı belli olan bütün nesnelerin fiyatlarını söyle. | 2 | **H1:** `nesne`: çanta | `özellik`: fiyat | `değer`: 450 lira | `kaynak`: *"bugün 450 liraya düştü"*<br>
+
+<br>**H2:** `nesne`: kalem | `özellik`: fiyat | `değer`: 450 lira | `kaynak`: *"kalem 450 lira"* |
+| **Dışlama (Küme Farkı)** *(2 fiyatlı nesneden çantayı çıkarıp tek hedefe inme)* | Çanta dışındakilerin fiyatlarını söyle. | 1 | `nesne`: kalem | `özellik`: fiyat | `değer`: 450 lira | `kaynak`: *"kalem 450 lira"* |
+| **Olumsuzluk + Dolaylı İstek** *("Fiyat" sözcüğü geçmeden yokluk tespiti)* | Fiyatı belirtilmeyen satılık nesne hangisi? | 1 | `nesne`: silgi | `özellik`: fiyat | `değer`: `<BELİRTİLMEDİ>` | `kaynak`: *"silgiye henüz etiket basmadık"* |
+| **Ortak Yüklem ve Grup Gönderimi** *("İkisi de" zamirini iki nesneye dağıtma)* | Kalem ve silginin rengini söyle. | 2 | **H1:** `nesne`: kalem | `özellik`: renk | `değer`: lacivert | `kaynak`: *"kalemle silginin rengi aynı, ikisi de lacivert"*<br>
+
+<br>**H2:** `nesne`: silgi | `özellik`: renk | `değer`: lacivert | `kaynak`: *"kalemle silginin rengi aynı, ikisi de lacivert"* |
+| **Dolaylı İstek + Eksiltili İfade** *("Kaça" → fiyat)* | Kaleme ne kadar dedin? | 1 | `nesne`: kalem | `özellik`: fiyat | `değer`: 450 lira | `kaynak`: *"kalem 450 lira"* |
+
+---
+
+## 4. Genelleme Sınavlarının Tasarımı (3, 5 ve 10 Hedefli Bağımsız Sınavlar)
+
+Eğitimde **hiçbir zaman 2'den fazla hedef** göstermediğiniz için, modelin kapsam seçici katmanında `Top-K` (en yüksek K tanesini seç) gibi sabit bir sınır **kesinlikle kullanılmamalıdır**. Bunun yerine her `(Nesne, Özellik)` çifti bağımsız bir `Sigmoid` eşiğiyle ($p > 0.5$) değerlendirilmelidir. Böylece model 1 ve 2 hedefli örneklerde eşik üstü seçim yapmayı öğrendiğinde, sınav anında aynı eşik mekanizmasıyla 3, 5 veya 10 hedefi doğal olarak seçebilir.
+
+Bağımsız sınav paketlerini şu zorluk eksenlerinde ayırabilirsiniz:
+
+1. **3 Hedefli Sınav (Zincirleme Ortak Yüklem ve Üçlü Küme Farkı):**
+* *Konuşma yapısı:* 4-5 nesneli bir diyalog. Üç nesnenin özelliği tek bir ortak yüklemle bağlanır (*"Defter 80, silgi 30, cetvel ise 50 liradan satılıyor"*).
+* *Sınav soruları:* *"Çanta dışındakilerin kaça satıldığını söyle"* (4 fiyatlı nesneden 1'ini dışlayarak 3 hedef üretme) veya *"Defterin rengini, silginin fiyatını ve cetvelin malzemesini söyle"* (üçlü çapraz eşleştirme).
+
+
+2. **5 Hedefli Sınav (Çoklu Güncelleme ve Grup Gönderimleri):**
+* *Konuşma yapısı:* 7-8 nesneli, fiyatların konuşma ortasında topluca güncellendiği (*"Az önce saydığım üç kırtasiye ürününün hepsine 10'ar lira zam geldi, diğer ikisi aynı kaldı"*) ve aynı değere sahip en az üç nesnenin bulunduğu yapı.
+* *Sınav soruları:* *"Zam görenlerle rengi kırmızı olanların son etiketlerini çıkar"* gibi iki alt kümenin birleşimini (Union = 5 hedef) gerektiren dolaylı istekler.
+
+
+3. **10 Hedefli Sınav (Ölçek ve Gürültü Dayanıklılığı):**
+* *Konuşma yapısı:* Kontrollü dünyadaki 14 bilgilik başarınızı doğal dile taşıyan, 12-15 nesneli uzun diyaloglar. İçinde satılık olmayan çeldiriciler, iptal edilen siparişler, *"hepsi"*, *"geri kalanlar"*, *"ilk üçü hariç diğerleri"* gibi karmaşık grup gönderimleri yer alır.
+* *Sınav soruları:* *"Bütün nesnelerin güncel fiyatlarını söyle"* (10 nesne) veya *"İptal edilen iki ürün dışındakilerin renklerini listele"* (12 nesneden 2'sini çıkarıp 10 hedef üretme).
+
+
+
+> **Tanısal Değerlendirme İpucu:** Sınavlarda genel doğruluğun yanında **Kapsam F1 Skoru** (doğru hedefleri seçme başarısı) ile **Koşullu Okuma Doğruluğunu** (seçilen hedefin değerini doğru okuma başarısı) ayrı ayrı ölçün. Kapsam seçici katman doğru eğitildiğinde, 0/768 olan genel başarının hızla 766/768 tavanına yakınsadığını doğrudan gözlemleyebilirsiniz.

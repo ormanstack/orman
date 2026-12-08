@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow — Gece Vardiyası I",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-gece-vardiyasi-ana/packages/c8f21c60d784d55665e5003abd77ec77a699aee1da272627862a5dfd997d6c3e/part-0001.zip",
+      "sha256": "c8f21c60d784d55665e5003abd77ec77a699aee1da272627862a5dfd997d6c3e",
+      "size": 50378
+    }
+  ],
+  "schema": 1,
+  "sha256": "c8f21c60d784d55665e5003abd77ec77a699aee1da272627862a5dfd997d6c3e",
+  "size": 50378
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Bilginin Ayrımı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-knowledge-distinction/packages/d2b4bbc152c6a860bc1ecfe8a2e80ed6dd4ab116c1e62a647a6f7eedb020e40b/part-0001.zip",
+      "sha256": "d2b4bbc152c6a860bc1ecfe8a2e80ed6dd4ab116c1e62a647a6f7eedb020e40b",
+      "size": 66107
+    }
+  ],
+  "schema": 1,
+  "sha256": "d2b4bbc152c6a860bc1ecfe8a2e80ed6dd4ab116c1e62a647a6f7eedb020e40b",
+  "size": 66107
+}

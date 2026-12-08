@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Gündüz Vardiyası · Anlamın Dayanağı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gunduz-vardiyasi-anlam/packages/dc4a5cec36a1691c85154923c380be4d13daa61c7c168aabdae15df7fa3c7fba/part-0001.zip",
+      "sha256": "dc4a5cec36a1691c85154923c380be4d13daa61c7c168aabdae15df7fa3c7fba",
+      "size": 14174
+    }
+  ],
+  "schema": 1,
+  "sha256": "dc4a5cec36a1691c85154923c380be4d13daa61c7c168aabdae15df7fa3c7fba",
+  "size": 14174
+}

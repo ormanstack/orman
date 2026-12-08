@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow Temelleri · Gece Vardiyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-foundations/packages/c932c02499743733ce4106e242e55808e35535504ae8629f9d9edba456b78455/part-0001.zip",
+      "sha256": "c932c02499743733ce4106e242e55808e35535504ae8629f9d9edba456b78455",
+      "size": 375247
+    }
+  ],
+  "schema": 1,
+  "sha256": "c932c02499743733ce4106e242e55808e35535504ae8629f9d9edba456b78455",
+  "size": 375247
+}

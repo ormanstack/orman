@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Yanlışını Düzelt — Bilgi Ne Zaman Değişir?",
+    "source": "orman-yanlisini-duzelt.json.zip",
+    "sha256": "f0fe9d0ff5a925f93395a449ae085667087888713669b0f7dd32958a8dcb79a4",
+    "report_sha256": "c63c3746b4ea8dc9c8d1800b8694eeb537781092c70cae34108110b470bbc3c0",
+    "research_kind": "derinleştirme",
+    "id": "yanlis-duzelt-adaptive",
+    "research_area": "verification",
+    "title": "Yapı belirsizliğini bütünleştirmek güncel tahmini iyileştirdi",
+    "summary": "Beş değişim ailesini olasılıksal olarak karşılaştıran adaptive yöntem, tek aileye kısıtlı kontrolleri geçti.",
+    "evidence": "Final güncel doğruluk adaptive %98,16, recent %77,74, stable %81,67, context %88,39, time %85,84, source %86,51, known_structure %98,89. Adaptive−recent +20,43 puan [%95 GA 18,88;22,15]; adaptive−context +9,78 [8,31;11,22]; adaptive−known_structure −0,73 [−1,33;−0,20]. 5.760 checkpoint güncel/geçmiş/bağlam0 doğru sayıları kayıtlı tahminlerden tekrar hesaplandı, uyuşmazlık yok.",
+    "limitation": "240 yapay dünya: 24 seed × 5 değişim ailesi × 2 bilinen bağımsız gürültü oranı. 24 hazır Boole kuralı ve 12 hazır yapı; zaman, bağlam ve kaynak kimliği gözlenir, kaynak 0 görev gereği referans. Gerçek kural ve değişim noktası yalnız değerlendiricide (known_structure kontrolü hariç). Çift parite gözlem, tek parite test; eşit akış fakat eşit işlem/bellek yok. Test aynı süreçte; doğal dil, bilinmeyen kaynak güvenilirliği veya açık uçlu yapı keşfi kanıtı değil. Keşifsel, %95 GA 10.000 seed bloklu yüzdelik bootstrap, çoklu karşılaştırma düzeltmesi yok."
+  },
+  {
+    "status": "measured",
+    "experiment": "Yanlışını Düzelt — Bilgi Ne Zaman Değişir?",
+    "source": "orman-yanlisini-duzelt.json.zip",
+    "sha256": "f0fe9d0ff5a925f93395a449ae085667087888713669b0f7dd32958a8dcb79a4",
+    "report_sha256": "c63c3746b4ea8dc9c8d1800b8694eeb537781092c70cae34108110b470bbc3c0",
+    "research_kind": "derinleştirme",
+    "id": "yanlis-duzelt-history",
+    "research_area": "retention",
+    "title": "Geçmiş koşullara göre tahmin saklama güncel bilgiyi korumayla uyumlu",
+    "summary": "Yapı karışımı geçmiş durumların doğruluğunu son gözleme göre yeniden yazma kontrolünden daha iyi korudu.",
+    "evidence": "Final geçmiş doğruluğu adaptive %99,11, frozen %82,88, recent %68,70, stable %85,83, known_structure %99,32. Adaptive−recent +30,41 puan [%95 GA 28,95;31,95]. Zaman değişimi dünyasında adaptive güncel/geçmiş %95,38/%97,92, recent %92,15/%48,47. Yerel değişimde adaptive %97,27/%99,48.",
+    "limitation": "240 yapay dünya: 24 seed × 5 değişim ailesi × 2 bilinen bağımsız gürültü oranı. 24 hazır Boole kuralı ve 12 hazır yapı; zaman, bağlam ve kaynak kimliği gözlenir, kaynak 0 görev gereği referans. Gerçek kural ve değişim noktası yalnız değerlendiricide (known_structure kontrolü hariç). Çift parite gözlem, tek parite test; eşit akış fakat eşit işlem/bellek yok. Test aynı süreçte; doğal dil, bilinmeyen kaynak güvenilirliği veya açık uçlu yapı keşfi kanıtı değil. Keşifsel, %95 GA 10.000 seed bloklu yüzdelik bootstrap, çoklu karşılaştırma düzeltmesi yok. Geçmiş tahminler tüm birikmiş gözlemlerle yeniden hesaplanır; bağımsız kalıcılaştırma veya geçmişte verilmiş cevabın aynen saklanması ölçülmedi."
+  },
+  {
+    "status": "measured",
+    "experiment": "Yanlışını Düzelt — Bilgi Ne Zaman Değişir?",
+    "source": "orman-yanlisini-duzelt.json.zip",
+    "sha256": "f0fe9d0ff5a925f93395a449ae085667087888713669b0f7dd32958a8dcb79a4",
+    "report_sha256": "c63c3746b4ea8dc9c8d1800b8694eeb537781092c70cae34108110b470bbc3c0",
+    "research_kind": "derinleştirme",
+    "id": "yanlis-duzelt-structure",
+    "research_area": "uncertainty",
+    "title": "Değişim ailesini tanıma bilinen gürültü oranında yüksek",
+    "summary": "Adaptive MAP aile seçimi 232/240 dünyada doğru; yüksek gürültüde hata görüldü.",
+    "evidence": "%5 gürültü: 120/120 yapı ailesi doğru, güncel doğruluk %100. %20: 112/120, güncel %96,33. Aile bazında stable 47/48, context 48/48, time 45/48, local 45/48, source 47/48. Aile eşleşmesi tam değişim noktası ve kural eşleşmesi değildir.",
+    "limitation": "240 yapay dünya: 24 seed × 5 değişim ailesi × 2 bilinen bağımsız gürültü oranı. 24 hazır Boole kuralı ve 12 hazır yapı; zaman, bağlam ve kaynak kimliği gözlenir, kaynak 0 görev gereği referans. Gerçek kural ve değişim noktası yalnız değerlendiricide (known_structure kontrolü hariç). Çift parite gözlem, tek parite test; eşit akış fakat eşit işlem/bellek yok. Test aynı süreçte; doğal dil, bilinmeyen kaynak güvenilirliği veya açık uçlu yapı keşfi kanıtı değil. Keşifsel, %95 GA 10.000 seed bloklu yüzdelik bootstrap, çoklu karşılaştırma düzeltmesi yok."
+  }
+]

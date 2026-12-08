@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "knowledge-distinction-1",
+  "label": "Yaşayan Türkçe · Bilginin Ayrımı",
+  "entrypoint": "run.py",
+  "report": "orman-living-knowledge-distinction.json",
+  "steps": 14400,
+  "total": 96
+}

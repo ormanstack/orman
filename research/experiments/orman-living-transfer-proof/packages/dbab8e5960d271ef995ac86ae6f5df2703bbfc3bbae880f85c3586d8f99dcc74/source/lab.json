@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "living-transfer-proof-1",
+  "label": "Yaşayan Türkçe · Aktarımın Kanıtı",
+  "entrypoint": "run.py",
+  "report": "orman-living-transfer-proof.json",
+  "steps": 100,
+  "total": 810
+}

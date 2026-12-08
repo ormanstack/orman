@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Geleceğe Yatırım — Merakın Mirası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gelecege-yatirim/packages/d6a19652d7ab26cd4a96f0d8c45de1eb438cb31f75c230ac2a58ac12d17186c9/part-0001.zip",
+      "sha256": "d6a19652d7ab26cd4a96f0d8c45de1eb438cb31f75c230ac2a58ac12d17186c9",
+      "size": 7198
+    }
+  ],
+  "schema": 1,
+  "sha256": "d6a19652d7ab26cd4a96f0d8c45de1eb438cb31f75c230ac2a58ac12d17186c9",
+  "size": 7198
+}

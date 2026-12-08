@@ -1,0 +1,58 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Gündüz Vardiyası · Anlamın Dayanağı",
+    "source": "orman-gunduz-vardiyasi-anlam.json.zip",
+    "sha256": "2efadb21e49ca5d5ba9dc98038da0d75a93d7643117822088eac3bfd8751bfa0",
+    "report_sha256": "e666cb45c3d1fe17f378dc77c4a22856e669535aa4d290bc29634ccd5dbf5f35",
+    "research_kind": "derinleştirme",
+    "id": "gunduz-vardiyasi-active-grounding",
+    "research_area": "curiosity",
+    "title": "Ayırt edici gözlem yeni komut birleşimlerini daha hızlı öğretti",
+    "summary": "Aktif soru seçimi aynı gözlem sayısıyla görülmemiş kelime çiftlerinde pasif seçimden daha başarılı oldu.",
+    "evidence": "8 gözlem, noisy-stable: aktif 6041/6144 (%98,32), pasif 4733/6144 (%77,03). Dört koşulda tohum başına eşleştirilmiş ortalama fark +20,272 puan; 10.000 tohum-kümeli bootstrap %95 yüzdelik GA [+16,593;+24,121], düzeltmesiz. 40.704 ana ölçüm kaydının tahmin sayıları yeniden hesaplandığında tutarsızlık 0.",
+    "limitation": "64 bağımsız tohum × dört ilişkili koşul; 256 tamamlanmış dünya. İki kelime grubu, sınırları ve 6 olası işlem türü hazır; kelimeler yapay, eşleme rastgele. Gözlem gürültüsü uniform replacement, oranı verilmiş. Eğitimde yalnız 0–2 başlangıç seviyeleri ve 12/16 kelime çifti. Doğal Türkçe veya kendiliğinden hipotez icadı kanıtı değil. Aday havuzu ve kural ailesi verilmiş, aktif yöntemin işlem maliyeti daha yüksek. Koşullar ortak tohumları kullanır; bağımsız 256 tohum değildir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Gündüz Vardiyası · Anlamın Dayanağı",
+    "source": "orman-gunduz-vardiyasi-anlam.json.zip",
+    "sha256": "2efadb21e49ca5d5ba9dc98038da0d75a93d7643117822088eac3bfd8751bfa0",
+    "report_sha256": "e666cb45c3d1fe17f378dc77c4a22856e669535aa4d290bc29634ccd5dbf5f35",
+    "research_kind": "derinleştirme",
+    "id": "gunduz-vardiyasi-composition-order",
+    "research_area": "transfer",
+    "title": "Gözlemden çıkarılan işlemler verilen sıra kuralıyla birleştirilebildi",
+    "summary": "Tek komut gözlemlerinden çıkarılan sözlük, iki komutlu sınavlarda kullanıldı; sıralama değiştiğinde başarının ciddi biçimde düştüğü görüldü.",
+    "evidence": "24 aktif gözlemden sonra sıra duyarlı 2688 sınavın doğru sıralı uygulamasında 2581/2688 (%96,02), ters sıralı kontrolde 78/2688 (%2,90). Sayılar kayıtlı tahminler üzerinden doğrulandı.",
+    "limitation": "64 bağımsız tohum × dört ilişkili koşul; 256 tamamlanmış dünya. İki kelime grubu, sınırları ve 6 olası işlem türü hazır; kelimeler yapay, eşleme rastgele. Gözlem gürültüsü uniform replacement, oranı verilmiş. Eğitimde yalnız 0–2 başlangıç seviyeleri ve 12/16 kelime çifti. Doğal Türkçe veya kendiliğinden hipotez icadı kanıtı değil. Kompozisyon grameri (verilen sırada yürüt) hazırdır; model bu grameri keşfetmedi. Testler aynı dünyalarda bağımlıdır; havuzlanmış oranlar betimleyici."
+  },
+  {
+    "status": "measured",
+    "experiment": "Gündüz Vardiyası · Anlamın Dayanağı",
+    "source": "orman-gunduz-vardiyasi-anlam.json.zip",
+    "sha256": "2efadb21e49ca5d5ba9dc98038da0d75a93d7643117822088eac3bfd8751bfa0",
+    "report_sha256": "e666cb45c3d1fe17f378dc77c4a22856e669535aa4d290bc29634ccd5dbf5f35",
+    "research_kind": "derinleştirme",
+    "id": "gunduz-vardiyasi-hidden-state-limit",
+    "research_area": "uncertainty",
+    "title": "Görülmeyen durumdaki kural hatası daha fazla düşük-durum gözlemiyle kapanmadı",
+    "summary": "Hazır kural ailesi dışında olup eğitimde görülen seviyelerde aynı davranan bir işlem, yeni başlangıç durumlarına hatalı taşındı.",
+    "evidence": "Outside-change aktif, görülmemiş çiftler 24 gözlemde 6144/6144; yeni başlangıç durumu sınavı 4182/4608 (%90,76). 8 gözlemde 4146/4608 (%89,97). Son tüm testlerde güven eşiği ≥0,8 olan 10752/10752 tahminin yalnız 10326’sı doğru (%96,04).",
+    "limitation": "64 bağımsız tohum × dört ilişkili koşul; 256 tamamlanmış dünya. İki kelime grubu, sınırları ve 6 olası işlem türü hazır; kelimeler yapay, eşleme rastgele. Gözlem gürültüsü uniform replacement, oranı verilmiş. Eğitimde yalnız 0–2 başlangıç seviyeleri ve 12/16 kelime çifti. Doğal Türkçe veya kendiliğinden hipotez icadı kanıtı değil. Dış kural eğitim seviyelerinde içerideki bir kuralla ayırt edilemez. Bu koşulda daha fazla aynı tür gözlem kesin çözüm sağlamaz; güven skorları model uzayıyla sınırlıdır. Yeni başlangıç durumu sınavı tüm durum vektörünü değerlendirir, sadece etkilenen cihazın 3 seviyesini değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Gündüz Vardiyası · Anlamın Dayanağı",
+    "source": "orman-gunduz-vardiyasi-anlam.json.zip",
+    "sha256": "2efadb21e49ca5d5ba9dc98038da0d75a93d7643117822088eac3bfd8751bfa0",
+    "report_sha256": "e666cb45c3d1fe17f378dc77c4a22856e669535aa4d290bc29634ccd5dbf5f35",
+    "research_kind": "derinleştirme",
+    "id": "gunduz-vardiyasi-adaptive-revision",
+    "research_area": "integration",
+    "title": "Değişen bağlamda eski bilgiye verilen ağırlığın uyarlanması küçük kazanç sağladı",
+    "summary": "Eski bilgiye sabit ağırlık vermek yerine gözlemlerle ağırlığı değiştirmek, yeni bağlamda sıfırdan öğrenmeye yakın sonuç verdi.",
+    "evidence": "İki değişim koşulunda 8 yeni gözlem: adaptive 17037/21504 (%79,23); fresh 16947/21504 (%78,81); fixed-mixture 7821/21504 (%36,37). Tohum-kümeli eşleştirilmiş bootstrap farkı +0,419 puan [%95 GA +0,065;+0,828], 10.000 tekrar, çoklu karşılaştırma düzeltmesiz.",
+    "limitation": "64 bağımsız tohum × dört ilişkili koşul; 256 tamamlanmış dünya. İki kelime grubu, sınırları ve 6 olası işlem türü hazır; kelimeler yapay, eşleme rastgele. Gözlem gürültüsü uniform replacement, oranı verilmiş. Eğitimde yalnız 0–2 başlangıç seviyeleri ve 12/16 kelime çifti. Doğal Türkçe veya kendiliğinden hipotez icadı kanıtı değil. Bağlam geçişi açıkça sağlanmış, eski posterior ayrı saklanmıştır; değişimi kendiliğinden bulma veya ağırlıklarda unutmama değildir. Adaptive, 50:50 eski/yeni önselin Bayes güncellemesidir; ayrı öğrenilmiş kapı değil. Kazanç küçüktür ve farklı dünyada teyit gerektirir."
+  }
+]

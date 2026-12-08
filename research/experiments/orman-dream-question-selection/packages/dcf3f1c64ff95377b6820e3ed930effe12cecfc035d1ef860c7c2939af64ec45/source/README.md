@@ -1,0 +1,3 @@
+# Doğru Sorunun Peşinde
+Orman Research API 1. Import → Start. Bağımlılık yok, yalnız Python standart kütüphanesi.
+Dört politika aynı cevap dünyasını paylaşır. En fazla 3 soru, 5 maliyet birimi. 0,95 posterior eşiği deneysel, güven garantisi değil. Doğrulanmış köken başına tek soru; cevapsızlık posterioru değiştirmez. Hedef entropisi sıfır bilgi kazancı durumunda genel entropiyi eşitlik bozucu kullanır; bu nedenle gereksiz soru sorabilir. Ortak hata bilerek yanlış güven varsayımını sınar. Güven ve köken hazır verilir, soru üretimi ve gerçek Türkçe sınanmaz. Brain/Grow/Dream/Collect değiştirilmez. Önceki keşifler korunur; bu Lab'ın sonuçları henüz keşif defterine eklenmez.

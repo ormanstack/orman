@@ -1,0 +1,42 @@
+{
+  "train": {
+    "rows": 2111,
+    "actions": {
+      "calculate": 1280,
+      "ocr": 475,
+      "clarify": 111,
+      "none": 245
+    },
+    "sha256": "08147c6c10e41e2993782c3f3a5b2dedc44506534874c7ace9d21ea281b97663"
+  },
+  "new_values": {
+    "rows": 423,
+    "actions": {
+      "calculate": 256,
+      "ocr": 96,
+      "none": 48,
+      "clarify": 23
+    },
+    "sha256": "a72aa89d60ba8477156d89ba7dbb1aa7f5865fd26df2b02f7223cf7ec43bf241"
+  },
+  "new_forms": {
+    "rows": 318,
+    "actions": {
+      "ocr": 72,
+      "calculate": 192,
+      "none": 28,
+      "clarify": 26
+    },
+    "sha256": "b2865c86b8cb65551fde677d1f25b3db2893303015a4b6944c1d05dc4700d081"
+  },
+  "both": {
+    "rows": 312,
+    "actions": {
+      "ocr": 72,
+      "calculate": 192,
+      "none": 24,
+      "clarify": 24
+    },
+    "sha256": "d001534f3799aa0c867aae2b35cd480b85ff6b7a8e2f6f4c3bc734d5b20f500e"
+  }
+}

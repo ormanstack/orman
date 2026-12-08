@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Hazırlık",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-living-turkish-prep/packages/d6dd20ed160b145860fb5fe2811c93b7b4a1e8c3aec5fb8e38ac32fcb0b08c2c/part-0001.zip",
+      "sha256": "d6dd20ed160b145860fb5fe2811c93b7b4a1e8c3aec5fb8e38ac32fcb0b08c2c",
+      "size": 98122
+    }
+  ],
+  "schema": 1,
+  "sha256": "d6dd20ed160b145860fb5fe2811c93b7b4a1e8c3aec5fb8e38ac32fcb0b08c2c",
+  "size": 98122
+}

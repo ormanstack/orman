@@ -1,0 +1,13 @@
+{
+  "title": "Kararın Anatomisi",
+  "question": "Yeni kelimelerde karar skorlarının büyüklüğü ve bağlama göre öğrenilen eşik kapsam seçimini iyileştirir mi?",
+  "hypothesis": "Normalizasyon ve öğrenilebilir eşik ayrı etkiler gösterebilir; sıralama ve okuma hataları yalnızca eşikle çözülemez.",
+  "controls": [
+    "E: auxiliary baseline",
+    "N: normalized source/query",
+    "T: learned context/question threshold",
+    "NT: both"
+  ],
+  "primary": "new_words:1 exact, top1, oracle reading, bad count, scope F1; fresh retention and new syntax",
+  "limitations": "Same semantic data and auxiliary task; equal parameter shapes and matched initial snapshots, active computation differs. Reused natural exams diagnostic; no scope size or answer supplied at inference. Diagnostic threshold sweep not used for model selection."
+}

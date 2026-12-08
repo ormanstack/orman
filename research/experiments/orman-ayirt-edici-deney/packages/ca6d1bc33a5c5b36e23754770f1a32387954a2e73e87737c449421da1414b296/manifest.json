@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Ayırt Edici Deney",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ayirt-edici-deney/packages/ca6d1bc33a5c5b36e23754770f1a32387954a2e73e87737c449421da1414b296/part-0001.zip",
+      "sha256": "ca6d1bc33a5c5b36e23754770f1a32387954a2e73e87737c449421da1414b296",
+      "size": 9223
+    }
+  ],
+  "schema": 1,
+  "sha256": "ca6d1bc33a5c5b36e23754770f1a32387954a2e73e87737c449421da1414b296",
+  "size": 9223
+}

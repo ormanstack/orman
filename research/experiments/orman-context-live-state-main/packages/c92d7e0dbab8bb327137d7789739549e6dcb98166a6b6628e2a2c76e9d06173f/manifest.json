@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bağlamın Anatomisi I — Canlı Bilgi / Ana araştırma",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-live-state-main/packages/c92d7e0dbab8bb327137d7789739549e6dcb98166a6b6628e2a2c76e9d06173f/part-0001.zip",
+      "sha256": "c92d7e0dbab8bb327137d7789739549e6dcb98166a6b6628e2a2c76e9d06173f",
+      "size": 32659
+    }
+  ],
+  "schema": 1,
+  "sha256": "c92d7e0dbab8bb327137d7789739549e6dcb98166a6b6628e2a2c76e9d06173f",
+  "size": 32659
+}

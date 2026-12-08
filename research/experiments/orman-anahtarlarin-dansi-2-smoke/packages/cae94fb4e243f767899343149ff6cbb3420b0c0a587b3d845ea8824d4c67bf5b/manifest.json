@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anahtarların Dansı II — İkinci Şans / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anahtarlarin-dansi-2-smoke/packages/cae94fb4e243f767899343149ff6cbb3420b0c0a587b3d845ea8824d4c67bf5b/part-0001.zip",
+      "sha256": "cae94fb4e243f767899343149ff6cbb3420b0c0a587b3d845ea8824d4c67bf5b",
+      "size": 8674
+    }
+  ],
+  "schema": 1,
+  "sha256": "cae94fb4e243f767899343149ff6cbb3420b0c0a587b3d845ea8824d4c67bf5b",
+  "size": 8674
+}

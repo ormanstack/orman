@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kelimenin Anatomisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-word-anatomy/packages/c6d28ed2ba7847300988a4e6316efd9951d41103bb12fb3d2e62517a43799ffc/part-0001.zip",
+      "sha256": "c6d28ed2ba7847300988a4e6316efd9951d41103bb12fb3d2e62517a43799ffc",
+      "size": 259495
+    }
+  ],
+  "schema": 1,
+  "sha256": "c6d28ed2ba7847300988a4e6316efd9951d41103bb12fb3d2e62517a43799ffc",
+  "size": 259495
+}
