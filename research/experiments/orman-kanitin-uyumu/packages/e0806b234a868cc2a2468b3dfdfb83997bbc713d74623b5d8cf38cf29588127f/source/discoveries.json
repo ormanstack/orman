@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Kanıtın Kanıtı",
+    "source": "orman-kanitin-kaniti.json.zip",
+    "sha256": "efb8cdb1a50e2192c6502e3395710a51523e2429276ade8ff5f085fd0769cd7d",
+    "report_sha256": "726e29dc267758682e53954dd725e192d6c809f37aa7591ed1d334c70395d53e",
+    "research_kind": "derinleştirme",
+    "id": "kanit-dort-etiket-ve-bagimlilik",
+    "research_area": "verification",
+    "title": "Az temiz kanıt ve kaynak bağımlılığı yanlış uzlaşmayı azalttı",
+    "summary": "Dört kesin etiketle, simetrik hata ve kopya adaylarını modelleyen yöntem yanıltıcı kaynaklarda daha başarılı.",
+    "evidence": "768 dünya (64 eşleştirilmiş tohum × 6 senaryo × 2 anchor bütçesi), 18.432 checkpointte tahmin, kapsama, seçici doğruluk ve Brier yeniden hesaplandı. 32 destek girdisi finalinde 4 anchor: bad-audit trust %92,75 → dependence %100; audit-copy %94,33 → %99,96 (+5,625 puan, 10.000 tohum bootstrap %95 GA [2,358;9,666]); collusion %49,38 → %98,46 (+49,084 [46,648;50,767]); adversarial %50,48 → %94,11 (+43,622 [39,659;47,159]). Collusion dependence-symmetric +5,071 [1,122;9,368]; audit-copy +2,905 [0,639;5,959].",
+    "limitation": "Gerçek kural 512 affine hipotez içinde; dört hatasız etiket, 96 kaynak cevabı, 8 potansiyel hatalı denetim. Tam kopya aday grafikleri ve simetrik önsel verildi; kısmi kopya, değişen oranlar ve açık dünya sınanmadı. Bağımsız birim tohum, 768 dünya değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kanıtın Kanıtı",
+    "source": "orman-kanitin-kaniti.json.zip",
+    "sha256": "efb8cdb1a50e2192c6502e3395710a51523e2429276ade8ff5f085fd0769cd7d",
+    "report_sha256": "726e29dc267758682e53954dd725e192d6c809f37aa7591ed1d334c70395d53e",
+    "research_kind": "derinleştirme",
+    "id": "kanit-simetri-baslangic",
+    "research_area": "uncertainty",
+    "title": "Doğruluk yönü başlangıç kanıtı olmadan tanımlanamayabilir",
+    "summary": "Simetrik önsel ve ters kural eşdeğerliği, yön hakkında kesinlik iddiasını önledi.",
+    "evidence": "0 anchor koşulunda gold-only, symmetric ve dependence her senaryoda %0 yüksek güvenli kapsama, %49,95 zorunlu tahmin doğruluğu (tie=1), Brier 0,25; önsel ve bankanın simetrisinden kaynaklanır. Adversarial trust-audit %9,06 doğruluk, %87,28 kapsama, kapsananların %6,27 doğruluğu; optimistic %15,34 doğruluk, %54,55 kapsama, kapsananların %5,27 doğruluğu.",
+    "limitation": "Simetri tasarımın matematiksel özelliği, öğrenilen çekinme becerisi değil; kaynak doğruluk önseli ya da dış işaret eklenirse tanımlanabilirlik değişir. Oracle gerçek oran ve grafiği bilir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kanıtın Kanıtı",
+    "source": "orman-kanitin-kaniti.json.zip",
+    "sha256": "efb8cdb1a50e2192c6502e3395710a51523e2429276ade8ff5f085fd0769cd7d",
+    "report_sha256": "726e29dc267758682e53954dd725e192d6c809f37aa7591ed1d334c70395d53e",
+    "research_kind": "derinleştirme",
+    "id": "kanit-rastgele-yanlis-guven",
+    "research_area": "uncertainty",
+    "title": "Rastgele kaynaklar kapalı modelde yanlış güven yaratabiliyor",
+    "summary": "Dört temiz etiketle rastgele kaynaklarda bağımlılık modeli aşırı güveni azalttı ama ortadan kaldırmadı.",
+    "evidence": "Random senaryosu 4 anchor finali: dependence 7179/14080 doğru (%50,99), 1509/14080 yüksek güvenli (%10,72), 855/1509 doğru (%56,66); 654 yüksek güvenli yanlış. Trust-audit 7018/14080 doğru, 11300/14080 kapsama (%80,26), 5629/11300 seçici doğruluk (%49,81). Dependence-trust zorunlu doğruluk farkı +1,144 puan, tohum bootstrap %95 GA [-0,327;3,161].",
+    "limitation": "Rastgele kaynaklar gerçek kuralın olmadığı anlamına gelmez; gerçek affine kural mevcut ama kaynaklar %50 bağımsız hata ile gözlenemiyor. Model uzayı ve hata mekanizmaları önceden verildi; açık rastgele etiket hipotezi yok."
+  }
+]

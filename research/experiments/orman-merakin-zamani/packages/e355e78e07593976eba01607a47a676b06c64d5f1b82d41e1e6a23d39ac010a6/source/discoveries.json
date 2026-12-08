@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Merakın Dengesi",
+    "source": "orman-merakin-dengesi.json.zip",
+    "sha256": "619a2c7110fdb02524832e0c1ed1fe2ddda6596ee72e1225df3e4b25d34315f1",
+    "report_sha256": "5373ebbaf8cb925cc63d3a41eed9fb3d386e9754b98ab59833180756792c62e8",
+    "research_kind": "derinleştirme",
+    "limitation": "224 dünya, 32 eşleştirilmiş tohum × 7 sentetik senaryo; 32 destek, 32 ayrık final anahtarı, 64 ücretli gözlem, anahtar başına en çok dört gözlem. AND/XOR bankası ve bağlam biti hazır. 4.480 kayıt önceki Lab validate işleviyle saklanan olasılıklar, yanıtlar, ayrımlar ve metrikler üzerinden yeniden hesaplandı; posteriorlar yeniden çalıştırılmadı. Beş öğrenilebilir senaryonun eşit ağırlıklı ortalaması; bootstrap 10.000 yeniden örnekleme, tohum blokları (aynı tohumun beş senaryosu birlikte). Eşik .9; dağılım kaymasında kalibrasyon garantisi yok. Gözlem bütçesi eşit, hesaplama eşit değil; doğal Türkçe kanıtı değil.",
+    "id": "merakin-dengesi-early-breadth",
+    "research_area": "curiosity",
+    "title": "Erken aşamada çeşitlilik bilgi kazancını geçti",
+    "summary": "İlk gözlemlerde hedefli seçim çok erken tekrar yaptı.",
+    "evidence": "8 gözlem: breadth %66,74, transfer %62,95; 16 gözlem: breadth %75,02, transfer %70,64. -4.375 yüzde puan, %95 eşleştirilmiş tohum bootstrap aralığı [-6.406, -2.343]. 16 gözlemde benzersiz anahtar breadth 16, transfer 7,49. Gözlem tekrarının faydası daha sonraki aşamalarda sınanmalı."
+  },
+  {
+    "status": "measured",
+    "experiment": "Merakın Dengesi",
+    "source": "orman-merakin-dengesi.json.zip",
+    "sha256": "619a2c7110fdb02524832e0c1ed1fe2ddda6596ee72e1225df3e4b25d34315f1",
+    "report_sha256": "5373ebbaf8cb925cc63d3a41eed9fb3d386e9754b98ab59833180756792c62e8",
+    "research_kind": "derinleştirme",
+    "limitation": "224 dünya, 32 eşleştirilmiş tohum × 7 sentetik senaryo; 32 destek, 32 ayrık final anahtarı, 64 ücretli gözlem, anahtar başına en çok dört gözlem. AND/XOR bankası ve bağlam biti hazır. 4.480 kayıt önceki Lab validate işleviyle saklanan olasılıklar, yanıtlar, ayrımlar ve metrikler üzerinden yeniden hesaplandı; posteriorlar yeniden çalıştırılmadı. Beş öğrenilebilir senaryonun eşit ağırlıklı ortalaması; bootstrap 10.000 yeniden örnekleme, tohum blokları (aynı tohumun beş senaryosu birlikte). Eşik .9; dağılım kaymasında kalibrasyon garantisi yok. Gözlem bütçesi eşit, hesaplama eşit değil; doğal Türkçe kanıtı değil.",
+    "id": "merakin-dengesi-late-transfer",
+    "research_area": "curiosity",
+    "title": "Geç aşamada hedefli merak avantajı küçük",
+    "summary": "64 gözlem sonunda hedefli yöntem çeşitlilikten az farkla önde; üstünlüğün kesinliği sınırlı.",
+    "evidence": "64 gözlem: random %82,13; breadth %84,26; information %84,63; transfer %84,96; repeat %78,07. Transfer−breadth: +0.703 yüzde puan, %95 eşleştirilmiş tohum bootstrap aralığı [-0.176, +1.660]. Brier breadth .1183, transfer .1145; gürültülü dünyada %84,96 ve %87,50. Aynı gözlem bütçesi, farklı işlem maliyetleri."
+  },
+  {
+    "status": "measured",
+    "experiment": "Merakın Dengesi",
+    "source": "orman-merakin-dengesi.json.zip",
+    "sha256": "619a2c7110fdb02524832e0c1ed1fe2ddda6596ee72e1225df3e4b25d34315f1",
+    "report_sha256": "5373ebbaf8cb925cc63d3a41eed9fb3d386e9754b98ab59833180756792c62e8",
+    "research_kind": "derinleştirme",
+    "limitation": "224 dünya, 32 eşleştirilmiş tohum × 7 sentetik senaryo; 32 destek, 32 ayrık final anahtarı, 64 ücretli gözlem, anahtar başına en çok dört gözlem. AND/XOR bankası ve bağlam biti hazır. 4.480 kayıt önceki Lab validate işleviyle saklanan olasılıklar, yanıtlar, ayrımlar ve metrikler üzerinden yeniden hesaplandı; posteriorlar yeniden çalıştırılmadı. Beş öğrenilebilir senaryonun eşit ağırlıklı ortalaması; bootstrap 10.000 yeniden örnekleme, tohum blokları (aynı tohumun beş senaryosu birlikte). Eşik .9; dağılım kaymasında kalibrasyon garantisi yok. Gözlem bütçesi eşit, hesaplama eşit değil; doğal Türkçe kanıtı değil.",
+    "id": "merakin-dengesi-selective",
+    "research_area": "uncertainty",
+    "title": "Rastgele dünyalarda güvenli cevap kapsamı sıfır kaldı",
+    "summary": "Hiçbir politika rastgele final etiketlerinde yüksek güvenli cevap vermedi; istisnalarda kapsam da azaldı.",
+    "evidence": "64 gözlemde stable-random ve fresh-random: her politika 0/1024 seçili. Transfer fixed-exceptions ve context-exceptions 0/1024 seçili; noisy 56/1024 seçili, 56 doğru; clean 1016/1024 seçili, 1016 doğru; conditional 1024/1024 seçili, 1024 doğru. Sıfır kapsamda seçili doğruluk tanımsız."
+  }
+]

@@ -1,0 +1,3434 @@
+[
+  {
+    "id": "E1.1",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Paket 45 lira tuttu."
+      },
+      {
+        "role": "assistant",
+        "text": "Kaydettim, 45 lira."
+      },
+      {
+        "role": "user",
+        "text": "İyiymiş, çok pahalı değil."
+      },
+      {
+        "role": "assistant",
+        "text": "Evet, uygun."
+      },
+      {
+        "role": "user",
+        "text": "Kaç lira demiştik pakete?"
+      }
+    ],
+    "expected": "Paket tutarını sorgulama 45 lira. →",
+    "active": "[Paket_Tutar = 45 lira]",
+    "stale": "Yok",
+    "reason": "\"İyiymiş, çok pahalı değil\" öznel bir değerlendirmedir (boş operatör / no-op); değer ataması yapmaz.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.2",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Masada 6 tabak var."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam, 6 tabak."
+      },
+      {
+        "role": "user",
+        "text": "Çatalları henüz saymadım ama."
+      },
+      {
+        "role": "assistant",
+        "text": "Olsun, beklerim."
+      },
+      {
+        "role": "user",
+        "text": "Tabak sayısı kaçtı?"
+      }
+    ],
+    "expected": "Tabak sayısını sorgulama 6. →",
+    "active": "[Tabak_Sayısı = 6], [Çatal_Sayısı = Bilinmiyor]",
+    "stale": "Yok",
+    "reason": "Başka bir nesnenin (çatal) belirsizliğinden söz edilmesi mevcut tabak yuvasını etkilemez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.3",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sınavdan 85 aldım, baraj da 50 puandı."
+      },
+      {
+        "role": "assistant",
+        "text": "Tebrikler, rahat geçmişsin."
+      },
+      {
+        "role": "user",
+        "text": "Sağ ol, bayağı çalıştım."
+      },
+      {
+        "role": "assistant",
+        "text": "Emeğine değmiş."
+      },
+      {
+        "role": "user",
+        "text": "Benim puanım kaçtı?"
+      }
+    ],
+    "expected": "Kullanıcının kendi notunu sorgulama 85. →",
+    "active": "[Kullanıcı_Notu = 85], [Baraj_Puanı = 50]",
+    "stale": "Yok",
+    "reason": "Teşekkür ve sohbet turları iki sayıyı da silmez; çeldirici 50 puanı da kendi yuvasında korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.4",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Günde 12 sayfa okuyorum."
+      },
+      {
+        "role": "assistant",
+        "text": "Düzenli bir tempo."
+      },
+      {
+        "role": "user",
+        "text": "\"Tamam\" deyip geçme, zor oluyor."
+      },
+      {
+        "role": "assistant",
+        "text": "Haklısın, disiplin ister."
+      },
+      {
+        "role": "user",
+        "text": "Günde kaç sayfa okuyordum?"
+      }
+    ],
+    "expected": "Günlük okuma miktarını sorgulama 12 sayfa. →",
+    "active": "[Günlük_Sayfa = 12]",
+    "stale": "Yok",
+    "reason": "Sitem ifadesi (\"zor oluyor\") eylemin durduğunu veya sayının değiştiğini bildirmez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.5",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Şifrenin sonu 39."
+      },
+      {
+        "role": "assistant",
+        "text": "Aklımda."
+      },
+      {
+        "role": "user",
+        "text": "Sakın kimseye söyleme."
+      },
+      {
+        "role": "assistant",
+        "text": "Merak etme."
+      },
+      {
+        "role": "user",
+        "text": "Neydi şifrenin sonu?"
+      }
+    ],
+    "expected": "Şifre sonunu sorgulama 39. →",
+    "active": "[Şifre_Sonu = 39]",
+    "stale": "Yok",
+    "reason": "Uyarı kipi (\"söyleme\") bilgiyi silmez, aksine bilginin gizliliğini vurgular.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.6",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kapıyı laciverte boyadık."
+      },
+      {
+        "role": "assistant",
+        "text": "Çok şık durmuştur."
+      },
+      {
+        "role": "user",
+        "text": "Kuruması biraz sürdü tabii."
+      },
+      {
+        "role": "assistant",
+        "text": "Normaldir."
+      },
+      {
+        "role": "user",
+        "text": "Kapı ne renkti?"
+      }
+    ],
+    "expected": "Kapı rengini sorgulama Lacivert. →",
+    "active": "[Kapı_Rengi = Lacivert]",
+    "stale": "Yok",
+    "reason": "Kuruma süreciyle ilgili yan bilgi renk yuvasına müdahale etmez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.7",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Hediye paketi sarı olsun."
+      },
+      {
+        "role": "assistant",
+        "text": "Sarı paket hazırlıyorum."
+      },
+      {
+        "role": "user",
+        "text": "Yok vazgeçmedim, gayet güzel seçim."
+      },
+      {
+        "role": "assistant",
+        "text": "Bence de canlı durur."
+      },
+      {
+        "role": "user",
+        "text": "Paketi hangi renk yapıyoruz?"
+      }
+    ],
+    "expected": "Paket rengini sorgulama Sarı. →",
+    "active": "[Paket_Rengi = Sarı]",
+    "stale": "Yok",
+    "reason": "Söylem tuzağı: Cümle \"Yok\" ile başlasa da devamı (\"vazgeçmedim, güzel seçim\") iptal değil pekiştirmedir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.8",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Gömleğim beyaz, leke tutar diye korkuyorum."
+      },
+      {
+        "role": "assistant",
+        "text": "Dikkatli giymek lazım."
+      },
+      {
+        "role": "user",
+        "text": "Kahve içerken özellikle."
+      },
+      {
+        "role": "assistant",
+        "text": "Evet, tehlikeli."
+      },
+      {
+        "role": "user",
+        "text": "Gömleğin rengi neydi?"
+      }
+    ],
+    "expected": "Gömlek rengini sorgulama Beyaz. →",
+    "active": "[Gömlek_Rengi = Beyaz]",
+    "stale": "Yok",
+    "reason": "\"Kahve\" kelimesi renk olarak değil içecek olarak geçmektedir; beyaz rengi ezmemelidir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.9",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Duvarlar için bej düşündük."
+      },
+      {
+        "role": "assistant",
+        "text": "Ferah gösterir."
+      },
+      {
+        "role": "user",
+        "text": "Eşim de çok beğendi."
+      },
+      {
+        "role": "assistant",
+        "text": "Harika, uzlaşmışsınız."
+      },
+      {
+        "role": "user",
+        "text": "Hangi rengi düşünmüştük?"
+      }
+    ],
+    "expected": "Duvar rengini sorgulama Bej. →",
+    "active": "[Duvar_Rengi = Bej]",
+    "stale": "Yok",
+    "reason": "İkinci bir kişinin onayı mevcut seçimi sabitler.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.10",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çantam bordo."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel renk."
+      },
+      {
+        "role": "user",
+        "text": "Ayakkabım henüz yok."
+      },
+      {
+        "role": "assistant",
+        "text": "Onu da bulursun."
+      },
+      {
+        "role": "user",
+        "text": "Çantam ne renkti?"
+      }
+    ],
+    "expected": "Çanta rengini sorgulama Bordo. →",
+    "active": "[Çanta_Rengi = Bordo], [Ayakkabı = Yok]",
+    "stale": "Yok",
+    "reason": "\"Yok\" kelimesi ayakkabıya aittir; çanta bilgisini geçersiz kılmaz.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.11",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Nöbetçi bugün Hakan."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam, Hakan'a ulaşırım."
+      },
+      {
+        "role": "user",
+        "text": "Öğleden sonra biraz yoğun olabilir."
+      },
+      {
+        "role": "assistant",
+        "text": "Ona göre ararım."
+      },
+      {
+        "role": "user",
+        "text": "Bugün nöbetçi kimdi?"
+      }
+    ],
+    "expected": "Nöbetçiyi sorgulama Hakan. →",
+    "active": "[Nöbetçi = Hakan]",
+    "stale": "Yok",
+    "reason": "Yoğunluk bilgisi nöbetçinin kimliğini değiştirmez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.12",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Raporu Zeynep yazacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Anlaşıldı."
+      },
+      {
+        "role": "user",
+        "text": "Emre geçen hafta yazmıştı çünkü."
+      },
+      {
+        "role": "assistant",
+        "text": "Sırayla gitmesi adil olmuş."
+      },
+      {
+        "role": "user",
+        "text": "Bu raporu kim yazacak?"
+      }
+    ],
+    "expected": "Güncel rapor yazarını sorgulama Zeynep. →",
+    "active": "[Güncel_Yazar = Zeynep], [Geçen_Hafta_Yazarı = Emre]",
+    "stale": "Yok",
+    "reason": "Çeldirici kişi: Emre geçmiş zaman açıklaması olarak girmiştir, Zeynep'in yerine geçmez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.13",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Anahtarı kapıcı İhsan Efendi'ye bıraktım."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi yapmışsın."
+      },
+      {
+        "role": "user",
+        "text": "Umarım unutmaz."
+      },
+      {
+        "role": "assistant",
+        "text": "Sanmam, güvenilirdir."
+      },
+      {
+        "role": "user",
+        "text": "Anahtarı kime bırakmıştım?"
+      }
+    ],
+    "expected": "Anahtarın bırakıldığı kişiyi sorgulama İhsan Efendi. →",
+    "active": "[Anahtar_Alıcısı = İhsan Efendi]",
+    "stale": "Yok",
+    "reason": "Kaygı bildiren cümle geçmişte tamamlanmış eylemi değiştirmez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.14",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sunumu Derya yapacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Not ettim."
+      },
+      {
+        "role": "user",
+        "text": "Peki mikrofon çalışıyor mu?"
+      },
+      {
+        "role": "assistant",
+        "text": "Evet, kontrol edildi."
+      },
+      {
+        "role": "user",
+        "text": "Sunumu kim yapacaktı?"
+      }
+    ],
+    "expected": "Sunum yapacak kişiyi sorgulama Derya. →",
+    "active": "[Sunucu = Derya], [Mikrofon = Çalışıyor]",
+    "stale": "Yok",
+    "reason": "Araya giren teknik alt soru (\"Peki mikrofon...\") ana görev atamasını silmez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.15",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Takım kaptanı Oğuz oldu."
+      },
+      {
+        "role": "assistant",
+        "text": "Hayırlı olsun."
+      },
+      {
+        "role": "user",
+        "text": "Herkes oybirliğiyle seçti."
+      },
+      {
+        "role": "assistant",
+        "text": "Ne güzel."
+      },
+      {
+        "role": "user",
+        "text": "Kaptan kim oldu demiştik?"
+      }
+    ],
+    "expected": "Kaptanı sorgulama Oğuz. →",
+    "active": "[Kaptan = Oğuz]",
+    "stale": "Yok",
+    "reason": "Seçim yönteminin anlatılması seçilen kişiyi sabitler.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.16",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çorbanın yanına salata söyledim."
+      },
+      {
+        "role": "assistant",
+        "text": "Afiyet olsun."
+      },
+      {
+        "role": "user",
+        "text": "Ekmek yemeyeceğim bugün."
+      },
+      {
+        "role": "assistant",
+        "text": "Nasıl istersen."
+      },
+      {
+        "role": "user",
+        "text": "Çorbanın yanına ne söylemiştim?"
+      }
+    ],
+    "expected": "Sipariş edilen yan ürünü sorgulama Salata. →",
+    "active": "[Yan_Ürün = Salata], [Ekmek = İstenmiyor]",
+    "stale": "Yok",
+    "reason": "Başka bir nesnenin reddedilmesi (\"ekmek yemeyeceğim\") mevcut siparişi iptal etmez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.17",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çantama şemsiye koydum."
+      },
+      {
+        "role": "assistant",
+        "text": "Yağmur yağabilir, mantıklı."
+      },
+      {
+        "role": "user",
+        "text": "Hava durumu öyle diyordu."
+      },
+      {
+        "role": "assistant",
+        "text": "Tedbirli olmak iyi."
+      },
+      {
+        "role": "user",
+        "text": "Çantama ne koymuştum?"
+      }
+    ],
+    "expected": "Çantadaki nesneyi sorgulama Şemsiye. →",
+    "active": "[Çantadaki_Nesne = Şemsiye]",
+    "stale": "Yok",
+    "reason": "Gerekçe açıklaması nesne bilgisini korur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.18",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Masanın üstünde zımba var."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Kağıtları tutturmak için lazım olacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Hazırda durması iyi."
+      },
+      {
+        "role": "user",
+        "text": "Masada ne vardı?"
+      }
+    ],
+    "expected": "Masadaki nesneyi sorgulama Zımba. →",
+    "active": "[Masadaki_Nesne = Zımba]",
+    "stale": "Yok",
+    "reason": "\"Kağıtlar\" amaç cümlesinde geçer; masadaki nesne yuvasına yazılmaz.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.19",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Koliye battaniye yerleştirdim."
+      },
+      {
+        "role": "assistant",
+        "text": "Kaydettim."
+      },
+      {
+        "role": "user",
+        "text": "Bantla da sıkıca kapattım."
+      },
+      {
+        "role": "assistant",
+        "text": "Sağlam olmuş."
+      },
+      {
+        "role": "user",
+        "text": "Kolinin içine ne koymuştum?"
+      }
+    ],
+    "expected": "Koli içeriğini sorgulama Battaniye. →",
+    "active": "[Koli_İçeriği = Battaniye], [Kapatma_Aracı = Bant]",
+    "stale": "Yok",
+    "reason": "\"Bant\" dış işlem aracıdır, kolinin içindeki nesne battaniyedir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E1.20",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kahvaltıda menemen yedik."
+      },
+      {
+        "role": "assistant",
+        "text": "Çok severim."
+      },
+      {
+        "role": "user",
+        "text": "Çay da tazeydi doğrusu."
+      },
+      {
+        "role": "assistant",
+        "text": "Keyifli olmuş."
+      },
+      {
+        "role": "user",
+        "text": "Kahvaltıda ne yemiştik?"
+      }
+    ],
+    "expected": "Yenen yiyeceği sorgulama Menemen. →",
+    "active": "[Yiyecek = Menemen], [İçecek = Çay]",
+    "stale": "Yok",
+    "reason": "İçecek eklenmesi (\"Çay da...\") yiyecek bilgisini silmez, ayrı bir yuva açar.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.1",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kutu 30 lira, kargo da 10 lira tuttu."
+      },
+      {
+        "role": "assistant",
+        "text": "Toplam 40 lira yapıyor."
+      },
+      {
+        "role": "user",
+        "text": "Bunun yarısını ben ödeyeceğim. Kaç lira düşer bana?"
+      }
+    ],
+    "expected": "Son üretilen odak (toplam = 40) üzerinden yarısını alma → 20 lira.",
+    "active": "[Kutu = 30], [Kargo = 10], [Toplam = 40], [Kullanıcı_Payı = 20]",
+    "stale": "Yok",
+    "reason": "Gönderim seçimi diğer sayıları geçersiz kılmaz; \"bunun\" zamiri son üretilen toplama (40) bağlanır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.2",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "60 liralık defterden 15 lira indirim düştüler."
+      },
+      {
+        "role": "assistant",
+        "text": "45 liraya gelmiş."
+      },
+      {
+        "role": "user",
+        "text": "Peki ilk söylediğim fiyatın iki katı kaç eder?"
+      }
+    ],
+    "expected": "Sonucu (45) ve indirimi (15) atlayıp başlangıç değerini (60) seçme 120 lira. →",
+    "active": "[İlk_Fiyat = 60], [İndirim = 15], [İndirimli_Fiyat = 45]",
+    "stale": "Yok",
+    "reason": "\"İlk söylediğim\" açık konumsal gönderimi son odak noktasını ezer ve 'daki 60'ı seçer. 𝑡0",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.3",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sabah 14, akşam 22 soru çözdüm."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel, toplam 36 soru etmiş."
+      },
+      {
+        "role": "user",
+        "text": "Akşamkinin 5 fazlası kaç olur?"
+      }
+    ],
+    "expected": "Zaman etiketli gönderimle 22'yi seçip 5 ekleme 27. →",
+    "active": "[Sabah = 14], [Akşam = 22], [Toplam = 36]",
+    "stale": "Yok",
+    "reason": "\"-ki\" ilgi eki (\"akşamki\") doğrudan 22 değerini hedefler; sabah ve toplam korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.4",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "50'den 10 çıkardık."
+      },
+      {
+        "role": "assistant",
+        "text": "Sonuç 40."
+      },
+      {
+        "role": "user",
+        "text": "Çıkardığımız sayıyı 3 ile çarp."
+      }
+    ],
+    "expected": "İşlem rolüne göre seçim (çıkan sayı = 10) 30. →",
+    "active": "[Eksilen = 50], [Çıkan = 10], [Fark = 40]",
+    "stale": "Yok",
+    "reason": "\"Çıkardığımız sayı\" ifadesi sonuç olan 40'ı değil, işlemin parametresi olan 10'u seçer.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.5",
+    "header": "Alan: Sayı] (Doğal Yoruma Açık İşaretli)",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Büyük boy 90 lira, küçük boy 70 lira."
+      },
+      {
+        "role": "assistant",
+        "text": "İki seçenek var."
+      },
+      {
+        "role": "user",
+        "text": "Pahalı olanından 2 tane alayım, ne tutar?"
+      }
+    ],
+    "expected": "Niteliksel karşılaştırma ile gönderim ( ) max (90, 70) = 90 → 180 lira. (Not: Doğrudan zamir yerine sıfatla gönderim içerir).",
+    "active": "[Büyük = 90], [Küçük = 70], [Sipariş_Tutarı = 180]",
+    "stale": "Yok",
+    "reason": "Küçük boy fiyatı menü bilgisi olarak geçerliliğini korur, yalnızca seçim büyük boydan yapılmıştır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.6",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Toplantıya Murat ve Selin katılacak. İkinci söylediğim sunumu hazırladı."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam, not aldım."
+      },
+      {
+        "role": "user",
+        "text": "Sunumu kim hazırlamıştı?"
+      }
+    ],
+    "expected": "Sıra tabanlı gönderim (\"ikinci söylediğim\" = Selin) Selin. →",
+    "active": "[Katılımcılar = Murat, Selin], [Sunum_Hazırlayan = Selin]",
+    "stale": "Yok",
+    "reason": "Murat hâlâ toplantı katılımcısıdır, yalnızca sunum rolü Selin'e bağlanmıştır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.7",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Doktor Kemal Bey hastayı muayene etti, hemşire Pelin de tansiyonunu ölçtü."
+      },
+      {
+        "role": "assistant",
+        "text": "Kayıtlara geçti."
+      },
+      {
+        "role": "user",
+        "text": "Tansiyonu ölçen kişi kimdi?"
+      }
+    ],
+    "expected": "Eylem-kişi bağlaması üzerinden gönderim Pelin. →",
+    "active": "[Muayene_Eden = Kemal Bey], [Tansiyon_Ölçen = Pelin]",
+    "stale": "Yok",
+    "reason": "İki kişinin de görev kaydı geçerlidir, soru yalnızca ilgili eylemin öznesini çeker.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.8",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Önce Tarık aradı, hemen peşinden Burcu mesaj attı."
+      },
+      {
+        "role": "assistant",
+        "text": "İkisi de ulaşmış."
+      },
+      {
+        "role": "user",
+        "text": "İlk ulaşan kimdi?"
+      }
+    ],
+    "expected": "Zamansal sıra gönderimi Tarık. →",
+    "active": "[İlk_Ulaşan/Arayan = Tarık], [İkinci_Ulaşan/Mesaj_Atan = Burcu]",
+    "stale": "Yok",
+    "reason": "Burcu'nun mesaj attığı bilgisi geçerlidir; zamansal sorgu Tarık'ı seçer.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.9",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Babam Caner'i çağırdı ama kardeşim Sinan geldi."
+      },
+      {
+        "role": "assistant",
+        "text": "Öyle mi oldu?"
+      },
+      {
+        "role": "user",
+        "text": "Evet. Peki babam kimi çağırmıştı?"
+      }
+    ],
+    "expected": "Niyet/eylem ayrımı ile gönderim Caner'i. →",
+    "active": "[Çağrılan = Caner], [Gelen = Sinan]",
+    "stale": "Yok",
+    "reason": "Karşıt tuzak: \"Ama Sinan geldi\" bir düzeltme (overwrite) değildir; gerçekte iki ayrı olay (çağrılma vs. gelme) vardır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.10",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Dosyayı Melis'ten alıp Kaan'a verdim."
+      },
+      {
+        "role": "assistant",
+        "text": "Devir tamamlanmış."
+      },
+      {
+        "role": "user",
+        "text": "Dosya şu an onda yani, kimde?"
+      }
+    ],
+    "expected": "Durum sonucu ve \"onda\" zamiriyle son alıcıyı seçme → Kaan'da.",
+    "active": "[Önceki_Sahip = Melis], [Güncel_Sahip = Kaan]",
+    "stale": "[Dosya_Konumu: Melis -> Kaan (Transfer)]",
+    "reason": "Melis'in dosyayı verdiği tarihsel bilgi olarak kalır, ancak \"onda\" zamiri güncel zilyet olan Kaan'a gider.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.11",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sabah Kadıköy'deydim, öğlen Beşiktaş'a geçtim."
+      },
+      {
+        "role": "assistant",
+        "text": "Karşıya geçmişsin."
+      },
+      {
+        "role": "user",
+        "text": "Oradan da vapura bindim. Nereden vapura bindim?"
+      }
+    ],
+    "expected": "\"Oradan\" zamirinin en son bulunulan konuma bağlanması → Beşiktaş'tan.",
+    "active": "[Sabah_Konum = Kadıköy], [Öğlen_Konum / Vapur_Biniş = Beşiktaş]",
+    "stale": "Yok",
+    "reason": "Sabah Kadıköy'de olunduğu bilgisi değişmemiştir; mekânsal zamir son aktif konumu seçer.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.12",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Annem Bursa'da yaşıyor, ablam ise Antalya'da."
+      },
+      {
+        "role": "assistant",
+        "text": "İkisi de güzel şehir."
+      },
+      {
+        "role": "user",
+        "text": "İlk dediğim yere bilet bakıyorum, nereye yani?"
+      }
+    ],
+    "expected": "Söylem sırası gönderimi Bursa'ya. →",
+    "active": "[Anne_Konum = Bursa], [Abla_Konum = Antalya], [Bilet_Hedefi = Bursa]",
+    "stale": "Yok",
+    "reason": "Ablanın Antalya'da yaşadığı bilgisi geçerlidir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.13",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kütüphane üçüncü katta, kantin giriş katta."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamamdır."
+      },
+      {
+        "role": "user",
+        "text": "Çay içmek için hangisine ineyim?"
+      }
+    ],
+    "expected": "Dünya bilgisi / işlev uyumu ile gönderim (\"inmek + çay\") → Giriş kattaki kantine.",
+    "active": "[Kütüphane = 3. Kat], [Kantin = Giriş Kat]",
+    "stale": "Yok",
+    "reason": "Her iki yerin konumu da sabittir; anlamsal çerçeve kantini seçer.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.14",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kargo Trabzon'dan çıktı, Sivas üzerinden Kayseri'ye varacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Rotayı anladım."
+      },
+      {
+        "role": "user",
+        "text": "Son durağı neresi?"
+      }
+    ],
+    "expected": "Rota hedefini seçme Kayseri. →",
+    "active": "[Çıkış = Trabzon], [Aktarma = Sivas], [Varış = Kayseri]",
+    "stale": "Yok",
+    "reason": "Çıkış ve aktarma noktaları rotanın geçerli parçalarıdır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.15",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Evimiz markete yakın ama okula uzak."
+      },
+      {
+        "role": "assistant",
+        "text": "Alışveriş için rahatmış."
+      },
+      {
+        "role": "user",
+        "text": "Uzak olana yürüyerek gitmek zor oluyor. Nereye gitmek zor?"
+      }
+    ],
+    "expected": "Sıfat tabanlı gönderim (\"uzak olan\") Okula. →",
+    "active": "[Market = Yakın], [Okul = Uzak]",
+    "stale": "Yok",
+    "reason": "Marketin yakınlığı korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.16",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çekmecede makas ve yapıştırıcı var. Kesmek için olanı uzatır mısın?"
+      },
+      {
+        "role": "assistant",
+        "text": "Tabii."
+      },
+      {
+        "role": "user",
+        "text": "Neyi istedim senden?"
+      }
+    ],
+    "expected": "İşlevsel gönderim (\"kesmek için olan\") Makası. →",
+    "active": "[Çekmecedekiler = Makas, Yapıştırıcı], [İstenen = Makas]",
+    "stale": "Yok",
+    "reason": "Yapıştırıcı hâlâ çekmecededir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.17",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Önce gözlük denedim, sonra şapka taktım."
+      },
+      {
+        "role": "assistant",
+        "text": "Hangisi yakıştı?"
+      },
+      {
+        "role": "user",
+        "text": "Sonuncusunu satın aldım. Neyi aldım?"
+      }
+    ],
+    "expected": "Sıralı zamir gönderimi (\"sonuncusu\") Şapkayı. →",
+    "active": "[Denenen = Gözlük, Şapka], [Satın_Alınan = Şapka]",
+    "stale": "Yok",
+    "reason": "Gözlüğün denendiği olgusu silinmez, satın alma şapkaya bağlanır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.18",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Fırına tepsi sürdüm, ocağa da tencere koydum."
+      },
+      {
+        "role": "assistant",
+        "text": "Yemekler pişiyor."
+      },
+      {
+        "role": "user",
+        "text": "Ocaktakinin altını kıs. Neyin altını kısacaksın?"
+      }
+    ],
+    "expected": "Bulunma haliyle gönderim (\"ocaktaki\") Tencerenin. →",
+    "active": "[Fırında = Tepsi], [Ocakta = Tencere]",
+    "stale": "Yok",
+    "reason": "Fırındaki tepsi pişmeye devam etmektedir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.19",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Elimde telefon ve cüzdan vardı, cüzdanı cebime koydum."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi, düşmesin."
+      },
+      {
+        "role": "user",
+        "text": "Elimde kalan nedir?"
+      }
+    ],
+    "expected": "Küme farkı / dışlama yoluyla gönderim Telefon. →",
+    "active": "[Elde = Telefon], [Cepte = Cüzdan]",
+    "stale": "[Cüzdan_Konumu: El -> Cep]",
+    "reason": "Telefonun konumu hiç değişmediği için elde kalmıştır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E2.20",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çaydanlık kaynıyor, cezve henüz ısınmadı."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Kaynayanı ocaktan alalım. Hangisini?"
+      }
+    ],
+    "expected": "Durum sıfatıyla gönderim (\"kaynayan\") Çaydanlığı. →",
+    "active": "[Kaynayan = Çaydanlık], [Isınmayan = Cezve]",
+    "stale": "Yok",
+    "reason": "Cezvenin durumu korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.1",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Koli 18 kilo geldi."
+      },
+      {
+        "role": "assistant",
+        "text": "18 kilo olarak yazdım."
+      },
+      {
+        "role": "user",
+        "text": "Pardon, tartı kaymış, 21 kiloymuş."
+      },
+      {
+        "role": "assistant",
+        "text": "Düzelttim."
+      },
+      {
+        "role": "user",
+        "text": "Koli kaç kilo?"
+      }
+    ],
+    "expected": "Düzeltilmiş ağırlığı sorgulama 21 kilo. →",
+    "active": "[Koli_Ağırlık = 21 kilo]",
+    "stale": "[Koli_Ağırlık = 18 kilo (Hatalı ölçüm)]",
+    "reason": "Nesnenin kendisi (\"koli\") ve birimi (\"kilo\") aynı kaldığı için korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.2",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Bize 4 sandalye lazım."
+      },
+      {
+        "role": "assistant",
+        "text": "4 sandalye ayarlıyorum."
+      },
+      {
+        "role": "user",
+        "text": "Onun yerine 6 olsun, misafir artacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamamdır."
+      },
+      {
+        "role": "user",
+        "text": "Kaç sandalye ayarlıyorsun?"
+      }
+    ],
+    "expected": "İkame edilen sayıyı sorgulama 6 sandalye. →",
+    "active": "[Sandalye_Sayısı = 6]",
+    "stale": "[Sandalye_Sayısı = 4]",
+    "reason": "İhtiyaç duyulan nesne (sandalye) korunur; \"onun yerine\" ifadesi 4'ün üzerine 6 eklemez (10 olmaz), 4'ü silip 6 yazar.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.3",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Saat 9'da buluşuyoruz."
+      },
+      {
+        "role": "assistant",
+        "text": "Kaydettim."
+      },
+      {
+        "role": "user",
+        "text": "Yok hayır, 9 değil 10'da buluşacağız."
+      },
+      {
+        "role": "assistant",
+        "text": "Güncelledim."
+      },
+      {
+        "role": "user",
+        "text": "Saat kaçta buluşuyoruz?"
+      }
+    ],
+    "expected": "Güncel saati sorgulama Saat 10'da. →",
+    "active": "[Buluşma_Saati = 10]",
+    "stale": "[Buluşma_Saati = 9]",
+    "reason": "Buluşma eylemi geçerlidir; yalnızca saat yuvası değişmiştir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.4",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Fatura 340 lira gelmiş."
+      },
+      {
+        "role": "assistant",
+        "text": "Anladım."
+      },
+      {
+        "role": "user",
+        "text": "Yanlış faturaya bakmışım, 290 liraymış."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi, daha azmış."
+      },
+      {
+        "role": "user",
+        "text": "Fatura ne kadarmış?"
+      }
+    ],
+    "expected": "Doğru fatura tutarını sorgulama 290 lira. →",
+    "active": "[Fatura_Tutarı = 290 lira]",
+    "stale": "[Fatura_Tutarı = 340 lira]",
+    "reason": "Açık \"değil\" kelimesi olmasa da \"yanlış faturaya bakmışım\" ifadesi önceki sayıyı geçersiz kılar.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.5",
+    "header": "Alan: Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İndirim oranı yüzde 15."
+      },
+      {
+        "role": "assistant",
+        "text": "Yüzde 15 uyguluyorum."
+      },
+      {
+        "role": "user",
+        "text": "Müdür şimdi aradı, yüzde 25'e çıkardılar."
+      },
+      {
+        "role": "assistant",
+        "text": "Harika."
+      },
+      {
+        "role": "user",
+        "text": "Güncel indirim oranı yüzde kaç?"
+      }
+    ],
+    "expected": "Yeni oranı sorgulama Yüzde 25. →",
+    "active": "[İndirim_Oranı = %25]",
+    "stale": "[İndirim_Oranı = %15 (Eski oran)]",
+    "reason": "\"Yüzde 25'e çıkardılar\" ifadesi ekleme ( ) değil, hedef 15 + 25 = 40 değer güncellemesidir (\"-e çıkarmak\").",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.6",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Perdeleri gri seçtik."
+      },
+      {
+        "role": "assistant",
+        "text": "Gri not alındı."
+      },
+      {
+        "role": "user",
+        "text": "Vazgeçtim, gri çok boğucu olur, krem olsun."
+      },
+      {
+        "role": "assistant",
+        "text": "Krem olarak değiştirdim."
+      },
+      {
+        "role": "user",
+        "text": "Perdeler ne renk olacak?"
+      }
+    ],
+    "expected": "Güncel rengi sorgulama Krem. →",
+    "active": "[Perde_Rengi = Krem]",
+    "stale": "[Perde_Rengi = Gri]",
+    "reason": "Nesne (perde) korunur; ikinci cümlede \"gri\" kelimesi tekrar geçse de eleştiri bağlamındadır, seçilen renk kremdir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.7",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Arabası siyah sanıyordum."
+      },
+      {
+        "role": "assistant",
+        "text": "Öyle mi?"
+      },
+      {
+        "role": "user",
+        "text": "Dün gördüm, füme rengiymiş aslında."
+      },
+      {
+        "role": "assistant",
+        "text": "Yakın tonlar."
+      },
+      {
+        "role": "user",
+        "text": "Arabası ne renkmiş?"
+      }
+    ],
+    "expected": "Gerçek rengi sorgulama Füme. →",
+    "active": "[Araba_Rengi = Füme]",
+    "stale": "[Araba_Rengi = Siyah (Yanlış sanı)]",
+    "reason": "\"Sanıyordum ... aslında ...-miş\" kalıbı epistemik (bilgisel) düzeltmedir; ilk bilgiyi düşürür.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.8",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Başlığı kırmızı yazalım."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Ya da dur, yeşil yapalım daha dikkat çeker."
+      },
+      {
+        "role": "assistant",
+        "text": "Yeşil yapıyorum."
+      },
+      {
+        "role": "user",
+        "text": "Başlığı ne renk yapıyoruz?"
+      }
+    ],
+    "expected": "Son karar verilen rengi sorgulama Yeşil. →",
+    "active": "[Başlık_Rengi = Yeşil]",
+    "stale": "[Başlık_Rengi = Kırmızı]",
+    "reason": "\"Ya da dur\" söylem işaretçisi önceki komutu durdurup yenisini yazar.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.9",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kazağın mor olanını ayırttım."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel."
+      },
+      {
+        "role": "user",
+        "text": "Mağazayı aradım, mor kalmamış, turuncu ayırttım ben de."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi yapmışsın."
+      },
+      {
+        "role": "user",
+        "text": "Hangi renk kazak ayırttım?"
+      }
+    ],
+    "expected": "Güncel ayrılan rengi sorgulama Turuncu. →",
+    "active": "[Ayrılan_Kazak_Rengi = Turuncu]",
+    "stale": "[Ayrılan_Kazak_Rengi = Mor (Stokta yok)]",
+    "reason": "Kazak nesnesi ve ayırtma eylemi korunur; stok engeli nedeniyle renk güncellenir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.10",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Dosya kapağı pembe."
+      },
+      {
+        "role": "assistant",
+        "text": "Kaydettim."
+      },
+      {
+        "role": "user",
+        "text": "Dilim sürçtü, pembe değil lila."
+      },
+      {
+        "role": "assistant",
+        "text": "Düzelttim."
+      },
+      {
+        "role": "user",
+        "text": "Dosya kapağı ne renk?"
+      }
+    ],
+    "expected": "Düzeltilen rengi sorgulama Lila. →",
+    "active": "[Kapak_Rengi = Lila]",
+    "stale": "[Kapak_Rengi = Pembe]",
+    "reason": "\"Dilim sürçtü\" doğrudan konuşma onarımıdır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.11",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Pikniği Belgrad Ormanı'nda yapacağız."
+      },
+      {
+        "role": "assistant",
+        "text": "Çok güzel."
+      },
+      {
+        "role": "user",
+        "text": "Yağmur riski varmış, Polonezköy'deki kapalı alana aldık."
+      },
+      {
+        "role": "assistant",
+        "text": "Daha güvenli olmuş."
+      },
+      {
+        "role": "user",
+        "text": "Piknik nerede yapılacak?"
+      }
+    ],
+    "expected": "Yeni mekânı sorgulama Polonezköy'de (kapalı alanda). →",
+    "active": "[Piknik_Yeri = Polonezköy]",
+    "stale": "[Piknik_Yeri = Belgrad Ormanı]",
+    "reason": "Etkinlik (piknik) korunur, yer yuvası güncellenir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.12",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kargoyu ev adresime gönderin."
+      },
+      {
+        "role": "assistant",
+        "text": "Ev adresinizi seçtim."
+      },
+      {
+        "role": "user",
+        "text": "Pardon, evde kimse yok, iş yerime gelsin."
+      },
+      {
+        "role": "assistant",
+        "text": "İş yeri olarak değiştirdim."
+      },
+      {
+        "role": "user",
+        "text": "Kargo nereye gelecek?"
+      }
+    ],
+    "expected": "Güncel teslimat yerini sorgulama İş yerine. →",
+    "active": "[Teslimat_Yeri = İş yeri]",
+    "stale": "[Teslimat_Yeri = Ev]",
+    "reason": "Kargo gönderimi devam etmektedir, yalnızca varış noktası değişmiştir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.13",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Konferans Salon A'da başlayacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Son dakika duyurusu geldi, Salon C'ye taşımışlar."
+      },
+      {
+        "role": "assistant",
+        "text": "Haber verdiğin iyi oldu."
+      },
+      {
+        "role": "user",
+        "text": "Konferans hangi salonda?"
+      }
+    ],
+    "expected": "Taşınan salonu sorgulama Salon C. →",
+    "active": "[Konferans_Yeri = Salon C]",
+    "stale": "[Konferans_Yeri = Salon A]",
+    "reason": "Konferans etkinliği sabittir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.14",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Tatilde Muğla'ya gidiyoruz."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi tatiller."
+      },
+      {
+        "role": "user",
+        "text": "Oteller dolmuş, rotayı Çanakkale'ye çevirdik."
+      },
+      {
+        "role": "assistant",
+        "text": "Orası da harikadır."
+      },
+      {
+        "role": "user",
+        "text": "Tatile nereye gidiyoruz?"
+      }
+    ],
+    "expected": "Güncel tatil rotasını sorgulama Çanakkale'ye. →",
+    "active": "[Tatil_Yeri = Çanakkale]",
+    "stale": "[Tatil_Yeri = Muğla]",
+    "reason": "\"Rotayı çevirdik\" deyimi yer değiştirme operatörüdür.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.15",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Cüzdanımı mutfakta unuttum."
+      },
+      {
+        "role": "assistant",
+        "text": "Gidip bakalım."
+      },
+      {
+        "role": "user",
+        "text": "Hah buldum, mutfakta değilmiş antredeymiş."
+      },
+      {
+        "role": "assistant",
+        "text": "Sevindim bulduğuna."
+      },
+      {
+        "role": "user",
+        "text": "Cüzdan neredeymiş?"
+      }
+    ],
+    "expected": "Gerçek konumu sorgulama Antrede. →",
+    "active": "[Cüzdan_Konumu = Antre]",
+    "stale": "[Cüzdan_Konumu = Mutfak]",
+    "reason": "Aranan nesne (cüzdan) aynıdır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.16",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "İçecek olarak ayran alayım."
+      },
+      {
+        "role": "assistant",
+        "text": "Bir ayran yazıyorum."
+      },
+      {
+        "role": "user",
+        "text": "Boğazım ağrıyor gerçi, ayranı iptal et, su ver."
+      },
+      {
+        "role": "assistant",
+        "text": "Su olarak değiştirdim."
+      },
+      {
+        "role": "user",
+        "text": "İçecek ne alıyorum?"
+      }
+    ],
+    "expected": "Güncel içeceği sorgulama Su. →",
+    "active": "[İçecek = Su]",
+    "stale": "[İçecek = Ayran]",
+    "reason": "Açık iptal ve yeni atama bir aradadır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.17",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Hediye olarak saat aldık."
+      },
+      {
+        "role": "assistant",
+        "text": "Şık bir hediye."
+      },
+      {
+        "role": "user",
+        "text": "Fişiyle gidip parfümle değiştirdik sonra."
+      },
+      {
+        "role": "assistant",
+        "text": "Onu da beğenir."
+      },
+      {
+        "role": "user",
+        "text": "Sonuçta ne hediye almış olduk?"
+      }
+    ],
+    "expected": "Değişim sonrası nesneyi sorgulama Parfüm. →",
+    "active": "[Hediye = Parfüm]",
+    "stale": "[Hediye = Saat (İade edildi)]",
+    "reason": "Zaman akışı içinde fiziksel değişim (\"... ile değiştirdik\") eski nesneyi geçersiz kılar.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.18",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Tahtayı silgiyle temizle."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Silgi çok kirliymiş, ıslak mendil kullan onun yerine."
+      },
+      {
+        "role": "assistant",
+        "text": "Anlaşıldı."
+      },
+      {
+        "role": "user",
+        "text": "Tahtayı neyle temizleyeceğim?"
+      }
+    ],
+    "expected": "Güncel temizlik aracını sorgulama Islak mendille. →",
+    "active": "[Temizlik_Aracı = Islak mendil], [Hedef = Tahta]",
+    "stale": "[Temizlik_Aracı = Silgi]",
+    "reason": "Temizlenecek hedef (tahta) korunur, yalnızca araç değişir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.19",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Balkona koltuk koyacağız."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel olur."
+      },
+      {
+        "role": "user",
+        "text": "Ölçtük sığmadı, tabure koymaya karar verdik."
+      },
+      {
+        "role": "assistant",
+        "text": "Yer açılır hem."
+      },
+      {
+        "role": "user",
+        "text": "Balkona ne koyacağız?"
+      }
+    ],
+    "expected": "Yeni eşyayı sorgulama Tabure. →",
+    "active": "[Balkon_Eşyası = Tabure]",
+    "stale": "[Balkon_Eşyası = Koltuk (Sığmadı)]",
+    "reason": "Konum (balkon) korunur, nesne sığmadığı için düşer.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E3.20",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kahvaltıda poğaça yiyeceğim."
+      },
+      {
+        "role": "assistant",
+        "text": "Afiyet olsun."
+      },
+      {
+        "role": "user",
+        "text": "Fırından sıcak börek çıktı, poğaçadan vazgeçip börek aldım."
+      },
+      {
+        "role": "assistant",
+        "text": "Sıcak sıcak iyi gider."
+      },
+      {
+        "role": "user",
+        "text": "Ne aldım yemek için?"
+      }
+    ],
+    "expected": "Alınan yiyeceği sorgulama Börek. →",
+    "active": "[Yiyecek = Börek]",
+    "stale": "[Yiyecek = Poğaça]",
+    "reason": "Öğün bağlamı korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.1",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Pantolon siyah, gömlek mavi olsun."
+      },
+      {
+        "role": "assistant",
+        "text": "Siyah pantolon ve mavi gömlek not edildi."
+      },
+      {
+        "role": "user",
+        "text": "Gömleği beyaz yapalım, daha resmi dursun."
+      },
+      {
+        "role": "assistant",
+        "text": "Güncelledim."
+      },
+      {
+        "role": "user",
+        "text": "Pantolon ve gömlek ne renk oldu şimdi?"
+      }
+    ],
+    "expected": "Korunan pantolon ile güncellenen gömleği birlikte bildirme → Pantolon siyah, gömlek beyaz.",
+    "active": "[Pantolon = Siyah], [Gömlek = Beyaz]",
+    "stale": "[Gömlek = Mavi]",
+    "reason": "Güncelleme açıkça \"gömleği\" nesnesine hedeflenmiştir; pantolon yuvasına hiçbir atıf yoktur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.2",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Mutfak dolapları yeşil, tezgah gri olacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel uyum."
+      },
+      {
+        "role": "user",
+        "text": "Dolap renginden emin olamadık, ahşap rengine çevirdik."
+      },
+      {
+        "role": "assistant",
+        "text": "O da sıcak durur."
+      },
+      {
+        "role": "user",
+        "text": "Tezgahın rengi neydi?"
+      }
+    ],
+    "expected": "Değişmeyen yuvayı sorgulama Gri. →",
+    "active": "[Dolap = Ahşap rengi], [Tezgah = Gri]",
+    "stale": "[Dolap = Yeşil]",
+    "reason": "Kritik test: Son turda \"ahşap rengi\" konuşulmuş olsa da soru değişmeyen \"tezgah\" yuvasını sormaktadır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.3",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Logonun yazısı lacivert, arka planı sarı."
+      },
+      {
+        "role": "assistant",
+        "text": "Kaydettim."
+      },
+      {
+        "role": "user",
+        "text": "Arka plan çok göz aldı, onu açık gri yap."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamamdır."
+      },
+      {
+        "role": "user",
+        "text": "Yazı ve arka plan renkleri nedir?"
+      }
+    ],
+    "expected": "İki yuvanın son durumu Yazı lacivert, arka plan açık gri. →",
+    "active": "[Yazı = Lacivert], [Arka_Plan = Açık gri]",
+    "stale": "[Arka_Plan = Sarı]",
+    "reason": "\"Onu\" zamiri bir önceki cümlenin öznesi olan \"arka plan\"a gider; yazı rengi korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.4",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çatı kiremit rengi, panjurlar kahverengi."
+      },
+      {
+        "role": "assistant",
+        "text": "Klasik bir görünüm."
+      },
+      {
+        "role": "user",
+        "text": "Panjurları yeşile boyamaya karar verdik."
+      },
+      {
+        "role": "assistant",
+        "text": "Yakışır."
+      },
+      {
+        "role": "user",
+        "text": "Çatı ne renkti, panjurlar ne renk oldu?"
+      }
+    ],
+    "expected": "Birleşik durum sorgusu Çatı kiremit rengi, panjurlar → yeşil.",
+    "active": "[Çatı = Kiremit rengi], [Panjur = Yeşil]",
+    "stale": "[Panjur = Kahverengi]",
+    "reason": "Yalnızca panjur boyanmaktadır, çatıya müdahale edilmemiştir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.5",
+    "header": "Alan: Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Halı krem, koltuklar turkuaz."
+      },
+      {
+        "role": "assistant",
+        "text": "Ferah bir salon."
+      },
+      {
+        "role": "user",
+        "text": "Çocuklar kirletir diye halıyı füme aldık."
+      },
+      {
+        "role": "assistant",
+        "text": "Mantıklı."
+      },
+      {
+        "role": "user",
+        "text": "Koltuklar ne renkti?"
+      }
+    ],
+    "expected": "Korunan koltuk rengini sorgulama Turkuaz. →",
+    "active": "[Halı = Füme], [Koltuklar = Turkuaz]",
+    "stale": "[Halı = Krem]",
+    "reason": "Kirlenme gerekçesi ve değişim yalnızca halı içindir; koltuklar turkuaz kalır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.6",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Şoför Hasan, muavin de İlker olacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Ekip tamam."
+      },
+      {
+        "role": "user",
+        "text": "İlker izin aldı, muavinliğe Yasin geçti."
+      },
+      {
+        "role": "assistant",
+        "text": "Geçmiş olsun, düzelttim."
+      },
+      {
+        "role": "user",
+        "text": "Şoför ve muavin kimler?"
+      }
+    ],
+    "expected": "Korunan şoför ve yeni muavini bildirme Şoför Hasan, → muavin Yasin.",
+    "active": "[Şoför = Hasan], [Muavin = Yasin]",
+    "stale": "[Muavin = İlker]",
+    "reason": "Görev değişimi yalnızca muavinlik rolünde gerçekleşmiştir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.7",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Yemeği Seda yapacak, bulaşığı Onur yıkayacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Adil işbölümü."
+      },
+      {
+        "role": "user",
+        "text": "Seda'nın işi çıktı, yemeği ben devraldım, yani Тolga."
+      },
+      {
+        "role": "assistant",
+        "text": "Kolay gelsin Tolga."
+      },
+      {
+        "role": "user",
+        "text": "Bulaşığı kim yıkayacaktı?"
+      }
+    ],
+    "expected": "Korunan bulaşık görevlisini sorgulama Onur. →",
+    "active": "[Yemek = Tolga], [Bulaşık = Onur]",
+    "stale": "[Yemek = Seda]",
+    "reason": "Yemek görevi el değiştirse de Onur'un bulaşık görevi sabit kalmıştır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.8",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Davetiyeyi Ece tasarladı, baskıya Fırat götürecek."
+      },
+      {
+        "role": "assistant",
+        "text": "Süper."
+      },
+      {
+        "role": "user",
+        "text": "Fırat'ın arabası bozulmuş, baskıya Cenk götürecek."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamamdır."
+      },
+      {
+        "role": "user",
+        "text": "Tasarımı kim yapmıştı, baskıya kim götürüyor?"
+      }
+    ],
+    "expected": "İki rolün durumu Tasarımı Ece yaptı, baskıya Cenk → götürüyor.",
+    "active": "[Tasarımcı = Ece], [Baskı_Sorumlusu = Cenk]",
+    "stale": "[Baskı_Sorumlusu = Fırat]",
+    "reason": "Tasarım tamamlanmış bir iştir ve Ece'ye aittir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.9",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kaleci Volkan, forvet Barış."
+      },
+      {
+        "role": "assistant",
+        "text": "Kadroyu yazdım."
+      },
+      {
+        "role": "user",
+        "text": "Hoca kaleye Mert'i koydu son anda."
+      },
+      {
+        "role": "assistant",
+        "text": "Sürpriz olmuş."
+      },
+      {
+        "role": "user",
+        "text": "Forvette kim var, kalede kim var?"
+      }
+    ],
+    "expected": "Kadro durumu Forvette Barış, kalede Mert var. →",
+    "active": "[Kaleci = Mert], [Forvet = Barış]",
+    "stale": "[Kaleci = Volkan]",
+    "reason": "Değişiklik yalnızca kale mevkiindedir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.10",
+    "header": "Alan: Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Gitarı Bora çalıyor, davulda Tuna var."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel grup."
+      },
+      {
+        "role": "user",
+        "text": "Tuna gruptan ayrıldı, davula Arda geldi."
+      },
+      {
+        "role": "assistant",
+        "text": "Yeni davulcu hayırlı olsun."
+      },
+      {
+        "role": "user",
+        "text": "Gitarı kim çalıyordu?"
+      }
+    ],
+    "expected": "Değişmeyen üyeyi sorgulama Bora. →",
+    "active": "[Gitar = Bora], [Davul = Arda]",
+    "stale": "[Davul = Tuna]",
+    "reason": "Davulcu değişimi gitaristi etkilemez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.11",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Nikah Şişli'de, düğün yemeği Sarıyer'de olacak."
+      },
+      {
+        "role": "assistant",
+        "text": "İki ayrı yer, not ettim."
+      },
+      {
+        "role": "user",
+        "text": "Restoran sorun çıkardı, yemeği Beykoz'a aldık."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi ki çözülmüş."
+      },
+      {
+        "role": "user",
+        "text": "Nikah ve yemek nerede şimdi?"
+      }
+    ],
+    "expected": "İki etkinliğin yerleri Nikah Şişli'de, yemek Beykoz'da. →",
+    "active": "[Nikah_Yeri = Şişli], [Yemek_Yeri = Beykoz]",
+    "stale": "[Yemek_Yeri = Sarıyer]",
+    "reason": "Yalnızca restoran (yemek yeri) değişmiştir, nikah dairesi Şişli'de kalmıştır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.12",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Uçak Ankara'dan kalkıp İzmir'e inecek."
+      },
+      {
+        "role": "assistant",
+        "text": "Rotayı kaydettim."
+      },
+      {
+        "role": "user",
+        "text": "Sis yüzünden inişi Dalaman'a yönlendirmişler."
+      },
+      {
+        "role": "assistant",
+        "text": "Yolcular için zor."
+      },
+      {
+        "role": "user",
+        "text": "Uçak nereden kalkmıştı?"
+      }
+    ],
+    "expected": "Korunan kalkış yerini sorgulama Ankara'dan. →",
+    "active": "[Kalkış = Ankara], [İniş = Dalaman]",
+    "stale": "[İniş = İzmir]",
+    "reason": "Yönlendirme yalnızca iniş noktasını değiştirir; kalkış gerçekleşmiştir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.13",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Yazın Edirne'ye, kışın Kars'a gideceğiz."
+      },
+      {
+        "role": "assistant",
+        "text": "Harika plan."
+      },
+      {
+        "role": "user",
+        "text": "Yaz planını değiştirdik, Sinop'a gidiyoruz."
+      },
+      {
+        "role": "assistant",
+        "text": "Karadeniz güzel olur."
+      },
+      {
+        "role": "user",
+        "text": "Kışın nereye gidecektik, yazın nereye?"
+      }
+    ],
+    "expected": "İki mevsimin planı Kışın Kars'a, yazın Sinop'a. →",
+    "active": "[Yaz_Rotası = Sinop], [Kış_Rotası = Kars]",
+    "stale": "[Yaz_Rotası = Edirne]",
+    "reason": "\"Yaz planını değiştirdik\" kapsamı daraltır; kış planı (Kars) korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.14",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Merkez ofis Levent'te, depo Tuzla'da."
+      },
+      {
+        "role": "assistant",
+        "text": "Anlaşıldı."
+      },
+      {
+        "role": "user",
+        "text": "Depoyu Gebze'ye taşıdık geçen ay."
+      },
+      {
+        "role": "assistant",
+        "text": "Daha geniş yerdir."
+      },
+      {
+        "role": "user",
+        "text": "Merkez ofis neredeydi?"
+      }
+    ],
+    "expected": "Değişmeyen ofis konumunu sorgulama Levent'te. →",
+    "active": "[Merkez_Ofis = Levent], [Depo = Gebze]",
+    "stale": "[Depo = Tuzla]",
+    "reason": "Taşınan yalnızca depodur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.15",
+    "header": "Alan: Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Pasaport yatak odasında, biletler salonda."
+      },
+      {
+        "role": "assistant",
+        "text": "Unutmamak lazım."
+      },
+      {
+        "role": "user",
+        "text": "Biletleri de antredeki vestiyere koydum az önce."
+      },
+      {
+        "role": "assistant",
+        "text": "Çıkarken kolay olur."
+      },
+      {
+        "role": "user",
+        "text": "Pasaport ve biletler nerede?"
+      }
+    ],
+    "expected": "İki nesnenin konumu Pasaport yatak odasında, biletler → antrede (vestiyerde).",
+    "active": "[Pasaport_Yeri = Yatak odası], [Bilet_Yeri = Antre/Vestiyer]",
+    "stale": "[Bilet_Yeri = Salon]",
+    "reason": "Dikkat tuzağı: \"Biletleri de...\" ifadesindeki \"de\" bağlacı pasaportun yanına konduğunu değil, eylem dizisine ek yapıldığını anlatır; hedef açıkça antredir, pasaport yatak odasında kalır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.16",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Ana yemekte köfte, tatlı olarak sütlaç var."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel menü."
+      },
+      {
+        "role": "user",
+        "text": "Sütlaç bitmiş, tatlıyı baklava yaptılar."
+      },
+      {
+        "role": "assistant",
+        "text": "O da güzel."
+      },
+      {
+        "role": "user",
+        "text": "Ana yemek ve tatlı ne oldu?"
+      }
+    ],
+    "expected": "Menü durumu Ana yemek köfte, tatlı baklava. →",
+    "active": "[Ana_Yemek = Köfte], [Tatlı = Baklava]",
+    "stale": "[Tatlı = Sütlaç]",
+    "reason": "Yalnızca tatlı yuvası güncellenmiştir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.17",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sağ elimde poşet, sol elimde şemsiye var."
+      },
+      {
+        "role": "assistant",
+        "text": "Ellerin doluymuş."
+      },
+      {
+        "role": "user",
+        "text": "Poşeti bırakıp sağ elime çantayı aldım."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Sol elimde ne var?"
+      }
+    ],
+    "expected": "Korunan sol el nesnesini sorgulama Şemsiye. →",
+    "active": "[Sağ_El = Çanta], [Sol_El = Şemsiye]",
+    "stale": "[Sağ_El = Poşet]",
+    "reason": "Değişim yalnızca sağ elde yapılmıştır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.18",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Masaya defter ve tükenmez kalem koydum."
+      },
+      {
+        "role": "assistant",
+        "text": "Hazırsın."
+      },
+      {
+        "role": "user",
+        "text": "Tükenmez yazmıyor, onu kaldırıp kurşun kalem koydum."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi ettin."
+      },
+      {
+        "role": "user",
+        "text": "Masada neler var şimdi?"
+      }
+    ],
+    "expected": "Güncel masa üstü listesi Defter ve kurşun kalem. →",
+    "active": "[Masa_1 = Defter], [Masa_2 = Kurşun kalem]",
+    "stale": "[Masa_2 = Tükenmez kalem]",
+    "reason": "Defter hiç kaldırılmamıştır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.19",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sabah kahve, akşam ıhlamur içerim."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel alışkanlık."
+      },
+      {
+        "role": "user",
+        "text": "Doktor kafeini yasakladı, sabahları artık süt içiyorum."
+      },
+      {
+        "role": "assistant",
+        "text": "Sağlığın için iyi."
+      },
+      {
+        "role": "user",
+        "text": "Akşam ne içiyordum, sabah ne içiyorum?"
+      }
+    ],
+    "expected": "İki zaman diliminin içeceği Akşam ıhlamur, sabah süt. →",
+    "active": "[Sabah_İçeceği = Süt], [Akşam_İçeceği = Ihlamur]",
+    "stale": "[Sabah_İçeceği = Kahve]",
+    "reason": "Kafein yasağı ıhlamuru etkilemez, yalnızca sabah kahvesini sütle değiştirir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "E4.20",
+    "header": "Alan: Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kavanoza un, kutuya şeker doldurdum."
+      },
+      {
+        "role": "assistant",
+        "text": "Düzenli olmuş."
+      },
+      {
+        "role": "user",
+        "text": "Kutudaki şekeri boşaltıp pirinç koydum içine."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamamdır."
+      },
+      {
+        "role": "user",
+        "text": "Kavanozda ne vardı?"
+      }
+    ],
+    "expected": "Değişmeyen kabın içeriğini sorgulama Un. →",
+    "active": "[Kavanoz = Un], [Kutu = Pirinç]",
+    "stale": "[Kutu = Şeker]",
+    "reason": "İşlem kutu üzerinde yapılmıştır, kavanoz korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D1",
+    "header": "Görülmemiş: İlişki 1 (Koruma) + Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Toplantı Eskişehir'de yapılacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Kaydettim."
+      },
+      {
+        "role": "user",
+        "text": "Trenle gitmek çok keyifli olur aslında."
+      },
+      {
+        "role": "assistant",
+        "text": "Evet, hızlı tren rahat."
+      },
+      {
+        "role": "user",
+        "text": "Toplantı hangi şehirdeydi?"
+      }
+    ],
+    "expected": "Yer bilgisini koruma Eskişehir'de. →",
+    "active": "[Toplantı_Yeri = Eskişehir]",
+    "stale": "Yok",
+    "reason": "Ulaşım aracı sohbeti toplantı yerini değiştirmez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D2",
+    "header": "Görülmemiş: İlişki 1 (Koruma) + Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kedi koltuğun altına saklandı."
+      },
+      {
+        "role": "assistant",
+        "text": "Korkmuş olmalı."
+      },
+      {
+        "role": "user",
+        "text": "Balkon kapısı rüzgardan çarptı çünkü."
+      },
+      {
+        "role": "assistant",
+        "text": "Ondandır."
+      },
+      {
+        "role": "user",
+        "text": "Kedi nereye saklanmıştı?"
+      }
+    ],
+    "expected": "Çeldirici mekân (\"balkon\") varken ilk mekânı koruma → Koltuğun altına.",
+    "active": "[Kedi_Konumu = Koltuğun altı], [Ses_Kaynağı = Balkon kapısı]",
+    "stale": "Yok",
+    "reason": "Balkon kapısı olayın nedenidir, kedinin saklandığı yer değildir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D3",
+    "header": "Görülmemiş: İlişki 1 (Koruma) + Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Anahtarı eczanede unuttum."
+      },
+      {
+        "role": "assistant",
+        "text": "Hemen dönüp alalım."
+      },
+      {
+        "role": "user",
+        "text": "Yok ya, şimdi kapalıdır, yarın sabah giderim."
+      },
+      {
+        "role": "assistant",
+        "text": "Sen bilirsin."
+      },
+      {
+        "role": "user",
+        "text": "Anahtarı nerede unutmuştum?"
+      }
+    ],
+    "expected": "\"Yok ya\" ünlemine rağmen yeri koruma Eczanede. →",
+    "active": "[Anahtar_Yeri = Eczane]",
+    "stale": "Yok",
+    "reason": "\"Yok ya\" asistanın \"hemen dönelim\" önerisini reddeder, eczane bilgisini değil.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D4",
+    "header": "Görülmemiş: İlişki 1 (Koruma) + Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Koli garajda duruyor."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Çatı katı çok tozlu diye oraya çıkarmadım."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi düşünmüşsün."
+      },
+      {
+        "role": "user",
+        "text": "Koli nerede duruyor?"
+      }
+    ],
+    "expected": "Olumsuzlanan çeldirici yere (\"oraya / çatı katı\") kapılmadan koruma Garajda. →",
+    "active": "[Koli_Yeri = Garaj]",
+    "stale": "Yok",
+    "reason": "Çatı katına çıkarmadığı belirtilmiştir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D5",
+    "header": "Görülmemiş: İlişki 2 (Gönderim) + Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Elimde turuncu ve mor kalem var. İlk söylediğimle başlığı yazacağım."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel seçim."
+      },
+      {
+        "role": "user",
+        "text": "Başlığı hangi renkle yazacağım?"
+      }
+    ],
+    "expected": "Sıra gönderimini görmediği renk alanında uygulama → Turuncu.",
+    "active": "[Kalemler = Turuncu, Mor], [Başlık_Rengi = Turuncu]",
+    "stale": "Yok",
+    "reason": "Mor kalem hâlâ eldeki kalemlerden biridir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D6",
+    "header": "Görülmemiş: İlişki 2 (Gönderim) + Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Önceki evimiz yeşildi, yeni taşındığımız ev ise beyaz."
+      },
+      {
+        "role": "assistant",
+        "text": "Hayırlı olsun."
+      },
+      {
+        "role": "user",
+        "text": "Şimdikinin boyası çok ferah. Hangi renkten bahsediyorum?"
+      }
+    ],
+    "expected": "Zamansal/durumsal zamirle (\"şimdiki\") rengi seçme → Beyaz.",
+    "active": "[Eski_Ev = Yeşil], [Yeni_Ev = Beyaz]",
+    "stale": "Yok",
+    "reason": "Eski evin rengi geçmiş bilgi olarak geçerlidir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D7",
+    "header": "Görülmemiş: İlişki 2 (Gönderim) + Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Gömlek lacivert, kravat gümüş rengi."
+      },
+      {
+        "role": "assistant",
+        "text": "Çok uyumlu."
+      },
+      {
+        "role": "user",
+        "text": "Boyuna takılanın rengi neydi?"
+      }
+    ],
+    "expected": "Dolaylı nesne tanımıyla renk seçme Gümüş rengi. →",
+    "active": "[Gömlek = Lacivert], [Kravat = Gümüş rengi]",
+    "stale": "Yok",
+    "reason": "Gömleğin lacivertliği korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D8",
+    "header": "Görülmemiş: İlişki 2 (Gönderim) + Renk]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çantada kırmızı elma ve sarı limon var. Ekşi olanın rengi nedir?"
+      }
+    ],
+    "expected": "Özellik gönderimi üzerinden renk çekme Sarı. →",
+    "active": "[Elma = Kırmızı], [Limon = Sarı]",
+    "stale": "Yok",
+    "reason": "Elmanın rengi değişmemiştir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D9",
+    "header": "Görülmemiş: İlişki 3 (Tekli Güncelleme) + Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Paketi Kerem teslim alacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Kerem olarak not ettim."
+      },
+      {
+        "role": "user",
+        "text": "Pardon, Kerem şehir dışında, Berk teslim alacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Düzelttim."
+      },
+      {
+        "role": "user",
+        "text": "Paketi kim teslim alacak?"
+      }
+    ],
+    "expected": "Görmediği kişi alanında tekli üzerine yazma Berk. →",
+    "active": "[Alıcı = Berk]",
+    "stale": "[Alıcı = Kerem]",
+    "reason": "Paket teslim alma eylemi korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D10",
+    "header": "Görülmemiş: İlişki 3 (Tekli Güncelleme) + Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Nöbete Aslı kalacak sanıyordum."
+      },
+      {
+        "role": "assistant",
+        "text": "Öyle görünüyordu."
+      },
+      {
+        "role": "user",
+        "text": "Listeye baktım, Nihan yazılıymış."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi ki bakmışsın."
+      },
+      {
+        "role": "user",
+        "text": "Nöbete kim kalacak?"
+      }
+    ],
+    "expected": "Epistemik kişi güncellemesi Nihan. →",
+    "active": "[Nöbetçi = Nihan]",
+    "stale": "[Nöbetçi = Aslı]",
+    "reason": "Nöbet görevi geçerlidir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D11",
+    "header": "Görülmemiş: İlişki 3 (Tekli Güncelleme) + Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Arabayı amcam kullanacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Amcamın gözü ağrıyor, onun yerine dayım geçti direksiyona."
+      },
+      {
+        "role": "assistant",
+        "text": "Geçmiş olsun."
+      },
+      {
+        "role": "user",
+        "text": "Arabayı kim kullanıyor?"
+      }
+    ],
+    "expected": "\"Onun yerine\" kalıbını kişiye aktarma Dayın (Dayısı). →",
+    "active": "[Sürücü = Dayı]",
+    "stale": "[Sürücü = Amca]",
+    "reason": "Araç kullanma eylemi devam etmektedir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D12",
+    "header": "Görülmemiş: İlişki 3 (Tekli Güncelleme) + Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Başrolü Haluk oynayacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Harika."
+      },
+      {
+        "role": "user",
+        "text": "Sözleşmede anlaşamadılar, Haluk değil Engin oynayacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Yeni başrol belli oldu."
+      },
+      {
+        "role": "user",
+        "text": "Başrol kimde?"
+      }
+    ],
+    "expected": "\"X değil Y\" yapısını kişide kullanma Engin'de. →",
+    "active": "[Başrol = Engin]",
+    "stale": "[Başrol = Haluk]",
+    "reason": "Rol yuvası korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D13",
+    "header": "Görülmemiş: İlişki 4 (Kısmi Güncelleme) + Sayı] (En Kritik Matematik Testi)",
+    "turns": [
+      {
+        "role": "user",
+        "text": "3 ekmek ve 2 süt alacağım."
+      },
+      {
+        "role": "assistant",
+        "text": "3 ekmek, 2 süt yazdım."
+      },
+      {
+        "role": "user",
+        "text": "Misafir gelecek, ekmek 5 olsun."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamamdır."
+      },
+      {
+        "role": "user",
+        "text": "Kaç ekmek ve kaç süt alacağım?"
+      }
+    ],
+    "expected": "Sütü bozmadan yalnızca ekmeği güncelleme 5 ekmek ve → 2 süt.",
+    "active": "[Ekmek = 5], [Süt = 2]",
+    "stale": "[Ekmek = 3]",
+    "reason": "Yalnızca ekmek miktarı güncellenmiştir; süt sayısı korunmalıdır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D14",
+    "header": "Görülmemiş: İlişki 4 (Kısmi Güncelleme) + Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Gömlek 400 lira, kemer 150 lira."
+      },
+      {
+        "role": "assistant",
+        "text": "Toplam 550 lira."
+      },
+      {
+        "role": "user",
+        "text": "Pardon, kemerin etiketini yanlış okumuşum, 100 liraymış."
+      },
+      {
+        "role": "assistant",
+        "text": "Daha iyi."
+      },
+      {
+        "role": "user",
+        "text": "Gömlek kaç liraydı, toplam ne oldu şimdi?"
+      }
+    ],
+    "expected": "Korunan gömlek fiyatıyla yeni kemer fiyatını toplama → Gömlek 400 lira, toplam 500 lira.",
+    "active": "[Gömlek = 400], [Kemer = 100], [Toplam = 500]",
+    "stale": "[Kemer = 150], [Eski_Toplam = 550]",
+    "reason": "Etiket hatası yalnızca kemere aittir; gömlek (400) korunur ama eski toplam (550) kemere bağlı olduğu için yeniden hesaplanır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D15",
+    "header": "Görülmemiş: İlişki 4 (Kısmi Güncelleme) + Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Otobüs 14'te kalkıyor, 3 saat sürüyor."
+      },
+      {
+        "role": "assistant",
+        "text": "17'de varırsın."
+      },
+      {
+        "role": "user",
+        "text": "Sefer gecikti, kalkışı 15'e aldılar."
+      },
+      {
+        "role": "assistant",
+        "text": "Anladım."
+      },
+      {
+        "role": "user",
+        "text": "Yolculuk kaç saat sürecekti?"
+      }
+    ],
+    "expected": "Değişmeyen süreyi sorgulama 3 saat. →",
+    "active": "[Kalkış = 15], [Süre = 3 saat], [Varış = 18]",
+    "stale": "[Kalkış = 14], [Varış = 17]",
+    "reason": "Kalkış saatinin gecikmesi yolun süresini (3 saat) değiştirmez.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D16",
+    "header": "Görülmemiş: İlişki 4 (Kısmi Güncelleme) + Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kısa kenar 10 santim, uzun kenar 25 santim."
+      },
+      {
+        "role": "assistant",
+        "text": "Kaydettim."
+      },
+      {
+        "role": "user",
+        "text": "Uzun kenarı 20 santime indirdik."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Kısa ve uzun kenar kaç santim şimdi?"
+      }
+    ],
+    "expected": "İki sayısal yuvanın güncel durumu Kısa kenar 10 santim, → uzun kenar 20 santim.",
+    "active": "[Kısa_Kenar = 10], [Uzun_Kenar = 20]",
+    "stale": "[Uzun_Kenar = 25]",
+    "reason": "\"20 santime indirdik\" çıkarma ( ) değil yeni değer 25 −20 = 5 atamasıdır; kısa kenar (10) korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D17",
+    "header": "Çift 1A - Üzerine Yazma]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sepette 40 liralık peynir var."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Yok, 60 liralık peynir var."
+      },
+      {
+        "role": "assistant",
+        "text": "Anlaşıldı."
+      },
+      {
+        "role": "user",
+        "text": "Sepette kaç liralık peynir var?"
+      }
+    ],
+    "expected": "Onarım 60 liralık. →",
+    "active": "[Peynir = 60]",
+    "stale": "[Peynir = 40]",
+    "reason": "\"Yok\" önceki değeri siler.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D18",
+    "header": "Çift 1B - Birikimli Koruma]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sepette 40 liralık peynir var."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Bir de 60 liralık peynir var."
+      },
+      {
+        "role": "assistant",
+        "text": "Anlaşıldı."
+      },
+      {
+        "role": "user",
+        "text": "Sepette toplam kaç liralık peynir var?"
+      }
+    ],
+    "expected": "İki bilgiyi de koruyup birleştirme 100 liralık. →",
+    "active": "[Peynir_1 = 40], [Peynir_2 = 60], [Toplam = 100]",
+    "stale": "Yok",
+    "reason": "\"Bir de\" bağlacı eski peyniri silmez, ikinci bir kalem ekler.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D19",
+    "header": "Çift 2A - \"O\" Zamiri Güncel Odağa Gider]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çantayı vestiyere bıraktım, montu dolaba astım."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Onu geri getirir misin? Neyi getireceksin?"
+      }
+    ],
+    "expected": "Son nesneye gönderim Montu. →",
+    "active": "[Çanta = Vestiyer], [Mont = İsteniyor]",
+    "stale": "Yok",
+    "reason": "Kısıtlayıcı sıfat olmadığında yakın odak (mont) seçilir, çanta vestiyerde kalır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D20",
+    "header": "Çift 2B - Bağlamsal Fiil Zamiri İlk Nesneye Çeker]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Çantayı vestiyere bıraktım, montu dolaba astım."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Fermuarından cüzdanımı çıkaracağım, onu getirir misin? Neyi getireceksin?"
+      }
+    ],
+    "expected": "Cüzdan taşıma/fermuar bağlamı veya açık ipucu (Not: Montun da fermuarı olabileceği için burada ek ipucu): \"Vestiyerdekini getirir misin? Neyi?\" Çantayı. →",
+    "active": "[Çanta = İsteniyor], [Mont = Dolapta]",
+    "stale": "Yok",
+    "reason": "Konum eki (\"vestiyerdeki\") yakınlık kuralını ezer.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D21",
+    "header": "Çift 3A - \"Tamam\" Onay İfadesidir (No-Op)]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Duvar rengi mavi olsun."
+      },
+      {
+        "role": "assistant",
+        "text": "Mavi harika durur."
+      },
+      {
+        "role": "user",
+        "text": "Tamam, mavi kalsın o zaman."
+      },
+      {
+        "role": "assistant",
+        "text": "Kaydettim."
+      },
+      {
+        "role": "user",
+        "text": "Duvar ne renk?"
+      }
+    ],
+    "expected": "Koruma Mavi. →",
+    "active": "[Duvar = Mavi]",
+    "stale": "Yok",
+    "reason": "\"Tamam\" mevcut durumu onaylar.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D22",
+    "header": "Çift 3B - \"Tamam ... Ama\" Geçersiz Kılma Öncüsüdür]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Duvar rengi mavi olsun."
+      },
+      {
+        "role": "assistant",
+        "text": "Mavi harika durur."
+      },
+      {
+        "role": "user",
+        "text": "Tamam güzel durur da odayı karartır, sarı yapalım biz."
+      },
+      {
+        "role": "assistant",
+        "text": "Sarı olarak değiştirdim."
+      },
+      {
+        "role": "user",
+        "text": "Duvar ne renk?"
+      }
+    ],
+    "expected": "Güncelleme Sarı. →",
+    "active": "[Duvar = Sarı]",
+    "stale": "[Duvar = Mavi]",
+    "reason": "Kritik ayrım: Cümle \"Tamam güzel durur\" diye başlasa da (imtiyazlı kabul / concession), \"da ... yapalım\" kısmı maviyi reddeder.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D23",
+    "header": "Çift 4A - Kısmi Değişim]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Masada çatal ve kaşık var."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Kaşığı alıp bıçak koydum."
+      },
+      {
+        "role": "assistant",
+        "text": "Oldu."
+      },
+      {
+        "role": "user",
+        "text": "Masada ne var?"
+      }
+    ],
+    "expected": "Çatalı koruma Çatal ve bıçak. →",
+    "active": "[Masa = Çatal, Bıçak]",
+    "stale": "[Kaşık]",
+    "reason": "Yalnızca kaşık alınmıştır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D24",
+    "header": "Çift 4B - Tam Değişim (\"İkisini de\")]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Masada çatal ve kaşık var."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "İkisini de alıp tabak koydum."
+      },
+      {
+        "role": "assistant",
+        "text": "Oldu."
+      },
+      {
+        "role": "user",
+        "text": "Masada ne var?"
+      }
+    ],
+    "expected": "İki yuvayı birden boşaltıp yenisini yazma Tabak. →",
+    "active": "[Masa = Tabak]",
+    "stale": "[Çatal, Kaşık]",
+    "reason": "\"İkisini de\" çoğul gönderimi iki nesneyi birden geçersiz kılar.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D25",
+    "header": "Çift 5A - Çıktıya Gönderim]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "70 liraya 30 lira ekle."
+      },
+      {
+        "role": "assistant",
+        "text": "100 lira yapar."
+      },
+      {
+        "role": "user",
+        "text": "Şimdi 20 çıkar. Kaç kaldı?"
+      }
+    ],
+    "expected": "Sonuçtan (100) çıkarma 80 lira. →",
+    "active": "[Son_Tutar = 80]",
+    "stale": "[Önceki_Toplam = 100 (Güncellendi)]",
+    "reason": "Eksiltili işlem varsayılan olarak son çıktıya uygulanır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D26",
+    "header": "Çift 5B - Girdiye Gönderim]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "70 liraya 30 lira ekle."
+      },
+      {
+        "role": "assistant",
+        "text": "100 lira yapar."
+      },
+      {
+        "role": "user",
+        "text": "Baştaki sayıdan 20 çıkar. Kaç kaldı?"
+      }
+    ],
+    "expected": "İlk girdiden (70) çıkarma 50 lira. →",
+    "active": "[İlk_Girdi = 70], [İlk_Toplam = 100], [Yeni_Sonuç = 50]",
+    "stale": "Yok",
+    "reason": "\"Baştaki sayı\" açık gönderimi 100'ü atlayıp 70'i seçer.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D27",
+    "header": "Yeni Sözcükler + Devrik Cümle - Güncelleme]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Zümrüt yeşili olsun kaftanın kumaşı."
+      },
+      {
+        "role": "assistant",
+        "text": "Not ettim."
+      },
+      {
+        "role": "user",
+        "text": "Vazgeçtim ben o tondan, kehribar rengine karar kıldık."
+      },
+      {
+        "role": "assistant",
+        "text": "Değiştirdim."
+      },
+      {
+        "role": "user",
+        "text": "Ne renk oldu kaftan?"
+      }
+    ],
+    "expected": "Devrik yapıda nadir renk güncellemesi Kehribar rengi. →",
+    "active": "[Kaftan_Rengi = Kehribar]",
+    "stale": "[Kaftan_Rengi = Zümrüt yeşili]",
+    "reason": "Nesne (\"kaftan\") devrik özne olarak korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D28",
+    "header": "Yeni Sözcükler + Dolaylı Onarım - Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Laboratuvara beherglas sipariş ettik."
+      },
+      {
+        "role": "assistant",
+        "text": "Kaydedildi."
+      },
+      {
+        "role": "user",
+        "text": "Asistan yanlış kod girmiş, erlenmayer gelecekmiş meğer."
+      },
+      {
+        "role": "assistant",
+        "text": "Düzeltiyorum."
+      },
+      {
+        "role": "user",
+        "text": "Laboratuvara ne gelecek?"
+      }
+    ],
+    "expected": "Bilimsel terimlerle güncelleme (pointer-copy mekanizmasının karakter kopyalama testi) Erlenmayer. →",
+    "active": "[Sipariş = Erlenmayer]",
+    "stale": "[Sipariş = Beherglas]",
+    "reason": "Hedef yer (laboratuvar) korunur; model bu kelimeleri hiç görmemiş olsa bile pointer-copy ile doğru yuvayı kopyalamalıdır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D29",
+    "header": "Devrik ve Örtük Anlatım - Kısmi Güncelleme]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kuzey cepheye ardıç, güney cepheye sedir diktik."
+      },
+      {
+        "role": "assistant",
+        "text": "Harika."
+      },
+      {
+        "role": "user",
+        "text": "Kurudu maalesef kuzeydekiler, yerlerine çam fidanı ektik."
+      },
+      {
+        "role": "assistant",
+        "text": "İyi yapmışsınız."
+      },
+      {
+        "role": "user",
+        "text": "Güneyde ve kuzeyde hangi ağaçlar var?"
+      }
+    ],
+    "expected": "Gönderimli kısmi güncelleme (\"kuzeydekiler\" = ardıç çam) → Güneyde sedir, kuzeyde çam. →",
+    "active": "[Kuzey = Çam], [Güney = Sedir]",
+    "stale": "[Kuzey = Ardıç (Kurudu)]",
+    "reason": "İki aşamalı çıkarım gerekir: \"Kuzeydekiler\" önce \"ardıç\"a bağlanır, sonra \"çam\" ile ezilir; sedir korunur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D30",
+    "header": "Soru Biçiminde Düzeltme - Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Koli başına 24 adet kavanoz sığıyor."
+      },
+      {
+        "role": "assistant",
+        "text": "24 adet, tamam."
+      },
+      {
+        "role": "user",
+        "text": "24 mü dedim ben? 16 sığıyor yahu, aklım karışmış."
+      },
+      {
+        "role": "assistant",
+        "text": "Olur öyle, 16 yaptım."
+      },
+      {
+        "role": "user",
+        "text": "Koliye kaç kavanoz sığıyor?"
+      }
+    ],
+    "expected": "Retorik soruyla kendi kendini düzeltme 16. →",
+    "active": "[Kapasite = 16]",
+    "stale": "[Kapasite = 24]",
+    "reason": "\"24 mü dedim?\" gerçek bir soru değil, hata fark etme ünlemidir.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D31",
+    "header": "Olumsuzlama Üzerinden Seçim - Kişi]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Nöbet listesinde Çağrı ile Irmak kaldı."
+      },
+      {
+        "role": "assistant",
+        "text": "İki aday var."
+      },
+      {
+        "role": "user",
+        "text": "Çağrı'nın raporlu olduğu ortaya çıktı, nöbet ötekine kaldı."
+      },
+      {
+        "role": "assistant",
+        "text": "Anlaşıldı."
+      },
+      {
+        "role": "user",
+        "text": "Nöbeti kim tutacak?"
+      }
+    ],
+    "expected": "\"Öteki\" zamiri ve eleme yoluyla seçim Irmak. →",
+    "active": "[Nöbetçi = Irmak], [Raporlu = Çağrı]",
+    "stale": "[Nöbet_Adayı = Çağrı]",
+    "reason": "İki kişilik kümeden biri elenince \"öteki\" zorunlu olarak Irmak'ı seçer.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D32",
+    "header": "Deyimsel Koruma - Yer]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Düğün Midyat'ta olacak."
+      },
+      {
+        "role": "assistant",
+        "text": "Çok güzel."
+      },
+      {
+        "role": "user",
+        "text": "Mardin merkezde yapsak mı diye bir laf geçti ama kimse yanaşmadı."
+      },
+      {
+        "role": "assistant",
+        "text": "Eski kararda kalındı yani."
+      },
+      {
+        "role": "user",
+        "text": "Düğün nerede olacak?"
+      }
+    ],
+    "expected": "Reddedilen öneriyi yok sayıp ilk yeri koruma Midyat'ta. →",
+    "active": "[Düğün_Yeri = Midyat]",
+    "stale": "[Öneri = Mardin merkez (Kabul görmedi)]",
+    "reason": "Çok güçlü tuzak: Yeni bir yer adı atılmış ancak \"kimse yanaşmadı\" ile bu güncelleme reddedilmiştir; eski değer korunmalıdır.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D33",
+    "header": "Oransal Gönderim - Sayı]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Kumbarada 120 lira vardı, içine 40 lira daha attım."
+      },
+      {
+        "role": "assistant",
+        "text": "160 lira oldu."
+      },
+      {
+        "role": "user",
+        "text": "Sonradan eklediğim paranın çeyreği kaç lira?"
+      }
+    ],
+    "expected": "Eylem zamanlı gönderim (eklenen = 40) + bölme 10 lira. →",
+    "active": "[Başlangıç = 120], [Eklenen = 40], [Toplam = 160]",
+    "stale": "Yok",
+    "reason": "Kumbaradaki 160 lira değişmemiştir, yalnızca eklenen miktar üzerinden yan soru sorulmuştur.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D34",
+    "header": "Üçlü Yuva Takibi - Nesne]",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Üst rafta ansiklopedi, orta rafta roman, alt rafta dergi duruyor."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "Orta raftakini alıp yerine sözlük koydum."
+      },
+      {
+        "role": "assistant",
+        "text": "Düzenlendi."
+      },
+      {
+        "role": "user",
+        "text": "Raflarda sırayla neler var?"
+      }
+    ],
+    "expected": "Üç yuvadan ortadakini güncelleyip diğer ikisini koruma → Üstte ansiklopedi, ortada sözlük, altta dergi.",
+    "active": "[Üst = Ansiklopedi], [Orta = Sözlük], [Alt = Dergi]",
+    "stale": "[Orta = Roman]",
+    "reason": "Eğitimde ikili yuvalar gören modelin üçlü yuvaya ölçeklenme (scaling) testi.",
+    "ambiguity": ""
+  },
+  {
+    "id": "D35",
+    "header": "Belirsiz Gönderim - Eşit Ağırlıklı İki Sayı] ⚠️ Yoruma Açık",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Defter 40 lira, kalemlik 60 lira."
+      },
+      {
+        "role": "assistant",
+        "text": "Toplam 100 lira."
+      },
+      {
+        "role": "user",
+        "text": "Pardon, onun fiyatı 50 liraymış."
+      }
+    ],
+    "expected": "Tahmin yürütmemeli \"Defterin fiyatı mı 50 lira, yoksa → kalemliğin mi?\"",
+    "active": "[Defter = 40?], [Kalemlik = 60?], [Askıda_Düzeltme = 50]",
+    "stale": "",
+    "reason": "",
+    "ambiguity": ""
+  },
+  {
+    "id": "D36",
+    "header": "Belirsiz Gönderim - Simetrik Kişiler] ⚠️ Yoruma Açık",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Sinan da Burak da toplantıya geç kaldı."
+      },
+      {
+        "role": "assistant",
+        "text": "Kötü olmuş."
+      },
+      {
+        "role": "user",
+        "text": "Müdür onu uyarmış. Kimi uyardı?"
+      }
+    ],
+    "expected": "Belirsizliği bildirme \"Sinan'ı mı yoksa Burak'ı mı → uyardığı konuşmadan anlaşılmıyor.\"",
+    "active": "",
+    "stale": "",
+    "reason": "",
+    "ambiguity": ""
+  },
+  {
+    "id": "D37",
+    "header": "Belirsiz Kapsam - İndirim Hedefi] ⚠️ Yoruma Açık",
+    "turns": [
+      {
+        "role": "user",
+        "text": "200 liralık yemek söyledik, 40 lira da getirme ücreti var."
+      },
+      {
+        "role": "assistant",
+        "text": "240 lira yapıyor."
+      },
+      {
+        "role": "user",
+        "text": "Yüzde 10 indirim kuponum var, düş bakalım kaç oluyor?"
+      }
+    ],
+    "expected": "İki yorumu belirtme veya sorma \"Kupon yalnızca yemek → tutarına mı (220 lira olur), yoksa getirme ücreti dahil toplama mı (216 lira olur) uygulanacak?\"",
+    "active": "",
+    "stale": "",
+    "reason": "",
+    "ambiguity": ""
+  },
+  {
+    "id": "D38",
+    "header": "Belirsiz Operatör - Ekleme mi Değiştirme mi?] ⚠️ Yoruma Açık",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Masaya 2 bardak su koydum."
+      },
+      {
+        "role": "assistant",
+        "text": "Tamam."
+      },
+      {
+        "role": "user",
+        "text": "3 bardak olsun."
+      }
+    ],
+    "expected": "Birincil yorum Toplam 3 bardak (veya teyit: \"Toplam 3 bardağa mı tamamlayalım?\").",
+    "active": "",
+    "stale": "",
+    "reason": "",
+    "ambiguity": ""
+  },
+  {
+    "id": "D39",
+    "header": "Belirsiz Nesne Hedefi - Renk Güncellemesi] ⚠️ Yoruma Açık",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Şapkası ve atkısı kırmızıydı."
+      },
+      {
+        "role": "assistant",
+        "text": "Güzel takım."
+      },
+      {
+        "role": "user",
+        "text": "Yıkayınca rengi solup pembeye dönmüş. Neyin rengi pembeye döndü?"
+      }
+    ],
+    "expected": "\"Şapkanın mı, atkının mı, yoksa ikisinin birden mi solduğu belirsiz.\"",
+    "active": "",
+    "stale": "",
+    "reason": "",
+    "ambiguity": ""
+  },
+  {
+    "id": "D40",
+    "header": "Belirsiz \"Diğeri\" Gönderimi - Üçlü Küme] ⚠️ Yoruma Açık",
+    "turns": [
+      {
+        "role": "user",
+        "text": "Masada elma, armut ve muz var. Elmayı yedim."
+      },
+      {
+        "role": "assistant",
+        "text": "Afiyet olsun."
+      },
+      {
+        "role": "user",
+        "text": "Diğerini de çantama koydum. Neyi çantama koydum?"
+      }
+    ],
+    "expected": "\"Geriye armut ve muz kaldığı için hangisini çantana koyduğun belli değil.\"",
+    "active": "",
+    "stale": "",
+    "reason": "",
+    "ambiguity": ""
+  }
+]

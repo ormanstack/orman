@@ -1,0 +1,9 @@
+# Kanıtın Uyumu
+
+96 eşleştirilmiş tohum, 9 senaryo, 0/4/8 kesin başlangıç etiketi; 2.592 dünya, 4 yöntem × 4 checkpoint = 41.472 ölçüm. 88 tamamen ayrık final girdisi. Python + NumPy.
+
+Yöntemler: affine kapalı banka; affine + rastgele etiket null; affine + üç hazır ikinci derece etkileşim bankası; geniş + null. Aynı gözlemler; hesaplama ve önsel eşit değil. Null önseli 0,25; geniş bankada iki yapı ailesine eşit önsel. Kaynak hata oranı grid üzerinde marjinalleştirilir; bağımsız veya tam kopya grafiği karışımı. Null altında latent etiketler bağımsız Bernoulli(0,5), kaynak oranları ortak; tüm kaynak cevapları ortak olasılıkla marjinalleştirilir. Kısmi kopya model dışında. Model bankası kesin etiketlerle çelişirse 0,5 fallback, ayrı contradiction alanı. Modelin hiç cevap verememesini doğrulukla karıştırma.
+
+Öncelikli karşılaştırmalar (çalıştırmadan önce): 4 ve 8 anchor, 32 destek girdisi, eşleştirilmiş tohum bootstrap: (1) random-truth ve random-sources ayrı ayrı expanded-null vs expanded: yüksek güvenli yanlışların tüm final sorularına oranı, Brier, kapsama; (2) quadratic-known expanded-null vs closed-null: final doğruluk ve kapsama; (3) quadratic-outside ve two-interactions: null eklemenin yanlış güvene etkisi ve gerçek öğrenilebilir ama temsil dışı yapıya yönelik sınırlama; (4) clean/noisy maliyeti: expanded-null vs expanded; (5) partial-copy OOD ve exact-copy ayrı. 0 anchor teorik simetri kontrolü, başarı sayılmaz. Null posterioru, kapsama ve seçici hata birlikte raporlanır. Null yüksekse evrensel öğrenilemezlik sonucu çıkarılmaz; random-sources ile random-truth farklı fakat gözlemsel olarak ayırt edilemeyebilir. 96 bağımsız tohum, 2592 bağımsız gözlem değil. Sonuçları görmeden eşikleri değiştirme. Doğal Türkçe yok, yeni kural türleri hazır.
+
+`python run.py --self-test` 27 dünya; normal çalıştırma `python run.py fresh --steps 4 --output orman-kanitin-uyumu.json`. Süre sınırı yok. Tam deney burada çalıştırılmadı.

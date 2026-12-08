@@ -1,0 +1,35 @@
+{
+  "title": "Kanıtın Uyumu",
+  "question": "Gözlemler bilinen kurallarla açıklanamıyorsa rastgele bilgi ile yeni kuralı ayırabilir miyiz?",
+  "experiment": "96 tohum × 9 senaryo × 3 temiz örnek bütçesi, 4 yöntem ve 4 ölçüm. Aynı gözlemlerle kapalı veya genişletilmiş kural bankası, rastgele etiket modeli var/yok.",
+  "next": "Öğrenilebilirlik ve model yeterliliği ayrımını kontrol et; sonra Türkçe rol/ek dünyasına taşı.",
+  "runners": [
+    {
+      "method": "Kural yeterliliği ve rastgelelik",
+      "guided": true,
+      "expected": 2592
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "expanded",
+    "metrics": [
+      {
+        "id": "expanded",
+        "label": "Geniş + rastgele model doğruluğu"
+      },
+      {
+        "id": "closed",
+        "label": "Kapalı kural doğruluğu"
+      },
+      {
+        "id": "coverage",
+        "label": "Yüksek güvenli kapsama"
+      },
+      {
+        "id": "falseaccept",
+        "label": "Yüksek güvenli yanlış oranı"
+      }
+    ]
+  }
+}

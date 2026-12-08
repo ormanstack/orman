@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "night-mini-3-revised",
+  "label": "Gece Vardiyası III · Öğrenmenin Dayanıklılığı",
+  "entrypoint": "run.py",
+  "report": "orman-night-mini-3.json",
+  "steps": 89000,
+  "total": 160
+}

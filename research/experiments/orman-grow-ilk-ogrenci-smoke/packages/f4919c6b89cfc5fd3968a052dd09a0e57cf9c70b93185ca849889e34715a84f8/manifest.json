@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow — İlk Öğrenci (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-ilk-ogrenci-smoke/packages/f4919c6b89cfc5fd3968a052dd09a0e57cf9c70b93185ca849889e34715a84f8/part-0001.zip",
+      "sha256": "f4919c6b89cfc5fd3968a052dd09a0e57cf9c70b93185ca849889e34715a84f8",
+      "size": 27494
+    }
+  ],
+  "schema": 1,
+  "sha256": "f4919c6b89cfc5fd3968a052dd09a0e57cf9c70b93185ca849889e34715a84f8",
+  "size": 27494
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "curiosity_run.py",
+  "id": "grow-curiosity-1",
+  "label": "Merak Operasyonu · Grow Smoke",
+  "report": "orman-grow-curiosity.json",
+  "steps": 800,
+  "total": 25
+}

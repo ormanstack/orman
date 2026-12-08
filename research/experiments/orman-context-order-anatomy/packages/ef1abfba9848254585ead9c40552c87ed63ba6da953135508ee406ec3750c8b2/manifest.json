@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Sıranın Anatomisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-order-anatomy/packages/ef1abfba9848254585ead9c40552c87ed63ba6da953135508ee406ec3750c8b2/part-0001.zip",
+      "sha256": "ef1abfba9848254585ead9c40552c87ed63ba6da953135508ee406ec3750c8b2",
+      "size": 69628
+    }
+  ],
+  "schema": 1,
+  "sha256": "ef1abfba9848254585ead9c40552c87ed63ba6da953135508ee406ec3750c8b2",
+  "size": 69628
+}

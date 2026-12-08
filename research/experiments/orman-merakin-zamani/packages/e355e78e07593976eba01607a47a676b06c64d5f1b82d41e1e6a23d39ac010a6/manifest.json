@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Merakın Zamanı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-zamani/packages/e355e78e07593976eba01607a47a676b06c64d5f1b82d41e1e6a23d39ac010a6/part-0001.zip",
+      "sha256": "e355e78e07593976eba01607a47a676b06c64d5f1b82d41e1e6a23d39ac010a6",
+      "size": 7183
+    }
+  ],
+  "schema": 1,
+  "sha256": "e355e78e07593976eba01607a47a676b06c64d5f1b82d41e1e6a23d39ac010a6",
+  "size": 7183
+}

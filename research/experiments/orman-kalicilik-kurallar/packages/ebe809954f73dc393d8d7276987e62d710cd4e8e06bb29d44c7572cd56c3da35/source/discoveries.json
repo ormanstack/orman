@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "İlişkilerin Matematiği",
+    "source": "orman-iliskilerin-matematigi.json.zip",
+    "sha256": "0cbac81c0785ce30ab9b6471cd193701236222cdadf7c288486bb4766dcdd8ff",
+    "report_sha256": "70f01a911cbf97a9d2d184fe717f438a6af8470b0222a8b72b45e1f586a4e62b",
+    "research_kind": "derinleştirme",
+    "id": "iliski-mat-capacity",
+    "research_area": "retention",
+    "title": "Bağ kapasitesi boyuta ve kod korelasyonuna bağlı",
+    "summary": "128 ilişki aynı toplam vektörde saklandığında yüksek boyut yardımcı oluyor, ilişkili kodlar başarıyı düşürüyor.",
+    "evidence": "12 seed, 256 aday: bağımsız 256/1024/4096 boyut 130/1536, 774/1536, 1533/1536; ilişkili 70/1536, 351/1536, 1294/1536.",
+    "limitation": "Yapay bipolar kodlar, %25 ortak koordinat; Türkçe n-gram korelasyonunun ölçümü değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "İlişkilerin Matematiği",
+    "source": "orman-iliskilerin-matematigi.json.zip",
+    "sha256": "0cbac81c0785ce30ab9b6471cd193701236222cdadf7c288486bb4766dcdd8ff",
+    "report_sha256": "70f01a911cbf97a9d2d184fe717f438a6af8470b0222a8b72b45e1f586a4e62b",
+    "research_kind": "derinleştirme",
+    "id": "iliski-mat-role",
+    "research_area": "transfer",
+    "title": "Açık rol bağlama sentetik rol terslemeyi çözüyor",
+    "summary": "Verilen rol kodlarıyla doğru varlık geri bulunuyor.",
+    "evidence": "24 koşuda doğru rol karşıt çift 3072/3072; her çift iki soru içeriyor.",
+    "limitation": "Rol kimlikleri ve aday varlıklar önceden verilmiş; metinden rol keşfi değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "İlişkilerin Matematiği",
+    "source": "orman-iliskilerin-matematigi.json.zip",
+    "sha256": "0cbac81c0785ce30ab9b6471cd193701236222cdadf7c288486bb4766dcdd8ff",
+    "report_sha256": "70f01a911cbf97a9d2d184fe717f438a6af8470b0222a8b72b45e1f586a4e62b",
+    "research_kind": "derinleştirme",
+    "id": "iliski-mat-candidate",
+    "research_area": "audit",
+    "title": "Adayı bulmak dönüşümü tam öğrenmek değildir",
+    "summary": "Gürültülü tek örnekten doğru adayı bulma çok yüksek olsa da dönüşüm bitleri hatalı kalabiliyor.",
+    "evidence": "Bağımsız kod, %30 bit gürültüsü, K=1: aday 1536/1536; dönüşüm bit doğruluğu ortalama %69,95.",
+    "limitation": "Doğru çıktı aday sözlüğünde bulunuyor. Bit gürültüsü insan etiketi hatası değil; dönüşüm biçimi verilmiş."
+  }
+]

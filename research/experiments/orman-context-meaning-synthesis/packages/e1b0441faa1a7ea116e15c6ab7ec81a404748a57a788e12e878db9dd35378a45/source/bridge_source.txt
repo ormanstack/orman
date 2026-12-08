@@ -1,0 +1,239 @@
+Atomik dünyadaki %99,9 bağlama ve %92,8 seçici güncelleme başarısını doğal Türkçeye taşımak için, aşağıda **120 eğitim** ve **60 bağımsız sınav** deneyiminden oluşan köprü seti yer almaktadır.
+
+Her grup kendi içinde **atomik yapıya yakın kısa cümlelerden** başlayıp **doğal, devrik, çok turlu ve çoklu sorgulu** ifadelere doğru ilerler. Sınav setinde eğitimde kullanılmayan nesne, kişi, yer, renk ve sayı çiftleri ile yüzeysel benzer / anlamsal karşıt soru çiftleri kullanılmıştır.
+
+---
+
+## BÖLÜM 1: EĞİTİM DENEYİMLERİ (120 DENEYİM)
+
+### Grup 1: Kısa ama Doğal Bağlama ve Ayırma (E1.1 – E1.30)
+
+*(Basit tekil bağlamadan, çoklu nesne ayırmaya ve birlikte sorgulamaya)*
+
+* **E1.1** | **Konuşma:** K: Çantam mavi renkte. A: Tamam. K: Çantam ne renk? | **Cevap:** Mavi. | **Kaynak:** `[Çanta=Mavi]`
+* **E1.2** | **Konuşma:** K: Defter 15 lira tuttu. A: Not ettim. K: Defter kaç liraydı? | **Cevap:** 15 lira. | **Kaynak:** `[Defter=15 lira]`
+* **E1.3** | **Konuşma:** K: Anahtar masanın üstünde duruyor. A: Gördüm. K: Anahtar nerede? | **Cevap:** Masanın üstünde. | **Kaynak:** `[Anahtar=Masanın üstü]`
+* **E1.4** | **Konuşma:** K: Bugün nöbetçi Ahmet. A: Anlaşıldı. K: Nöbetçi kimdi? | **Cevap:** Ahmet. | **Kaynak:** `[Nöbetçi=Ahmet]`
+* **E1.5** | **Konuşma:** K: Sepette 6 elma var. A: Kaydettim. K: Kaç elma var sepette? | **Cevap:** 6 elma. | **Kaynak:** `[Elma=6]`
+* **E1.6** | **Konuşma:** K: Kutu kırmızı, top ise sarı. A: Tamam. K: Kutu ne renk? | **Cevap:** Kırmızı. | **Kaynak:** `[Kutu=Kırmızı]`, `[Top=Sarı]`
+* **E1.7** | **Konuşma:** K: Kutu kırmızı, top ise sarı. A: Tamam. K: Top ne renk? | **Cevap:** Sarı. | **Kaynak:** `[Kutu=Kırmızı]`, `[Top=Sarı]`
+* **E1.8** | **Konuşma:** K: Kalem 10 lira, silgi 4 lira. A: Yazdım. K: Silgi kaç lira? | **Cevap:** 4 lira. | **Kaynak:** `[Kalem=10 lira]`, `[Silgi=4 lira]`
+* **E1.9** | **Konuşma:** K: Ali Ankara'da, Veli İzmir'de yaşıyor. A: Güzel. K: Ali nerede yaşıyor? | **Cevap:** Ankara'da. | **Kaynak:** `[Ali=Ankara]`, `[Veli=İzmir]`
+* **E1.10** | **Konuşma:** K: Bardak rafta, kaşık çekmecede. A: Anladım. K: Kaşık nerede? | **Cevap:** Çekmecede. | **Kaynak:** `[Bardak=Raf]`, `[Kaşık=Çekmece]`
+* **E1.11** | **Konuşma:** K: Kapıyı yeşile boyadık, pencere beyaz kaldı. A: Hoş olmuş. K: Pencere ne renkti? | **Cevap:** Beyaz. | **Kaynak:** `[Kapı=Yeşil]`, `[Pencere=Beyaz]`
+* **E1.12** | **Konuşma:** K: Ekmek 3 tane, süt 2 tane aldım. A: Tamamdır. K: Kaç ekmek aldım? | **Cevap:** 3 tane. | **Kaynak:** `[Ekmek=3]`, `[Süt=2]`
+* **E1.13** | **Konuşma:** K: Sunumu Ayşe, raporu Kemal hazırlıyor. A: Kaydettim. K: Raporu kim hazırlıyor? | **Cevap:** Kemal. | **Kaynak:** `[Sunum=Ayşe]`, `[Rapor=Kemal]`
+* **E1.14** | **Konuşma:** K: Sabah çay, akşam kahve içtim. A: Afiyet olsun. K: Sabah ne içtim? | **Cevap:** Çay. | **Kaynak:** `[Sabah=Çay]`, `[Akşam=Kahve]`
+* **E1.15** | **Konuşma:** K: Büyük kutu 8 kilo, küçük kutu 3 kilo geliyor. A: Tamam. K: Küçük kutu kaç kilo? | **Cevap:** 3 kilo. | **Kaynak:** `[Büyük_Kutu=8 kilo]`, `[Küçük_Kutu=3 kilo]`
+* **E1.16** | **Konuşma:** K: Ceketim siyah ama şapkam gri. A: Güzel uyum. K: Şapkam ne renk? | **Cevap:** Gri. | **Kaynak:** `[Ceket=Siyah]`, `[Şapka=Gri]`
+* **E1.17** | **Konuşma:** K: Kedi koltukta uyuyor, köpek bahçede koşuyor. A: Ne güzel. K: Kedi nerede? | **Cevap:** Koltukta. | **Kaynak:** `[Kedi=Koltuk]`, `[Köpek=Bahçe]`
+* **E1.18** | **Konuşma:** K: Dosya masada, zımba çantada duruyor. A: Aklımda. K: Dosya neredeydi? | **Cevap:** Masada. | **Kaynak:** `[Dosya=Masa]`, `[Zımba=Çanta]`
+* **E1.19** | **Konuşma:** K: Birinci katta market, ikinci katta eczane var. A: Not aldım. K: Eczane kaçıncı katta? | **Cevap:** İkinci katta. | **Kaynak:** `[Market=1. kat]`, `[Eczane=2. kat]`
+* **E1.20** | **Konuşma:** K: Gömlek 200 lira, kravat 50 lira, kemer 80 lira. A: Yazdım. K: Kemer kaç liraydı? | **Cevap:** 80 lira. | **Kaynak:** `[Gömlek=200]`, `[Kravat=50]`, `[Kemer=80]`
+* **E1.21** | **Konuşma:** K: Kutu mavi, top sarı. A: Tamam. K: Kutu ve top ne renk? | **Cevap:** Kutu mavi, top sarı. | **Kaynak:** `[Kutu=Mavi]`, `[Top=Sarı]`
+* **E1.22** | **Konuşma:** K: Kalem 12 lira, defter 25 lira. A: Kaydettim. K: İkisinin fiyatı neydi? | **Cevap:** Kalem 12 lira, defter 25 lira. | **Kaynak:** `[Kalem=12 lira]`, `[Defter=25 lira]`
+* **E1.23** | **Konuşma:** K: Ali Bursa'da, Can Konya'da çalışıyor. A: Anladım. K: İkisi nerede çalışıyor? | **Cevap:** Ali Bursa'da, Can Konya'da. | **Kaynak:** `[Ali=Bursa]`, `[Can=Konya]`
+* **E1.24** | **Konuşma:** K: Masada elma, tabakta armut var. A: Güzel. K: Masada ve tabakta neler var? | **Cevap:** Masada elma, tabakta armut var. | **Kaynak:** `[Masa=Elma]`, `[Tabak=Armut]`
+* **E1.25** | **Konuşma:** K: Kaptanı Murat, kaleciyi Emre seçtik. A: Hayırlı olsun. K: Kaptan ve kaleci kimler? | **Cevap:** Kaptan Murat, kaleci Emre. | **Kaynak:** `[Kaptan=Murat]`, `[Kaleci=Emre]`
+* **E1.26** | **Konuşma:** K: Halı krem rengi, perde lacivert, koltuk gri. A: Çok şık. K: Halı ile koltuk ne renk? | **Cevap:** Halı krem rengi, koltuk gri. | **Kaynak:** `[Halı=Krem]`, `[Perde=Lacivert]`, `[Koltuk=Gri]`
+* **E1.27** | **Konuşma:** K: 4 elma, 5 muz, 2 kivi aldım. A: Tamam. K: Kaç elma ve kaç kivi aldım? | **Cevap:** 4 elma ve 2 kivi. | **Kaynak:** `[Elma=4]`, `[Muz=5]`, `[Kivi=2]`
+* **E1.28** | **Konuşma:** K: Toplantı salı günü, sunum cuma günü. A: Not ettim. K: İkisi hangi günler? | **Cevap:** Toplantı salı, sunum cuma günü. | **Kaynak:** `[Toplantı=Salı]`, `[Sunum=Cuma]`
+* **E1.29** | **Konuşma:** K: Bardağa su, fincana çay, kaseye çorba koydum. A: Afiyet olsun. K: Fincanda ve kasede ne var? | **Cevap:** Fincanda çay, kasede çorba var. | **Kaynak:** `[Bardak=Su]`, `[Fincan=Çay]`, `[Kase=Çorba]`
+* **E1.30** | **Konuşma:** K: Önde Selin, ortada Deniz, arkada Mert oturuyor. A: Tamam. K: Ön ve arkada kimler oturuyor? | **Cevap:** Önde Selin, arkada Mert oturuyor. | **Kaynak:** `[Ön=Selin]`, `[Orta=Deniz]`, `[Arka=Mert]`
+
+---
+
+### Grup 2: Farklı Biçimlerde Gönderim ve Tanıma (E2.1 – E2.30)
+
+*(Sıra gönderimi, zamirler, eklerle gönderim, ters sorgu ve niteliksel seçim)*
+
+* **E2.1** | **Konuşma:** K: Kutu mavi, top sarı. A: Tamam. K: İlki ne renk? | **Cevap:** Mavi. | **Kaynak:** `[1. Kutu=Mavi]`, `[2. Top=Sarı]`
+* **E2.2** | **Konuşma:** K: Kutu mavi, top sarı. A: Tamam. K: İkincisi ne renk? | **Cevap:** Sarı. | **Kaynak:** `[1. Kutu=Mavi]`, `[2. Top=Sarı]`
+* **E2.3** | **Konuşma:** K: Önce elma, sonra armut yedim. A: Afiyet olsun. K: İlk ne yedim? | **Cevap:** Elma. | **Kaynak:** `[1. Yenen=Elma]`, `[2. Yenen=Armut]`
+* **E2.4** | **Konuşma:** K: Önce elma, sonra armut yedim. A: Afiyet olsun. K: Son olarak ne yedim? | **Cevap:** Armut. | **Kaynak:** `[1. Yenen=Elma]`, `[2. Yenen=Armut]`
+* **E2.5** | **Konuşma:** K: Ali'yi aradım, sonra Veli'ye yazdım. A: Tamam. K: İlk kime ulaştım? | **Cevap:** Ali'ye. | **Kaynak:** `[1. Ulaşılan=Ali]`, `[2. Ulaşılan=Veli]`
+* **E2.6** | **Konuşma:** K: Çanta 90 lira. A: Kaydettim. K: Bunun fiyatı kaçtı? | **Cevap:** 90 lira. | **Kaynak:** `[Çanta=90 lira]`
+* **E2.7** | **Konuşma:** K: Kalem masada, defter çantada. A: Tamam. K: Masadaki neydi? | **Cevap:** Kalem. | **Kaynak:** `[Masa=Kalem]`, `[Çanta=Defter]`
+* **E2.8** | **Konuşma:** K: Kalem masada, defter çantada. A: Tamam. K: Çantadaki neydi? | **Cevap:** Defter. | **Kaynak:** `[Masa=Kalem]`, `[Çanta=Defter]`
+* **E2.9** | **Konuşma:** K: Kutu mavi, top sarı. A: Not ettim. K: Sarı olan hangisi? | **Cevap:** Top. | **Kaynak:** `[Kutu=Mavi]`, `[Top=Sarı]`
+* **E2.10** | **Konuşma:** K: Kutu mavi, top sarı. A: Not ettim. K: Mavi olan neydi? | **Cevap:** Kutu. | **Kaynak:** `[Kutu=Mavi]`, `[Top=Sarı]`
+* **E2.11** | **Konuşma:** K: Gömlek 150 lira, tişört 80 lira. A: Yazdım. K: Pahalı olanı kaç lira? | **Cevap:** 150 lira. | **Kaynak:** `[Gömlek=150 (Pahalı)]`, `[Tişört=80]`
+* **E2.12** | **Konuşma:** K: Gömlek 150 lira, tişört 80 lira. A: Yazdım. K: Ucuz olan hangisi? | **Cevap:** Tişört. | **Kaynak:** `[Gömlek=150]`, `[Tişört=80 (Ucuz)]`
+* **E2.13** | **Konuşma:** K: Sabah Bursa'daydım, akşam Yalova'ya geçtim. A: İyi yolculuklar. K: Orada mı kalacaksın, yani nerede? | **Cevap:** Yalova'da. | **Kaynak:** `[Sabah=Bursa]`, `[Akşam/Orada=Yalova]`
+* **E2.14** | **Konuşma:** K: Kutu hem mavi hem de 20 lira. A: Tamam. K: Rengi neydi onun? | **Cevap:** Mavi. | **Kaynak:** `[Kutu_Renk=Mavi]`, `[Kutu_Fiyat=20 lira]`
+* **E2.15** | **Konuşma:** K: Kutu hem mavi hem de 20 lira. A: Tamam. K: Fiyatı neydi onun? | **Cevap:** 20 lira. | **Kaynak:** `[Kutu_Renk=Mavi]`, `[Kutu_Fiyat=20 lira]`
+* **E2.16** | **Konuşma:** K: İki kitap aldım, biri roman diğeri tarih. Romanı bitirdim. A: Harika. K: Hangisi kaldı? | **Cevap:** Tarih kitabı. | **Kaynak:** `[Biten=Roman]`, `[Kalan=Tarih]`
+* **E2.17** | **Konuşma:** K: Masada çay ve su vardı, suyu içtim. A: Afiyet olsun. K: Diğeri neydi? | **Cevap:** Çay. | **Kaynak:** `[İçilen=Su]`, `[Diğeri=Çay]`
+* **E2.18** | **Konuşma:** K: Ahmet 30 yaşında, Mehmet 25 yaşında. A: Kaydettim. K: Büyük olan kim? | **Cevap:** Ahmet. | **Kaynak:** `[Ahmet=30 (Büyük)]`, `[Mehmet=25]`
+* **E2.19** | **Konuşma:** K: Ahmet 30 yaşında, Mehmet 25 yaşında. A: Kaydettim. K: Küçük olanın yaşı kaç? | **Cevap:** 25. | **Kaynak:** `[Ahmet=30]`, `[Mehmet=25 (Küçük)]`
+* **E2.20** | **Konuşma:** K: Dosyayı Ayşe'den alıp Burak'a verdim. A: Tamam. K: Şu an kimde? | **Cevap:** Burak'ta. | **Kaynak:** `[Eski_Sahip=Ayşe]`, `[Güncel_Sahip=Burak]`
+* **E2.21** | **Konuşma:** K: Kırmızı dosya üstte, mavi dosya altta. A: Gördüm. K: Alttakinin rengi ne? | **Cevap:** Mavi. | **Kaynak:** `[Üst=Kırmızı dosya]`, `[Alt=Mavi dosya]`
+* **E2.22** | **Konuşma:** K: Üç şehir gezdik: İzmir, Aydın, Muğla. A: Çok güzel. K: Ortadaki şehir hangisiydi? | **Cevap:** Aydın. | **Kaynak:** `[1. İzmir]`, `[2. Aydın]`, `[3. Muğla]`
+* **E2.23** | **Konuşma:** K: Üç şehir gezdik: İzmir, Aydın, Muğla. A: Çok güzel. K: İlk ve son şehirler hangileri? | **Cevap:** İzmir ve Muğla. | **Kaynak:** `[1. İzmir]`, `[2. Aydın]`, `[3. Muğla]`
+* **E2.24** | **Konuşma:** K: Kavanozda tuz, kutuda şeker var. A: Not ettim. K: Tatlı olan nerede duruyor? | **Cevap:** Kutuda. | **Kaynak:** `[Kavanoz=Tuz]`, `[Kutu=Şeker (Tatlı)]`
+* **E2.25** | **Konuşma:** K: 40 liralık kitaba 10 lira kargo eklendi, 50 oldu. A: Tamam. K: Baştaki fiyat kaçtı? | **Cevap:** 40 lira. | **Kaynak:** `[İlk_Fiyat=40]`, `[Kargo=10]`, `[Toplam=50]`
+* **E2.26** | **Konuşma:** K: 40 liralık kitaba 10 lira kargo eklendi, 50 oldu. A: Tamam. K: Toplam tutar neydi? | **Cevap:** 50 lira. | **Kaynak:** `[İlk_Fiyat=40]`, `[Kargo=10]`, `[Toplam=50]`
+* **E2.27** | **Konuşma:** K: Siyah kalem benim, mavi kalem senin. A: Anlaştık. K: Benimki hangi renk? | **Cevap:** Siyah. | **Kaynak:** `[Benim=Siyah]`, `[Senin=Mavi]`
+* **E2.28** | **Konuşma:** K: Siyah kalem benim, mavi kalem senin. A: Anlaştık. K: İkimizin kalemleri ne renk? | **Cevap:** Seninki siyah, benimki mavi. | **Kaynak:** `[Kullanıcı=Siyah]`, `[Asistan=Mavi]`
+* **E2.29** | **Konuşma:** K: Kardeşim doktor, ablam öğretmen. A: Ne güzel. K: Okulda çalışan hangisi? | **Cevap:** Ablan. | **Kaynak:** `[Kardeş=Doktor]`, `[Abla=Öğretmen]`
+* **E2.30** | **Konuşma:** K: Önce 12, sonra 18, en son 24 yazdım. A: Kaydettim. K: İlk ve son yazdığım sayılar kaç? | **Cevap:** 12 ve 24. | **Kaynak:** `[1. Sayı=12]`, `[2. Sayı=18]`, `[3. Sayı=24]`
+
+---
+
+### Grup 3: Güncelleme ve Düzeltme (E3.1 – E3.30)
+
+*(Açık değiştirmeden, doğal onarıma, dolaylı ve çok adımlı güncellemeye)*
+
+* **E3.1** | **Konuşma:** K: Kutu mavi. Kutu yeşil oldu. A: Tamam. K: Kutu ne renk? | **Cevap:** Yeşil. | **Kaynak:** `[Kutu=Yeşil]` *(Eski: Mavi)*
+* **E3.2** | **Konuşma:** K: Kalem 5 lira. Pardon, 7 lira. A: Düzelttim. K: Kalem kaç lira? | **Cevap:** 7 lira. | **Kaynak:** `[Kalem=7 lira]` *(Eski: 5 lira)*
+* **E3.3** | **Konuşma:** K: Toplantı salı günü. Yok, çarşamba günü. A: Güncelledim. K: Toplantı hangi gün? | **Cevap:** Çarşamba günü. | **Kaynak:** `[Toplantı=Çarşamba]` *(Eski: Salı)*
+* **E3.4** | **Konuşma:** K: Nöbetçi Ali. Hayır, Veli olacak. A: Tamam. K: Nöbetçi kim? | **Cevap:** Veli. | **Kaynak:** `[Nöbetçi=Veli]` *(Eski: Ali)*
+* **E3.5** | **Konuşma:** K: Çanta masada. Çantayı dolaba koydum. A: Anladım. K: Çanta nerede? | **Cevap:** Dolapta. | **Kaynak:** `[Çanta=Dolap]` *(Eski: Masa)*
+* **E3.6** | **Konuşma:** K: Perde gri olsun. A: Tamam. K: Vazgeçtim, krem olsun. A: Değiştirdim. K: Perde ne renk olacak? | **Cevap:** Krem. | **Kaynak:** `[Perde=Krem]` *(Eski: Gri)*
+* **E3.7** | **Konuşma:** K: Bize 4 sandalye lazım. A: Yazdım. K: Onun yerine 6 tane lazım. A: Güncelledim. K: Kaç sandalye lazım? | **Cevap:** 6 tane. | **Kaynak:** `[Sandalye=6]` *(Eski: 4)*
+* **E3.8** | **Konuşma:** K: Kargo eve gelsin. A: Kaydettim. K: Evde yokum, ofise gelsin. A: Ofis yaptım. K: Kargo nereye gelecek? | **Cevap:** Ofise. | **Kaynak:** `[Teslimat=Ofis]` *(Eski: Ev)*
+* **E3.9** | **Konuşma:** K: İçecek olarak ayran alayım. A: Tamam. K: Ayranı iptal et, su ver. A: Su yaptım. K: İçecek ne alıyorum? | **Cevap:** Su. | **Kaynak:** `[İçecek=Su]` *(Eski: Ayran)*
+* **E3.10** | **Konuşma:** K: Sunumu Selin yapacak. A: Not aldım. K: Selin değil, Deniz yapacakmış. A: Düzelttim. K: Sunumu kim yapacak? | **Cevap:** Deniz. | **Kaynak:** `[Sunum=Deniz]` *(Eski: Selin)*
+* **E3.11** | **Konuşma:** K: Fatura 120 lira gelmiş. A: Anladım. K: Yanlış okumuşum, 180 liraymış. A: Düzelttim. K: Fatura kaç liraymış? | **Cevap:** 180 lira. | **Kaynak:** `[Fatura=180 lira]` *(Eski: 120 lira)*
+* **E3.12** | **Konuşma:** K: Arabası siyah sanıyordum. A: Öyle mi? K: Meğer lacivertmiş. A: Güzel renk. K: Arabası ne renkmiş? | **Cevap:** Lacivert. | **Kaynak:** `[Araba=Lacivert]` *(Eski: Siyah)*
+* **E3.13** | **Konuşma:** K: Tatilde Antalya'ya gideceğiz. A: Harika. K: Rotayı değiştirdik, Muğla'ya gidiyoruz. A: İyi tatiller. K: Nereye gidiyoruz? | **Cevap:** Muğla'ya. | **Kaynak:** `[Tatil=Muğla]` *(Eski: Antalya)*
+* **E3.14** | **Konuşma:** K: Başlığı kırmızı yaz. A: Tamam. K: Ya da dur, mavi yapalım. A: Mavi yaptım. K: Başlık ne renk? | **Cevap:** Mavi. | **Kaynak:** `[Başlık=Mavi]` *(Eski: Kırmızı)*
+* **E3.15** | **Konuşma:** K: Saat 3'te çıkacağız. A: Kaydettim. K: Geciktik, saat 5'e erteledik. A: Anlaşıldı. K: Saat kaçta çıkacağız? | **Cevap:** Saat 5'te. | **Kaynak:** `[Çıkış=Saat 5]` *(Eski: Saat 3)*
+* **E3.16** | **Konuşma:** K: Hediye olarak saat aldık. A: Güzel. K: Gidip parfümle değiştirdik. A: O da şık. K: Hediye olarak ne aldık? | **Cevap:** Parfüm. | **Kaynak:** `[Hediye=Parfüm]` *(Eski: Saat)*
+* **E3.17** | **Konuşma:** K: Koli 14 kilo geldi. A: Yazdım. K: Dilim sürçtü, 14 değil 24 kilo. A: Düzelttim. K: Koli kaç kilo? | **Cevap:** 24 kilo. | **Kaynak:** `[Koli=24 kilo]` *(Eski: 14 kilo)*
+* **E3.18** | **Konuşma:** K: Anahtarı mutfakta unuttum. A: Bakalım. K: Hah buldum, salondaymış. A: Sevindim. K: Anahtar neredeymiş? | **Cevap:** Salonda. | **Kaynak:** `[Anahtar=Salon]` *(Eski: Mutfak)*
+* **E3.19** | **Konuşma:** K: Şoför Hasan olacak. A: Tamam. K: Hasan izin aldı, yerine Murat geçti. A: Güncelledim. K: Şoför kim? | **Cevap:** Murat. | **Kaynak:** `[Şoför=Murat]` *(Eski: Hasan)*
+* **E3.20** | **Konuşma:** K: Balkona koltuk koyacağız. A: Güzel. K: Sığmadı, tabure koyduk. A: Mantıklı. K: Balkona ne koyduk? | **Cevap:** Tabure. | **Kaynak:** `[Balkon=Tabure]` *(Eski: Koltuk)*
+* **E3.21** | **Konuşma:** K: Kutu mavi. Sonra sarı oldu. En son kırmızıya boyadık. A: Tamam. K: Kutu şimdi ne renk? | **Cevap:** Kırmızı. | **Kaynak:** `[Kutu=Kırmızı]` *(Eski: Mavi, Sarı)*
+* **E3.22** | **Konuşma:** K: Fiyat 50 liraydı. Önce 60 oldu, sonra 45'e düştü. A: Not ettim. K: Güncel fiyat ne? | **Cevap:** 45 lira. | **Kaynak:** `[Fiyat=45 lira]` *(Eski: 50, 60)*
+* **E3.23** | **Konuşma:** K: Paketi önce Ali'ye, sonra Veli'ye, en son Can'a bıraktım. A: Tamam. K: Paket şu an kimde? | **Cevap:** Can'da. | **Kaynak:** `[Paket_Sahibi=Can]` *(Eski: Ali, Veli)*
+* **E3.24** | **Konuşma:** K: Kedi önce masadaydı, sonra koltuğa atladı, şimdi halıda. A: Ne hareketli. K: Kedi nerede? | **Cevap:** Halıda. | **Kaynak:** `[Kedi=Halı]` *(Eski: Masa, Koltuk)*
+* **E3.25** | **Konuşma:** K: 8 kişi geliyoruz. A: Tamam. K: 8 mi dedim ben? 6 kişiyiz yahu. A: Düzelttim. K: Kaç kişiyiz? | **Cevap:** 6 kişi. | **Kaynak:** `[Kişi_Sayısı=6]` *(Eski: 8)*
+* **E3.26** | **Konuşma:** K: Duvarı sarı yapalım. A: Sarı güzel olur. K: Tamam güzel olur da çok parlak, bej yapalım. A: Bej yaptım. K: Duvar ne renk olacak? | **Cevap:** Bej. | **Kaynak:** `[Duvar=Bej]` *(Eski: Sarı)*
+* **E3.27** | **Konuşma:** K: Kahvaltıda poğaça yiyecektim. A: Afiyet olsun. K: Sıcak börek çıkınca poğaçadan vazgeçtim. A: İyi etmişsin. K: Ne yiyorum? | **Cevap:** Börek. | **Kaynak:** `[Kahvaltı=Börek]` *(Eski: Poğaça)*
+* **E3.28** | **Konuşma:** K: Mağazada mor kazak kalmamış, turuncu aldım. A: Güle güle giy. K: Hangi renk kazak aldım? | **Cevap:** Turuncu. | **Kaynak:** `[Kazak=Turuncu]` *(Eski: Mor)*
+* **E3.29** | **Konuşma:** K: Toplantı Salon A'daydı ama Salon C'ye taşımışlar. A: Anladım. K: Toplantı nerede? | **Cevap:** Salon C'de. | **Kaynak:** `[Toplantı=Salon C]` *(Eski: Salon A)*
+* **E3.30** | **Konuşma:** K: Kapıyı beyaz sanıyordum, yakından bakınca açık gri olduğunu gördüm. A: Olur öyle. K: Kapı ne renkmiş? | **Cevap:** Açık gri. | **Kaynak:** `[Kapı=Açık gri]` *(Eski: Beyaz)*
+
+---
+
+### Grup 4: Seçici Güncelleme ve Birden Fazla Bilgi Sorgulama (E4.1 – E4.30)
+
+*(Tek yuva güncellerken diğerini koruma + iki ve üç değeri birlikte sorgulama)*
+
+* **E4.1** | **Konuşma:** K: Kutu mavi, top sarı. Top kırmızı oldu. A: Tamam. K: Kutu ne renk? | **Cevap:** Mavi. | **Kaynak:** `[Kutu=Mavi]`, `[Top=Kırmızı]` *(Eski: Top=Sarı)*
+* **E4.2** | **Konuşma:** K: Kutu mavi, top sarı. Top kırmızı oldu. A: Tamam. K: Top ne renk? | **Cevap:** Kırmızı. | **Kaynak:** `[Kutu=Mavi]`, `[Top=Kırmızı]` *(Eski: Top=Sarı)*
+* **E4.3** | **Konuşma:** K: Ekmek 3, süt 2 tane. Ekmek 5 tane olsun. A: Yazdım. K: Süt kaç taneydi? | **Cevap:** 2 tane. | **Kaynak:** `[Ekmek=5]`, `[Süt=2]` *(Eski: Ekmek=3)*
+* **E4.4** | **Konuşma:** K: Ali Ankara'da, Veli İzmir'de. Ali Bursa'ya taşındı. A: Tamam. K: Veli nerede? | **Cevap:** İzmir'de. | **Kaynak:** `[Ali=Bursa]`, `[Veli=İzmir]` *(Eski: Ali=Ankara)*
+* **E4.5** | **Konuşma:** K: Masada çay ve kek var. Çayı alıp kahve koydum. A: Tamam. K: Kek duruyor mu, masada ne var? | **Cevap:** Kahve ve kek. | **Kaynak:** `[Masa=Kahve, Kek]` *(Eski: Çay)*
+* **E4.6** | **Konuşma:** K: Gömlek beyaz, pantolon siyah. Gömleği mavi yaptım. A: Güzel. K: Gömlek ve pantolon ne renk? | **Cevap:** Gömlek mavi, pantolon siyah. | **Kaynak:** `[Gömlek=Mavi]`, `[Pantolon=Siyah]` *(Eski: Gömlek=Beyaz)*
+* **E4.7** | **Konuşma:** K: Kalem 10 lira, defter 25 lira. Kaleme zam geldi, 15 lira oldu. A: Not ettim. K: İkisi kaç lira şimdi? | **Cevap:** Kalem 15 lira, defter 25 lira. | **Kaynak:** `[Kalem=15]`, `[Defter=25]` *(Eski: Kalem=10)*
+* **E4.8** | **Konuşma:** K: Şoför Hasan, muavin İlker. İlker yerine Yasin geldi. A: Tamam. K: Şoför ve muavin kimler? | **Cevap:** Şoför Hasan, muavin Yasin. | **Kaynak:** `[Şoför=Hasan]`, `[Muavin=Yasin]` *(Eski: Muavin=İlker)*
+* **E4.9** | **Konuşma:** K: Nikah Şişli'de, yemek Sarıyer'de. Yemeği Beykoz'a aldık. A: Kaydettim. K: Nikah ve yemek nerede? | **Cevap:** Nikah Şişli'de, yemek Beykoz'da. | **Kaynak:** `[Nikah=Şişli]`, `[Yemek=Beykoz]` *(Eski: Yemek=Sarıyer)*
+* **E4.10** | **Konuşma:** K: Sağ elimde poşet, sol elimde şemsiye var. Poşeti bırakıp çanta aldım. A: Tamam. K: İki elimde neler var? | **Cevap:** Sağ elinde çanta, sol elinde şemsiye. | **Kaynak:** `[Sağ_El=Çanta]`, `[Sol_El=Şemsiye]` *(Eski: Sağ_El=Poşet)*
+* **E4.11** | **Konuşma:** K: Dolap yeşil, tezgah gri. Dolaptan vazgeçtik, beyaz olacak. A: Tamam. K: İkisinin son rengi ne? | **Cevap:** Dolap beyaz, tezgah gri. | **Kaynak:** `[Dolap=Beyaz]`, `[Tezgah=Gri]` *(Eski: Dolap=Yeşil)*
+* **E4.12** | **Konuşma:** K: 4 elma, 3 armut aldım. Pardon, armut 5 tane olacak. A: Düzelttim. K: Kaç elma ve kaç armut aldım? | **Cevap:** 4 elma ve 5 armut. | **Kaynak:** `[Elma=4]`, `[Armut=5]` *(Eski: Armut=3)*
+* **E4.13** | **Konuşma:** K: Yemeği Seda, bulaşığı Onur yapacak. Seda'nın işi çıktı, yemeği Tolga devraldı. A: Anladım. K: Kim ne yapacak? | **Cevap:** Yemeği Tolga, bulaşığı Onur yapacak. | **Kaynak:** `[Yemek=Tolga]`, `[Bulaşık=Onur]` *(Eski: Yemek=Seda)*
+* **E4.14** | **Konuşma:** K: Yazın Edirne'ye, kışın Kars'a gidiyoruz. Yaz planı Sinop oldu. A: Güzel. K: Yazın ve kışın nereye gidiyoruz? | **Cevap:** Yazın Sinop'a, kışın Kars'a. | **Kaynak:** `[Yaz=Sinop]`, `[Kış=Kars]` *(Eski: Yaz=Edirne)*
+* **E4.15** | **Konuşma:** K: Ana yemek köfte, tatlı sütlaç. Sütlaç bitmiş, tatlı baklava oldu. A: Afiyet olsun. K: Menüde neler var? | **Cevap:** Ana yemek köfte, tatlı baklava. | **Kaynak:** `[Ana_Yemek=Köfte]`, `[Tatlı=Baklava]` *(Eski: Tatlı=Sütlaç)*
+* **E4.16** | **Konuşma:** K: Kısa kenar 10, uzun kenar 25 santim. Uzun kenarı 20 yaptık. A: Tamam. K: İki kenar kaç santim şimdi? | **Cevap:** Kısa kenar 10, uzun kenar 20 santim. | **Kaynak:** `[Kısa=10]`, `[Uzun=20]` *(Eski: Uzun=25)*
+* **E4.17** | **Konuşma:** K: Logonun yazısı lacivert, zemini sarı. Zemini açık gri yapalım. A: Güncelledim. K: Yazı ve zemin renkleri nedir? | **Cevap:** Yazı lacivert, zemin açık gri. | **Kaynak:** `[Yazı=Lacivert]`, `[Zemin=Açık gri]` *(Eski: Zemin=Sarı)*
+* **E4.18** | **Konuşma:** K: Merkez Levent'te, depo Tuzla'da. Depoyu Gebze'ye taşıdık. A: Kaydettim. K: Merkez ve depo nerede? | **Cevap:** Merkez Levent'te, depo Gebze'de. | **Kaynak:** `[Merkez=Levent]`, `[Depo=Gebze]` *(Eski: Depo=Tuzla)*
+* **E4.19** | **Konuşma:** K: Sabah kahve, akşam ıhlamur içerim. Sabahları artık süt içiyorum. A: Sağlıklı olmuş. K: Sabah ve akşam ne içiyorum? | **Cevap:** Sabah süt, akşam ıhlamur. | **Kaynak:** `[Sabah=Süt]`, `[Akşam=Ihlamur]` *(Eski: Sabah=Kahve)*
+* **E4.20** | **Konuşma:** K: Kavanozda un, kutuda şeker var. Şekeri boşaltıp kutuya pirinç koydum. A: Tamam. K: İkisinde ne var şimdi? | **Cevap:** Kavanozda un, kutuda pirinç var. | **Kaynak:** `[Kavanoz=Un]`, `[Kutu=Pirinç]` *(Eski: Kutu=Şeker)*
+* **E4.21** | **Konuşma:** K: Kutu mavi, top sarı, kalem yeşil. Topu turuncu yaptık. A: Tamam. K: Üçü ne renk şimdi? | **Cevap:** Kutu mavi, top turuncu, kalem yeşil. | **Kaynak:** `[Kutu=Mavi]`, `[Top=Turuncu]`, `[Kalem=Yeşil]` *(Eski: Top=Sarı)*
+* **E4.22** | **Konuşma:** K: Üst rafta roman, orta rafta dergi, alt rafta sözlük var. Orta raftakini alıp ansiklopedi koydum. A: Düzenlendi. K: Raflarda sırayla ne var? | **Cevap:** Üstte roman, ortada ansiklopedi, altta sözlük. | **Kaynak:** `[Üst=Roman]`, `[Orta=Ansiklopedi]`, `[Alt=Sözlük]` *(Eski: Orta=Dergi)*
+* **E4.23** | **Konuşma:** K: Ali 20, Veli 30, Can 40 lira verdi. Veli 10 lira daha ekleyip 40 yaptı değil, pardon Veli'ninki 35 liraymış. A: Düzelttim. K: Üçü kaç lira verdi? | **Cevap:** Ali 20, Veli 35, Can 40 lira. | **Kaynak:** `[Ali=20]`, `[Veli=35]`, `[Can=40]` *(Eski: Veli=30)*
+* **E4.24** | **Konuşma:** K: Çanta siyah, ayakkabı kahve, kemer bordo. Ayakkabıyı siyahla değiştirdim. A: Güzel. K: Üçünün rengi ne oldu? | **Cevap:** Çanta siyah, ayakkabı siyah, kemer bordo. | **Kaynak:** `[Çanta=Siyah]`, `[Ayakkabı=Siyah]`, `[Kemer=Bordo]` *(Eski: Ayakkabı=Kahve)*
+* **E4.25** | **Konuşma:** K: Birinci gün müze, ikinci gün park, üçüncü gün sahil. İkinci günü iptal edip kaleye gidiyoruz. A: Harika. K: Üç günlük plan ne? | **Cevap:** Birinci gün müze, ikinci gün kale, üçüncü gün sahil. | **Kaynak:** `[1. Gün=Müze]`, `[2. Gün=Kale]`, `[3. Gün=Sahil]` *(Eski: 2. Gün=Park)*
+* **E4.26** | **Konuşma:** K: Çorba mercimek, ana yemek tavuk, içecek kola. İçecek şalgam olsun. A: Yazdım. K: Siparişin tamamı ne? | **Cevap:** Mercimek çorbası, tavuk ve şalgam. | **Kaynak:** `[Çorba=Mercimek]`, `[Ana_Yemek=Tavuk]`, `[İçecek=Şalgam]` *(Eski: İçecek=Kola)*
+* **E4.27** | **Konuşma:** K: Oda 1'de Ahmet, Oda 2'de Burcu, Oda 3'te Cenk kalıyor. Cenk çıktı, yerine Ece geçti. A: Kaydettim. K: Odalarda kimler var? | **Cevap:** Oda 1'de Ahmet, Oda 2'de Burcu, Oda 3'te Ece. | **Kaynak:** `[Oda1=Ahmet]`, `[Oda2=Burcu]`, `[Oda3=Ece]` *(Eski: Oda3=Cenk)*
+* **E4.28** | **Konuşma:** K: Elma 40, armut 50, muz 60 lira. Elmanın fiyatı 35'e indi. A: Tamam. K: Elma ve muz kaç lira? | **Cevap:** Elma 35 lira, muz 60 lira. | **Kaynak:** `[Elma=35]`, `[Armut=50]`, `[Muz=60]` *(Eski: Elma=40)*
+* **E4.29** | **Konuşma:** K: Salonda halı, mutfakta kilim, koridorda yolluk var. Mutfaktakini kaldırıp paspas serdim. A: Temiz olmuş. K: Salon ve mutfakta ne var? | **Cevap:** Salonda halı, mutfakta paspas. | **Kaynak:** `[Salon=Halı]`, `[Mutfak=Paspas]`, `[Koridor=Yolluk]` *(Eski: Mutfak=Kilim)*
+* **E4.30** | **Konuşma:** K: Kaptan Bora, kaleci Mert, forvet Barış. Kaptanlığı Barış'a verdik, forvete de Kaan geçti. A: Yeni kadro tamam. K: Kaptan, kaleci ve forvet kim? | **Cevap:** Kaptan Barış, kaleci Mert, forvet Kaan. | **Kaynak:** `[Kaptan=Barış]`, `[Kaleci=Mert]`, `[Forvet=Kaan]` *(Eski: Kaptan=Bora, Forvet=Barış)*
+
+---
+
+## BÖLÜM 2: BAĞIMSIZ SINAV DENEYİMLERİ (60 DENEYİM)
+
+*Eğitimde geçmeyen yeni nesneler (pusula, heybe, fener, zımpara, tencere, valiz, flüt, keman...), yeni değerler (zümrüt, kehribar, mor, 17, 42, 85, Trabzon, Mardin, Oktay, Defne, Tuna...) ve yeni anlatım biçimleriyle oluşturulmuştur.*
+
+### Bölüm 2A: Yeni Sözcüklerle Doğal Bağlama ve Çoklu Sorgulama (S1 – S15)
+
+* **S1** | **Konuşma:** K: Heybem kehribar renginde. A: Çok özgün. K: Heybe ne renk? | **Cevap:** Kehribar renginde. | **Kaynak:** `[Heybe=Kehribar]`
+* **S2** | **Konuşma:** K: Pusula 85 lira, fener 130 lira tuttu. A: Kaydettim. K: Pusula kaç liraydı? | **Cevap:** 85 lira. | **Kaynak:** `[Pusula=85]`, `[Fener=130]`
+* **S3** | **Konuşma:** K: Valiz bagajda, sırt çantası koltukta duruyor. A: Tamam. K: İkisi nerede duruyor? | **Cevap:** Valiz bagajda, sırt çantası koltukta. | **Kaynak:** `[Valiz=Bagaj]`, `[Sırt_Çantası=Koltuk]`
+* **S4** | **Konuşma:** K: Flütü Defne, kemanı Oktay çalıyor. A: Harika. K: Kim hangi çalgıyı çalıyor? | **Cevap:** Defne flüt, Oktay keman çalıyor. | **Kaynak:** `[Flüt=Defne]`, `[Keman=Oktay]`
+* **S5** | **Konuşma:** K: Zümrüt yeşili olan vazo, mor olan sürahi. A: Not aldım. K: Vazo ve sürahi ne renk? | **Cevap:** Vazo zümrüt yeşili, sürahi mor. | **Kaynak:** `[Vazo=Zümrüt yeşili]`, `[Sürahi=Mor]`
+* **S6** | **Konuşma:** K: Trabzon'da 3 gün, Rize'de 2 gün kalacağız. A: Güzel rota. K: Hangi şehirde kaç gün kalacağız? | **Cevap:** Trabzon'da 3 gün, Rize'de 2 gün. | **Kaynak:** `[Trabzon=3 gün]`, `[Rize=2 gün]`
+* **S7** | **Konuşma:** K: Çekmecede tornavida, kutuda pense, rafta çekiç var. A: Tamam. K: Çekmecede ve rafta ne var? | **Cevap:** Çekmecede tornavida, rafta çekiç var. | **Kaynak:** `[Çekmece=Tornavida]`, `[Kutu=Pense]`, `[Raf=Çekiç]`
+* **S8** | **Konuşma:** K: 17 ceviz, 23 fındık saydım. A: İyiymiş. K: Kaç ceviz ve kaç fındık var? | **Cevap:** 17 ceviz ve 23 fındık. | **Kaynak:** `[Ceviz=17]`, `[Fındık=23]`
+* **S9** | **Konuşma:** K: Kışlık montlar bazada, yazlık tişörtler gardıropta. A: Düzenli olmuş. K: İkisi nerede? | **Cevap:** Kışlık montlar bazada, yazlık tişörtler gardıropta. | **Kaynak:** `[Kışlık_Mont=Baza]`, `[Yazlık_Tişört=Gardırop]`
+* **S10** | **Konuşma:** K: Tencere ocakta, tepsi fırında, tava tezgahta. A: Kolay gelsin. K: Ocakta ve tezgahta ne var? | **Cevap:** Ocakta tencere, tezgahta tava var. | **Kaynak:** `[Ocak=Tencere]`, `[Fırın=Tepsi]`, `[Tezgah=Tava]`
+* **S11** | **Konuşma:** K: Tuna Mardin'de, İpek Gaziantep'te doğmuş. A: Ne güzel. K: İkisi nerede doğmuş? | **Cevap:** Tuna Mardin'de, İpek Gaziantep'te. | **Kaynak:** `[Tuna=Mardin]`, `[İpek=Gaziantep]`
+* **S12** | **Konuşma:** K: Zımpara 12 numara, fırça 4 numara. A: Yazdım. K: İkisinin numarası kaç? | **Cevap:** Zımpara 12, fırça 4 numara. | **Kaynak:** `[Zımpara=12]`, `[Fırça=4]`
+* **S13** | **Konuşma:** K: Küçük kavanozda kekik, büyük kavanozda nane var. A: Tamam. K: İkisinde ne var? | **Cevap:** Küçükte kekik, büyükte nane var. | **Kaynak:** `[Küçük_Kavanoz=Kekik]`, `[Büyük_Kavanoz=Nane]`
+* **S14** | **Konuşma:** K: Piyano siyah, gitar kahverengi, bağlama açık sarı. A: Şık. K: Piyano ve bağlama ne renk? | **Cevap:** Piyano siyah, bağlama açık sarı. | **Kaynak:** `[Piyano=Siyah]`, `[Gitar=Kahverengi]`, `[Bağlama=Açık sarı]`
+* **S15** | **Konuşma:** K: Birinci etap 42 kilometre, ikinci etap 31 kilometre. A: Zorluymuş. K: İki etap kaç kilometre? | **Cevap:** Birinci etap 42, ikinci etap 31 kilometre. | **Kaynak:** `[1. Etap=42 km]`, `[2. Etap=31 km]`
+
+### Bölüm 2B: Yeni Anlatım Biçimleriyle Gönderim ve Tanıma (S16 – S30)
+
+* **S16** | **Konuşma:** K: Elimde iki taş var: biri akik, öteki firuze. Akik olanı cebime attım. A: Tamam. K: Elimde hangisi kaldı? | **Cevap:** Firuze. | **Kaynak:** `[Cep=Akik]`, `[El=Firuze]`
+* **S17** | **Konuşma:** K: Şeftali rengi etek, eflatun bluz aldım. A: Güle güle giy. K: Eflatun olan neydi? | **Cevap:** Bluz. | **Kaynak:** `[Etek=Şeftali rengi]`, `[Bluz=Eflatun]`
+* **S18** | **Konuşma:** K: Önce Sinop'a uğradık, ardından Kastamonu'ya geçtik. A: Güzel gezi. K: Son durağımız neresiydi? | **Cevap:** Kastamonu. | **Kaynak:** `[1. Sinop]`, `[2. Kastamonu]`
+* **S19** | **Konuşma:** K: İki bavul tarttık: büyük olan 22 kilo, küçük olan 9 kilo. A: Not aldım. K: Hafif olan kaç kilo? | **Cevap:** 9 kilo. | **Kaynak:** `[Büyük=22]`, `[Küçük=9 (Hafif)]`
+* **S20** | **Konuşma:** K: Defne'nin atkısı bordo, Oktay'ın atkısı hardal sarısı. A: Güzel renkler. K: İkisinin atkısı ne renk? | **Cevap:** Defne'ninki bordo, Oktay'ınki hardal sarısı. | **Kaynak:** `[Defne=Bordo]`, `[Oktay=Hardal sarısı]`
+* **S21** | **Konuşma:** K: Sırayla 19, 27 ve 34 sayılarını seçtim. A: Kaydettim. K: Ortadaki ve sondaki sayılar kaç? | **Cevap:** 27 ve 34. | **Kaynak:** `[1. 19]`, `[2. 27]`, `[3. 34]`
+* **S22** | **Konuşma:** K: Kuyumcudan yüzük, antikacıdan saat aldım. A: Hayırlı olsun. K: Antikacıdan aldığım neydi? | **Cevap:** Saat. | **Kaynak:** `[Kuyumcu=Yüzük]`, `[Antikacı=Saat]`
+* **S23** | **Konuşma:** K: Fener hem su geçirmez hem de 150 lira. A: Kaliteliymiş. K: Fiyatı neydi onun? | **Cevap:** 150 lira. | **Kaynak:** `[Fener_Özellik=Su geçirmez]`, `[Fener_Fiyat=150 lira]`
+* **S24** | **Konuşma:** K: Kargoyu Tuna'dan alıp İpek'e teslim ettim. A: Tamam. K: Şu an kimde duruyor? | **Cevap:** İpek'te. | **Kaynak:** `[Eski=Tuna]`, `[Güncel=İpek]`
+* **S25** | **Konuşma:** K: Kuzeyde çam, güneyde zeytin ağaçları var. A: Ne güzel. K: Zeytin ağaçları hangi yönde? | **Cevap:** Güneyde. | **Kaynak:** `[Kuzey=Çam]`, `[Güney=Zeytin]`
+* **S26** | **Konuşma:** K: Üç meyve aldık: incir, nar, ayva. İnciri yedik. A: Afiyet olsun. K: Geriye hangi ikisi kaldı? | **Cevap:** Nar ve ayva. | **Kaynak:** `[Yenen=İncir]`, `[Kalan=Nar, Ayva]`
+* **S27** | **Konuşma:** K: 90 liralık çantaya 15 lira indirim yaptılar, 75'e düştü. A: İyiymiş. K: İndirimsiz ve indirimli fiyatı neydi? | **Cevap:** İndirimsiz 90 lira, indirimli 75 lira. | **Kaynak:** `[İlk=90]`, `[İndirim=15]`, `[Son=75]`
+* **S28** | **Konuşma:** K: Kırmızı defter çalışma masasında, sarı defter kitaplıkta. A: Tamam. K: Kitaplıktaki ne renk? | **Cevap:** Sarı. | **Kaynak:** `[Masa=Kırmızı defter]`, `[Kitaplık=Sarı defter]`
+* **S29** | **Konuşma:** K: Önce pusulayı, sonra dürbünü çantaya koydum. A: Hazırsın. K: İlk hangisini koydum? | **Cevap:** Pusulayı. | **Kaynak:** `[1. Pusula]`, `[2. Dürbün]`
+* **S30** | **Konuşma:** K: Sağ çekmecede makas, sol çekmecede bant, orta çekmecede cetvel var. A: Anladım. K: Sağ ve orta çekmecede ne var? | **Cevap:** Sağda makas, ortada cetvel var. | **Kaynak:** `[Sağ=Makas]`, `[Sol=Bant]`, `[Orta=Cetvel]`
+
+### Bölüm 2C: Yeni Alanlarda Seçici Güncelleme ve Çoklu Sorgulama (S31 – S46)
+
+* **S31** | **Konuşma:** K: Fener 130 lira, pusula 85 lira. Pusulaya indirim geldi, 70 lira oldu. A: Süper. K: İkisi kaç lira şimdi? | **Cevap:** Fener 130 lira, pusula 70 lira. | **Kaynak:** `[Fener=130]`, `[Pusula=70]` *(Eski: Pusula=85)*
+* **S32** | **Konuşma:** K: Flütü Defne, kemanı Oktay çalacaktı. Oktay hastalandı, kemana Tuna geçti. A: Geçmiş olsun. K: Flüt ve kemanı kim çalıyor? | **Cevap:** Flütü Defne, kemanı Tuna çalıyor. | **Kaynak:** `[Flüt=Defne]`, `[Keman=Tuna]` *(Eski: Keman=Oktay)*
+* **S33** | **Konuşma:** K: Trabzon'da 3 gün, Rize'de 2 gün kalacaktık. Trabzon'u 4 güne çıkardık. A: Harika. K: İki şehirde kaç gün kalıyoruz? | **Cevap:** Trabzon'da 4 gün, Rize'de 2 gün. | **Kaynak:** `[Trabzon=4]`, `[Rize=2]` *(Eski: Trabzon=3)*
+* **S34** | **Konuşma:** K: Vazo zümrüt yeşili, sürahi mor. Vazoyu kırıp yerine şeffaf vazo aldık. A: Sağlık olsun. K: İkisi ne renk şimdi? | **Cevap:** Vazo şeffaf, sürahi mor. | **Kaynak:** `[Vazo=Şeffaf]`, `[Sürahi=Mor]` *(Eski: Vazo=Zümrüt yeşili)*
+* **S35** | **Konuşma:** K: Valiz bagajda, sırt çantası koltukta. Valizi indirip odaya çıkardım. A: Tamam. K: İkisi şu an nerede? | **Cevap:** Valiz odada, sırt çantası koltukta. | **Kaynak:** `[Valiz=Oda]`, `[Sırt_Çantası=Koltuk]` *(Eski: Valiz=Bagaj)*
+* **S36** | **Konuşma:** K: Tencerede çorba, tavada köfte var. Tavadaki köfteyi alıp yerine mantar sote yaptım. A: Afiyet olsun. K: Tencere ve tavada ne var? | **Cevap:** Tencerede çorba, tavada mantar sote. | **Kaynak:** `[Tencere=Çorba]`, `[Tava=Mantar sote]` *(Eski: Tava=Köfte)*
+* **S37** | **Konuşma:** K: 17 ceviz, 23 fındık vardı. Pardon, fındık 23 değil 28 taneymiş. A: Düzelttim. K: Kaç ceviz ve kaç fındık var? | **Cevap:** 17 ceviz ve 28 fındık. | **Kaynak:** `[Ceviz=17]`, `[Fındık=28]` *(Eski: Fındık=23)*
+* **S38** | **Konuşma:** K: Kuzeye çam, güneye zeytin diktik. Kuzeydeki çamlar kurudu, yerlerine ladin ektik. A: İyi yapmışsınız. K: Kuzeyde ve güneyde ne var? | **Cevap:** Kuzeyde ladin, güneyde zeytin. | **Kaynak:** `[Kuzey=Ladin]`, `[Güney=Zeytin]` *(Eski: Kuzey=Çam)*
+* **S39** | **Konuşma:** K: Küçük kavanozda kekik, büyükte nane, ortancada kimyon var. Ortancayı boşaltıp sumak koydum. A: Tamam. K: Üç kavanozda ne var? | **Cevap:** Küçükte kekik, ortancada sumak, büyükte nane. | **Kaynak:** `[Küçük=Kekik]`, `[Ortanca=Sumak]`, `[Büyük=Nane]` *(Eski: Ortanca=Kimyon)*
+* **S40** | **Konuşma:** K: İlk konser Mardin'de, ikinci konser Van'da. İkinci konseri Kars'a aldılar. A: Not ettim. K: İki konser nerede? | **Cevap:** İlki Mardin'de, ikincisi Kars'ta. | **Kaynak:** `[1. Konser=Mardin]`, `[2. Konser=Kars]` *(Eski: 2. Konser=Van)*
+* **S41** | **Konuşma:** K: Zımpara 12, fırça 4 numara. Fırçayı beğenmedim, 6 numarayla değiştirdim. A: Tamam. K: İkisi kaç numara? | **Cevap:** Zımpara 12, fırça 6 numara. | **Kaynak:** `[Zımpara=12]`, `[Fırça=6]` *(Eski: Fırça=4)*
+* **S42** | **Konuşma:** K: Etek şeftali rengi, bluz eflatun, şal krem. Şalı gümüş rengi yaptım. A: Şık olmuş. K: Üçü ne renk şimdi? | **Cevap:** Etek şeftali rengi, bluz eflatun, şal gümüş rengi. | **Kaynak:** `[Etek=Şeftali]`, `[Bluz=Eflatun]`, `[Şal=Gümüş]` *(Eski: Şal=Krem)*
+* **S43** | **Konuşma:** K: Çekmecede tornavida, kutuda pense, rafta çekiç var. Penseyi çıkarıp kutuya anahtar koydum. A: Tamam. K: Çekmece ve kutuda ne var? | **Cevap:** Çekmecede tornavida, kutuda anahtar. | **Kaynak:** `[Çekmece=Tornavida]`, `[Kutu=Anahtar]`, `[Raf=Çekiç]` *(Eski: Kutu=Pense)*
+* **S44** | **Konuşma:** K: Birinci etap 42, ikinci etap 31 kilometre. Birinci etabı 38 kilometreye kısalttılar. A: Daha iyi. K: İki etap kaç kilometre? | **Cevap:** Birinci etap 38, ikinci etap 31 kilometre. | **Kaynak:** `[1. Etap=38]`, `[2. Etap=31]` *(Eski: 1. Etap=42)*
+* **S45** | **Konuşma:** K: Piyano siyah, gitar kahverengi. Gitarı satıp beyaz gitar aldım. A: Hayırlı olsun. K: Piyano ve gitar ne renk? | **Cevap:** Piyano siyah, gitar beyaz. | **Kaynak:** `[Piyano=Siyah]`, `[Gitar=Beyaz]` *(Eski: Gitar=Kahverengi)*
+* **S46** | **Konuşma:** K: Oda A'da Defne, Oda B'de Tuna, Oda C'de İpek var. Defne ayrıldı, Oda A'ya Oktay geldi. A: Güncelledim. K: Üç odada kimler var? | **Cevap:** Oda A'da Oktay, Oda B'de Tuna, Oda C'de İpek. | **Kaynak:** `[OdaA=Oktay]`, `[OdaB=Tuna]`, `[OdaC=İpek]` *(Eski: OdaA=Defne)*
+
+### Bölüm 2D: Karşıt Soru Çiftleri — Minimal Pairs (S47 – S60)
+
+*(Yüzeysel olarak neredeyse özdeş 7 karşıt çift; ezberi ve kestirmeleri yakalar)*
+
+* **S47 [Çift 1A - Üzerine Yazma]** | **Konuşma:** K: Heybede 35 liralık kuruyemiş var. Yok, 50 liralık var. A: Tamam. K: Heybede kaç liralık kuruyemiş var? | **Cevap:** 50 liralık. | **Kaynak:** `[Kuruyemiş=50]` *(Eski: 35)*
+* **S48 [Çift 1B - Birikimli Koruma]** | **Konuşma:** K: Heybede 35 liralık kuruyemiş var. Bir de 50 liralık var. A: Tamam. K: Heybede hangi tutarlarda kuruyemiş var? | **Cevap:** 35 liralık ve 50 liralık. | **Kaynak:** `[Kuruyemiş_1=35]`, `[Kuruyemiş_2=50]`
+* **S49 [Çift 2A - Korunanı Sorma]** | **Konuşma:** K: Vazo mor, sürahi beyaz. Sürahi gri oldu. A: Tamam. K: Vazo ne renk? | **Cevap:** Mor. | **Kaynak:** `[Vazo=Mor]`, `[Sürahi=Gri]` *(Eski: Sürahi=Beyaz)*
+* **S50 [Çift 2B - Güncelleneni Sorma]** | **Konuşma:** K: Vazo mor, sürahi beyaz. Vazo gri oldu. A: Tamam. K: Vazo ne renk? | **Cevap:** Gri. | **Kaynak:** `[Vazo=Gri]`, `[Sürahi=Beyaz]` *(Eski: Vazo=Mor)*
+* **S51 [Çift 3A - Onay/Koruma]** | **Konuşma:** K: Fener kehribar rengi olsun. A: Çok şık durur. K: Tamam, öyle kalsın o zaman. A: Kaydettim. K: Fener ne renk? | **Cevap:** Kehribar rengi. | **Kaynak:** `[Fener=Kehribar]`
+* **S52 [Çift 3B - İmtiyazlı Güncelleme]** | **Konuşma:** K: Fener kehribar rengi olsun. A: Çok şık durur. K: Tamam şık durur da çabuk kirlenir, lacivert olsun. A: Değiştirdim. K: Fener ne renk? | **Cevap:** Lacivert. | **Kaynak:** `[Fener=Lacivert]` *(Eski: Kehribar)*
+* **S53 [Çift 4A - Kısmi Değişim]** | **Konuşma:** K: Masada pusula ve fener var. Feneri kaldırıp harita koydum. A: Tamam. K: Masada neler var? | **Cevap:** Pusula ve harita. | **Kaynak:** `[Masa=Pusula, Harita]` *(Eski: Fener)*
+* **S54 [Çift 4B - Tam Değişim]** | **Konuşma:** K: Masada pusula ve fener var. İkisini de kaldırıp harita koydum. A: Tamam. K: Masada ne var? | **Cevap:** Yalnızca harita. | **Kaynak:** `[Masa=Harita]` *(Eski: Pusula, Fener)*
+* **S55 [Çift 5A - Simetrik Rol A]** | **Konuşma:** K: Flütte Defne, kemanda Oktay var. A: Güzel. K: Kemanda kim var? | **Cevap:** Oktay. | **Kaynak:** `[Flüt=Defne]`, `[Keman=Oktay]`
+* **S56 [Çift 5B - Simetrik Rol B]** | **Konuşma:** K: Flütte Oktay, kemanda Defne var. A: Güzel. K: Kemanda kim var? | **Cevap:** Defne. | **Kaynak:** `[Flüt=Oktay]`, `[Keman=Defne]`
+* **S57 [Çift 6A - Güncelleme]** | **Konuşma:** K: Valiz bagajda. Valiz odaya çıktı. A: Tamam. K: Valiz nerede? | **Cevap:** Odada. | **Kaynak:** `[Valiz=Oda]` *(Eski: Bagaj)*
+* **S58 [Çift 6B - Olumsuzlama/Koruma]** | **Konuşma:** K: Valiz bagajda. Valiz odaya çıkmadı. A: Tamam. K: Valiz nerede? | **Cevap:** Bagajda. | **Kaynak:** `[Valiz=Bagaj]`
+* **S59 [Çift 7A - Sıra 1 Çoklu Sorgu]** | **Konuşma:** K: Trabzon 3 gün, Rize 2 gün. Rize 5 gün oldu. A: Tamam. K: Trabzon ve Rize kaç gün? | **Cevap:** Trabzon 3 gün, Rize 5 gün. | **Kaynak:** `[Trabzon=3]`, `[Rize=5]` *(Eski: Rize=2)*
+* **S60 [Çift 7B - Sıra 2 Çoklu Sorgu]** | **Konuşma:** K: Rize 2 gün, Trabzon 3 gün. Rize 5 gün oldu. A: Tamam. K: Trabzon ve Rize kaç gün? | **Cevap:** Trabzon 3 gün, Rize 5 gün. | **Kaynak:** `[Trabzon=3]`, `[Rize=5]` *(Eski: Rize=2)*
+
+---
+
+### Eğitimde Uygulama Notu (Çoklu Değer Sorgusu İçin)
+
+Birden fazla değerin birlikte sorgulandığı örneklerde (**E1.21–E1.30**, **E4.6–E4.30** ve **S3–S46**) modelinizin karakter düzeyindeki hizalama mimarisi, tek bir cevap üretip durmaya (early EOS) eğilimli olabilir. Eğitim sırasında Grup 1'in ilk yarısını (tekli doğal bağlama) atomik tekrarlarla birlikte verip, çoklu sorgu örneklerini (Grup 4) ikinci fazda devreye almanız, hizalama katmanının "iki farklı yuvaya sırayla dikkat (multi-hop pointer)" atmayı öğrenmesini belirgin biçimde kolaylaştıracaktır.

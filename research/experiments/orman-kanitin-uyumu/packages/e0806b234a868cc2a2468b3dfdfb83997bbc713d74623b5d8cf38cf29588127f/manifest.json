@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kanıtın Uyumu",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-uyumu/packages/e0806b234a868cc2a2468b3dfdfb83997bbc713d74623b5d8cf38cf29588127f/part-0001.zip",
+      "sha256": "e0806b234a868cc2a2468b3dfdfb83997bbc713d74623b5d8cf38cf29588127f",
+      "size": 8000
+    }
+  ],
+  "schema": 1,
+  "sha256": "e0806b234a868cc2a2468b3dfdfb83997bbc713d74623b5d8cf38cf29588127f",
+  "size": 8000
+}

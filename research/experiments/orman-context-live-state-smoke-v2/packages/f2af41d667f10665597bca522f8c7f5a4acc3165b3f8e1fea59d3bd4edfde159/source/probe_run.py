@@ -1,0 +1,70 @@
+import argparse,gc,json,time,traceback,os
+from pathlib import Path
+from collections import Counter
+import numpy as np
+from probe_bank import load,encode,evaluate,HOLD,S
+STEPS=240;BATCH=8;SEED=42;WIDTH=48
+JOBS=[('A','Doğrudan seçim'),('B','Yardımcı durum öğrenimi'),('C','Öğrenilen durumla seçim')]
+
+def save(path,payload):
+    p=Path(path);p.parent.mkdir(parents=True,exist_ok=True);tmp=p.with_suffix(p.suffix+'.tmp');tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8');os.replace(tmp,p)
+def emit(name,**values):print(name+' '+json.dumps(values,ensure_ascii=False,allow_nan=False),flush=True)
+def summary(rows):
+    stale=[r for r in rows if r['has_stale']];multi=[r for r in rows if r['partial'] and r['required']>1]
+    return {'correct':sum(r['correct'] for r in rows),'total':len(rows),'ghost':sum(r['ghost'] for r in stale),'ghost_total':len(stale),'ghost_on_wrong':sum(r['ghost'] for r in stale if not r['correct']),'wrong_with_stale':sum(not r['correct'] for r in stale),'missing_multi_values':sum(r['missing'] for r in multi),'required_multi_values':sum(r['required'] for r in multi),'active_correct':sum(r.get('active_correct',0) for r in rows),'active_total':sum(r.get('active_total',0) for r in rows),'stale_correct':sum(r.get('stale_correct',0) for r in rows),'stale_total':sum(r.get('stale_total',0) for r in rows)}
+
+def main():
+    ap=argparse.ArgumentParser();ap.add_argument('model',nargs='?',default='fresh');ap.add_argument('--steps',type=int,default=STEPS);ap.add_argument('--output',required=True);a=ap.parse_args()
+    assert a.steps==STEPS
+    records=load();train=[r for r in records if r['id'].startswith('E') and not r['hold']];test=[r for r in records if r['id'].startswith('D') and not r['hold']]
+    assert len(train)==79 and len(test)==32
+    cells=Counter((r['relation'],r['domain']) for r in train);assert all((r['relation'],r['domain']) not in cells for r in test if r.get('group')=='Z')
+    # All arms get exactly the same rows in the same order. No validation data enters training.
+    schedule=np.random.default_rng(SEED).integers(len(train),size=(STEPS,BATCH));arrays=encode(train)
+    start=time.monotonic();report={'state':'running','version':'context-live-state-smoke-2','display_name':'Bağlamın Anatomisi I — Canlı Bilgi / Smoke v2','config':{'steps':STEPS,'batch':BATCH,'seed':SEED,'width':WIDTH,'planned_runs':3,'arms':[j[1] for j in JOBS],'aux_weight':.35,'task':'ordered source-span selection; no natural answer decoder, no tool execution'},'bank_validation':{'source_train':80,'source_validation':40,'training_eligible':len(train),'validation_eligible':len(test),'held':[{ 'id':r['id'],'reason':r['hold']} for r in records if r['hold']],'train_cells':[{ 'relation':i,'domain':d,'count':n} for (i,d),n in sorted(cells.items())],'zero_shot_cells_verified':True,'new_sentences':0},'primary':'Z group is held-out relation-domain combination; single-seed technical diagnostic, not independent confirmation. Arithmetic items test input selection only, not computation. No semantic answer/clarification score.','runs':[]}
+    save(a.output,report)
+    import mlx.core as mx
+    import mlx.nn as nn
+    import mlx.optimizers as opt
+    from context_model import ContextProbe,objective
+    from model import signature
+    mx.set_default_device(mx.gpu)
+    def predict(m,rows,arm):
+        out=[]
+        for j in range(0,len(rows),BATCH):
+            batch=rows[j:j+BATCH];x,ij,valid,*_=encode(batch);l,s=m(mx.array(x),mx.array(ij),mx.array(valid),arm=='C');mx.eval(l,s)
+            ll=np.asarray(l);ss=np.asarray(s);assert np.isfinite(ll).all() and np.isfinite(ss).all()
+            ids=ll.argmax(axis=-1);states=ss.argmax(axis=-1)
+            for r,i,st in zip(batch,ids,states):
+                assert all(0<=int(k)<len(r['spans']) for k in i)
+                out.append(evaluate(r,i.tolist(),st.tolist() if arm!='A' else None))
+        return out
+    for i,(arm,label) in enumerate(JOBS,1):
+        emit('LAB_RUN',index=i,total=len(JOBS),arm=label,seed=SEED)
+        emit('LAB_ELI5',text=label+': konuşmanın içinden doğru bilgi parçasını seçmeyi öğreniyor.')
+        t0=time.monotonic();model=optimizer=grad=None
+        try:
+            mx.random.seed(SEED);model=ContextProbe(WIDTH);n,initial=signature(model);optimizer=opt.AdamW(learning_rate=.001,weight_decay=.01)
+            def loss(m,*args):return objective(m,*args,arm=arm)
+            grad=nn.value_and_grad(model,loss);hist=[];train_start=time.monotonic()
+            for step,ix in enumerate(schedule,1):
+                v,g=grad(model,*[mx.array(x[ix]) for x in arrays]);optimizer.update(model,g);mx.eval(model.parameters(),optimizer.state,v);v=float(v)
+                if not np.isfinite(v):raise FloatingPointError('nonfinite loss')
+                if step in (1,20,60,120,180,240):
+                    hist.append({'step':step,'loss':v});emit('LAB_PROGRESS',step=step,steps=STEPS,loss=v)
+            ts=time.monotonic()-train_start;_,final=signature(model);assert initial!=final
+            pred=predict(model,test,arm);recall=predict(model,train,arm)
+            groups={g:summary([r for r in pred if r['group']==g]) for g in ('Z','K','S')}
+            combos={str(k):summary([r for r in pred if r['group']=='Z' and r['relation']==k]) for k in range(1,5)}
+            pairs=[]
+            for a1,a2 in [(17,18),(21,22),(23,24),(25,26)]:
+                rr=[r for r in pred if r['id'] in (f'D{a1}',f'D{a2}')];pairs.append({'ids':[r['id'] for r in rr],'both_correct':all(r['correct'] for r in rr)})
+            primary=summary(pred);run={'stage':'Canlı Bilgi','arm':label,'variant':arm,'seed':SEED,'status':'complete','parameters':n,'initial_hash':initial,'final_hash':final,'budget':{'examples':STEPS*BATCH,'supervised_slots':int(arrays[-1][schedule].sum())},'history':hist,'training_seconds':ts,'run_seconds':time.monotonic()-t0,'tests':{'new_validation':{**primary,'rows':pred},'training_recall':{**summary(recall),'rows':recall},'heldout_combinations':groups['Z'],'contrastive':groups['K'],'lexical_syntax':groups['S'],'combination_by_relation':combos,'operand_selection':summary([r for r in pred if r['operand']]),'world_knowledge':summary([r for r in pred if r['world_knowledge']]),'contrastive_pairs':pairs},'technical':{'finite_loss':True,'parameter_update':True,'prediction_shape':True,'no_oracle_state_at_inference':True}}
+            report['runs'].append(run);emit('LAB_PROGRESS',step=STEPS,steps=STEPS,loss=v,transfer_correct=groups['Z']['correct'],transfer_total=groups['Z']['total']);emit('LAB_ELI5',text=f"Görülmemiş birleşimler: {groups['Z']['correct']}/{groups['Z']['total']}. Bu yalnızca doğru bilgi seçimi.")
+        except Exception as exc:
+            report['runs'].append({'stage':'Canlı Bilgi','arm':label,'variant':arm,'seed':SEED,'status':'failed','error':str(exc),'traceback':traceback.format_exc(),'run_seconds':time.monotonic()-t0});print(traceback.format_exc(),flush=True)
+        finally:
+            save(a.output,report);model=optimizer=grad=None;gc.collect()
+            if hasattr(mx,'clear_cache'):mx.clear_cache()
+    completed=sum(r['status']=='complete' for r in report['runs']);report.update(state='complete',seconds=time.monotonic()-start,completed_runs=completed,planned_runs=len(JOBS),failed_runs=len(JOBS)-completed,completion_reason='all_runs' if completed==len(JOBS) else 'technical_failures');save(a.output,report)
+if __name__=='__main__':main()

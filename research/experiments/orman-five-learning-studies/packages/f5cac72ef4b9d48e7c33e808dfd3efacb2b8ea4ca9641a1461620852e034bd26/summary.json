@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "five-learning-studies-1",
+  "label": "Öğrenmenin Beş Yolu",
+  "report": "orman-five-learning-studies.json",
+  "steps": 160,
+  "total": 240
+}

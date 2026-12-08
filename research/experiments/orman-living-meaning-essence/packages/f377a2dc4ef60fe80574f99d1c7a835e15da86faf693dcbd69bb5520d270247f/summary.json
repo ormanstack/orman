@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "living-meaning-essence-1",
+  "label": "Yaşayan Türkçe · Anlamın Özü · Geniş Lab",
+  "report": "orman-living-meaning-essence.json",
+  "steps": 1500,
+  "total": 144
+}

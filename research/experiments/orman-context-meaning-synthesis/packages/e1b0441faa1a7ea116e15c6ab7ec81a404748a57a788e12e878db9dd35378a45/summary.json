@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-synthesis",
+  "label": "Anlamın Birliği",
+  "report": "orman-context-meaning-synthesis.json",
+  "steps": 6840,
+  "total": 18
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Öğrenmenin Beş Yolu",
+  "parts": [
+    {
+      "path": "research/experiments/orman-five-learning-studies/packages/f5cac72ef4b9d48e7c33e808dfd3efacb2b8ea4ca9641a1461620852e034bd26/part-0001.zip",
+      "sha256": "f5cac72ef4b9d48e7c33e808dfd3efacb2b8ea4ca9641a1461620852e034bd26",
+      "size": 142881
+    }
+  ],
+  "schema": 1,
+  "sha256": "f5cac72ef4b9d48e7c33e808dfd3efacb2b8ea4ca9641a1461620852e034bd26",
+  "size": 142881
+}

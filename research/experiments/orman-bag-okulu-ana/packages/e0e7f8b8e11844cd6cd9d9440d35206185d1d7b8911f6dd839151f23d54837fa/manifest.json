@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bağ Okulu — Hatırlayan Öğrenci",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bag-okulu-ana/packages/e0e7f8b8e11844cd6cd9d9440d35206185d1d7b8911f6dd839151f23d54837fa/part-0001.zip",
+      "sha256": "e0e7f8b8e11844cd6cd9d9440d35206185d1d7b8911f6dd839151f23d54837fa",
+      "size": 14090
+    }
+  ],
+  "schema": 1,
+  "sha256": "e0e7f8b8e11844cd6cd9d9440d35206185d1d7b8911f6dd839151f23d54837fa",
+  "size": 14090
+}

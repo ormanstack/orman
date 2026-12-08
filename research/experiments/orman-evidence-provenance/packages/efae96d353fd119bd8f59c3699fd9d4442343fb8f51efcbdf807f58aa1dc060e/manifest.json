@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Kanıtın Kökeni",
+  "parts": [
+    {
+      "path": "research/experiments/orman-evidence-provenance/packages/efae96d353fd119bd8f59c3699fd9d4442343fb8f51efcbdf807f58aa1dc060e/part-0001.zip",
+      "sha256": "efae96d353fd119bd8f59c3699fd9d4442343fb8f51efcbdf807f58aa1dc060e",
+      "size": 56388
+    }
+  ],
+  "schema": 1,
+  "sha256": "efae96d353fd119bd8f59c3699fd9d4442343fb8f51efcbdf807f58aa1dc060e",
+  "size": 56388
+}

@@ -1,0 +1,6 @@
+# Sıranın Anatomisi
+Orman Research 0.9.19 / Lab API 1. Core değişmez. Önceki insan verileri aynen korunur. 5 kol × 3 seed: Q önceki ayrı odak mimarisi; P öğrenilebilir göreli soru konumu; L seçime özgü kaynak hizalaması (mevcut atomik hizalama ağırlıklarını yeniden kullanır); PL ikisi; T PL + ilişkili tekil/ters sıralı soruları aynı minibatch içinde gösterme. Q/P/L/PL aynı örnek sırası, T aynı örnek çokluğu farklı gruplama/sıra. T ayrı bir sıra ve minibatch etkisini ayırmaz. P/PL/T 12 ek parametre. Hiçbir kolda soru ayrıştırma veya altın cevap bilgisi kullanılmaz.
+
+Ortak 720 doğal adım, 360 sentetik adım, 540 atom replay adımı, batch 8; 3×480 atom ön eğitimi bir kez/seed. 228960 gerçek örnek gösterimi; FLOP eşit değil. 240 eğitim bağlamı, eski 128 test bağlamı ve 64 yeni ayrık bağlam (192 test bağlamı, 768 soru); aynı şablonlar, yeni bağımsız insan verisi değil. Ana ölçüm iki ters sıranın birlikte doğru olması; aynı seçim dizisi, tekil başarı, sırasız başarı, doğal transfer ve atomik koruma da ölçülür. Q kontrolünde önceki B kolunun örnekleme düzeni birebir kullanılmaz; bu deneyin kontrolüyle karşılaştırılır.
+
+Labs → Import → Start. MLX Apple Silicon üzerinde çalıştırılmalıdır. CPU veri testleri MLX forward/backward garantisi değildir.

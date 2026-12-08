@@ -1,0 +1,5 @@
+# Anlam Sınırlarını Keşfetmek · Smoke
+
+Merak: Hangi kelimelerin aynı nesneye ait olduğunu model öğrenebilir mi?
+
+4 yöntem × 3 seed × 480 adım × 8 örnek = 46.080 gösterim. 384 eğitim satırı, 48 geliştirme satırı, 384 final satırı (96 farklı dünya × 4 biçim). Aynı başlangıç, veri ve adım bütçesi. Sabit Eşik + Boşluk eğitimi tabanı, zor negatifler, yardımcı loop kapalı. Yedi sözcüklük ileri yerel pencere tüm kollarda aynı. Sabit Pencere kapısız, Nokta Sınırı gözlenen nokta/noktalı virgülde durur, Öğrenilen Sınır komşu kelimeler ve gözlenen noktalama ile geçiş kapısını öğrenir, Hazır Sınır yalnızca tanısal oracle olarak gerçek olgu sonlarını kullanır. Oracle dışında olgu sonları kullanılmaz. Eğitimde sadece noktalı dünya; değişken ifade uzunluğu. Sınavda aynı dünyaların dört eşleşmiş biçimi. Kapılar yalnızca yerel kanalı değiştirir; ortak bağlamsal okuyucu ve artık yol sınırı aşabilir. Uzun mesafede kapı çarpımları raporlanır. Yeni renk ve adlar ayrı. Canlı ölçümler geliştirme verisinden, final sınavı bağımsız. Çapalar sadece ölçümde oracle-sayı için kullanılır. Doğal Türkçe genellemesi henüz kanıtlanamaz. Gerçek MLX çalıştırması Mac'te.

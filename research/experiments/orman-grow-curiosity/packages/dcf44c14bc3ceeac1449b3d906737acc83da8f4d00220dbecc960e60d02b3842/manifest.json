@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Merak Operasyonu · Grow Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-curiosity/packages/dcf44c14bc3ceeac1449b3d906737acc83da8f4d00220dbecc960e60d02b3842/part-0001.zip",
+      "sha256": "dcf44c14bc3ceeac1449b3d906737acc83da8f4d00220dbecc960e60d02b3842",
+      "size": 40697
+    }
+  ],
+  "schema": 1,
+  "sha256": "dcf44c14bc3ceeac1449b3d906737acc83da8f4d00220dbecc960e60d02b3842",
+  "size": 40697
+}

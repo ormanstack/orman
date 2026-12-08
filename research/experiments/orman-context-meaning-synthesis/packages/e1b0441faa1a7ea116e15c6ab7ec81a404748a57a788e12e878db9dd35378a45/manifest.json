@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Birliği",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-synthesis/packages/e1b0441faa1a7ea116e15c6ab7ec81a404748a57a788e12e878db9dd35378a45/part-0001.zip",
+      "sha256": "e1b0441faa1a7ea116e15c6ab7ec81a404748a57a788e12e878db9dd35378a45",
+      "size": 85213
+    }
+  ],
+  "schema": 1,
+  "sha256": "e1b0441faa1a7ea116e15c6ab7ec81a404748a57a788e12e878db9dd35378a45",
+  "size": 85213
+}

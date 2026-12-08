@@ -1,0 +1,42 @@
+{
+  "title": "Anlamın Özü · Geniş Lab",
+  "question": "Aynı anlamı taşıyan farklı cümleleri birlikte öğrenmek yeni anlatımlara aktarımı artırır mı?",
+  "experiment": "Üç yöntem, sekiz başlangıç, iki genişlik ve üç veri bütçesi. Neden, zaman sırası ve koşul. Aynı olaylar farklı ilişkilerle sunulur.",
+  "next": "Yeni doğal anlatımlar ve belirsiz bağlamlara aktarımı araştır.",
+  "runners": [
+    {
+      "method": "Klasik Öğrenme",
+      "expected": 48
+    },
+    {
+      "method": "Anlam Bağı",
+      "expected": 48
+    },
+    {
+      "method": "Karşıtlı Anlam Bağı",
+      "expected": 48
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "all",
+    "metrics": [
+      {
+        "id": "all",
+        "label": "Tümü"
+      },
+      {
+        "id": "cause",
+        "label": "Neden"
+      },
+      {
+        "id": "time",
+        "label": "Zaman sırası"
+      },
+      {
+        "id": "condition",
+        "label": "Koşul"
+      }
+    ]
+  }
+}

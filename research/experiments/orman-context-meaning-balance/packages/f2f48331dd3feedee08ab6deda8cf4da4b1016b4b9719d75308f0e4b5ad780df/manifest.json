@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Dengesi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-balance/packages/f2f48331dd3feedee08ab6deda8cf4da4b1016b4b9719d75308f0e4b5ad780df/part-0001.zip",
+      "sha256": "f2f48331dd3feedee08ab6deda8cf4da4b1016b4b9719d75308f0e4b5ad780df",
+      "size": 92384
+    }
+  ],
+  "schema": 1,
+  "sha256": "f2f48331dd3feedee08ab6deda8cf4da4b1016b4b9719d75308f0e4b5ad780df",
+  "size": 92384
+}

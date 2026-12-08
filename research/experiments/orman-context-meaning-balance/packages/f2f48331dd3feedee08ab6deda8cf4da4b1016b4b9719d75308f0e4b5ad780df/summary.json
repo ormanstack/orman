@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-balance",
+  "label": "Anlamın Dengesi",
+  "report": "orman-context-meaning-balance.json",
+  "steps": 6840,
+  "total": 18
+}

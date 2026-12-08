@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "kanitin-uyumu-1",
+  "label": "Kanıtın Uyumu",
+  "entrypoint": "run.py",
+  "report": "orman-kanitin-uyumu.json",
+  "steps": 4,
+  "total": 2592
+}

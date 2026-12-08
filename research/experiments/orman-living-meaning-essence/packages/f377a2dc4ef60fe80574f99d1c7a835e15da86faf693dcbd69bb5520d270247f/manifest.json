@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Anlamın Özü · Geniş Lab",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-essence/packages/f377a2dc4ef60fe80574f99d1c7a835e15da86faf693dcbd69bb5520d270247f/part-0001.zip",
+      "sha256": "f377a2dc4ef60fe80574f99d1c7a835e15da86faf693dcbd69bb5520d270247f",
+      "size": 49456
+    }
+  ],
+  "schema": 1,
+  "sha256": "f377a2dc4ef60fe80574f99d1c7a835e15da86faf693dcbd69bb5520d270247f",
+  "size": 49456
+}

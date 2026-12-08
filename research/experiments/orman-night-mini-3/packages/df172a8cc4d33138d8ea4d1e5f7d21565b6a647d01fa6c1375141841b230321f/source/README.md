@@ -1,0 +1,17 @@
+# Gece Vardiyası III · Öğrenmenin Dayanıklılığı (Gece II sonrası)
+Core API 1, 0.9.32. Gece II raporuna göre revize edilmiş bağımsız Lab. Gece II dosyasını çalışma sırasında okumaz. 416 Discoveries (411 önceki + 5 ölçülmüş Gece II kaydı). Türkçe MASSIVE 1.1, CC BY 4.0, Amazon.com Inc. or affiliates; https://github.com/alexa/massive. Sabit Türkçe SHA256, geçici indirme; ağ gerekli. Collect, Dictionary, Grow, Brain, Try veya model deposuna erişim yok. Ağırlıklar kaydedilmez.
+
+## Plan
+- 20 seed × 8 kol: ham karakter, ham karma, denetimli, denetimli + etiket yumuşatma 0.1, episodik 4/8 destek, dönüşümlü hedef ve karıştırılmış etiket kontrolü. Aynı 1024→512 tanh encoder; 96 örnek/güncelleme, aynı FLOP değil. 120 eğitimli koşu × 80.000 = 9.600.000 ön eğitim güncellemesi. 40 ham kontrol.
+- 10 rastgele ve 10 konu ailesi ayrımı, dönüşümlü. Aile, niyet etiketi önekidir; semantik uzman doğrulaması değildir. Base, target, proxy known/unknown, final unknown ayrık. Aynı seed içinde eşleştirme.
+- 11 checkpoint: 0, 250, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 80000. Sadece proxy dev ile seçim. Son checkpoint ayrı kontrol; sabit 50/50 füzyon ve proxy dev ile seçilmiş 0/.25/.5/.75/1 füzyon. Seçim hedef finali görmez.
+- 1/2/4/8/16 örnek, düşük karakter benzerliği alt grubu ve aynı/farklı çift AUROC. Ret: proxy bilinen dev alt %10 eşiği, üç sabit güven skoru, ayrı bilinmeyen final kategorileri.
+- Bilgi seçimi: her yöntem aynı 24 etiketli aday/sınıf görür; 4/8/16 hafıza bütçesi, rastgele/merkezi/çeşitli seçim, ham karakterle belirlenen aynı indeksler. Etiket sorgulama maliyeti değil, saklama/seçim deneyidir.
+- Kademeli kanıt: 2→4→8→16 çapa/sınıf, proxy margin üst çeyreği ile erken çıkış; sabit bütçe kontrolleri. Kullanılan çapa sayısı hesap maliyeti vekilidir, gerçek gecikme veya tekrarlı sinir ağı muhakemesi değildir. TRM'den esinlenen sınırlı hipotez, TRM uygulaması değil.
+- Düzeltme: 2 temiz çapa/sınıf, 16 gürültülü aday/sınıf (%20 yapay etiket hatası), 24 rastgele veya şüpheli etiket oracle yeniden kontrolü; kontrolsüz kol. Kusursuz oracle varsayımı.
+- Sürekli öğrenme: 4 kol × 20 seed; 3 yeni kategori dalgası; frozen, new-only, replay. 2×3×1500=9000 encoder güncellemesi/koşu, 720.000 ek güncelleme. Aynı yeni örnek maruziyeti; replay ek eski örnek kullanır. Eski temel, önceki ve yeni dalga ayrı ölçülür.
+
+Toplam 160 koşu, 10.320.000 planlanan ağırlık güncellemesi. Gece II 108 dakika ve 3.12M güncelleme sürdü; doğrusal ölçek yaklaşık 6 saat fakat batch/amaç/ölçüm maliyetleri farklı, süre garanti değil. Önceki III taslağından daha fazla yöntem ve sınav, daha kısa tekil eğitim. Eğitim tamamlanmadan güvenli model terfisi yok. Gece III aynı korpusu yeniden kullanır; TrGLUE dış doğrulama veri erişimi, lisans ve görev protokolü ayrıca hazırlanacaktır. Tam otonom araştırma dallanması yok; seçim kuralları sabit. Bu bir niyet öğrenme araştırması; genel anlama, sohbet ve gerçek araç kullanımını kanıtlamaz.
+
+## Çalıştırma
+Import → Start. Güç adaptörü bağlı, kapak açık. Mevcut Core macOS caffeinate -i -w ile worker çalışırken boşta uyumayı engeller; güç kaybı/kapağın kapanması güvence altında değil. Her tamamlanan koşu atomik JSON'a kaydedilir; otomatik resume yok. UI eşit adım bütçesi nedeniyle ETA farklı hesap maliyetlerini tam yansıtmayabilir. Hazırlıkta gerçek eğitim/ağ indirmesi yapılmadı. Sentetik fixture ile veri ayrımı ve yeni ölçüm fonksiyonları kontrol edildi.

@@ -1,0 +1,88 @@
+{
+  "title": "Öğrenmenin Beş Yolu",
+  "question": "Az veriden öğrenme, aktarım, yanlış bilgi, unutma ve belirsizlik: hangi yöntemler işe yarıyor?",
+  "experiment": "Beş bağımsız çalışma; 3 gerçek veri alanı × 5 seed × toplam 16 yöntem = 240 koşu. Her çalışma ayrı ölçülür.",
+  "next": "Mac raporundan her araştırmanın sonuçlarını ayrı değerlendir; doğrulanmış bulguları Discoveries’e ekle.",
+  "runners": [
+    {
+      "method": "mini/linear",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "mini/mlp",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "mini/prototype",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "transfer/raw",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "transfer/random_encoder",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "transfer/denoising_encoder",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "noise/clean_reference",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "noise/noisy_distinct",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "noise/noisy_repeat",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "noise/noisy_filter",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "continual/sequential",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "continual/replay",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "continual/joint_reference",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "unknown/always_answer",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "unknown/distance_reject",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "unknown/margin_reject",
+      "expected": 15,
+      "guided": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Merak Operasyonu · Grow Smoke",
+  "question": "Orman neyi öğrenmesi gerektiğini verimli biçimde seçebilir mi?",
+  "experiment": "Beş seçim politikası, beş başlangıç, kırk tur; eşit eğitim bütçesi, aynı kabul kapısı, taze bağımsız denetim.",
+  "next": "Öğrenilebilir görevleri, eski bilgileri ve boşa harcanan dersleri karşılaştır; sonra hatırlama ve veri kaynağı güvencesi.",
+  "runners": [
+    {
+      "method": "Rastgele",
+      "expected": 5
+    },
+    {
+      "method": "Eşit",
+      "expected": 5
+    },
+    {
+      "method": "Eksik Odaklı",
+      "expected": 5
+    },
+    {
+      "method": "Meraklı",
+      "expected": 5
+    },
+    {
+      "method": "Dengeli Merak",
+      "expected": 5
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "learn",
+    "metrics": [
+      {
+        "id": "learn",
+        "label": "Yeni öğrenilebilir dersler"
+      },
+      {
+        "id": "old",
+        "label": "Eski dersler"
+      },
+      {
+        "id": "chosen",
+        "label": "Seçilen ders"
+      }
+    ]
+  }
+}

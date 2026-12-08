@@ -1,0 +1,45 @@
+{
+  "title": "Öğrenmenin Kalıcılığı — Kuralların Vardiyası",
+  "question": "Öğrendiğimiz kuralı örnekleri kaldırdıktan sonra da uygulayabiliyor muyuz?",
+  "experiment": "Üç sembolik dönüşüm ailesi; 20 başlangıç, dört gürültü düzeyi, üç boyut, beş yöntem. Yakın çeldirici, yeni sıralar, geçici hafıza temizliği ve dört öğrenme dalgası.",
+  "next": "Tam çıktıyı, yakın adayları ve eski kuralları birlikte değerlendir; Türkçe aktarım ve kusurlu doğrulayıcılar ayrı sınanacak.",
+  "live": {
+    "api": 1,
+    "primary": "consolidation",
+    "metrics": [
+      {
+        "id": "dose",
+        "label": "64 örnek · tam çıktı"
+      },
+      {
+        "id": "composition",
+        "label": "Yeni kural dizileri"
+      },
+      {
+        "id": "consolidation",
+        "label": "Örneksiz tam çıktı"
+      },
+      {
+        "id": "waves",
+        "label": "4. dalga · eski kurallar"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "sign",
+      "guided": true,
+      "expected": 80
+    },
+    {
+      "method": "shift",
+      "guided": true,
+      "expected": 80
+    },
+    {
+      "method": "permutation",
+      "guided": true,
+      "expected": 80
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Öğrenmenin Kalıcılığı — Kuralların Vardiyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kalicilik-kurallar/packages/ebe809954f73dc393d8d7276987e62d710cd4e8e06bb29d44c7572cd56c3da35/part-0001.zip",
+      "sha256": "ebe809954f73dc393d8d7276987e62d710cd4e8e06bb29d44c7572cd56c3da35",
+      "size": 9231
+    }
+  ],
+  "schema": 1,
+  "sha256": "ebe809954f73dc393d8d7276987e62d710cd4e8e06bb29d44c7572cd56c3da35",
+  "size": 9231
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Türkçenin Keşif Zinciri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkcenin-kesif-zinciri/packages/ef3971f7e3bac5d529abdcdda526d58e962ab991b936e2340ce5dcd62f757556/part-0001.zip",
+      "sha256": "ef3971f7e3bac5d529abdcdda526d58e962ab991b936e2340ce5dcd62f757556",
+      "size": 13154
+    }
+  ],
+  "schema": 1,
+  "sha256": "ef3971f7e3bac5d529abdcdda526d58e962ab991b936e2340ce5dcd62f757556",
+  "size": 13154
+}

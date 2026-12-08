@@ -1,0 +1,50 @@
+{
+  "title": "Merakın Zamanı",
+  "question": "Önce genişçe tanımak, sonra hedefli sormak yeni komutları öğrenmeyi kolaylaştırır mı?",
+  "experiment": "128 yeni komut dünyası, aynı öğrenici ve gözlem bütçesi, altı seçim politikası. Ayrık komut çiftleri, yeni başlangıç durumları ve sıralı birleşimler.",
+  "next": "Erken çeşitlilik ve sonraki hedefli merakın katkısını, kaynak hataları ve kural bankası dışı durumda güvenle birlikte ölç.",
+  "runners": [
+    {
+      "method": "clean",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "noisy",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "persistent-error",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "unmodeled",
+      "guided": true,
+      "expected": 32
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "atomic",
+    "metrics": [
+      {
+        "id": "atomic",
+        "label": "Yeni komut"
+      },
+      {
+        "id": "compose",
+        "label": "Komut birleşimi"
+      },
+      {
+        "id": "coverage",
+        "label": "Cevap kapsamı"
+      },
+      {
+        "id": "diversity",
+        "label": "Gözlem çeşitliliği"
+      }
+    ]
+  }
+}

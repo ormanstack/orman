@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "meaning_gate_run.py",
+  "id": "meaning-gates-1",
+  "label": "Anlam Sınırlarını Keşfetmek · Smoke",
+  "report": "orman-meaning-gates.json",
+  "steps": 480,
+  "total": 12
+}

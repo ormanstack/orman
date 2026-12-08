@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "order-anatomy",
+  "label": "Sıranın Anatomisi",
+  "report": "orman-context-order-anatomy.json",
+  "steps": 3060,
+  "total": 15
+}

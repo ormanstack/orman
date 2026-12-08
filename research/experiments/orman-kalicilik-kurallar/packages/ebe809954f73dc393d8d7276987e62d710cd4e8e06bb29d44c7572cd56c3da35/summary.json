@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "kalicilik-kurallar-1",
+  "label": "Öğrenmenin Kalıcılığı — Kuralların Vardiyası",
+  "report": "orman-kalicilik-kurallar.json",
+  "steps": 12,
+  "total": 240
+}

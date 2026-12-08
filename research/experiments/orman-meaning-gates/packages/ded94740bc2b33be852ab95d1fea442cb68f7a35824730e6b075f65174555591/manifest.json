@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlam Sınırlarını Keşfetmek · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-gates/packages/ded94740bc2b33be852ab95d1fea442cb68f7a35824730e6b075f65174555591/part-0001.zip",
+      "sha256": "ded94740bc2b33be852ab95d1fea442cb68f7a35824730e6b075f65174555591",
+      "size": 336082
+    }
+  ],
+  "schema": 1,
+  "sha256": "ded94740bc2b33be852ab95d1fea442cb68f7a35824730e6b075f65174555591",
+  "size": 336082
+}

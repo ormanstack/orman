@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "bag-okulu-ana",
+  "label": "Bağ Okulu — Hatırlayan Öğrenci",
+  "report": "orman-bag-okulu-ana.json",
+  "steps": 400,
+  "total": 24
+}

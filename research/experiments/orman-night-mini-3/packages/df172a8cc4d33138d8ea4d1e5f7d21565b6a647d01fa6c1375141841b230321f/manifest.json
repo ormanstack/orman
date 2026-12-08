@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Gece Vardiyası III · Öğrenmenin Dayanıklılığı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-night-mini-3/packages/df172a8cc4d33138d8ea4d1e5f7d21565b6a647d01fa6c1375141841b230321f/part-0001.zip",
+      "sha256": "df172a8cc4d33138d8ea4d1e5f7d21565b6a647d01fa6c1375141841b230321f",
+      "size": 92091
+    }
+  ],
+  "schema": 1,
+  "sha256": "df172a8cc4d33138d8ea4d1e5f7d21565b6a647d01fa6c1375141841b230321f",
+  "size": 92091
+}

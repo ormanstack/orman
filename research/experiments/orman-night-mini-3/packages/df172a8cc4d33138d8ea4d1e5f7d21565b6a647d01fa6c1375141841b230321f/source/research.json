@@ -1,0 +1,48 @@
+{
+  "title": "Gece Vardiyası III · Öğrenmenin Dayanıklılığı",
+  "question": "Az örnekle yeni anlam kategorilerini öğrenme hedefi, yumuşatma, veri seçimi ve karma temsil ham bilgiyi geçebilir mi?",
+  "experiment": "20 seed × 8 yöntem; rastgele ve konu ailesi ayrımı. 80.000 güncelleme, sık erken checkpoint, proxy ile füzyon, eşit aday havuzundan veri seçimi ve 3 dalgalı adaptasyon.",
+  "next": "Gece II ile ortak sonuçları eşleştir; TrGLUE bağımsız korpus sınavını ayrıca hazırla.",
+  "runners": [
+    {
+      "method": "raw_char",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "raw_hybrid",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "supervised",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "supervised_smooth",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "episode4",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "episode8",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "alternating",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "shuffled_episode4",
+      "expected": 20,
+      "guided": false
+    }
+  ]
+}
