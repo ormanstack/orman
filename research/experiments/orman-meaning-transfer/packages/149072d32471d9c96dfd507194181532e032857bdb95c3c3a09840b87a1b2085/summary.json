@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-transfer-1",
+  "label": "Anlamın Taşınması Operasyonu",
+  "report": "orman-meaning-transfer.json",
+  "steps": 800,
+  "total": 160
+}

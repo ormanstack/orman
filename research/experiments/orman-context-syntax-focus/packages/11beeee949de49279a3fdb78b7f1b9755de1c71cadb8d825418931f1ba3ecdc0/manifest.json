@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Sorunun Anatomisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-syntax-focus/packages/11beeee949de49279a3fdb78b7f1b9755de1c71cadb8d825418931f1ba3ecdc0/part-0001.zip",
+      "sha256": "11beeee949de49279a3fdb78b7f1b9755de1c71cadb8d825418931f1ba3ecdc0",
+      "size": 75538
+    }
+  ],
+  "schema": 1,
+  "sha256": "11beeee949de49279a3fdb78b7f1b9755de1c71cadb8d825418931f1ba3ecdc0",
+  "size": 75538
+}

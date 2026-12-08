@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow · Öğrenmenin Kanıtı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-evidence-gate/packages/17cf1d3c825d9edd56c1a0acf382bc3cebb79c50eef840908b04350ce42ab83f/part-0001.zip",
+      "sha256": "17cf1d3c825d9edd56c1a0acf382bc3cebb79c50eef840908b04350ce42ab83f",
+      "size": 55233
+    }
+  ],
+  "schema": 1,
+  "sha256": "17cf1d3c825d9edd56c1a0acf382bc3cebb79c50eef840908b04350ce42ab83f",
+  "size": 55233
+}

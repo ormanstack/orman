@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kural ve İstisna",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kural-ve-istisna/packages/1201d2ae2a0d82a3f1d17e5aa3fe20fefdcb25e8fa236e1801f7b29c219a9704/part-0001.zip",
+      "sha256": "1201d2ae2a0d82a3f1d17e5aa3fe20fefdcb25e8fa236e1801f7b29c219a9704",
+      "size": 11732
+    }
+  ],
+  "schema": 1,
+  "sha256": "1201d2ae2a0d82a3f1d17e5aa3fe20fefdcb25e8fa236e1801f7b29c219a9704",
+  "size": 11732
+}

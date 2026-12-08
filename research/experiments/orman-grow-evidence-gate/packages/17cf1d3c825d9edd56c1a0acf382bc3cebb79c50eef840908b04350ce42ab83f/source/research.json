@@ -1,0 +1,36 @@
+{
+  "title": "Öğrenmenin Kanıtı",
+  "question": "Grow şans düzeyine dönen modeli gerçek öğrenmeden ayırabiliyor mu?",
+  "experiment": "60 bağımsız ebeveyn; 6 aday, 8 yeniden eğitilen kontrol; eski ve yeni kabul kapısı aynı değerlendirme satırlarında; sonradan bağımsız audit.",
+  "next": "Dil ölçümü ayrı onarılır. Sonuçlar uygun olursa kabul kapısı gerçek dil ve ardışık Grow simülasyonunda sınanır.",
+  "runners": [
+    {
+      "method": "Yeniden Eğitim Null",
+      "expected": 480
+    },
+    {
+      "method": "Doğru Ders",
+      "expected": 60
+    },
+    {
+      "method": "Rastgele Etiket",
+      "expected": 60
+    },
+    {
+      "method": "Karışmış Etiket",
+      "expected": 60
+    },
+    {
+      "method": "Ters Etiket",
+      "expected": 60
+    },
+    {
+      "method": "%30 Gürültü",
+      "expected": 60
+    },
+    {
+      "method": "Bozucu Ders",
+      "expected": 60
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Kural ve İstisna",
+  "question": "İstisnalar varken genel kural korunabilir mi?",
+  "experiment": "Yedi dünya, beş yöntem, 64 eşleştirilmiş tohum. Kalıcı istisna ile geçici hatayı ayıran modelleri karşılaştırıyoruz.",
+  "next": "Genel kural doğruluğu, gerçek çıktı, seçici risk ve kapsamı ayrı değerlendir.",
+  "runners": [
+    {
+      "method": "clean",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "noisy",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "fixed-exceptions",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "context-exceptions",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "conditional-rule",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "stable-random",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "fresh-random",
+      "guided": true,
+      "expected": 64
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "accuracy",
+    "metrics": [
+      {
+        "id": "accuracy",
+        "label": "Gerçek çıktı"
+      },
+      {
+        "id": "base",
+        "label": "Genel kural"
+      },
+      {
+        "id": "selective",
+        "label": "Seçilen cevap doğruluğu"
+      },
+      {
+        "id": "coverage",
+        "label": "Cevap kapsamı"
+      }
+    ]
+  }
+}

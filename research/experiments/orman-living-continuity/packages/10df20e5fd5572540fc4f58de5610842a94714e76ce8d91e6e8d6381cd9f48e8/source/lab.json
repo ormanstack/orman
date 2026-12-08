@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "living-continuity-1",
+  "label": "Yaşayan Türkçe · Öğrenmenin Sürekliliği",
+  "entrypoint": "run.py",
+  "report": "orman-living-continuity.json",
+  "steps": 100,
+  "total": 970
+}

@@ -1,0 +1,90 @@
+Yeni tasarım, önceki "Tarzan Türkçesi" (`Kutu renk mavi`) ve "tek özellikli nesne" sorunlarını kökten çözerek çok daha sağlıklı bir dilbilimsel zemine oturmuş. Özellikle nesnelere birden fazla özellik tanımlanması, eşit değerlerde kaynak konumunun (provenance) tutulması ve `"yalnızca"` operatörünün çoğul hedeflere açılması doğrudan önceki darboğazları hedefliyor.
+
+Bununla birlikte, önerdiğiniz 7 dünyada **kesin olarak düzeltilmesi gereken dilbilgisel ek uyumsuzlukları**, **modelin hâlâ anlam kurmadan kopya çekebileceği yapısal kısayollar** ve **deneysel olarak ayrıştırılması gereken hipotezler** bulunuyor.
+
+---
+
+## 1. Kesin Dilbilimsel Tespitler: Ek, Durum ve Kavram Sınırları (Soru 1, 2, 4 ve 7)
+
+Aşağıdaki noktalar model mimarisinden bağımsız, Türkçenin dilbilgisi ve anlambilim kuralları gereği kesin olan tespitlerdir:
+
+* **Dünya 3’te Durum Eki Çatışması (`kime ait?` vs. `Ece'nin`):**
+`"ait"` sözcüğü Türkçede **yönelme durumu eki (`-(y)E`)** yönetir; ilgi durumu eki (`-(n)In`) ile yanıtlanamaz.
+* *Hatalı (Mevcut):* `"Termos kime ait? → Ece'nin"` (Dilbilgisel olarak bozuk).
+* *Karşıt Doğru Çift 1 (İlgi uyumu):* `"Termos kimin? → Ece'nin"`
+* *Karşıt Doğru Çift 2 (Yönelme uyumu):* `"Termos kime ait? → Ece'ye"`
+
+
+* **Değer ile İlişki Ekinin Bitişmesi (Soru 2 — Kavram Ayrımı):**
+Dünya 1’de özellik sözcükle açıkça yazıldığı için (`Termosun rengi yeşil`), beklenen çıktı salt **değer köküdür** (`yeşil`). Dünya 3’te ise özellik adı cümlede yoktur; mülkiyet, bulundurma ve konum ilişkileri doğrudan **çekim ekleriyle** (`-nin`, `-de`, `-ta`) kodlanmıştır ve beklenen çıktılar (`Ece'nin`, `Deniz'de`, `mutfakta`) **Değer + İlişki Eki** birleşimidir.
+* *Karşıt Örnek:* Bağlam `"Termos Ece'nin."` iken `"Termosun sahibi kim?"` sorusu yöneltildiğinde doğru cevap `"Ece'nin"` değil, eksiz `"Ece"`dir. Beklenen çıktıyı hep ekli bırakırsanız model `Ece` varlığı ile mülkiyet ilişkisini ayırmak yerine `Ece'nin` dizisini bölünmez bir etiket olarak ezberleyebilir.
+
+
+* **Bulundurma (`kimde?`) ve Fiziksel Konum (`nerede?`) Ayrımının Sınırı (Soru 4):**
+Mülkiyet (`-nin`) ile bulundurma (`-de`) ek düzeyinde ayrılır; ancak bulundurma (`Deniz'de`) ile fiziksel konum (`mutfakta`) **birebir aynı `-dA` bulunma ekini** kullanır. Aralarındaki tek fark, varlığın **canlı/kişi mi yoksa cansız mekan mı** olduğuna dair **dünya bilgisidir (ontolojik sınıf)**.
+* *Kesin Dilbilimsel Sınır:* Dünya bilgisi olmayan bir modelde bağlam `"Termos bürgüde."` olduğunda, *bürgü* kelimesinin bir insan unvanı mı (*terzide, komşuda*) yoksa bir oda adı mı (*kilerde, atölyede*) olduğu cümle yapısından **çıkarılamaz**. Dolayısıyla `kimde?` ve `nerede?` ayrımını ek bir bağlam ipucu vermeden sormak, modeli zorunlu olarak kişi ve mekan adlarını ezberlemeye iter.
+* *Edimbilimsel Kapsayıcılık:* Günlük Türkçede `"Kutu kimde? → mutfakta"` yanlıştır, ancak `"Termos nerede? → Deniz'de"` **geçerli ve doğal bir cevaptır** (`nerede` sorusu zaman zaman zilyetliği de kapsar). Bu iki ilişki tam ayrık değil, asimetriktir.
+
+
+* **Çoğul İyelik ve `-ki` Zamiri Doğallığı (Soru 1 ve 7):**
+* Dünya 1’deki `"Kutununki hariç renkleri söyle"` dilbilgisel olarak doğrudur ancak Türkçe söz diziminde tamlanan küme belirsiz kaldığı için hafif yapay durur; `"Kutununki hariç **diğer/tüm** renkleri söyle"` veya Dünya 2’deki gibi `"Kutu dışındaki nesnelerin renklerini söyle"` çok daha doğaldır.
+* Dünya 2’de her iki nesnenin rengi de aynıyken (`yeşil, yeşil`), `"Termosun ve kutunun renklerini söyle"` sorusunda doğal Türkçe çoğul `"renklerini"` yerine genellikle ortak tamlayan ve tekil iyelik tercih eder (`"Termos ve kutunun rengini söyle"`).
+
+
+
+---
+
+## 2. Veri Dünyasında Kalan Gizli Kısayollar ve Operatör Varsayımları (Soru 3 ve 5)
+
+Yeni tasarımda yüzeysel kopya yolları azalmış olsa da, mimariyi değiştirmeden eğitim yaptığınızda modelin anlam ilişkisini kurmadan yüksek başarı almasını sağlayacak **beş gizli kısayol** hâlâ mevcuttur:
+
+| Kısayol / Örtük Varsayım | Mevcut Örnekteki Görünümü | Kısayolu Kıran Karşıt Örnek |
+| --- | --- | --- |
+| **1. Ayrık Değer Biçimi Kısayolu** | Renkler hep yalın sıfat (`yeşil`), fiyatlar hep `sayı + lira` (`120 lira`), sahiplik hep `-nin`. Model bağlamdaki `"rengi"` ve `"fiyatı"` kelimelerini hiç okumadan yalnızca değerin biçimine bakarak soruyu cevaplayabilir. | **Aynı değer uzayını paylaşan iki özellik:**<br>
+
+<br>*"Termosun **alış fiyatı** 85 lira. Termosun **satış fiyatı** 120 lira."* veya *"Termosun **gövde rengi** yeşil. Termosun **kapak rengi** mavi."* |
+| **2. `"şu anda"` ve Kesme İşareti (`'`) İpucu** | Dünya 3’te `"şu anda"` yalnızca bulundurma cümlelerinde geçiyor; ayrıca kişiler büyük harf ve kesme işareti (`Deniz'de`), mekanlar küçük harf (`mutfakta`) taşıyor. | `"şu anda"` zarfını konum ve fiyata da dağıtın (*"Kutu şu anda mutfakta"*). Kişi/mekan yüzey ipucunu kırmak için cins isim kişiler ve özel isim mekanlar ekleyin (*"Termos **komşuda**. Kutu **Ankara'da**."*). |
+| **3. Yeni Kelimenin Yalnızca "Değer" Olması** | Dünya 5’te yapay kelimeler (`lümera`, `mavera`) yalnızca cümle sonunda **eksiz değer** konumunda ve her nesnenin tek özelliği var. Model sadece `Termos` yanındaki kelimeyi kopyalayabilir. | **Tek nesnede iki yapay değer ve çekimli yapay nesne:**<br>
+
+<br>*"Termosun rengi **lümera**. Termosun dokusu **mavera**."* ve *"**Bürgünün** rengi yeşil. **Bürgü** dışındakilerin rengini söyle."* |
+| **4. `"metindeki geçiş sırasıyla"` İfadesinin Boşa Düşmesi** | Dünya 1’de 4. soruda `"metindeki geçiş sırasıyla"` deniyor, 5. soruda (`"Yalnızca fiyatları söyle"`) denmiyor; ama ikisinde de hedef metin sırasıyla yazılmış. Kayıp fonksiyonu sıra duyarsız değilse model bu ifadeyi etkisiz gürültü sanır. | Sıra belirtilmeyen sorularda **küme eşleşmesi (sıradan bağımsız kayıp)** kullanın ya da `"metindeki geçiş sırasıyla"` ifadesini `"sondan başa doğru"` gibi karşıt bir yönergeyle eşleştirin. |
+| **5. Boş Odak ve Sabit Konumlu Operatörler** | Dünya 5’te bağlamda **sadece renkler** varken `"Yalnızca renkleri söyle"` soruluyor (elenecek hiçbir çeldirici özellik yok). Ayrıca `"Yalnızca"` ve `"Lütfen"` hep cümlenin **ilk kelimesi**. | `"Yalnızca"` kullanılan her bağlamda mutlaka **elenmesi gereken en az bir başka özellik/nesne** bulunsun. Konumu değiştirin:<br>
+
+<br>*"**Yalnızca termosun** rengini söyle"* (nesne odağı) vs. *"Termosun **yalnızca rengini** söyle"* (özellik odağı); *"Termosun rengini söyle **lütfen**."* |
+
+**`"hariç / dışında"` için eksik varsayım (Soru 5):** `"Yalnızca"` için tekil–çoğul dengesini kurmuşsunuz, ancak `"hariç"` örneklerinizin tamamında **hep 1 nesne** dışlanıyor (`Kutununki hariç`, `Termos dışındaki`). Eğitimde **2 nesnenin birlikte dışlandığı** (`"Termos ve kutu dışındaki nesnelerin renklerini söyle → beyaz"`) örnekler de yer almalı ki model `"hariç = 1 öğe sil"` kısayolu geliştirmesin. Ayrıca önceki turda tartıştığımız **özellik dışlama** (`"Termosun fiyatı dışındaki özelliklerini söyle → yeşil"`) bu 7 dünyaya henüz girmemiş.
+
+**Dünya 7 (Karşıolgusal İlişkiler) Üzerine Not:** Yeşil ve maviyi nesneler arasında takas etmek (`Termos: yeşil/mavi`) sıklık ezberini kırar; ancak gerçek anlamda **kavramsal ezberi** kırmak için ara sıra aynı kökün farklı dünyalarda hem **Nesne** hem **Değer** rolüne geçtiği karşıt çiftler (*Dünya A:* `"Demirin fiyatı 85 lira."` / *Dünya B:* `"Kutunun malzemesi demir."`) çok daha güçlü bir sınama sağlar.
+
+---
+
+## 3. Bilinmeyen Bilgi ile Olumsuz Bilgiyi Ayırma Tasarımı (Soru 6)
+
+Mevcut Dünya 4’te yalnızca **belirtilmemiş (eksik) bilgi** var; **olumsuz bilgi** içeren hiçbir cümle yok. Bu iki kavramın birbirine karışmaması için bağlamda **dört farklı bilgi durumunun** karşıt sorularla sınanması gerekir:
+
+1. **Olumlu Değer:** `"Termosun fiyatı 120 lira."`
+2. **Belirtilmemiş Bilgi (Açık Dünya Bilinmeyeni):** *(Kutunun fiyatından metinde hiç söz edilmez.)*
+3. **Değer Olumsuzlaması ($f(x) \neq v$):** `"Sepetin rengi yeşil değil."` *(Yeşil olmadığı kesin olarak biliniyor, ama gerçek renginin ne olduğu hâlâ bilinmiyor.)*
+4. **Özellik Yokluğu / Sıfır Değer ($f(x) = \varnothing$):** `"Çantanın fiyatı yok (ücretsiz)."` *(Fiyatının 0 / geçersiz olduğu kesin olarak biliniyor.)*
+
+Bu dört durumu birbirinden ayıran **karşıt soru çiftleri**:
+
+* `"Kutunun fiyatı nedir?"` → **`belirtilmemiş`** vs. `"Çantanın fiyatı nedir?"` → **`yok / ücretsiz`**
+* `"Fiyatı belirtilmeyen nesne hangisi?"` → **`Kutu`** *(Çanta seçilmemeli; çünkü çantanın ücretsiz olduğu belirtilmiştir!)*
+* `"Sepetin rengi nedir?"` → **`belirtilmemiş`** vs. `"Rengi yeşil olmayan nesne hangisi?"` → **`Sepet`** *(Rengi hiç anılmayan Kutu buraya dahil edilmemeli; çünkü kutunun yeşil olup olmadığı bilinmemektedir!)*
+
+---
+
+## 4. Günlük Türkçeye Aktarım Engelleri ve Hipotez Ayrımı (Soru 8)
+
+Bu veri dünyasından gerçek günlük Türkçeye geçildiğinde aktarımı en çok zorlayacak üç yapısal fark şunlardır:
+
+1. **Tamlayan ve Özne Düşmesi (Zero-Anaphora):** Doğal Türkçede kimse art arda `"Termosun rengi yeşil. Termosun fiyatı 120 lira."` demez; ikinci cümlede tamlayan düşer: `"Termosun rengi yeşil, fiyatı da 120 lira."` Her cümlede nesne adını açıkça tekrarlayan bir dünyada eğitilen model, cümle içi yerel pencereye alışıp cümleler arası gönderimi kaçırır.
+2. **Zaman Boyutu ve Durum Güncellemesi:** Mevcut dünyalar tamamen durağan (statik). Gerçek konuşmada `"Termos Ece'deydi ama az önce Deniz aldı"` gibi zaman kipleriyle eski bilginin üzerine yazılması gerekir.
+3. **Soru Kalıbı Tekdüzeliği:** Tüm sorular `"nedir?"` veya `"... söyle."` kalıbında. Günlük dildeki `"Termos kaça?"`, `"Kutu ne renk?"`, `"Yeşil olan hangisi?"` gibi soru sözcüğünün yerinde kaldığı ve özellik adının (`fiyat`) açıkça geçmediği yapılar bu dünyada temsil edilmiyor.
+
+Son olarak, kesin dilbilimsel gerçekler ile **deneysel olarak sınanması gereken hipotezleri** şu şekilde ayırabiliriz:
+
+* **Hipotez 1 (`-ki` Zamirinden Metonimiye Genelleme):** Eğitimde dilbilgisel olarak tam olan `"Kutununki hariç renkleri söyle"` yapısını öğrenen bir model, günlük konuşmadaki eksiltili `"Kutu hariç renkleri söyle"` (veya `"Akvaryum hariç ışıkları aç"`) yapısına sıfır atışla (zero-shot) genelleyebilir mi, yoksa eksiltili biçim ayrı gösterim gerektirir mi?
+* **Hipotez 2 (Açık Tekrardan Düşük Tamlayana Aktarım):** İlişkisel yapıyı tam cümlelerle (`"Termosun rengi... Termosun fiyatı..."`) kusursuz öğrenen sabit bir mimari, çok az sayıda eksiltili örnekle (`"Termosun rengi yeşil, fiyatı 120 lira"`) doğal söyleme hızla uyum sağlayabilir mi?
+* **Hipotez 3 (Ekli Çıktı vs. Kök Çıktı Temsili):** Dünya 3’te cevabı çekim ekiyle birlikte (`Ece'nin`, `Deniz'de`) üretmek mi, yoksa ilişkiyi sorudan çözüp salt varlık kökünü (`Ece`, `Deniz`) işaret etmek mi yeni kelimelere (OOV) genellemeyi daha çok artırır?

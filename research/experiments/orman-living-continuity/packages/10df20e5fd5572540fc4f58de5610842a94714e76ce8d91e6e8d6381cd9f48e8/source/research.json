@@ -1,0 +1,44 @@
+{
+  "title": "Öğrenmenin Sürekliliği",
+  "question": "Yeni ifadeyi öğrenirken eski ilişki ve yön bilgisi korunabilir mi?",
+  "experiment": "10 seed × 4 ifade ailesi × 2 köprü bütçesi × 4 yöntem × (doğru + 2 null); 10 temel model. Eşit çocuk hesap bütçesi; ayrı gate ve audit olayları.",
+  "next": "Yeni ve eski ortak doğruluk, kabul sonrası bağımsız gerileme, null ve basit referansları incele; uzman denetimi öncesi gerçek öğrenme iddiası yok.",
+  "runners": [
+    {
+      "method": "Temel MLP",
+      "expected": 10
+    },
+    {
+      "method": "Tam Güncelleme",
+      "expected": 80
+    },
+    {
+      "method": "Hatırlatma",
+      "expected": 80
+    },
+    {
+      "method": "Yeni Ağırlıklar",
+      "expected": 80
+    },
+    {
+      "method": "Hatırlatma + Yeni Ağırlıklar",
+      "expected": 80
+    },
+    {
+      "method": "Tam Güncelleme · Null",
+      "expected": 160
+    },
+    {
+      "method": "Hatırlatma · Null",
+      "expected": 160
+    },
+    {
+      "method": "Yeni Ağırlıklar · Null",
+      "expected": 160
+    },
+    {
+      "method": "Hatırlatma + Yeni Ağırlıklar · Null",
+      "expected": 160
+    }
+  ]
+}

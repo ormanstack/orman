@@ -1,0 +1,48 @@
+{
+  "title": "Anlamın Taşınması Operasyonu",
+  "question": "Kavramsal aktarım çıktı katmanından mı, ara temsilden mi geliyor?",
+  "experiment": "4 saklı birleşim, 5 seed, 8 kol; dış Türkçe paneli ve basit kural kontrolü.",
+  "next": "Ana rapor denetimi; ayrı rol ve kapsam dünyaları.",
+  "runners": [
+    {
+      "method": "scratch",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "text_budget_matched",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "concept_first",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "shuffled_first",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "concept_reset",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "shuffled_reset",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "mixed",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "shuffled_mixed",
+      "expected": 20,
+      "guided": false
+    }
+  ]
+}

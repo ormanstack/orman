@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "composition-anatomy",
+  "label": "Birleşimin Anatomisi",
+  "report": "orman-context-composition-anatomy.json",
+  "steps": 3060,
+  "total": 12
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow — Anlam Aileleri (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-anlam-aileleri-smoke/packages/1a496e83ffca7649b96803db2e7fa3ec9dadf4b83dcd4601487a2e534ef7d467/part-0001.zip",
+      "sha256": "1a496e83ffca7649b96803db2e7fa3ec9dadf4b83dcd4601487a2e534ef7d467",
+      "size": 48353
+    }
+  ],
+  "schema": 1,
+  "sha256": "1a496e83ffca7649b96803db2e7fa3ec9dadf4b83dcd4601487a2e534ef7d467",
+  "size": 48353
+}

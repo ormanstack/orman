@@ -1,0 +1,46 @@
+{
+  "title": "Hatırlama Operasyonu · Grow Smoke",
+  "question": "Eski bilgileri farklı ilişkiler ve bağlamlarda tekrar etmek unutmayı azaltır mı?",
+  "experiment": "Altı başlangıç, altı tekrar stratejisi, üç ardışık yeni ders. Eşit toplam eğitim adımı; tekrarlı kollar %25 eski ders.",
+  "next": "İlişkisel tekrarın ve yeni sözcüklerin aktarımını incele; Hipotez Operasyonu için öğrenme döngüsünü birleştir.",
+  "runners": [
+    {
+      "method": "Tekrarsız",
+      "expected": 6
+    },
+    {
+      "method": "Klasik Tekrar",
+      "expected": 6
+    },
+    {
+      "method": "Akıllı Tekrar",
+      "expected": 6
+    },
+    {
+      "method": "İlişkisel Tekrar",
+      "expected": 6
+    },
+    {
+      "method": "Bağlamsal Tekrar",
+      "expected": 6
+    },
+    {
+      "method": "Çapraz Tekrar",
+      "expected": 6
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "retention",
+    "metrics": [
+      {
+        "id": "retention",
+        "label": "Eski dersler"
+      },
+      {
+        "id": "new",
+        "label": "Yeni ders"
+      }
+    ]
+  }
+}

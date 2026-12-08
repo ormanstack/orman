@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow — Anlam Kardeşleri (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-anlam-kardesleri-smoke/packages/191aeb9075ee9f452c2bcfb5faab5787e61c7642f65e8239836c8a769aba9925/part-0001.zip",
+      "sha256": "191aeb9075ee9f452c2bcfb5faab5787e61c7642f65e8239836c8a769aba9925",
+      "size": 29876
+    }
+  ],
+  "schema": 1,
+  "sha256": "191aeb9075ee9f452c2bcfb5faab5787e61c7642f65e8239836c8a769aba9925",
+  "size": 29876
+}

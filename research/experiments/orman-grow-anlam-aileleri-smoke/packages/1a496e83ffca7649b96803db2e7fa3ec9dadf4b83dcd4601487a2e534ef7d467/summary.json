@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "grow-anlam-aileleri-smoke",
+  "label": "Grow — Anlam Aileleri (Smoke)",
+  "report": "orman-grow-anlam-aileleri-smoke.json",
+  "steps": 1200,
+  "total": 3
+}

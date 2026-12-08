@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-loop",
+  "label": "Anlamın Döngüsü",
+  "report": "orman-context-meaning-loop.json",
+  "steps": 5040,
+  "total": 9
+}

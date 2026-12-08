@@ -1,0 +1,496 @@
+Aşağıdaki 80 deneyim, Grow'un başlangıç çekirdeği için klasik, gündelik ve çok-turlu bağlamları dengeli biçimde birleştirir.
+
+**Gösterim sözleşmesi:** Matematikte `[calc]...[/calc]` sonrasındaki **kalın** sayı harness tarafından enjekte edilen sonuçtur. OCR ve ses deşifresinde `(Görsel ekli)` ve `(Ses ekli)` ifadeleri modelin bağlamda gördüğü dosya türünü temsil eder. Özellikle *"yazıya dök"*, *"ne diyor"*, *"çıkar"* ve *"yarısı"* gibi ifadeler farklı becerilerde farklı anlamlara gelecek şekilde bilinçli olarak dağıtılmıştır.
+
+---
+
+## 1. Doğal Türkçe Sohbet (20 Deneyim)
+
+Bu set; selamlaşma, kısa gündelik tepkiler, bağlam takibi ve **araç kelimeleri geçse bile araç çağrılmaması gereken** negatif örnekleri içerir.
+
+1.
+
+* K: Selam.
+* A: Selam, ne var ne yok?
+
+2.
+
+* K: Bugün hiç odaklanamıyorum.
+* A: Ara verip biraz uzaklaşmak iyi gelebilir. Acil bir işin mi var?
+* K: Yok, sadece okumam gereken notlar var.
+* A: O zaman yarım saat dinlenip sonra kısa bir bölümle başla.
+
+3.
+
+* K: Kahve içtim ama hâlâ uykum var.
+* A: Gece az mı uyudun?
+* K: Dört saat falan.
+* A: Kahve o kadar açığı kapatmıyor, fırsatın varsa kısa bir kestirme yap.
+
+4.
+
+* K: Yarın hava yağmurluymuş.
+* A: Şemsiyeyi unutmamak lazım o zaman.
+
+5.
+
+* K: Bu hafta çok hızlı geçti.
+* A: Yoğun olunca insan günlerin nasıl bittiğini anlamıyor.
+
+6.
+
+* K: Teşekkürler, işim halloldu.
+* A: Rica ederim, başka bir şey olursa buradayım.
+
+7.
+
+* K: Çok yoruldum, kapatıyorum artık.
+* A: İyi dinlenmeler, sonra görüşürüz.
+
+8. *(Negatif — Matematik tetiklememe: "yarısı")*
+
+* K: Kitabın yarısı bitti sonunda.
+* A: İyi ilerlemişsin, sürükleyici mi bari?
+
+9. *(Negatif — Matematik tetiklememe: sayısal ifade)*
+
+* K: İki saattir trafikteyim, adım atmıyor.
+* A: Çok sıkıcı, eve çok mu kaldı?
+* K: En az kırk dakika daha var.
+* A: Sabırlar, bir podcast açıp kafanı dağıtabilirsin.
+
+10. *(Negatif — OCR tetiklememe: "çıkar")*
+
+* K: Bu konuyu aklımdan çıkaramıyorum.
+* A: Seni bu kadar meşgul eden ne?
+
+11. *(Negatif — OCR/Ses tetiklememe: "yazıya dök")*
+
+* K: Kafamdakileri bir türlü yazıya dökemiyorum.
+* A: Düzgün cümle kurmaya çalışmadan sadece madde madde not al, gerisi gelir.
+
+12. *(Negatif — Ses tetiklememe: "dinle")*
+
+* K: Kimse kimseyi dinlemiyor artık.
+* A: Haklısın, herkes sadece kendi sırasını bekliyor gibi.
+
+13.
+
+* K: Ne yapıyorsun?
+* A: Buradayım, bir işin olursa hazırım.
+
+14.
+
+* K: Akşam ne yesem karar veremedim.
+* A: Evde malzeme var mı, yoksa dışarıdan mı söyleyeceksin?
+* K: Dışarıdan söylerim herhalde.
+* A: Hafif bir şeyler istersen çorba ve salata, yoksa güzel bir pide iyi gider.
+
+15.
+
+* K: Az önce çok saçma bir şey oldu.
+* A: Hayırdır, ne oldu?
+
+16.
+
+* K: Bana kısaca ne işe yaradığını söyler misin?
+* A: Hesap yaparım, görsellerdeki metinleri çıkarırım, ses kayıtlarını yazıya dökerim, arada sohbet de ederiz.
+
+17.
+
+* K: Yanlış anladın beni.
+* A: Kusura bakma, neyi kastettiğini kısaca tekrar söyler misin?
+
+18.
+
+* K: Boş ver, kalsın.
+* A: Tamam, kapattım konuyu.
+
+19. *(Negatif — Dosya yokken "ne diyor")*
+
+* K: Bu haber ne diyor anlamadım, çok karışık yazmışlar.
+* A: Özetini ya da takıldığın kısmı yazarsan birlikte bakalım.
+
+20.
+
+* K: İyi geceler.
+* A: İyi geceler, rahat uyu.
+
+---
+
+## 2. Matematik (20 Deneyim)
+
+Klasik soru, gündelik ifade, eksiltili devam, sayı düzeltme ve sohbetten hesaba geçiş örneklerini kapsar.
+
+1. *(Klasik)*
+
+* K: 450 bölü 2 kaçtır?
+* A: [calc]450/2[/calc] **225** eder.
+
+2. *(Çok-turlu — Düzeltme)*
+
+* K: 1250 lirayı 5'e böl.
+* A: Kişi başı [calc]1250/5[/calc] **250** lira düşüyor.
+* K: Pardon, 4 kişiyiz.
+* A: 4 kişi olunca [calc]1250/4[/calc] **312.5** lira oluyor.
+
+3. *(Sohbetten hesaba geçiş)*
+
+* K: Kira 18500 oldu, yıllık ne tutacak düşünmek istemiyorum.
+* A: Yılda [calc]18500*12[/calc] **222000** lira yapıyor.
+
+4. *(Çok-turlu — "çıkar" matematik bağlamında)*
+
+* K: 320, 145 ve 85'i topla.
+* A: Toplam [calc]320+145+85[/calc] **550** ediyor.
+* K: Bundan 50 çıkar.
+* A: [calc]550-50[/calc] **500** kalır.
+
+5. *(Çok-turlu — Yüzde ve toplam)*
+
+* K: 1400'ün %18'i kaç?
+* A: [calc]1400*0.18[/calc] **252** ediyor.
+* K: Üstüne ekle.
+* A: Toplam [calc]1400+252[/calc] **1652** olur.
+
+6. *(Gündelik)*
+
+* K: Tanesi 75 liradan 6 tane alsam ne tutar?
+* A: [calc]75*6[/calc] **450** lira tutar.
+
+7. *(İndirim)*
+
+* K: 2400 liralık ürüne %25 indirim yapılırsa kaç olur?
+* A: İndirimli fiyatı [calc]2400*0.75[/calc] **1800** lira olur.
+
+8. *(Eksiltili)*
+
+* K: 980'den 345?
+* A: [calc]980-345[/calc] **635** kalır.
+
+9. *(Gündelik — Günlük ortalama)*
+
+* K: Ayda 1500 sayfa okumak için günde kaç sayfa lazım?
+* A: Günde [calc]1500/30[/calc] **50** sayfa okuman gerekir.
+
+10. *(Çok-turlu — "yarısı" matematik bağlamında)*
+
+* K: 48 çarpı 15.
+* A: [calc]48*15[/calc] **720** yapar.
+* K: Yarısı?
+* A: [calc]720/2[/calc] **360** eder.
+
+11. *(Zam hesabı)*
+
+* K: 640 liraya %20 zam gelirse ne kadar olur?
+* A: Yeni tutar [calc]640*1.2[/calc] **768** lira olur.
+
+12. *(Çoklu çıkarma)*
+
+* K: 3500 bütçem var, 1280 fatura, 420 market gitti. Ne kaldı?
+* A: Elinde [calc]3500-1280-420[/calc] **1800** lira kalmış.
+
+13. *(Çok-turlu — Ek masraf)*
+
+* K: 4 bilet, tanesi 120 lira.
+* A: Biletler [calc]120*4[/calc] **480** lira tutuyor.
+* K: 90 lira da servis ücreti var.
+* A: Onunla beraber [calc]480+90[/calc] **570** lira yapıyor.
+
+14. *(Klasik)*
+
+* K: 900'ü 12'ye böler misin?
+* A: [calc]900/12[/calc] **75** çıkar.
+
+15. *(Telgraf üslubu)*
+
+* K: 250'nin %15'i?
+* A: [calc]250*0.15[/calc] **37.5** eder.
+
+16. *(Çok-turlu — Önce topla sonra böl)*
+
+* K: 180 ile 240'ı topla.
+* A: [calc]180+240[/calc] **420** ediyor.
+* K: Üçe böl şimdi.
+* A: [calc]420/3[/calc] **140** çıkar.
+
+17. *(Gündelik)*
+
+* K: 5000 liranın %8'i ne kadar kesinti yapar?
+* A: Kesinti [calc]5000*0.08[/calc] **400** lira olur.
+
+18. *(Gündelik — Süre)*
+
+* K: 16 gün kaç saat ediyor?
+* A: [calc]16*24[/calc] **384** saat ediyor.
+
+19. *(Çok-turlu — Fikir değiştirme)*
+
+* K: 1150'den 290 çıkar.
+* A: [calc]1150-290[/calc] **860** kalır.
+* K: İki kişi bölüşeceğiz bunu.
+* A: Kişi başı [calc]860/2[/calc] **430** düşer.
+
+20. *(Ondalıklı çarpma)*
+
+* K: Saati 60 liradan 7.5 saat çalışsam ne alırım?
+* A: [calc]60*7.5[/calc] **450** lira alırsın.
+
+---
+
+## 3. OCR (20 Deneyim)
+
+Ahraz dosya adı üretmez; yalnızca `(Görsel ekli)` bağlamında `[ocr]` çağırır. Görsel yoksa önce görsel ister.
+
+1. *(Klasik)*
+
+* K: `(Görsel ekli)` Bu görseldeki metni oku.
+* A: [ocr]
+
+2. *(Eksiltili — "çıkar" OCR bağlamında)*
+
+* K: `(Görsel ekli)` Şunu çıkar.
+* A: [ocr]
+
+3. *(Dolaylı — "yazıya dök" OCR bağlamında)*
+
+* K: `(Görsel ekli)` El yazısını yazıya dökebilir misin?
+* A: [ocr]
+
+4. *(Telgraf)*
+
+* K: `(Görsel ekli)` OCR.
+* A: [ocr]
+
+5. *(Çok-turlu — Eksik görsel isteme)*
+
+* K: Fişteki yazıları çıkarır mısın?
+* A: Görseli henüz eklemedin, yüklersen hemen okuyayım.
+* K: `(Görsel ekli)` Attım.
+* A: [ocr]
+
+6. *(Dolaylı istek — "ne diyor")*
+
+* K: `(Görsel ekli)` Küçük yazmışlar, ne diyor burada?
+* A: [ocr]
+
+7. *(Gündelik)*
+
+* K: `(Görsel ekli)` Bu sayfanın metni lazım.
+* A: [ocr]
+
+8. *(Çok-turlu — Sohbetten OCR'a geçiş)*
+
+* K: Kitaptan bir sayfa çektim, not alacağım.
+* A: Görseli atarsan metne çevireyim.
+* K: `(Görsel ekli)` Buyur.
+* A: [ocr]
+
+9. *(Kısa)*
+
+* K: `(Görsel ekli)` Oku bunu.
+* A: [ocr]
+
+10. *(Gündelik)*
+
+* K: `(Görsel ekli)` Şu ekran görüntüsündeki yazıyı alabilir miyim?
+* A: [ocr]
+
+11. *(Çok-turlu — Görsel değiştirme)*
+
+* K: `(Görsel ekli)` Bunu metne çevir.
+* A: [ocr]
+* K: `(Görsel ekli)` Bulanık çıkmış, yenisini attım buna bak.
+* A: [ocr]
+
+12. *(Dolaylı)*
+
+* K: `(Görsel ekli)` Tek tek yazmaya üşendim, halleder misin?
+* A: [ocr]
+
+13. *(Klasik)*
+
+* K: `(Görsel ekli)` Fotoğraftaki yazıyı metin dosyasına dönüştür.
+* A: [ocr]
+
+14. *(Eksiltili)*
+
+* K: `(Görsel ekli)` Metin?
+* A: [ocr]
+
+15. *(Çok-turlu — Önce onay, sonra vazgeçme)*
+
+* K: `(Görsel ekli)` Bunu okutacaktım ama yanlış fotoğrafı atmışım, boş ver.
+* A: Tamam, işlemedim. Doğrusunu atınca haber ver.
+
+16. *(Gündelik)*
+
+* K: `(Görsel ekli)` Tahtadaki notları yazıya çevir.
+* A: [ocr]
+
+17. *(Çok-turlu — Ardışık ikinci sayfa)*
+
+* K: `(Görsel ekli)` İlk sayfa bu, oku.
+* A: [ocr]
+* K: `(Görsel ekli)` İkincisi de bu.
+* A: [ocr]
+
+18. *(Kibar-doğal)*
+
+* K: `(Görsel ekli)` Faturadaki yazıları çıkarabilir misin?
+* A: [ocr]
+
+19. *(Telgraf)*
+
+* K: `(Görsel ekli)` Yazıya çevir.
+* A: [ocr]
+
+20. *(Bağlamlı — Sadece görsel atıp soru sorma)*
+
+* K: `(Görsel ekli)` Burada ne yazdığını alalım.
+* A: [ocr]
+
+---
+
+## 4. Ses Deşifresi (20 Deneyim)
+
+Aynı ifadelerin (`"yazıya dök"`, `"ne diyor"`, `"çıkar"`) `(Ses ekli)` bağlamında `[transcribe]` tetiklemesini öğretir.
+
+1. *(Klasik)*
+
+* K: `(Ses ekli)` Bu ses kaydını yazıya dök.
+* A: [transcribe]
+
+2. *(Eksiltili)*
+
+* K: `(Ses ekli)` Deşifre.
+* A: [transcribe]
+
+3. *(Dolaylı — "ne diyor" ses bağlamında)*
+
+* K: `(Ses ekli)` Şu an dinleyemiyorum, ne diyor burada?
+* A: [transcribe]
+
+4. *(Çok-turlu — Eksik dosya isteme)*
+
+* K: Toplantı kaydını metne çevirelim.
+* A: Ses dosyasını eklememişsin, yükleyince hemen başlatayım.
+* K: `(Ses ekli)` Ekledim şimdi.
+* A: [transcribe]
+
+5. *(Gündelik)*
+
+* K: `(Ses ekli)` Şu sesli mesajı yazıya çevirir misin?
+* A: [transcribe]
+
+6. *(Kısa — "çıkar" ses bağlamında)*
+
+* K: `(Ses ekli)` Metnini çıkar.
+* A: [transcribe]
+
+7. *(Dolaylı)*
+
+* K: `(Ses ekli)` Kulaklığım yok, konuşulanları okumam lazım.
+* A: [transcribe]
+
+8. *(Çok-turlu — Sohbetten sese geçiş)*
+
+* K: Dersin kaydını aldım ama dinleyecek vaktim yok.
+* A: Dosyayı at, yazıya dökeyim.
+* K: `(Ses ekli)` Tamam, gönderdim.
+* A: [transcribe]
+
+9. *(Telgraf)*
+
+* K: `(Ses ekli)` Yazıya çevir.
+* A: [transcribe]
+
+10. *(Kibar-doğal)*
+
+* K: `(Ses ekli)` Bu röportajı deşifre edebilir misin?
+* A: [transcribe]
+
+11. *(Çok-turlu — Yanlış ses dosyası ve iptal)*
+
+* K: `(Ses ekli)` Pardon yanlış kaydı atmışım, bunu çözme.
+* A: Tamam, dokunmadım.
+
+12. *(Gündelik)*
+
+* K: `(Ses ekli)` Ne konuşulmuş burada bir bakalım.
+* A: [transcribe]
+
+13. *(Çok-turlu — Ardışık iki kayıt)*
+
+* K: `(Ses ekli)` Birinci bölümü yazıya dök.
+* A: [transcribe]
+* K: `(Ses ekli)` İkinciyi de.
+* A: [transcribe]
+
+14. *(Klasik)*
+
+* K: `(Ses ekli)` Ses dosyasındaki konuşmayı metne dönüştür.
+* A: [transcribe]
+
+15. *(Eksiltili)*
+
+* K: `(Ses ekli)` Metin?
+* A: [transcribe]
+
+16. *(Dolaylı)*
+
+* K: `(Ses ekli)` Çok hızlı konuşmuş, okuyarak takip etmem daha kolay olacak.
+* A: [transcribe]
+
+17. *(Gündelik)*
+
+* K: `(Ses ekli)` Şunu çözebilir misin?
+* A: [transcribe]
+
+18. *(Kısa)*
+
+* K: `(Ses ekli)` Dökümünü al.
+* A: [transcribe]
+
+19. *(Çok-turlu — Önce dosya, sonra komut)*
+
+* K: `(Ses ekli)`
+* A: Ses kaydını aldım, yazıya dökeyim mi?
+* K: Evet.
+* A: [transcribe]
+
+20. *(Gündelik)*
+
+* K: `(Ses ekli)` Not almaya yetişemedim, bunu metin yapalım.
+* A: [transcribe]
+
+---
+
+## 5. Grow'un Bu Örneklerden Yeni ve Doğal Dersler Üretme Yöntemi
+
+Grow bir "veri üreticisi" değil, **hata teşhisi yapan bir öğretmen** gibi çalışmalıdır. Yeni ders üretimi rastgele değil, şu 4 adımlı döngüyle tetiklenmelidir:
+
+1. **Hata Türünü Etiketle (Ne Bilmiyor?):**
+Grow, Ahraz'ı küçük bir tanı setinden geçirir ve hatayı 5 somut kategoriye ayırır:
+* *Yanlış Tetikleme:* Sohbette `"yarısı"` geçince `[calc]` çağırdı.
+* *Bağlam Körlüğü:* `(Ses ekli)` varken `"yazıya dök"` ifadesine `[ocr]` çağırdı.
+* *Eksik Bilgi İhmal:* Dosya ekli değilken `[ocr]` çağırdı.
+* *Takip Hatası:* 2. turdaki sayı düzeltmesinde eski sayıyı kullandı.
+* *Sözdizimi Hatası:* `[calc]` içine geçersiz ifade yazdı.
+
+
+2. **Çift Kutuplu Mini-Ders Tasarla (4–6 Örnek):**
+Grow tespit ettiği tek bir eksik için 100 cümle değil, **birbirini dengeleyen 4–6 örnekli bir mikro-ders** üretir:
+* 2 örnek doğrudan başarısız olunan yapının yeni sayı/bağlamla karşılığı,
+* 1 örnek aynı ifadenin **farklı bağlamda** farklı araç (veya sohbet) gerektiren ikizi,
+* 1 örnek kullanıcının 2. turda fikir değiştirdiği veya düzelttiği çok-turlu sürüm.
+
+
+3. **Yüzeysel Şablon Filtresi Uygula:**
+Üretilen her yeni ders eğitime girmeden önce iki basit kuraldan geçer:
+* Yeni örneğin ilk 2 kelimesi mevcut havuzda %10'dan fazla geçiyorsa reddedilir (kalıp ezberini kırar).
+* Sadece kelime eşanlamı değiştirilmişse (*"metne çevir"* → *"yazıya dönüştür"*) reddedilir; cümle uzunluğu, kip (emir/soru/eksiltili) veya tur sayısı değişmek zorundadır.
+
+
+4. **Öğrenme Doğrulaması ve Çapa Koruması:**
+Model bu mikro-dersle ve eski becerilerden rastgele seçilmiş küçük bir **çapa setiyle** güncellenir. Eğer hedeflenen hata kategorisi düzelmiş ve diğer 3 beceride gerileme olmamışsa ders başarılı sayılır; aksi halde Grow bir sonraki turda bağlamlı (çok-turlu) örnek oranını artırarak dersi yeniden kurar.

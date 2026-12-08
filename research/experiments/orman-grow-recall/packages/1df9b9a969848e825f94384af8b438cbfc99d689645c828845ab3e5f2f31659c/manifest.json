@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Hatırlama Operasyonu · Grow Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-recall/packages/1df9b9a969848e825f94384af8b438cbfc99d689645c828845ab3e5f2f31659c/part-0001.zip",
+      "sha256": "1df9b9a969848e825f94384af8b438cbfc99d689645c828845ab3e5f2f31659c",
+      "size": 44269
+    }
+  ],
+  "schema": 1,
+  "sha256": "1df9b9a969848e825f94384af8b438cbfc99d689645c828845ab3e5f2f31659c",
+  "size": 44269
+}

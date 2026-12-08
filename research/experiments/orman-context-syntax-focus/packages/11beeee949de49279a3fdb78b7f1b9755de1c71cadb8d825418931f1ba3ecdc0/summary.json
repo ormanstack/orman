@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "syntax-focus",
+  "label": "Sorunun Anatomisi",
+  "report": "orman-context-syntax-focus.json",
+  "steps": 3060,
+  "total": 12
+}

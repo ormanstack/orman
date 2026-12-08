@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Birleşimin Anatomisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-composition-anatomy/packages/1b8b44a57285d2b9c19a06a1455fafe444bd5965a9c994b6f4d4419899b1e30f/part-0001.zip",
+      "sha256": "1b8b44a57285d2b9c19a06a1455fafe444bd5965a9c994b6f4d4419899b1e30f",
+      "size": 67472
+    }
+  ],
+  "schema": 1,
+  "sha256": "1b8b44a57285d2b9c19a06a1455fafe444bd5965a9c994b6f4d4419899b1e30f",
+  "size": 67472
+}

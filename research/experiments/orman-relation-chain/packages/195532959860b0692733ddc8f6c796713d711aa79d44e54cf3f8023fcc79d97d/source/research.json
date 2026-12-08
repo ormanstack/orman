@@ -1,0 +1,90 @@
+{
+  "title": "Anlam Bağları · Gece Vardiyası",
+  "question": "Model ilgili kelimeleri kendisi bulabilir mi, farklı anlatımları öğrenip eski bilgilerini koruyabilir mi?",
+  "experiment": "Önce renk ilişkisi, sonra farklı anlatımlar. Ardından aynı model iki kola ayrılır: yalnızca yeni konum bilgisi ve eski derslerle birlikte konum bilgisi. Yakın bakış, doğrudan bağ ve birleşik bağ üç seed ile karşılaştırılır.",
+  "next": "Yeni kelimeler, birleşik sorular, hedef sayısı ve eski becerilerin korunmasını karşılaştır.",
+  "runners": [
+    {
+      "method": "Temel · Yakın Bakış",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Temel · Doğrudan Bağ",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Temel · Birleşik Bağ",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Çeşitlilik · Yakın Bakış",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Çeşitlilik · Doğrudan Bağ",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Çeşitlilik · Birleşik Bağ",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Yeni Bilgi · Yakın Bakış",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Yeni Bilgi · Doğrudan Bağ",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Yeni Bilgi · Birleşik Bağ",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Tekrarla Öğren · Yakın Bakış",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Tekrarla Öğren · Doğrudan Bağ",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Tekrarla Öğren · Birleşik Bağ",
+      "guided": false,
+      "expected": 3
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "old",
+    "metrics": [
+      {
+        "id": "old",
+        "label": "Renk ilişkisi"
+      },
+      {
+        "id": "varied",
+        "label": "Farklı anlatımlar"
+      },
+      {
+        "id": "novel",
+        "label": "Yeni kelimeler"
+      },
+      {
+        "id": "location",
+        "label": "Konum ilişkisi"
+      }
+    ]
+  }
+}

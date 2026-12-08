@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "yanlisini-duzelt-1",
+  "label": "Yanlışını Düzelt — Bilgi Ne Zaman Değişir?",
+  "entrypoint": "run.py",
+  "report": "orman-yanlisini-duzelt.json",
+  "steps": 8,
+  "total": 240
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Anlamın Temsili · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-representation/packages/1802f04e3c7fa19c58d25cb1da249bd7935884637ced69ae33c95cde04d9a559/part-0001.zip",
+      "sha256": "1802f04e3c7fa19c58d25cb1da249bd7935884637ced69ae33c95cde04d9a559",
+      "size": 51021
+    }
+  ],
+  "schema": 1,
+  "sha256": "1802f04e3c7fa19c58d25cb1da249bd7935884637ced69ae33c95cde04d9a559",
+  "size": 51021
+}

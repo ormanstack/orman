@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "relation-chain-1",
+  "label": "Anlam Bağları · Gece Vardiyası",
+  "entrypoint": "relation_chain_run.py",
+  "report": "orman-relation-chain.json",
+  "steps": 3000,
+  "total": 36
+}

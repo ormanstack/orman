@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "ten-learning-studies-1",
+  "label": "Öğrenmenin On Adımı",
+  "report": "orman-ten-learning-studies.json",
+  "steps": 160,
+  "total": 665
+}

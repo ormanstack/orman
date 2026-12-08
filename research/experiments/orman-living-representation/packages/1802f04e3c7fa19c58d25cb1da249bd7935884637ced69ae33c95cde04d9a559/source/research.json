@@ -1,0 +1,46 @@
+{
+  "title": "Anlamın Temsili · Smoke",
+  "question": "Sözcüklerin bağını ve sırasını görünür kılmak yeni köklerde genellemeyi iyileştirir mi?",
+  "experiment": "4 temsil, 4 başlangıç, 5/20/50 senaryo/aile; aynı MLP ve aynı eğitim sırası. 1800 gösterim/koşu.",
+  "next": "Taze kökler, ters olgular ve önceki sınav ile karşılaştırma.",
+  "runners": [
+    {
+      "method": "Düz Temsil",
+      "expected": 12
+    },
+    {
+      "method": "Sözcük Bağı",
+      "expected": 12
+    },
+    {
+      "method": "Uç Parçalar",
+      "expected": 12
+    },
+    {
+      "method": "Yönlü Bağ",
+      "expected": 12
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "all",
+    "metrics": [
+      {
+        "id": "all",
+        "label": "Tümü"
+      },
+      {
+        "id": "kind",
+        "label": "Alt-üst kavram"
+      },
+      {
+        "id": "part",
+        "label": "Parça-bütün"
+      },
+      {
+        "id": "case",
+        "label": "Ekler ve roller"
+      }
+    ]
+  }
+}

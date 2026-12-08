@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Kendi Sorusunu Kur — Rakip Kurallar",
+    "source": "orman-kendi-sorusunu-kur.json.zip",
+    "sha256": "64591b11157fa1de19f8bbe283f4fc3b76c556fe636dd0f6efbc22afbd98d59f",
+    "report_sha256": "36c73ef0603ff93ee30fd72fcf10f611668c768ccb837f2eb7b672dbb9c71003",
+    "research_kind": "derinleştirme",
+    "id": "kendi-soru-construct-vs-pool",
+    "research_area": "curiosity",
+    "title": "Kısıttan soru üretimi rastgeleden iyi; hazır havuz üstünlüğü belirsiz",
+    "summary": "16 sorguda kurucu EIG, rastgele seçimi geçti fakat hazır aday EIG karşısında güven aralığı sıfırı içerdi.",
+    "evidence": "16 sorguda kurucu %92,17, havuz %90,91, rastgele %86,50. Kurucu−rastgele +5,67 puan [%95 GA +4,09; +7,23], kurucu−havuz +1,26 [−0,58; +3,06]. 64 sorguda kurucu %94,68, havuz %95,21; fark −0,54 [−1,50; +0,40]. 3.840 checkpoint doğruluk ve sınıf bazlı sayımları rapor tahminlerinden yeniden hesaplandı, uyuşmazlık yok.",
+    "limitation": "160 yapay dünya (20 seed × 4 kural ailesi × 2 hata oranı); 512 çift pariteli sorgu girdisi, 512 tek pariteli sınav girdisi. Özellik şeması ve hipotez grameri hazır; bilinen bağımsız tanık hata oranı. Eşit sorgu ve aday değerlendirme sayısı, eşit hesap/bellek veya benzersiz aday sayısı değil. %95 GA seed bloklu 10.000 yüzdelik bootstrap, çoklu karşılaştırma düzeltmesi yok. Keşifsel, doğal dil veya bağımsız korpus kanıtı değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kendi Sorusunu Kur — Rakip Kurallar",
+    "source": "orman-kendi-sorusunu-kur.json.zip",
+    "sha256": "64591b11157fa1de19f8bbe283f4fc3b76c556fe636dd0f6efbc22afbd98d59f",
+    "report_sha256": "36c73ef0603ff93ee30fd72fcf10f611668c768ccb837f2eb7b672dbb9c71003",
+    "research_kind": "derinleştirme",
+    "id": "kendi-soru-expansion",
+    "research_area": "learning",
+    "title": "Hazır hipotez kütüphanesini genişletmek tahminleri iyileştiriyor",
+    "summary": "Sürpriz tetikli genişleme, sabit kütüphaneden daha iyi sonuç verdi; geniş kütüphane başlangıçtan açıkken daha da iyi sonuç görüldü.",
+    "evidence": "64 sorguda kurucu genişleme %97,20, sabit kurucu %94,68; +2,52 puan [%95 GA +1,76; +3,32]. Baştan geniş kurucu %99,32; genişlemeli kurucuya +2,12 [1,48; 2,79]. and3 dünyasında kurucu genişleme tam MAP kural eşleşmesi %60, sabit %0, baştan geniş %100. Genişleme 86/160 dünyada tetiklendi; başlangıç kütüphanesinde hedef bulunan xor2/and2 dünyalarında 40/80 tetiklenme.",
+    "limitation": "160 yapay dünya (20 seed × 4 kural ailesi × 2 hata oranı); 512 çift pariteli sorgu girdisi, 512 tek pariteli sınav girdisi. Özellik şeması ve hipotez grameri hazır; bilinen bağımsız tanık hata oranı. Eşit sorgu ve aday değerlendirme sayısı, eşit hesap/bellek veya benzersiz aday sayısı değil. %95 GA seed bloklu 10.000 yüzdelik bootstrap, çoklu karşılaştırma düzeltmesi yok. Keşifsel, doğal dil veya bağımsız korpus kanıtı değil. Genişletme önceden yazılmış kütüphane açılmasıdır; yüklem icadı değildir. Tetikleyici kalibre edilmemiştir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kendi Sorusunu Kur — Rakip Kurallar",
+    "source": "orman-kendi-sorusunu-kur.json.zip",
+    "sha256": "64591b11157fa1de19f8bbe283f4fc3b76c556fe636dd0f6efbc22afbd98d59f",
+    "report_sha256": "36c73ef0603ff93ee30fd72fcf10f611668c768ccb837f2eb7b672dbb9c71003",
+    "research_kind": "derinleştirme",
+    "id": "kendi-soru-missing-rule",
+    "research_area": "uncertainty",
+    "title": "Hipotez uzayı dışındaki kuralda yüksek doğruluk gerçek kural keşfi değil",
+    "summary": "and4 hedefi her iki hazır kütüphanede de bulunmadığı için yüksek tahmin başarısı tam kural eşleşmesi sağlamadı.",
+    "evidence": "40 and4 dünyasında 64 sorgu sonrası baştan geniş kurucu doğruluk %97,27, dengeli doğruluk %86,73, tam MAP kural eşleşmesi 0/40. Kurucu genişleme %92,39, dengeli %85,48, tam MAP 0/40. Her altı politikanın tam MAP eşleşmesi 0/40.",
+    "limitation": "160 yapay dünya (20 seed × 4 kural ailesi × 2 hata oranı); 512 çift pariteli sorgu girdisi, 512 tek pariteli sınav girdisi. Özellik şeması ve hipotez grameri hazır; bilinen bağımsız tanık hata oranı. Eşit sorgu ve aday değerlendirme sayısı, eşit hesap/bellek veya benzersiz aday sayısı değil. %95 GA seed bloklu 10.000 yüzdelik bootstrap, çoklu karşılaştırma düzeltmesi yok. Keşifsel, doğal dil veya bağımsız korpus kanıtı değil. Sınıf dengesizliği nedeniyle ham doğruluk yanıltıcı olabilir. Tam MAP eşleşmesi test girdilerindeki MAP hipotez tahminlerinin eşitliğidir; posterior ortalamasının doğruluğundan farklıdır."
+  }
+]

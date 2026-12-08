@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "recall_run.py",
+  "id": "grow-recall-1",
+  "label": "Hatırlama Operasyonu · Grow Smoke",
+  "report": "orman-grow-recall.json",
+  "steps": 420,
+  "total": 36
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anahtarların Dansı — Sembol Köprüsü / Ana",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anahtarlarin-dansi-ana/packages/10c5e6a6c5cfca8e268c99150806c3b0cafba776fe01d7b4fea9126a1d7f3416/part-0001.zip",
+      "sha256": "10c5e6a6c5cfca8e268c99150806c3b0cafba776fe01d7b4fea9126a1d7f3416",
+      "size": 9507
+    }
+  ],
+  "schema": 1,
+  "sha256": "10c5e6a6c5cfca8e268c99150806c3b0cafba776fe01d7b4fea9126a1d7f3416",
+  "size": 9507
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "anahtarlarin-dansi-ana",
+  "label": "Anahtarların Dansı — Sembol Köprüsü / Ana",
+  "report": "orman-anahtarlarin-dansi-ana.json",
+  "steps": 3400,
+  "total": 20
+}

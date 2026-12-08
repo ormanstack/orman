@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlam Bağları · Gece Vardiyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-relation-chain/packages/195532959860b0692733ddc8f6c796713d711aa79d44e54cf3f8023fcc79d97d/part-0001.zip",
+      "sha256": "195532959860b0692733ddc8f6c796713d711aa79d44e54cf3f8023fcc79d97d",
+      "size": 346294
+    }
+  ],
+  "schema": 1,
+  "sha256": "195532959860b0692733ddc8f6c796713d711aa79d44e54cf3f8023fcc79d97d",
+  "size": 346294
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "grow-evidence-gate-1",
+  "label": "Grow · Öğrenmenin Kanıtı",
+  "report": "orman-grow-evidence-gate.json",
+  "steps": 120,
+  "total": 840
+}

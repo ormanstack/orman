@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yanlışını Düzelt — Bilgi Ne Zaman Değişir?",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yanlisini-duzelt/packages/1197152045384a168b398aedf33a1bceeaee96e48d75d73171784722fd466fe8/part-0001.zip",
+      "sha256": "1197152045384a168b398aedf33a1bceeaee96e48d75d73171784722fd466fe8",
+      "size": 8139
+    }
+  ],
+  "schema": 1,
+  "sha256": "1197152045384a168b398aedf33a1bceeaee96e48d75d73171784722fd466fe8",
+  "size": 8139
+}

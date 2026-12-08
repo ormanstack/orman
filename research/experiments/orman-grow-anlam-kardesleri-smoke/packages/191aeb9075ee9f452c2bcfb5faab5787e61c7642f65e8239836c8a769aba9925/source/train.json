@@ -1,0 +1,2652 @@
+{
+  "schema_version": 1,
+  "source_id": "consultant-seed-01",
+  "source_sha256": "2d39164caa7052ceb48542f364fc2c4ce050b3b9532eeb575503579d63f866ac",
+  "registry_version": "0.2.3-draft",
+  "examples": [
+    {
+      "id": "chat-01",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 1,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Selam.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Selam, ne var ne yok?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-02",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 2,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bugün hiç odaklanamıyorum.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Ara verip biraz uzaklaşmak iyi gelebilir. Acil bir işin mi var?"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Yok, sadece okumam gereken notlar var.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "O zaman yarım saat dinlenip sonra kısa bir bölümle başla."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-03",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 3,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Kahve içtim ama hâlâ uykum var.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Gece az mı uyudun?"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Dört saat falan.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Kahve o kadar açığı kapatmıyor, fırsatın varsa kısa bir kestirme yap."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-04",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 4,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Yarın hava yağmurluymuş.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Şemsiyeyi unutmamak lazım o zaman."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-05",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 5,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bu hafta çok hızlı geçti.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Yoğun olunca insan günlerin nasıl bittiğini anlamıyor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-06",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 6,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Teşekkürler, işim halloldu.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Rica ederim, başka bir şey olursa buradayım."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-07",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 7,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Çok yoruldum, kapatıyorum artık.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "İyi dinlenmeler, sonra görüşürüz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-08",
+      "skill": "chat",
+      "label": "Negatif — Matematik tetiklememe: \"yarısı\"",
+      "source": "consultant-seed-01",
+      "source_number": 8,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Kitabın yarısı bitti sonunda.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "İyi ilerlemişsin, sürükleyici mi bari?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-09",
+      "skill": "chat",
+      "label": "Negatif — Matematik tetiklememe: sayısal ifade",
+      "source": "consultant-seed-01",
+      "source_number": 9,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "İki saattir trafikteyim, adım atmıyor.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Çok sıkıcı, eve çok mu kaldı?"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "En az kırk dakika daha var.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Sabırlar, bir podcast açıp kafanı dağıtabilirsin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-10",
+      "skill": "chat",
+      "label": "Negatif — OCR tetiklememe: \"çıkar\"",
+      "source": "consultant-seed-01",
+      "source_number": 10,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bu konuyu aklımdan çıkaramıyorum.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Seni bu kadar meşgul eden ne?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-11",
+      "skill": "chat",
+      "label": "Negatif — OCR/Ses tetiklememe: \"yazıya dök\"",
+      "source": "consultant-seed-01",
+      "source_number": 11,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Kafamdakileri bir türlü yazıya dökemiyorum.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Düzgün cümle kurmaya çalışmadan sadece madde madde not al, gerisi gelir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-12",
+      "skill": "chat",
+      "label": "Negatif — Ses tetiklememe: \"dinle\"",
+      "source": "consultant-seed-01",
+      "source_number": 12,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Kimse kimseyi dinlemiyor artık.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Haklısın, herkes sadece kendi sırasını bekliyor gibi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-13",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 13,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Ne yapıyorsun?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Buradayım, bir işin olursa hazırım."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-14",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 14,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Akşam ne yesem karar veremedim.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Evde malzeme var mı, yoksa dışarıdan mı söyleyeceksin?"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Dışarıdan söylerim herhalde.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Hafif bir şeyler istersen çorba ve salata, yoksa güzel bir pide iyi gider."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-15",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 15,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Az önce çok saçma bir şey oldu.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Hayırdır, ne oldu?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-16",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 16,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bana kısaca ne işe yaradığını söyler misin?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Hesap yaparım, görsellerdeki metinleri çıkarırım, ses kayıtlarını yazıya dökerim, arada sohbet de ederiz."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-17",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 17,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Yanlış anladın beni.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Kusura bakma, neyi kastettiğini kısaca tekrar söyler misin?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-18",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 18,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Boş ver, kalsın.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Tamam, kapattım konuyu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-19",
+      "skill": "chat",
+      "label": "Negatif — Dosya yokken \"ne diyor\"",
+      "source": "consultant-seed-01",
+      "source_number": 19,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bu haber ne diyor anlamadım, çok karışık yazmışlar.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Özetini ya da takıldığın kısmı yazarsan birlikte bakalım."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chat-20",
+      "skill": "chat",
+      "label": "Sohbet",
+      "source": "consultant-seed-01",
+      "source_number": 20,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "İyi geceler.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "İyi geceler, rahat uyu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-01",
+      "skill": "calc",
+      "label": "Klasik",
+      "source": "consultant-seed-01",
+      "source_number": 1,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "450 bölü 2 kaçtır?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "450/2"
+            },
+            {
+              "kind": "result",
+              "text": "225",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " eder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-02",
+      "skill": "calc",
+      "label": "Çok-turlu — Düzeltme",
+      "source": "consultant-seed-01",
+      "source_number": 2,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "1250 lirayı 5'e böl.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Kişi başı "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "1250/5"
+            },
+            {
+              "kind": "result",
+              "text": "250",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira düşüyor."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Pardon, 4 kişiyiz.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "4 kişi olunca "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "1250/4"
+            },
+            {
+              "kind": "result",
+              "text": "312.5",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira oluyor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-03",
+      "skill": "calc",
+      "label": "Sohbetten hesaba geçiş",
+      "source": "consultant-seed-01",
+      "source_number": 3,
+      "review": "hold",
+      "review_note": "İstek dolaylı; hesaplama istenip istenmediği kesin değil.",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Kira 18500 oldu, yıllık ne tutacak düşünmek istemiyorum.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Yılda "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "18500*12"
+            },
+            {
+              "kind": "result",
+              "text": "222000",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira yapıyor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-04",
+      "skill": "calc",
+      "label": "Çok-turlu — \"çıkar\" matematik bağlamında",
+      "source": "consultant-seed-01",
+      "source_number": 4,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "320, 145 ve 85'i topla.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Toplam "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "320+145+85"
+            },
+            {
+              "kind": "result",
+              "text": "550",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " ediyor."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Bundan 50 çıkar.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "550-50"
+            },
+            {
+              "kind": "result",
+              "text": "500",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " kalır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-05",
+      "skill": "calc",
+      "label": "Çok-turlu — Yüzde ve toplam",
+      "source": "consultant-seed-01",
+      "source_number": 5,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "1400'ün %18'i kaç?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "1400*0.18"
+            },
+            {
+              "kind": "result",
+              "text": "252",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " ediyor."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Üstüne ekle.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Toplam "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "1400+252"
+            },
+            {
+              "kind": "result",
+              "text": "1652",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " olur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-06",
+      "skill": "calc",
+      "label": "Gündelik",
+      "source": "consultant-seed-01",
+      "source_number": 6,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Tanesi 75 liradan 6 tane alsam ne tutar?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "75*6"
+            },
+            {
+              "kind": "result",
+              "text": "450",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira tutar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-07",
+      "skill": "calc",
+      "label": "İndirim",
+      "source": "consultant-seed-01",
+      "source_number": 7,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "2400 liralık ürüne %25 indirim yapılırsa kaç olur?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "İndirimli fiyatı "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "2400*0.75"
+            },
+            {
+              "kind": "result",
+              "text": "1800",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira olur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-08",
+      "skill": "calc",
+      "label": "Eksiltili",
+      "source": "consultant-seed-01",
+      "source_number": 8,
+      "review": "hold",
+      "review_note": "Çıkarma işareti veya eylemi eksik; bağlam verilmeden işlem tek anlamlı değil.",
+      "turns": [
+        {
+          "role": "user",
+          "text": "980'den 345?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "980-345"
+            },
+            {
+              "kind": "result",
+              "text": "635",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " kalır."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-09",
+      "skill": "calc",
+      "label": "Gündelik — Günlük ortalama",
+      "source": "consultant-seed-01",
+      "source_number": 9,
+      "review": "hold",
+      "review_note": "Ayın 30 gün olduğu belirtilmemiş.",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Ayda 1500 sayfa okumak için günde kaç sayfa lazım?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Günde "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "1500/30"
+            },
+            {
+              "kind": "result",
+              "text": "50",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " sayfa okuman gerekir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-10",
+      "skill": "calc",
+      "label": "Çok-turlu — \"yarısı\" matematik bağlamında",
+      "source": "consultant-seed-01",
+      "source_number": 10,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "48 çarpı 15.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "48*15"
+            },
+            {
+              "kind": "result",
+              "text": "720",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " yapar."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Yarısı?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "720/2"
+            },
+            {
+              "kind": "result",
+              "text": "360",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " eder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-11",
+      "skill": "calc",
+      "label": "Zam hesabı",
+      "source": "consultant-seed-01",
+      "source_number": 11,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "640 liraya %20 zam gelirse ne kadar olur?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Yeni tutar "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "640*1.2"
+            },
+            {
+              "kind": "result",
+              "text": "768",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira olur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-12",
+      "skill": "calc",
+      "label": "Çoklu çıkarma",
+      "source": "consultant-seed-01",
+      "source_number": 12,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "3500 bütçem var, 1280 fatura, 420 market gitti. Ne kaldı?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Elinde "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "3500-1280-420"
+            },
+            {
+              "kind": "result",
+              "text": "1800",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira kalmış."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-13",
+      "skill": "calc",
+      "label": "Çok-turlu — Ek masraf",
+      "source": "consultant-seed-01",
+      "source_number": 13,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "4 bilet, tanesi 120 lira.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Biletler "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "120*4"
+            },
+            {
+              "kind": "result",
+              "text": "480",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira tutuyor."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "90 lira da servis ücreti var.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Onunla beraber "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "480+90"
+            },
+            {
+              "kind": "result",
+              "text": "570",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira yapıyor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-14",
+      "skill": "calc",
+      "label": "Klasik",
+      "source": "consultant-seed-01",
+      "source_number": 14,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "900'ü 12'ye böler misin?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "900/12"
+            },
+            {
+              "kind": "result",
+              "text": "75",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " çıkar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-15",
+      "skill": "calc",
+      "label": "Telgraf üslubu",
+      "source": "consultant-seed-01",
+      "source_number": 15,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "250'nin %15'i?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "250*0.15"
+            },
+            {
+              "kind": "result",
+              "text": "37.5",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " eder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-16",
+      "skill": "calc",
+      "label": "Çok-turlu — Önce topla sonra böl",
+      "source": "consultant-seed-01",
+      "source_number": 16,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "180 ile 240'ı topla.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "180+240"
+            },
+            {
+              "kind": "result",
+              "text": "420",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " ediyor."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Üçe böl şimdi.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "420/3"
+            },
+            {
+              "kind": "result",
+              "text": "140",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " çıkar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-17",
+      "skill": "calc",
+      "label": "Gündelik",
+      "source": "consultant-seed-01",
+      "source_number": 17,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "5000 liranın %8'i ne kadar kesinti yapar?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Kesinti "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "5000*0.08"
+            },
+            {
+              "kind": "result",
+              "text": "400",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira olur."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-18",
+      "skill": "calc",
+      "label": "Gündelik — Süre",
+      "source": "consultant-seed-01",
+      "source_number": 18,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "16 gün kaç saat ediyor?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "16*24"
+            },
+            {
+              "kind": "result",
+              "text": "384",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " saat ediyor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-19",
+      "skill": "calc",
+      "label": "Çok-turlu — Fikir değiştirme",
+      "source": "consultant-seed-01",
+      "source_number": 19,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "1150'den 290 çıkar.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "1150-290"
+            },
+            {
+              "kind": "result",
+              "text": "860",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " kalır."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "İki kişi bölüşeceğiz bunu.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Kişi başı "
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "860/2"
+            },
+            {
+              "kind": "result",
+              "text": "430",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " düşer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calc-20",
+      "skill": "calc",
+      "label": "Ondalıklı çarpma",
+      "source": "consultant-seed-01",
+      "source_number": 20,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Saati 60 liradan 7.5 saat çalışsam ne alırım?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": ""
+            },
+            {
+              "kind": "call",
+              "tool": "calc",
+              "argument": "60*7.5"
+            },
+            {
+              "kind": "result",
+              "text": "450",
+              "loss": false
+            },
+            {
+              "kind": "text",
+              "text": " lira alırsın."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-01",
+      "skill": "ocr",
+      "label": "Klasik",
+      "source": "consultant-seed-01",
+      "source_number": 1,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bu görseldeki metni oku.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-02",
+      "skill": "ocr",
+      "label": "Eksiltili — \"çıkar\" OCR bağlamında",
+      "source": "consultant-seed-01",
+      "source_number": 2,
+      "review": "hold",
+      "review_note": "Şunu çıkar ifadesi tek başına OCR ile başka görsel işlemleri ayırt etmiyor.",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Şunu çıkar.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-03",
+      "skill": "ocr",
+      "label": "Dolaylı — \"yazıya dök\" OCR bağlamında",
+      "source": "consultant-seed-01",
+      "source_number": 3,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "El yazısını yazıya dökebilir misin?",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-04",
+      "skill": "ocr",
+      "label": "Telgraf",
+      "source": "consultant-seed-01",
+      "source_number": 4,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "OCR.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-05",
+      "skill": "ocr",
+      "label": "Çok-turlu — Eksik görsel isteme",
+      "source": "consultant-seed-01",
+      "source_number": 5,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Fişteki yazıları çıkarır mısın?",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Görseli henüz eklemedin, yüklersen hemen okuyayım."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Attım.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-06",
+      "skill": "ocr",
+      "label": "Dolaylı istek — \"ne diyor\"",
+      "source": "consultant-seed-01",
+      "source_number": 6,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Küçük yazmışlar, ne diyor burada?",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-07",
+      "skill": "ocr",
+      "label": "Gündelik",
+      "source": "consultant-seed-01",
+      "source_number": 7,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bu sayfanın metni lazım.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-08",
+      "skill": "ocr",
+      "label": "Çok-turlu — Sohbetten OCR'a geçiş",
+      "source": "consultant-seed-01",
+      "source_number": 8,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Kitaptan bir sayfa çektim, not alacağım.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Görseli atarsan metne çevireyim."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Buyur.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-09",
+      "skill": "ocr",
+      "label": "Kısa",
+      "source": "consultant-seed-01",
+      "source_number": 9,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Oku bunu.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-10",
+      "skill": "ocr",
+      "label": "Gündelik",
+      "source": "consultant-seed-01",
+      "source_number": 10,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Şu ekran görüntüsündeki yazıyı alabilir miyim?",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-11",
+      "skill": "ocr",
+      "label": "Çok-turlu — Görsel değiştirme",
+      "source": "consultant-seed-01",
+      "source_number": 11,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bunu metne çevir.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Bulanık çıkmış, yenisini attım buna bak.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-12",
+      "skill": "ocr",
+      "label": "Dolaylı",
+      "source": "consultant-seed-01",
+      "source_number": 12,
+      "review": "hold",
+      "review_note": "Tek tek yazmak bağlamı muhtemel OCR; amaç yeterince açık değil.",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Tek tek yazmaya üşendim, halleder misin?",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-13",
+      "skill": "ocr",
+      "label": "Klasik",
+      "source": "consultant-seed-01",
+      "source_number": 13,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Fotoğraftaki yazıyı metin dosyasına dönüştür.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-14",
+      "skill": "ocr",
+      "label": "Eksiltili",
+      "source": "consultant-seed-01",
+      "source_number": 14,
+      "review": "hold",
+      "review_note": "Metin? ifadesinin görevi bağlamla netleşmeli.",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Metin?",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-15",
+      "skill": "ocr",
+      "label": "Çok-turlu — Önce onay, sonra vazgeçme",
+      "source": "consultant-seed-01",
+      "source_number": 15,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bunu okutacaktım ama yanlış fotoğrafı atmışım, boş ver.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Tamam, işlemedim. Doğrusunu atınca haber ver."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-16",
+      "skill": "ocr",
+      "label": "Gündelik",
+      "source": "consultant-seed-01",
+      "source_number": 16,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Tahtadaki notları yazıya çevir.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-17",
+      "skill": "ocr",
+      "label": "Çok-turlu — Ardışık ikinci sayfa",
+      "source": "consultant-seed-01",
+      "source_number": 17,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "İlk sayfa bu, oku.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "İkincisi de bu.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-18",
+      "skill": "ocr",
+      "label": "Kibar-doğal",
+      "source": "consultant-seed-01",
+      "source_number": 18,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Faturadaki yazıları çıkarabilir misin?",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-19",
+      "skill": "ocr",
+      "label": "Telgraf",
+      "source": "consultant-seed-01",
+      "source_number": 19,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Yazıya çevir.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocr-20",
+      "skill": "ocr",
+      "label": "Bağlamlı — Sadece görsel atıp soru sorma",
+      "source": "consultant-seed-01",
+      "source_number": 20,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Burada ne yazdığını alalım.",
+          "attachment": "image"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "ocr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-01",
+      "skill": "transcribe",
+      "label": "Klasik",
+      "source": "consultant-seed-01",
+      "source_number": 1,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bu ses kaydını yazıya dök.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-02",
+      "skill": "transcribe",
+      "label": "Eksiltili",
+      "source": "consultant-seed-01",
+      "source_number": 2,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Deşifre.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-03",
+      "skill": "transcribe",
+      "label": "Dolaylı — \"ne diyor\" ses bağlamında",
+      "source": "consultant-seed-01",
+      "source_number": 3,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Şu an dinleyemiyorum, ne diyor burada?",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-04",
+      "skill": "transcribe",
+      "label": "Çok-turlu — Eksik dosya isteme",
+      "source": "consultant-seed-01",
+      "source_number": 4,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Toplantı kaydını metne çevirelim.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Ses dosyasını eklememişsin, yükleyince hemen başlatayım."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Ekledim şimdi.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-05",
+      "skill": "transcribe",
+      "label": "Gündelik",
+      "source": "consultant-seed-01",
+      "source_number": 5,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Şu sesli mesajı yazıya çevirir misin?",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-06",
+      "skill": "transcribe",
+      "label": "Kısa — \"çıkar\" ses bağlamında",
+      "source": "consultant-seed-01",
+      "source_number": 6,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Metnini çıkar.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-07",
+      "skill": "transcribe",
+      "label": "Dolaylı",
+      "source": "consultant-seed-01",
+      "source_number": 7,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Kulaklığım yok, konuşulanları okumam lazım.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-08",
+      "skill": "transcribe",
+      "label": "Çok-turlu — Sohbetten sese geçiş",
+      "source": "consultant-seed-01",
+      "source_number": 8,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Dersin kaydını aldım ama dinleyecek vaktim yok.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Dosyayı at, yazıya dökeyim."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Tamam, gönderdim.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-09",
+      "skill": "transcribe",
+      "label": "Telgraf",
+      "source": "consultant-seed-01",
+      "source_number": 9,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Yazıya çevir.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-10",
+      "skill": "transcribe",
+      "label": "Kibar-doğal",
+      "source": "consultant-seed-01",
+      "source_number": 10,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Bu röportajı deşifre edebilir misin?",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-11",
+      "skill": "transcribe",
+      "label": "Çok-turlu — Yanlış ses dosyası ve iptal",
+      "source": "consultant-seed-01",
+      "source_number": 11,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Pardon yanlış kaydı atmışım, bunu çözme.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Tamam, dokunmadım."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-12",
+      "skill": "transcribe",
+      "label": "Gündelik",
+      "source": "consultant-seed-01",
+      "source_number": 12,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Ne konuşulmuş burada bir bakalım.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-13",
+      "skill": "transcribe",
+      "label": "Çok-turlu — Ardışık iki kayıt",
+      "source": "consultant-seed-01",
+      "source_number": 13,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Birinci bölümü yazıya dök.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "İkinciyi de.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-14",
+      "skill": "transcribe",
+      "label": "Klasik",
+      "source": "consultant-seed-01",
+      "source_number": 14,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Ses dosyasındaki konuşmayı metne dönüştür.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-15",
+      "skill": "transcribe",
+      "label": "Eksiltili",
+      "source": "consultant-seed-01",
+      "source_number": 15,
+      "review": "hold",
+      "review_note": "Metin? ifadesinin görevi bağlamla netleşmeli.",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Metin?",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-16",
+      "skill": "transcribe",
+      "label": "Dolaylı",
+      "source": "consultant-seed-01",
+      "source_number": 16,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Çok hızlı konuşmuş, okuyarak takip etmem daha kolay olacak.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-17",
+      "skill": "transcribe",
+      "label": "Gündelik",
+      "source": "consultant-seed-01",
+      "source_number": 17,
+      "review": "hold",
+      "review_note": "Şunu çöz ifadesinin görevi bağlamla netleşmeli.",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Şunu çözebilir misin?",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-18",
+      "skill": "transcribe",
+      "label": "Kısa",
+      "source": "consultant-seed-01",
+      "source_number": 18,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Dökümünü al.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-19",
+      "skill": "transcribe",
+      "label": "Çok-turlu — Önce dosya, sonra komut",
+      "source": "consultant-seed-01",
+      "source_number": 19,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "text",
+              "text": "Ses kaydını aldım, yazıya dökeyim mi?"
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "text": "Evet.",
+          "attachment": null
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transcribe-20",
+      "skill": "transcribe",
+      "label": "Gündelik",
+      "source": "consultant-seed-01",
+      "source_number": 20,
+      "review": "candidate",
+      "review_note": "",
+      "turns": [
+        {
+          "role": "user",
+          "text": "Not almaya yetişemedim, bunu metin yapalım.",
+          "attachment": "audio"
+        },
+        {
+          "role": "assistant",
+          "segments": [
+            {
+              "kind": "call",
+              "tool": "transcribe"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

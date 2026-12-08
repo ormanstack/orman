@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kanıtın Kanıtı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-kaniti/packages/132562079ba2fe1040f325869c302406ecab46fc08fa039d529e7daed4603b46/part-0001.zip",
+      "sha256": "132562079ba2fe1040f325869c302406ecab46fc08fa039d529e7daed4603b46",
+      "size": 7436
+    }
+  ],
+  "schema": 1,
+  "sha256": "132562079ba2fe1040f325869c302406ecab46fc08fa039d529e7daed4603b46",
+  "size": 7436
+}

@@ -1,0 +1,1 @@
+{"title": "Anlamın Döngüsü", "question": "Aynı öğrenilmiş seçim adımı 1–2 istekten 3, 5, 10 isteğe genelleyebilir mi?", "experiment": "P/R/C × 3 seed. 293760 gerçek gösterim. Eşit eğitim; ayrı tekil sorgu oracle, ters sıra ve yeni anlatım.", "next": "Sonuca göre sorgu ayrıştırma, morfoloji veya açık hedef yürütücüsü karşılaştırması."}

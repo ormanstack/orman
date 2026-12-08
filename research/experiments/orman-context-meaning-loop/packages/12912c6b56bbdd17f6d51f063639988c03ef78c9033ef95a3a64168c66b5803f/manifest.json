@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Döngüsü",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-loop/packages/12912c6b56bbdd17f6d51f063639988c03ef78c9033ef95a3a64168c66b5803f/part-0001.zip",
+      "sha256": "12912c6b56bbdd17f6d51f063639988c03ef78c9033ef95a3a64168c66b5803f",
+      "size": 136213
+    }
+  ],
+  "schema": 1,
+  "sha256": "12912c6b56bbdd17f6d51f063639988c03ef78c9033ef95a3a64168c66b5803f",
+  "size": 136213
+}

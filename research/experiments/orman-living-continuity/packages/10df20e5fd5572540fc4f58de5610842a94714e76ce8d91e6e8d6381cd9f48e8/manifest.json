@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Öğrenmenin Sürekliliği",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-continuity/packages/10df20e5fd5572540fc4f58de5610842a94714e76ce8d91e6e8d6381cd9f48e8/part-0001.zip",
+      "sha256": "10df20e5fd5572540fc4f58de5610842a94714e76ce8d91e6e8d6381cd9f48e8",
+      "size": 65994
+    }
+  ],
+  "schema": 1,
+  "sha256": "10df20e5fd5572540fc4f58de5610842a94714e76ce8d91e6e8d6381cd9f48e8",
+  "size": 65994
+}

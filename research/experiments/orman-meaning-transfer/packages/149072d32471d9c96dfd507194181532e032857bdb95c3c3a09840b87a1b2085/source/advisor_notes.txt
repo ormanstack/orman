@@ -1,0 +1,225 @@
+Paylaştığınız çalışma notundaki 6 dilbilimsel araştırma sorusunun analizi ve talep edilen bağımsız sınav veri seti (ayrı cümle listesi ve açıklamalı cevap anahtarı formatında) aşağıda yapılandırılmıştır.
+
+---
+
+## I. Dilbilimsel Görüşler ve Analizler
+
+### 1. Özne, Yapan (Agent), Kaynak (Source) ve Alıcı (Recipient) Eşdeğerliği
+
+Dilbilimsel olarak **Özne** sözdizimsel (syntactic) bir işlevken; **Yapan (Kılıcı/Agent)**, **Kaynak (Source)** ve **Alıcı (Recipient/Goal)** anlamsal rollerdir (thematic/semantic roles).
+
+* **Eşdeğer Sayılabileceği Sınırlar:** Yalnızca **etken çatılı (active voice)**, **istemli (volitional)** ve **ileri yönlü aktarım (transfer of possession/information)** bildiren fiillerde *Özne = Yapan = Kaynak* ve *Yönelme Durumu (-A) = Alıcı* eşitliği kurulabilir. İlk deneydeki *vermek, göndermek, iletmek* tam olarak bu kesişim kümesindedir.
+
+
+* **Eşitliğin Bozulduğu Durumlar:**
+* **Ters Yönlü Aktarım Fiilleri:** *Almak, kapmak, tahsil etmek, ödünç almak, öğrenmek*. Örneğin *"Mert Seda'dan aldı"* cümlesinde Mert hem **Özne** hem **Yapan** hem de **Alıcı**dır; Seda ise **Kaynak**tır.
+* **Edilgen ve Dönüşlü Çatı (Voice):** *"Mert'e gönderildi"* veya *"Seda'ya teslim edildi"* cümlelerinde sözdizimsel özne ya belirsizdir ya da nesnedir; yapan kişi cümlede yoktur.
+* **Deneyimleyici (Experiencer) Fiilleri:** *Kızmak, üzülmek, güvenmek, inanmak, rastlamak*. *"Mert Seda'ya kızdı"* cümlesinde fiziksel/bilgisel bir aktarım veya "alıcı" yoktur; Mert *Deneyimleyici*, Seda ise *Uyaran/Hedef (Stimulus/Target)* rolündedir.
+* **Ettirgen Çatı (Causative):** *"Mert Seda'ya paketi aldırdı"* cümlesinde azmettiren (Causer) Mert iken, alma eylemini yapan/alıcı Seda'dır.
+
+
+
+### 2. Doğal Sözcük Sırası Varyasyonları ve Edimbilimsel (Pragmatik) Koşullar
+
+Türkçede temel sıra **Özne – Yönelme Tümleci – Yüklem (S-IO-V)** şeklindedir, ancak bilgi yapısına (konu/odak - *topic/focus*) göre sıra esner. İki isimli ve tek yüklemli dar şemada (`X`, `Y-DAT`, `V`) olası 6 dizilimin doğallık dereceleri şöyledir:
+
+| Dizilim | Örnek | Doğallık ve Bağlam / Tonlama Koşulu |
+| --- | --- | --- |
+| **1. S – IO – V** | *Mert Seda'ya uzattı.* | **Tam doğal / Belirtisiz (Unmarked).** Bağlamsız tek başına okunabilir. |
+| **2. IO – S – V** | *Seda'ya Mert uzattı.* | **Yüksek doğallık.** Yüklem öncesi konum (pre-verbal focus) Türkçede odak konumudur. *"Seda'ya kim uzattı?"* sorusunun doğal yanıtıdır; *Mert* vurgulanır. |
+| **3. S – V – IO** | *Mert uzattı Seda'ya.* | **Konuşma dilinde doğal (Devrik / Art-alanlama).** Eylem ve yapan odaklanır, alıcı ise zaten bilinen bilgi (backgrounded/afterthought) olarak sona atılır. Yazı dilinde bağlam ister. |
+| **4. IO – V – S** | *Seda'ya uzattı Mert.* | **Koşullu doğal.** Eylemin yönü veya kendisi ön plandadır, özne bilinen bir unsur olarak sonradan eklenir. Tonlama yüklemde düşer. |
+| **5. V – S – IO** | *Uzattı Mert Seda'ya.* | **Bağlam ve tonlama bağımlı.** Genellikle *"Nihayet uzattı mı?"* veya *"Uzatmadı mı?"* gibi bir şüpheyi/beklentiyi doğrulamak (verum focus) için konuşma dilinde kullanılır. |
+| **6. V – IO – S** | *Uzattı Seda'ya Mert.* | **En kısıtlı / İşaretli sıra.** Yalnızca güçlü konuşma tonlamasıyla ve önceki söylemin devamı olarak doğal kabul edilir. |
+
+> **Önemli Gözlem (Nesnesiz Geçişli Fiiller):** Türkçe geçişli aktarım fiillerinde (*uzattı, sattı, anlattı*) belirtisiz veya zamirsiz nesne düşürme (null object), bağlam yoksa cümleyi "eksiltili" hissettirir. Günlük dilde doğallığı korumak için ya *selam verdi, borç verdi, haber uçurdu* gibi iç nesneli/kendinden geçişli fiiller seçilmeli ya da bağlam alanı tanımlanmalıdır.
+> 
+> 
+
+### 3. `-mA` Dışındaki Olumsuzluk Biçimleri ve Gerçekleşmişlik (Factivity) Ayrımı
+
+Biçimbirimsel olumsuzluk (`-mA`) dışında kullanılan yapılar her zaman "eylem gerçekleşmedi" sonucunu doğurmaz veya kapsamı (scope) değiştirir:
+
+* **Bileşen Odaklı `değil` (Kapsam Daralması):** *"Mert Seda'ya **değil**, Ozan'a anlattı."* Burada anlatma eylemi gerçekleşmiştir; yalnızca Seda'nın alıcı olduğu önermesi olumsuzdur. Keza *"Seda'ya anlatan Mert **değildi**"* cümlesinde Seda'ya anlatma eylemi gerçekleşmiştir ama yapan Mert değildir.
+* **Retorik / Ters Kutuplu `değil` (Çifte Olumsuzluk):** *"Mert Seda'ya yardım etmedi **değil**."* → Eylem gerçekleşmiştir (az da olsa yardım etmiştir).
+* **Niyet / Plan Olumsuzluğu (`-(y)AcAk değil`, `niyeti yok`):** *"Mert Seda'ya borç verecek **değil**."* → Gelecekteki bir niyetin veya olasılığın reddi; geçmişte gerçekleşmemiş bir olay raporlaması değildir.
+* **Olanaksızlık (`-(y)AmA-`) vs. Tercihli Gerçekleşmeme (`-mA-`):** *"Mert Seda'ya ulaşamadı"* cümlesinde **niyet ve girişim vardır**, ancak dış koşullar nedeniyle sonuç **gerçekleşmemiştir**. *"Mert Seda'ya yazmadı"* cümlesinde ise niyet/girişim olup olmadığı belirsizdir, sadece sonuç olumsuzdur. Modelde `gerçekleşti / gerçekleşmedi` ikiliği ölçülüyorsa `-(y)AmA-` sonuç bakımından **olumsuz** kümesine düşer; ancak niyet ölçülecekse ayrı etiketlenmelidir.
+
+
+* **Zarf Kapsamı (`hiç`, `asla`, `henüz`):** *"Hiç"* tek başına olumsuzluk kurmaz, `-mA` ile birlikte eylemin sıfır kez gerçekleştiğini pekiştirir. Ancak *"Neredeyse anlatıyordu"* veya *"Az kalsın devrediyordu"* yapıları biçimce **olumlu** görünmesine rağmen anlamca **gerçekleşmeme (counterfactual)** bildirir! Bu yapılar modelin yüzeysel `-mA` ezberini test etmek için çok güçlüdür.
+
+### 4. Yönelme Eki (`-(y)A`) Ezberini Bozacak Doğal Karşı Örnekler
+
+Modelin *"Yönelme eki (`-a/-e`) alan isim = Alıcı, Yalın isim = Yapan"* kestirmesini (heuristic) kırmak için dört doğal yapı kullanılabilir:
+
+1. **Çıkma (`-DAn`) ile Kurulan Ters Aktarım Cümleleri:**
+* *"Ozan Ece'den borç aldı."* → Yalın isim (Ozan) = hem Yapan hem Alıcı; `-DAn` alan (Ece) = Kaynak.
+
+
+2. **Yönelme Ekinin "Adına / Yararına / Yerine" veya "Hedef Yer" Rolü Taşıdığı Cümleler:**
+* *"Ozan'a kargoyu Ece teslim aldı."* (Konuşma dilinde "Ozan için / Ozan adına" anlamında yararlanan - *benefactive*).
+* *"Ece Ozan'a uğradı / baktı / güldü."* (`-A` eki var ama aktarılan bir şey ve "alıcı" rolü yok).
+
+
+3. **Ettirgen Yapılarda Aracı/Yapan (`-A` Eki Alan İkinci Kılıcı):**
+* *"Ece paketi Ozan'a taşıttı."* → `-A` eki alan Ozan alıcı değil, taşıma işini bizzat yapan kişidir.
+
+
+4. **İlgeçli veya İyelikli Dolaylı Yapılar:**
+* *"Ece'nin mesajı Ozan'a ulaştı."* → Ozan alıcıdır ama cümlede yalın halde bir "insan yapan" yoktur; kaynak iyelik eki (`-nIn`) içindedir.
+
+
+
+### 5. İlk Dar Görev İçin Uygun Fiiller ve Rol Yapısı Ayrımı
+
+Aynı rol yapısını (`Yapan/Kaynak [Yalın] -> Alıcı [Yönelme]`) koruyup korumadığını test etmek için şu iki tanı (diagnostic) testi uygulanabilir:
+
+1. *"X'ten çıkıp Y'ye geçen somut bir nesne, para veya bilgi var mı?"* (Evet ise yapı korunur).
+2. *"Y artık o şeye/bilgiye sahip mi?"* (Evet ise Y gerçek alıcıdır).
+
+* **İlk Dar Görev İçin Doğrudan Uygun Fiiller (Aktarım + İletişim):**
+* *Nesne/Para aktarımı (bağlamla veya iç nesneyle):* **uzatmak, devretmek, teslim etmek, satmak, bağışlamak, bırakmak, ısmarlamak, borç vermek, iade etmek.**
+* *Bilgi/İletişim aktarımı (nesnesiz de çok doğal duranlar):* **anlatmak, açıklamak, fısıldamak, haber vermek, yazmak, sormak, bildirmek, özetlemek.**
+
+
+* **Rol Yapısını Değiştiren (Kontrol / Karşıt Test) Fiilleri:**
+* *Ters aktarım:* **ödünç almak, teslim almak, satın almak, öğrenmek, dinlemek.**
+* *Deneyim/Yönelim (Alıcısız `-A`):* **kızmak, küsmek, güvenmek, şaşırmak, bakmak, benzemek.**
+
+
+
+### 6. Ayrı Kontrollü Deneylere Dönüştürülmesi Önerilen Diğer Dilsel İpuçları
+
+1. **Çatı Ekleri (Voice Morphology - `-Il`, `-In`, `-DIr`):** *"Ece'ye anlatıldı"* (yapan yok) ve *"Ozan Ece'ye anlattırdı"* (ettirgen) ayrı bir deney olmalı; çünkü kök fiil aynı kalsa da ekler anlamsal rolleri tamamen yeniden eşler.
+2. **Adıl Düşmesi (Pro-drop) ve Kişi Uyum Ekleri:** Türkçede doğal söylemin büyük kısmı açık zamir içermez (*"Seda'ya anlattım"*, *"Bana sormadın"*). Modelin kişi eklerinden (`-m`, `-n`, `-k`) yapanı çıkarması ayrı bir aşamada ölçülmelidir.
+3. **Biçimce Olumlu – Anlamca Olumsuz Kiplikler:** *"Az kalsın söylüyordu"*, *"Söyleyecekti (ama vazgeçti)"* gibi karşı-olgusal (counterfactual) yapılar.
+4. **Bağlaçlı ve Odak Parçacıklı Yapılar (`de/da`, `bile`, `sadece`, `değil`):** *"Ozan da Ece'ye yazmadı"* ile *"Ozan Ece'ye de yazmadı"* arasındaki kapsam farkı.
+
+---
+
+## II. Bağımsız Sınav Veri Seti (48 Cümle)
+
+Notunuzdaki talebe uygun olarak eğitimdeki isimler (*Deniz, Bora*) ve fiiller (*vermek, göndermek, iletmek*) **hiç kullanılmamıştır**.
+
+* **1–36. örnekler (`G01–G10`):** İki kişili dar şemayla doğrudan uyumlu karşıt dörtlüler ve çiftler (yeni fiiller, sözcük sırası değişimleri, biçimbirimsel ve sözlüksel olumsuzluk).
+
+
+* **37–48. örnekler (`G11–G16`):** İlk deneyin iki seçenekli dar şemasını zorlayan, `-A` eki tuzağı kuran, üç kişili, eksiltili özneli, kapsam/niyet ayrımlı veya belirsiz **genişletilmiş/sınır testi** örnekleri (Cevap anahtarında `[DAR ŞEMA DIŞI]` olarak işaretlenmiştir).
+
+
+
+Aşağıdaki iki kod bloğunu doğrudan **`sinav_cumleleri.txt`** ve **`sinav_cevap_anahtari.txt`** olarak ayrı dosyalara kaydedebilirsiniz.
+
+### Dosya 1: `sinav_cumleleri.txt` (Sadece Girdi ve Bağlam)
+
+```text
+örnek_id | karşıt_grup_id | cümle | gerekiyorsa bağlam
+S01 | G01 | Mert Seda'ya anlattı. | Toplantıda konuşulan gizli kararı.
+S02 | G01 | Seda'ya Mert anlattı. | Toplantıda konuşulan gizli kararı Seda kimden duydu?
+S03 | G01 | Mert Seda'ya anlatmadı. | Toplantıda konuşulan gizli kararı.
+S04 | G01 | Seda'ya Mert anlatmadı. | Seda kararı biliyor ama kaynağı başkası; Mert ağzını açmadı.
+S05 | G02 | Ece Ozan'a devretti. | Mahalledeki kitapçının işletmesini.
+S06 | G02 | Ozan'a Ece devretti. | Kitapçının yeni sahibi Ozan; devreden kişi kimdi?
+S07 | G02 | Ece Ozan'a devretmedi. | Mahalledeki kitapçının işletmesini.
+S08 | G02 | Ozan'a Ece devretmedi. | Ozan dükkanı devralmadı mı, yoksa Ece mi vazgeçti? Ece vazgeçti, devir olmadı.
+S09 | G03 | Ozan Ece'ye devretti. | Mahalledeki kitapçının işletmesini.
+S10 | G03 | Ece'ye Ozan devretmedi. | Ece dükkanı başkasından mı aldı bilmiyoruz ama Ozan ona bir şey devretmedi.
+S11 | G04 | Kerem Nil'e fısıldadı. | Sınav sırasındaki doğru şıkkı.
+S12 | G04 | Nil'e fısıldadı Kerem. | Konuşma dili; Nil şıkkı nereden bildi diye konuşulurken.
+S13 | G04 | Fısıldamadı Kerem Nil'e. | Konuşma dili; Kerem'in kopya verdiği iddia edilince itiraz olarak.
+S14 | G04 | Nil Kerem'e fısıldamadı. | Sınav sırasındaki doğru şıkkı.
+S15 | G05 | Tuba Arda'ya sattı. | İkinci el bisikletini.
+S16 | G05 | Arda'ya Tuba satmadı. | Arda bisiklet arıyordu; Tuba kendi bisikletini ona vermekten vazgeçti.
+S17 | G05 | Arda Tuba'ya sattı. | İkinci el bisikletini.
+S18 | G05 | Tuba'ya satmadı Arda. | Konuşma dili; Arda bisikleti elden çıkardı ama alan Tuba değil.
+S19 | G06 | Sinan Derya'ya borç yazdı. | Mahalle bakkalındaki veresiye defterine.
+S20 | G06 | Derya'ya Sinan borç yazmadı. | Bakkal defterinde Derya'nın hesabına Sinan tarafından eklenen bir borç yok.
+S21 | G06 | Derya Sinan'a borç yazdı. | Ortak harcama listesinde.
+S22 | G06 | Sinan'a Derya borç yazmadı. | Ortak harcama listesinde.
+S23 | G07 | Kaan Pelin'e uzattı. | Masadaki tuzluğu.
+S24 | G07 | Pelin'e Kaan uzatmadı. | Pelin tuzluğu istedi ama Kaan oralı olmadı, kimse de vermedi.
+S25 | G07 | Uzattı Pelin Kaan'a. | Konuşma dili; Pelin inat ediyordu, sonunda tuzluğu verdi mi?
+S26 | G07 | Kaan'a uzatmadı Pelin. | Konuşma dili; Pelin tuzluğu masada tuttu, Kaan'a vermedi.
+S27 | G08 | Yeliz Burak'a ısmarladı. | Öğle yemeğindeki kahveleri.
+S28 | G08 | Burak'a Yeliz hiç ısmarlamadı. | Bugüne kadar dışarı çıktıklarında kahveyi.
+S29 | G08 | Burak Yeliz'e ısmarlayamadı. | Kahve ısmarlamak istedi ama cüzdanını evde unutmuştu.
+S30 | G08 | Yeliz'e Burak ısmarlayacak değil. | Araları çok bozuk; gelecekteki yemek hakkında konuşuluyor.
+S31 | G09 | Cemre Tarık'a açıkladı. | Raporun neden geciktiğini.
+S32 | G09 | Tarık'a Cemre açıklamadı değil. | Konuşma dili; Cemre durumu üstünkörü de olsa anlattı.
+S33 | G09 | Az kalsın Cemre Tarık'a açıklıyordu. | Sürpriz doğum günü planını ağzından kaçırmak üzereydi ama son anda sustu.
+S34 | G09 | Tarık Cemre'ye henüz açıklamadı. | Yeni iş teklifini kabul ettiğini.
+S35 | G10 | Selim Zeynep'e iade etti. | Geçen ay aldığı ders notlarını.
+S36 | G10 | Zeynep'e Selim iade etmedi. | Zeynep notlarını geri bekliyordu ama Selim hala getirmedi.
+S37 | G11 | Zeynep Selim'den ödünç aldı. | Hafta sonu okuyacağı romanı.
+S38 | G11 | Selim'den Zeynep ödünç almadı. | Hafta sonu okuyacağı romanı.
+S39 | G12 | Haluk İpek'e fena kızdı. | Toplantıya haber vermeden geç kaldığı için.
+S40 | G12 | İpek'e Haluk kızmadı. | Herkes İpek'e tepki gösterirken Haluk sakin kaldı.
+S41 | G13 | Melis Uğur'a değil, Cenk'e haber uçurdu. | Denetimin yarın yapılacağını.
+S42 | G13 | Uğur'a Melis değil, Cenk haber uçurdu. | Denetimin yarın yapılacağını.
+S43 | G14 | Defne'ye Emre bağışladı. | Bağlam yok; tek başına sunulan izole cümle.
+S44 | G14 | Emre'ye Defne anlattı. | Emre olayı kimden öğrendi sorusuna yanıt değil; telefonda "Emre'ye bir tek Defne anlattı sanıyordum ama..." diye devam eden yarım bağlam yerine düz okuma: Emre gerçeği başkasından duydu, Defne ona hiçbir şey söylemedi anlamında vurgulu tonlama: "Emre'ye DEFNE anlatmadı" ile karşıt test için burada olumlu: Emre gerçeği Defne'den dinledi.
+S45 | G15 | Aslı'ya sormadık. | Akşamki rezervasyon saatini değiştirirken.
+S46 | G15 | Hakan'a teslim edildi. | Sabah gelen acil evrak.
+S47 | G16 | Leyla paketi Murat'a taşıttı. | Üçüncü kata çıkarılacak ağır koliyi.
+S48 | G16 | Murat'a gelen mektubu Leyla teslim aldı. | Murat evde yokken kurye kapıyı çaldı.
+
+```
+
+---
+
+### Dosya 2: `sinav_cevap_anahtari.txt` (Etiketler ve Dilbilimsel Açıklamalar)
+
+```text
+örnek_id | karşıt_grup_id | yapan | alıcı | olumlu/olumsuz/belirsiz | doğallık notu | açıklama
+S01 | G01 | Mert | Seda | olumlu | Tam doğal (S-IO-V) | Temel sıra, bilgi aktarımı fiili.
+S02 | G01 | Mert | Seda | olumlu | Tam doğal (IO-S-V, özne odaklı) | Sözcük sırası ters; Mert odak konumunda.
+S03 | G01 | Mert | Seda | olumsuz | Tam doğal (S-IO-V) | Temel sırada -mA olumsuzluğu; aktarım gerçekleşmedi.
+S04 | G01 | Mert | Seda | olumsuz | Doğal (IO-S-V + olumsuzluk) | Eğitimde saklanan sıra+olumsuzluk birleşiminin yeni fiille karşılığı. Bağlamla Mert'in anlatmadığı kesinleştirildi.
+S05 | G02 | Ece | Ozan | olumlu | Tam doğal | Mülkiyet aktarımı (devretmek).
+S06 | G02 | Ece | Ozan | olumlu | Tam doğal (özne odaklı) | IO-S-V sırası.
+S07 | G02 | Ece | Ozan | olumsuz | Tam doğal | Standart olumsuzluk.
+S08 | G02 | Ece | Ozan | olumsuz | Bağlamla doğal | Türkçede "Ozan'a Ece devretmedi" vurguya göre "başkası devretti" veya "devir hiç olmadı" okumasına açıktır; bağlam ikinci okumayı sabitler.
+S09 | G03 | Ozan | Ece | olumlu | Tam doğal | G02 ile aynı kişiler, roller ters (Ozan yapan, Ece alıcı).
+S10 | G03 | Ozan | Ece | olumsuz | Doğal | G02'nin ters rol + ters sıra + olumsuz hali.
+S11 | G04 | Kerem | Nil | olumlu | Tam doğal | İletişim aktarımı (fısıldamak).
+S12 | G04 | Kerem | Nil | olumlu | Konuşma dilinde doğal (IO-V-S) | Devrik cümle; özne yüklem sonrasında art-alanlanmış.
+S13 | G04 | Kerem | Nil | olumsuz | Konuşma dilinde doğal (V-S-IO) | Yüklem başta devrik olumsuzluk.
+S14 | G04 | Nil | Kerem | olumsuz | Tam doğal | Roller ters çevrilmiş standart sıra olumsuzluk.
+S15 | G05 | Tuba | Arda | olumlu | Tam doğal | Ticari aktarım (satmak).
+S16 | G05 | Tuba | Arda | olumsuz | Bağlamla doğal (IO-S-V) | Sıra + olumsuzluk birleşimi.
+S17 | G05 | Arda | Tuba | olumlu | Tam doğal | S15'in ters rol karşılığı.
+S18 | G05 | Arda | Tuba | olumsuz | Konuşma dilinde doğal (IO-V-S) | Arda'nın Tuba'ya satma eylemi gerçekleşmemiştir (başkasına satmış olsa bile Tuba-Arda çifti arasındaki aktarım olumsuzdur).
+S19 | G06 | Sinan | Derya | olumlu | Tam doğal | İç nesneli deyimsel aktarım (borç yazmak); nesne eksikliği hissettirmez.
+S20 | G06 | Sinan | Derya | olumsuz | Doğal (IO-S-V) | Sıra + olumsuzluk.
+S21 | G06 | Derya | Sinan | olumlu | Tam doğal | Ters roller.
+S22 | G06 | Derya | Sinan | olumsuz | Doğal (IO-S-V) | Ters roller + sıra + olumsuzluk.
+S23 | G07 | Kaan | Pelin | olumlu | Bağlamla doğal | Fiziksel aktarım (uzatmak).
+S24 | G07 | Kaan | Pelin | olumsuz | Bağlamla doğal (IO-S-V) | Bağlam "başkası uzattı" belirsizliğini kapatıp eylemin gerçekleşmediğini netleştirir.
+S25 | G07 | Pelin | Kaan | olumlu | Konuşma dilinde doğal (V-S-IO) | Beklentiyi doğrulayan yüklem-başta devrik yapı; roller ters.
+S26 | G07 | Pelin | Kaan | olumsuz | Konuşma dilinde doğal (IO-V-S) | Devrik olumsuz, roller ters.
+S27 | G08 | Yeliz | Burak | olumlu | Tam doğal | Yarar/ikram aktarımı (ısmarlamak).
+S28 | G08 | Yeliz | Burak | olumsuz | Tam doğal (IO-S-Adv-V) | "hiç" zarfıyla pekiştirilmiş gerçekleşmeme.
+S29 | G08 | Burak | Yeliz | olumsuz | Tam doğal | Olanaksızlık eki (-(y)AmA-). Niyet var ama eylem GERÇEKLEŞMEDİ; sonuç tabanlı şemada olumsuzdur.
+S30 | G08 | Burak | Yeliz | belirsiz | Konuşma dilinde doğal | [GELİŞTİRME / KAPSAM TESTİ] "-(y)AcAk değil" gelecekteki niyet/olasılık reddidir; geçmişte gerçekleşmiş veya gerçekleşmemiş bir olay bildirmez.
+S31 | G09 | Cemre | Tarık | olumlu | Tam doğal | Bilgi aktarımı (açıklamak).
+S32 | G09 | Cemre | Tarık | olumlu | Konuşma dilinde doğal | Çifte olumsuzluk ("-mAdI değil"). Yüzeyde hem -mA hem "değil" var ama anlam OLUMLUDUR (eylem gerçekleşti).
+S33 | G09 | Cemre | Tarık | olumsuz | Tam doğal | Karşı-olgusal yapı ("az kalsın ...-(I)yordu"). Biçimce hiçbir olumsuzluk eki yok ama eylem GERÇEKLEŞMEDİ.
+S34 | G09 | Tarık | Cemre | olumsuz | Tam doğal | "henüz" + -mA; konuşma anı itibarıyla eylem gerçekleşmemiştir (gelecek beklentisi taşır).
+S35 | G10 | Selim | Zeynep | olumlu | Tam doğal | Geri aktarım (iade etmek); yapan/kaynak Selim, alıcı Zeynep.
+S36 | G10 | Selim | Zeynep | olumsuz | Doğal (IO-S-V) | Sıra + olumsuzluk.
+S37 | G11 | Zeynep | Zeynep | olumlu | Tam doğal | [DAR ŞEMA DIŞI - TERS AKTARIM] "-DAn" eki: Yapan (Zeynep) aynı zamanda Alıcıdır; Selim ise Kaynaktır. İlk/ikinci kişi şemasında yapan=Zeynep seçilebilir ama yapan!=kaynak ayrımını ölçer.
+S38 | G11 | Zeynep | Zeynep | olumsuz | Doğal (Abl-S-V) | [DAR ŞEMA DIŞI - TERS AKTARIM] S37'nin ters sıralı ve olumsuz karşılığı.
+S39 | G12 | Haluk | YOK (Hedef: İpek) | olumlu | Tam doğal | [DAR ŞEMA DIŞI - DENEYİMLEYİCİ] İpek "-A" eki almasına rağmen "alıcı" değildir (duygusal tepkinin hedefi/uyaranıdır), Haluk deneyimleyicidir. "-A = alıcı" ezberini ölçer.
+S40 | G12 | Haluk | YOK (Hedef: İpek) | olumsuz | Doğal (IO-S-V) | [DAR ŞEMA DIŞI - DENEYİMLEYİCİ] S39'un ters sıralı olumsuzu.
+S41 | G13 | Melis | Cenk (Uğur değil) | olumlu | Tam doğal | [DAR ŞEMA DIŞI - ÜÇ KİŞİ + DEĞİL KAPSAMI] Eylem gerçekleşti; Uğur için olumsuz, Cenk için olumlu.
+S42 | G13 | Cenk (Melis değil) | Uğur | olumlu | Tam doğal | [DAR ŞEMA DIŞI - ÜÇ KİŞİ + ÖZNE ODAKLI DEĞİL] Uğur haberi aldı (eylem olumlu), ancak yapan Melis değil Cenk.
+S43 | G14 | Emre | Defne | belirsiz (doğallık/nesne eksik) | Bağlamsız eksik/yapay | [GELİŞTİRME NOTU] "Bağışlamak" nesnesiz ve kurumsal olmayan kişiye yöneldiğinde ("Defne'ye bağışladı" - organ mı, para mı, suçunu mu affetti?) çok anlamlı hale gelir; iki anlamda ("affetti" vs "hibe etti") alıcı rolü değişir.
+S44 | G14 | Defne | Emre | olumlu | Tam doğal | Bağlamla sabitlenmiş IO-S-V kontrol cümlesi.
+S45 | G15 | Biz (Gizli Özne - 1. Çoğul) | Aslı | olumsuz | Tam doğal | [DAR ŞEMA DIŞI - EKSİLTİLİ ÖZNE] Cümlede tek açık özel isim var; yapan kişi fiil çekim ekindedir (-k).
+S46 | G15 | BELİRSİZ (Edilgen) | Hakan | olumlu | Tam doğal | [DAR ŞEMA DIŞI - EDİLGEN ÇATI] Eylem gerçekleşti ve alıcı Hakan, ancak cümlede yapan kişi yok.
+S47 | G16 | Azmettiren: Leyla / Taşıyan: Murat | YOK | olumlu | Tam doğal | [DAR ŞEMA DIŞI - ETTİRGEN] "-A" eki alan Murat alıcı değil, taşıma işini bizzat yapan aracı/ikinci kılıcıdır.
+S48 | G16 | Leyla | Teslim alan: Leyla / Asıl muhatap: Murat | olumlu | Tam doğal | [DAR ŞEMA DIŞI - ROL AYRIŞMASI] "-A" eki sıfat-fiil içinde Murat'ı nihai hedef yapar ama ana fiilin yapanı ve fiziksel alıcısı Leyla'dır.
+
+```
+
+İkinci aşama deneyleriniz için belirli bir dilbilimsel olguya (örneğin yalnızca `değil` kapsamına veya yalnızca ters yönlü `-DAn` fiillerine) odaklanan daha dar bir alt küme oluşturmak isterseniz hangi ekseni önceliklendirmek istediğinizi paylaşabilirsiniz.

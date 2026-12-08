@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Öğrenmenin On Adımı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ten-learning-studies/packages/196ea02b1c63ac2181e5781c7dec6ac8b671e6376c8caf0f334e97b8638c2bb3/part-0001.zip",
+      "sha256": "196ea02b1c63ac2181e5781c7dec6ac8b671e6376c8caf0f334e97b8638c2bb3",
+      "size": 198268
+    }
+  ],
+  "schema": 1,
+  "sha256": "196ea02b1c63ac2181e5781c7dec6ac8b671e6376c8caf0f334e97b8638c2bb3",
+  "size": 198268
+}

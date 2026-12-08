@@ -1,0 +1,35 @@
+{
+  "title": "Kanıtın Kanıtı",
+  "question": "Denetçi de yanılırsa güvenilir bilgiyi ayırabilir miyiz?",
+  "experiment": "64 tohum × 6 senaryo × 2 temiz başlangıç etiketi bütçesi, 6 yöntem, 4 ölçüm noktası. 0 veya 4 kesin etiket, 32 yeni girdi ve 8 potansiyel hatalı denetim.",
+  "next": "Doğrulanabilirlik ve bağımlılık modelini ayır, bilgi yokken güveni ölç; gerçek Türkçe aktarım için adayları değerlendir.",
+  "runners": [
+    {
+      "method": "Hatalı denetçi ve kaynak bağımlılığı",
+      "guided": true,
+      "expected": 768
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "robust",
+    "metrics": [
+      {
+        "id": "robust",
+        "label": "Bağımlılığı modelleyen doğruluk"
+      },
+      {
+        "id": "naive",
+        "label": "Denetçiye güvenen doğruluk"
+      },
+      {
+        "id": "coverage",
+        "label": "Yüksek güvenli kapsama"
+      },
+      {
+        "id": "falseaccept",
+        "label": "Yüksek güvenli yanlış oranı"
+      }
+    ]
+  }
+}

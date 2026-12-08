@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "kural-ve-istisna-1",
+  "label": "Kural ve İstisna",
+  "entrypoint": "run.py",
+  "report": "orman-kural-ve-istisna.json",
+  "steps": 5,
+  "total": 448
+}

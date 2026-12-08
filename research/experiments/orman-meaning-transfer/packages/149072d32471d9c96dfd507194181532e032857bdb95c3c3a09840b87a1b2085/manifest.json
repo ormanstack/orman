@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Taşınması Operasyonu",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-transfer/packages/149072d32471d9c96dfd507194181532e032857bdb95c3c3a09840b87a1b2085/part-0001.zip",
+      "sha256": "149072d32471d9c96dfd507194181532e032857bdb95c3c3a09840b87a1b2085",
+      "size": 82040
+    }
+  ],
+  "schema": 1,
+  "sha256": "149072d32471d9c96dfd507194181532e032857bdb95c3c3a09840b87a1b2085",
+  "size": 82040
+}

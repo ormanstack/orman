@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Kaynağın Değişen Güveni",
+    "source": "orman-kaynagin-degisen-guveni.json.zip",
+    "sha256": "b39ad5235ca0f1db0fff882ec95e3f98a949c3adfb7bc69154b3ad7276063236",
+    "report_sha256": "fe09f750aa51a372726b8b4418280bfeb3b814c7b977e91382f7e1fba0eb9deb",
+    "research_kind": "derinleştirme",
+    "research_area": "verification",
+    "id": "guven-degisim-duzeltme",
+    "title": "Değişen kaynaklar karşısında güncel güven yararlıydı",
+    "summary": "Sabit güven yerine geçmiş kanıtlarla kaynak hata oranlarını güncellemek final doğruluğunu artırdı.",
+    "evidence": "64 eşleştirilmiş tohum × 6 senaryo; 11.520 checkpointte saklanan tahminlerden doğruluk, seçici doğruluk, Brier yeniden hesaplandı. Final drift static %96,354 → recent/change/change-active %100; change-static +3,646 puan, %95 tohum bootstrap GA [0,781;7,145]. Staggered static %96,769 → change %100, +3,231 [0,781;6,478]. Tüm dünyalarda static %98,580 → change %99,929, +1,350 [0,328;2,627].",
+    "limitation": "Doğru kural 128 hipotezlik bankada, 16 temiz kalibrasyon ve 8 temiz audit; kopya aday çifti hazır. 64 tohum bağımsızlık birimi; 384 dünya bağımsız değil. Başlangıç 12 gözlemde change %86,331 static %88,866; erken üstünlük yok. Test gerçek Türkçe değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kaynağın Değişen Güveni",
+    "source": "orman-kaynagin-degisen-guveni.json.zip",
+    "sha256": "b39ad5235ca0f1db0fff882ec95e3f98a949c3adfb7bc69154b3ad7276063236",
+    "report_sha256": "fe09f750aa51a372726b8b4418280bfeb3b814c7b977e91382f7e1fba0eb9deb",
+    "research_kind": "derinleştirme",
+    "research_area": "verification",
+    "id": "guven-aktif-audit-ek-katki",
+    "title": "Hedefli denetimin ek üstünlüğü gösterilemedi",
+    "summary": "Hedefli denetim finalde hatasız olsa da pasif değişim modelinden farkı küçük ve belirsiz.",
+    "evidence": "Tüm dünyalar final change %99,929, change-active %100, fark +0,071 puan, %95 tohum bootstrap GA [0;0,212]. Copy-switch fark +0,423 [0;1,270]. Hata oranı MAE change 0,1033, change-active 0,1604. Yüksek güvenli yanlış oranı change %0,071, change-active %0; kapsama %99,929 ve %100.",
+    "limitation": "Hedefli audit örnekleri seçim yanlılığı taşıyabilir, MAE rapor alanından alınmıştır; gerçek oran dizilerinin tamamı kaydedilmedi, MAE yeniden hesaplanmadı. Tavan etkisi var. Eşit temiz audit sayısı, eşit hesaplama maliyeti değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kaynağın Değişen Güveni",
+    "source": "orman-kaynagin-degisen-guveni.json.zip",
+    "sha256": "b39ad5235ca0f1db0fff882ec95e3f98a949c3adfb7bc69154b3ad7276063236",
+    "report_sha256": "fe09f750aa51a372726b8b4418280bfeb3b814c7b977e91382f7e1fba0eb9deb",
+    "research_kind": "derinleştirme",
+    "research_area": "verification",
+    "id": "guven-temiz-denetim-siniri",
+    "title": "Temiz denetimle elde edilen tavan daha zor kontrol gerektiriyor",
+    "summary": "Finalde birçok yöntem aynı sonucu verdi; hatasız denetim varsayımı kaldırılmadan açık dünya güveni çıkarılamaz.",
+    "evidence": "Sabit bağımsız, sabit kopya ve sabit yanıltıcı senaryolarda altı yöntemin final doğruluğu %100. Copy-switch static %98,356, cumulative %100, change %99,577; change-static GA [-0,553;3,679]. Rapor 384/384, 14,035 saniye.",
+    "limitation": "Denetim etiketleri hatasız ve kural bankası kapalı; gerçek kaynak bağımlılıklarını keşfetme kanıtı değil. Oracle gerçek hata oranlarını ve kopya durumunu bilir."
+  }
+]

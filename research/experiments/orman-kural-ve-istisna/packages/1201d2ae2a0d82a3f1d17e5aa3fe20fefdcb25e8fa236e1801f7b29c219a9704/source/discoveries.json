@@ -1,0 +1,58 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Bilginin Sınırı",
+    "source": "orman-bilginin-siniri.json.zip",
+    "sha256": "ca01bc2b9819fa7fbcd27ed14699a9f5a7922cd7c7dbf6a87dc63b027b7ebd9c",
+    "report_sha256": "881eb3fe676d2f948790bd7e16d72efa1e9b1ff4c15f50f3eba86e2f2a3ab42e",
+    "research_kind": "derinleştirme",
+    "id": "bilginin-siniri-null-rejection",
+    "research_area": "uncertainty",
+    "title": "Rastgelelik alternatifleri aşırı güveni bastırdı",
+    "summary": "Sabit ve her gözlemde değişen rastgelelik hipotezleri eklenince yüksek güvenli yanlış cevaplar ortadan kalktı; temiz kural kapsamı korundu.",
+    "evidence": "64 gözlem sonunda stable-random closed 1647/2048 seçili, 804 doğru (%51,18 seçili hata); repeat-aware 0/2048 seçili. Fresh-random closed 1366/2048 seçili, 692 doğru (%49,34 seçili hata); repeat-aware 0/2048 seçili. Clean iki yöntem de 2048/2048 doğru ve seçili. Sıfır kapsamda koşullu hata tanımsızdır.",
+    "limitation": "64 eşleştirilmiş tohum, altı yapay senaryo; 32 eğitim ve 32 ayrık test girdisi; 64 gözlem, her eğitim girdisine iki gözlem. Hazır AND/XOR banka ve simetrik gürültü ızgarası; bağımsız rastgele test bitleri. Seçim eşiği 0,9; kalibrasyon garantisi yok. Farklı banka büyüklükleri/hesaplama maliyetleri. 9.600 kontrol noktasının kayıtlı tahminleri, olasılıkları, cevapları ve ayrımları önceki Lab doğrulayıcısıyla yeniden kontrol edildi; posteriorlar bağımsız yeniden eğitilmedi. Doğal Türkçe kanıtı değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Sınırı",
+    "source": "orman-bilginin-siniri.json.zip",
+    "sha256": "ca01bc2b9819fa7fbcd27ed14699a9f5a7922cd7c7dbf6a87dc63b027b7ebd9c",
+    "report_sha256": "881eb3fe676d2f948790bd7e16d72efa1e9b1ff4c15f50f3eba86e2f2a3ab42e",
+    "research_kind": "derinleştirme",
+    "id": "bilginin-siniri-noisy-cost",
+    "research_area": "verification",
+    "title": "Temkinli öğrenici gürültülü kurallarda kapsam kaybediyor",
+    "summary": "Rastgelelik alternatifleri gerçek kuralın var olduğu gürültülü dünyada da reddetmeye yol açtı.",
+    "evidence": "Noisy closed 1892/2048 doğru, 1795 seçili, 1753 seçili doğru; repeat-aware 1872/2048 doğru, 693 seçili ve tamamı doğru. Kapsam %87,65→%33,84; seçili hata %2,34→%0. Exceptions repeat-aware 1425/2048 doğru, 64 seçili, 45 doğru (%29,69 seçili hata).",
+    "limitation": "64 eşleştirilmiş tohum, altı yapay senaryo; 32 eğitim ve 32 ayrık test girdisi; 64 gözlem, her eğitim girdisine iki gözlem. Hazır AND/XOR banka ve simetrik gürültü ızgarası; bağımsız rastgele test bitleri. Seçim eşiği 0,9; kalibrasyon garantisi yok. Farklı banka büyüklükleri/hesaplama maliyetleri. 9.600 kontrol noktasının kayıtlı tahminleri, olasılıkları, cevapları ve ayrımları önceki Lab doğrulayıcısıyla yeniden kontrol edildi; posteriorlar bağımsız yeniden eğitilmedi. Doğal Türkçe kanıtı değil. İstisna dünyasında ayrı istisna modeli yoktur, sabit açıklanamayan sınıf bir operasyonel tanıdır."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Sınırı",
+    "source": "orman-bilginin-siniri.json.zip",
+    "sha256": "ca01bc2b9819fa7fbcd27ed14699a9f5a7922cd7c7dbf6a87dc63b027b7ebd9c",
+    "report_sha256": "881eb3fe676d2f948790bd7e16d72efa1e9b1ff4c15f50f3eba86e2f2a3ab42e",
+    "research_kind": "derinleştirme",
+    "id": "bilginin-siniri-repeat-timing",
+    "research_area": "curiosity",
+    "title": "Erken tekrarlar rastgele cevap türünü ayırmaya yardım etti",
+    "summary": "Aynı bütçede tekrarları erken görmek taze rastgeleliği daha erken teşhis etti.",
+    "evidence": "Fresh-random 16 gözlemde repeat-aware 52/64 doğru tür, repeat-aware-late 0/64; 32 gözlemde 52/64 ve 0/64. 64 gözlemde ikisi 55/64. Stable-random 16 gözlemde 50/64 ve 47/64, 32 gözlemde 61/64 ve 57/64, sonunda 64/64.",
+    "limitation": "64 eşleştirilmiş tohum, altı yapay senaryo; 32 eğitim ve 32 ayrık test girdisi; 64 gözlem, her eğitim girdisine iki gözlem. Hazır AND/XOR banka ve simetrik gürültü ızgarası; bağımsız rastgele test bitleri. Seçim eşiği 0,9; kalibrasyon garantisi yok. Farklı banka büyüklükleri/hesaplama maliyetleri. 9.600 kontrol noktasının kayıtlı tahminleri, olasılıkları, cevapları ve ayrımları önceki Lab doğrulayıcısıyla yeniden kontrol edildi; posteriorlar bağımsız yeniden eğitilmedi. Doğal Türkçe kanıtı değil. Sıralama sabit; adaptif merak veya bağımsız kaynak seçimi sınanmadı. Betimleyici eşleştirilmiş karşılaştırma."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Sınırı",
+    "source": "orman-bilginin-siniri.json.zip",
+    "sha256": "ca01bc2b9819fa7fbcd27ed14699a9f5a7922cd7c7dbf6a87dc63b027b7ebd9c",
+    "report_sha256": "881eb3fe676d2f948790bd7e16d72efa1e9b1ff4c15f50f3eba86e2f2a3ab42e",
+    "research_kind": "derinleştirme",
+    "id": "bilginin-siniri-expanded-rule",
+    "research_area": "transfer",
+    "title": "Doğru kural ailesini genişletmek açıklanamayan bilgiyi kurtardı",
+    "summary": "Derece üç kurallar eklenince dar bankanın açıklayamadığı kural dünyasında başarı arttı.",
+    "evidence": "Outside repeat-aware 1693/2048 doğru (%82,67), 608 seçili ve 493 doğru; expanded 2042/2048 doğru (%99,71), 2028 seçili ve tamamı doğru. Geniş banka temiz dünyada 2048/2048 doğru; noisy 1818/2048 doğru, 677 seçili ve 676 doğru.",
+    "limitation": "64 eşleştirilmiş tohum, altı yapay senaryo; 32 eğitim ve 32 ayrık test girdisi; 64 gözlem, her eğitim girdisine iki gözlem. Hazır AND/XOR banka ve simetrik gürültü ızgarası; bağımsız rastgele test bitleri. Seçim eşiği 0,9; kalibrasyon garantisi yok. Farklı banka büyüklükleri/hesaplama maliyetleri. 9.600 kontrol noktasının kayıtlı tahminleri, olasılıkları, cevapları ve ayrımları önceki Lab doğrulayıcısıyla yeniden kontrol edildi; posteriorlar bağımsız yeniden eğitilmedi. Doğal Türkçe kanıtı değil. Doğru kural geniş bankada önceden mevcut. Bilgi türü tanısı bankaya bağlıdır; bağımsız kural icadı değildir."
+  }
+]

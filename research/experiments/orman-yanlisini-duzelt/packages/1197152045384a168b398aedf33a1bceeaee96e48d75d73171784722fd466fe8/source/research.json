@@ -1,0 +1,80 @@
+{
+  "title": "Yanlışını Düzelt — Bilgi Ne Zaman Değişir?",
+  "question": "Yeni kanıt eski bilgiyi çürütüyor mu, yoksa yalnızca başka bir bağlamı mı anlatıyor?",
+  "experiment": "24 başlangıç, beş dünya, iki hata düzeyi, sekiz öğrenme yöntemi. Eski ve yeni kurallar ayrı sınanır.",
+  "next": "Geleceğe Yatırım: önceki öğrenme sonraki öğrenmeyi hızlandırıyor mu?",
+  "live": {
+    "api": 1,
+    "primary": "current",
+    "metrics": [
+      {
+        "id": "current",
+        "label": "Güncel bilgi"
+      },
+      {
+        "id": "past",
+        "label": "Geçmiş bilgiyi koruma"
+      },
+      {
+        "id": "context",
+        "label": "Bağlam 0 doğruluğu"
+      },
+      {
+        "id": "structure",
+        "label": "Doğru değişim türü"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "stable / %5",
+      "guided": true,
+      "expected": 24
+    },
+    {
+      "method": "stable / %20",
+      "guided": true,
+      "expected": 24
+    },
+    {
+      "method": "context / %5",
+      "guided": true,
+      "expected": 24
+    },
+    {
+      "method": "context / %20",
+      "guided": true,
+      "expected": 24
+    },
+    {
+      "method": "time / %5",
+      "guided": true,
+      "expected": 24
+    },
+    {
+      "method": "time / %20",
+      "guided": true,
+      "expected": 24
+    },
+    {
+      "method": "local / %5",
+      "guided": true,
+      "expected": 24
+    },
+    {
+      "method": "local / %20",
+      "guided": true,
+      "expected": 24
+    },
+    {
+      "method": "source / %5",
+      "guided": true,
+      "expected": 24
+    },
+    {
+      "method": "source / %20",
+      "guided": true,
+      "expected": 24
+    }
+  ]
+}

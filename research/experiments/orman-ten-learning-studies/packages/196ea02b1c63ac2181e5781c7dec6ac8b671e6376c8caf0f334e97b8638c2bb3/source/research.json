@@ -1,0 +1,178 @@
+{
+  "title": "Öğrenmenin On Adımı",
+  "question": "İlk mini öğrenici için veri, kapasite, doğrulama, hafıza ve güven nasıl dengelenir?",
+  "experiment": "10 bağımsız araştırma, 4 sayısal veri kümesi, 5 seed, 665 koşu. Reject yalnız 3 veri kümesinde.",
+  "next": "Mac raporunu denetle, Discoveries güncelle; aday öğrenme mekanizması seçimi için bağımsız doğrulama planla.",
+  "runners": [
+    {
+      "method": "sample/n1",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "sample/n2",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "sample/n4",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "sample/n8",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "sample/n16",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "capacity/linear",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "capacity/h8",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "capacity/h32",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "capacity/h128",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "representation/raw",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "representation/standard",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "representation/robust",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "query/random",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "query/uncertain",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "query/diverse",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "sources/distinct",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "sources/same_source",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "sources/cross_source",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "correction/random",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "correction/disagreement",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "correction/oracle_reference",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "memory/m0",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "memory/m2",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "memory/m4",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "memory/m8",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "memory/m16",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "balance/natural",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "balance/balanced",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "balance/old_heavy",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "reject/distance",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "reject/margin",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "reject/combined",
+      "expected": 15,
+      "guided": false
+    },
+    {
+      "method": "calibration/raw",
+      "expected": 20,
+      "guided": false
+    },
+    {
+      "method": "calibration/temperature",
+      "expected": 20,
+      "guided": false
+    }
+  ]
+}

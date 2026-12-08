@@ -1,0 +1,49 @@
+örnek_id | karşıt_grup_id | cümle | gerekiyorsa bağlam
+S01 | G01 | Mert Seda'ya anlattı. | Toplantıda konuşulan gizli kararı.
+S02 | G01 | Seda'ya Mert anlattı. | Toplantıda konuşulan gizli kararı Seda kimden duydu?
+S03 | G01 | Mert Seda'ya anlatmadı. | Toplantıda konuşulan gizli kararı.
+S04 | G01 | Seda'ya Mert anlatmadı. | Seda kararı biliyor ama kaynağı başkası; Mert ağzını açmadı.
+S05 | G02 | Ece Ozan'a devretti. | Mahalledeki kitapçının işletmesini.
+S06 | G02 | Ozan'a Ece devretti. | Kitapçının yeni sahibi Ozan; devreden kişi kimdi?
+S07 | G02 | Ece Ozan'a devretmedi. | Mahalledeki kitapçının işletmesini.
+S08 | G02 | Ozan'a Ece devretmedi. | Ozan dükkanı devralmadı mı, yoksa Ece mi vazgeçti? Ece vazgeçti, devir olmadı.
+S09 | G03 | Ozan Ece'ye devretti. | Mahalledeki kitapçının işletmesini.
+S10 | G03 | Ece'ye Ozan devretmedi. | Ece dükkanı başkasından mı aldı bilmiyoruz ama Ozan ona bir şey devretmedi.
+S11 | G04 | Kerem Nil'e fısıldadı. | Sınav sırasındaki doğru şıkkı.
+S12 | G04 | Nil'e fısıldadı Kerem. | Konuşma dili; Nil şıkkı nereden bildi diye konuşulurken.
+S13 | G04 | Fısıldamadı Kerem Nil'e. | Konuşma dili; Kerem'in kopya verdiği iddia edilince itiraz olarak.
+S14 | G04 | Nil Kerem'e fısıldamadı. | Sınav sırasındaki doğru şıkkı.
+S15 | G05 | Tuba Arda'ya sattı. | İkinci el bisikletini.
+S16 | G05 | Arda'ya Tuba satmadı. | Arda bisiklet arıyordu; Tuba kendi bisikletini ona vermekten vazgeçti.
+S17 | G05 | Arda Tuba'ya sattı. | İkinci el bisikletini.
+S18 | G05 | Tuba'ya satmadı Arda. | Konuşma dili; Arda bisikleti elden çıkardı ama alan Tuba değil.
+S19 | G06 | Sinan Derya'ya borç yazdı. | Mahalle bakkalındaki veresiye defterine.
+S20 | G06 | Derya'ya Sinan borç yazmadı. | Bakkal defterinde Derya'nın hesabına Sinan tarafından eklenen bir borç yok.
+S21 | G06 | Derya Sinan'a borç yazdı. | Ortak harcama listesinde.
+S22 | G06 | Sinan'a Derya borç yazmadı. | Ortak harcama listesinde.
+S23 | G07 | Kaan Pelin'e uzattı. | Masadaki tuzluğu.
+S24 | G07 | Pelin'e Kaan uzatmadı. | Pelin tuzluğu istedi ama Kaan oralı olmadı, kimse de vermedi.
+S25 | G07 | Uzattı Pelin Kaan'a. | Konuşma dili; Pelin inat ediyordu, sonunda tuzluğu verdi mi?
+S26 | G07 | Kaan'a uzatmadı Pelin. | Konuşma dili; Pelin tuzluğu masada tuttu, Kaan'a vermedi.
+S27 | G08 | Yeliz Burak'a ısmarladı. | Öğle yemeğindeki kahveleri.
+S28 | G08 | Burak'a Yeliz hiç ısmarlamadı. | Bugüne kadar dışarı çıktıklarında kahveyi.
+S29 | G08 | Burak Yeliz'e ısmarlayamadı. | Kahve ısmarlamak istedi ama cüzdanını evde unutmuştu.
+S30 | G08 | Yeliz'e Burak ısmarlayacak değil. | Araları çok bozuk; gelecekteki yemek hakkında konuşuluyor.
+S31 | G09 | Cemre Tarık'a açıkladı. | Raporun neden geciktiğini.
+S32 | G09 | Tarık'a Cemre açıklamadı değil. | Konuşma dili; Cemre durumu üstünkörü de olsa anlattı.
+S33 | G09 | Az kalsın Cemre Tarık'a açıklıyordu. | Sürpriz doğum günü planını ağzından kaçırmak üzereydi ama son anda sustu.
+S34 | G09 | Tarık Cemre'ye henüz açıklamadı. | Yeni iş teklifini kabul ettiğini.
+S35 | G10 | Selim Zeynep'e iade etti. | Geçen ay aldığı ders notlarını.
+S36 | G10 | Zeynep'e Selim iade etmedi. | Zeynep notlarını geri bekliyordu ama Selim hala getirmedi.
+S37 | G11 | Zeynep Selim'den ödünç aldı. | Hafta sonu okuyacağı romanı.
+S38 | G11 | Selim'den Zeynep ödünç almadı. | Hafta sonu okuyacağı romanı.
+S39 | G12 | Haluk İpek'e fena kızdı. | Toplantıya haber vermeden geç kaldığı için.
+S40 | G12 | İpek'e Haluk kızmadı. | Herkes İpek'e tepki gösterirken Haluk sakin kaldı.
+S41 | G13 | Melis Uğur'a değil, Cenk'e haber uçurdu. | Denetimin yarın yapılacağını.
+S42 | G13 | Uğur'a Melis değil, Cenk haber uçurdu. | Denetimin yarın yapılacağını.
+S43 | G14 | Defne'ye Emre bağışladı. | Bağlam yok; tek başına sunulan izole cümle.
+S44 | G14 | Emre'ye Defne anlattı. | Emre olayı kimden öğrendi sorusuna yanıt değil; telefonda "Emre'ye bir tek Defne anlattı sanıyordum ama..." diye devam eden yarım bağlam yerine düz okuma: Emre gerçeği başkasından duydu, Defne ona hiçbir şey söylemedi anlamında vurgulu tonlama: "Emre'ye DEFNE anlatmadı" ile karşıt test için burada olumlu: Emre gerçeği Defne'den dinledi.
+S45 | G15 | Aslı'ya sormadık. | Akşamki rezervasyon saatini değiştirirken.
+S46 | G15 | Hakan'a teslim edildi. | Sabah gelen acil evrak.
+S47 | G16 | Leyla paketi Murat'a taşıttı. | Üçüncü kata çıkarılacak ağır koliyi.
+S48 | G16 | Murat'a gelen mektubu Leyla teslim aldı. | Murat evde yokken kurye kapıyı çaldı.
