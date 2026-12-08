@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "rooms_run.py",
+  "id": "meaning-rooms-1",
+  "label": "Anlamın Odaları Çalıştayı · Smoke",
+  "report": "orman-meaning-rooms.json",
+  "steps": 3000,
+  "total": 9
+}
