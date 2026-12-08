@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Türkçenin Sınıfları",
+    "source": "orman-turkcenin-siniflari.json(1).zip",
+    "sha256": "21eb8fcc0e2f780ad495c2a554d0619d31d9c0e96e61c7ce3ef1ebe526f662e2",
+    "report_sha256": "674f2111237c76cd7f9539a5ce7e79ac30d5d2c7b38d538b78486d1dd3e092f0",
+    "research_kind": "derinleştirme",
+    "id": "siniflar-gozlemden-kesif",
+    "research_area": "learning",
+    "title": "Gözlenen eklerden öğrenilen ses grupları genellemeye yardım etti",
+    "summary": "Düzenli kontrollü Türkçe çekim dünyasında yardımcı PL/LOC gözlemlerinden ünlü ve son-harf grupları çıkarıldı.",
+    "evidence": "384 dünya, 96 eşli tohum ×4 koşul; 6144 checkpoint grup metrikleri saklanan tahmin ve güven değerlerinden yeniden hesaplandı. Düzenli koşul 8 ABL örneğinde nonce-ABL: raw 2604/6144 (%42,383), induced 4517/6144 (%73,519), shuffled 2641/6144 (%42,985), oracle 5531/6144 (%90,023). Eşli tohum bootstrap raporu induced−raw +31,136 puan [%29,167;%33,073]; induced−shuffled +30,534 [%28,385;%32,633].",
+    "limitation": "Kök ve ek sınırları, ünlü envanteri, ses ipuçları ve ek kimlikleri hazır. Sentetik düzenli çekim, doğal Türkçe anlama değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Türkçenin Sınıfları",
+    "source": "orman-turkcenin-siniflari.json(1).zip",
+    "sha256": "21eb8fcc0e2f780ad495c2a554d0619d31d9c0e96e61c7ce3ef1ebe526f662e2",
+    "report_sha256": "674f2111237c76cd7f9539a5ce7e79ac30d5d2c7b38d538b78486d1dd3e092f0",
+    "research_kind": "derinleştirme",
+    "id": "siniflar-yeni-bilesim",
+    "research_area": "transfer",
+    "title": "Öğrenilen sınıflar ek bileşimine taşındı",
+    "summary": "Öğrenilen ses sınıfları ardışık ek uygulamasında da yarar sağladı.",
+    "evidence": "Düzenli koşul 16 ABL örneğinde nonce-combo: raw 8524/12288 (%69,368), induced 11764/12288 (%95,736), shuffled 8636/12288 (%70,280), oracle 12288/12288 (%100).",
+    "limitation": "Bileşim sırası ve her adımda güncellenmiş yüzey kuralı verilmiş. Bu karşılaştırma tanısal; önceki birincil ölçümden farklı bütçe ve görev."
+  },
+  {
+    "status": "measured",
+    "experiment": "Türkçenin Sınıfları",
+    "source": "orman-turkcenin-siniflari.json(1).zip",
+    "sha256": "21eb8fcc0e2f780ad495c2a554d0619d31d9c0e96e61c7ce3ef1ebe526f662e2",
+    "report_sha256": "674f2111237c76cd7f9539a5ce7e79ac30d5d2c7b38d538b78486d1dd3e092f0",
+    "research_kind": "derinleştirme",
+    "id": "siniflar-gorulmemis-unlu",
+    "research_area": "uncertainty",
+    "title": "Hiç görülmemiş ünlüde sınıf öğrenimi genellemedi",
+    "summary": "Sınıf üyeliğini gözlemden çıkarma, gözlenmeyen harfin üyeliğini belirlemeye yetmedi.",
+    "evidence": "Held-vowel koşulu 16 ABL örneğinde held grubunda raw 1313/5196 (%25,27), induced 1104/5196 (%21,25), shuffled 1295/5196 (%24,92), oracle 5147/5196 (%99,06). Rapor süresi 47,248 s.",
+    "limitation": "Held grubu test kökünün son ünlüsüne göre ayrıldı; farklı görev türleri bir arada. Hazır ses sınıfları bilgi üstünlüğü sağlar; farkın nedeni doğal dil geneline taşınamaz."
+  }
+]
