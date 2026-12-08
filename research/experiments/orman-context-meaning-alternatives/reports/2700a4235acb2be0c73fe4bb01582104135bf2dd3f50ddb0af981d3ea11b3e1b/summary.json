@@ -1,0 +1,77 @@
+{
+  "config": {
+    "arms": {
+      "A": [
+        "A",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ],
+      "D": [
+        "D",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ],
+      "DS": [
+        "DS",
+        true,
+        2,
+        "small",
+        "interleaved"
+      ],
+      "S": [
+        "S",
+        true,
+        2,
+        "small",
+        "interleaved"
+      ]
+    },
+    "auxiliary_weight": 0.2,
+    "bank_seed": 2026120803,
+    "batch": 8,
+    "contrast_arity": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_arity": [
+      1,
+      2,
+      3,
+      5,
+      9,
+      10
+    ],
+    "interventions": {
+      "A": "single per-source",
+      "D": "dual channel",
+      "DS": "compact world dual",
+      "S": "compact world single"
+    },
+    "limitation": "48 words; 1–2 target training. Four arms, same semantic example budget, two data banks differ only in removal of unrelated facts from half of synthetic worlds. Single vs multiplicative independent dual logits; no separate polarity labels, channel semantics not assumed. Fixed 10-fact prior tests and new compact tests; same-context minimal questions. No null, property exclusion, or general negation claim. Three seeds; active compute differs. Reused natural exams diagnostic only.",
+    "natural_steps": 2700,
+    "planned_examples": 527040,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "replay_updates": 1350,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5490,
+    "train_arity": [
+      1,
+      2
+    ]
+  },
+  "display_name": "Anlamın Alternatifleri",
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-alternatives-1"
+}

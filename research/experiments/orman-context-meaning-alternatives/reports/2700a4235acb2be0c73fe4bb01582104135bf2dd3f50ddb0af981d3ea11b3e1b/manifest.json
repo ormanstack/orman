@@ -1,0 +1,51 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-alternatives.json",
+  "kind": "report",
+  "name": "orman-context-meaning-alternatives.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-alternatives/reports/2700a4235acb2be0c73fe4bb01582104135bf2dd3f50ddb0af981d3ea11b3e1b/part-0001.bin",
+      "sha256": "52f006637109210658cde9316aa0882e75f6c27e0e6d3f8c385748efa18195ed",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-alternatives/reports/2700a4235acb2be0c73fe4bb01582104135bf2dd3f50ddb0af981d3ea11b3e1b/part-0002.bin",
+      "sha256": "c42ccbe2dcd32fdfebce464a1564f7b609124d3fad5aaf0ed95981ed37e6a112",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-alternatives/reports/2700a4235acb2be0c73fe4bb01582104135bf2dd3f50ddb0af981d3ea11b3e1b/part-0003.bin",
+      "sha256": "6f46b374da106fabeb44db4a0618aa709bc35e134e91937f7b0c31395dbe61ab",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-alternatives/reports/2700a4235acb2be0c73fe4bb01582104135bf2dd3f50ddb0af981d3ea11b3e1b/part-0004.bin",
+      "sha256": "89c2b0a9dfbd437a312512b912d70589617eea09a5b252f852c349571fab444d",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-alternatives/reports/2700a4235acb2be0c73fe4bb01582104135bf2dd3f50ddb0af981d3ea11b3e1b/part-0005.bin",
+      "sha256": "277d8bfa736eed48baf49dd58c29814982ed2912a59ac61672cc30748392138d",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-alternatives/reports/2700a4235acb2be0c73fe4bb01582104135bf2dd3f50ddb0af981d3ea11b3e1b/part-0006.bin",
+      "sha256": "e294ff5312cd39ac22dc2158ebec62d0ed904b954282da8d627f77be36432733",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-alternatives/reports/2700a4235acb2be0c73fe4bb01582104135bf2dd3f50ddb0af981d3ea11b3e1b/part-0007.bin",
+      "sha256": "eaecdb4365a65e73feea4e41754b925106ab71a1ce92bdef281bdb637da3effb",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-alternatives/reports/2700a4235acb2be0c73fe4bb01582104135bf2dd3f50ddb0af981d3ea11b3e1b/part-0008.bin",
+      "sha256": "12840b63b530f3471f892f36bad35c82e617d79d7ec6ae669a19638400e915fc",
+      "size": 7849443
+    }
+  ],
+  "schema": 1,
+  "sha256": "2700a4235acb2be0c73fe4bb01582104135bf2dd3f50ddb0af981d3ea11b3e1b",
+  "size": 429298256
+}
