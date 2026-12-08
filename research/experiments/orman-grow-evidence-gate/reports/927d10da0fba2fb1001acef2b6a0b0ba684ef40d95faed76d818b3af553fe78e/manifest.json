@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-evidence-gate.json",
+  "kind": "report",
+  "name": "orman-grow-evidence-gate.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-evidence-gate/reports/927d10da0fba2fb1001acef2b6a0b0ba684ef40d95faed76d818b3af553fe78e/part-0001.gz",
+      "sha256": "5ba09dfc90ffa47a9beb21ceb3b9d2fe2e7c9f4f3d1387fcd027858acfe00e8d",
+      "size": 281232
+    }
+  ],
+  "schema": 1,
+  "sha256": "927d10da0fba2fb1001acef2b6a0b0ba684ef40d95faed76d818b3af553fe78e",
+  "size": 2851822
+}
