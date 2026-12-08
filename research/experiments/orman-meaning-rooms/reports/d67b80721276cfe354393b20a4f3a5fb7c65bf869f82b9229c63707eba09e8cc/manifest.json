@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-meaning-rooms.json",
+  "kind": "report",
+  "name": "orman-meaning-rooms.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-rooms/reports/d67b80721276cfe354393b20a4f3a5fb7c65bf869f82b9229c63707eba09e8cc/part-0001.gz",
+      "sha256": "b35ee384a66237309fb7a015b19ec96a73f20cc853d273838925dd774cd19c95",
+      "size": 309768
+    }
+  ],
+  "schema": 1,
+  "sha256": "d67b80721276cfe354393b20a4f3a5fb7c65bf869f82b9229c63707eba09e8cc",
+  "size": 4416132
+}

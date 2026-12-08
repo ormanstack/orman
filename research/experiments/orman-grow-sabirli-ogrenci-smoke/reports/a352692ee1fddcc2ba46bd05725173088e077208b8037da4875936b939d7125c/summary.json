@@ -1,0 +1,16 @@
+{
+  "config": {
+    "batch": 8,
+    "checkpoints": [
+      240,
+      1200,
+      2400
+    ],
+    "seed": 42,
+    "steps": 2400
+  },
+  "display_name": "Grow — Sabırlı Öğrenci",
+  "run_count": 1,
+  "state": "complete",
+  "version": "grow-sabirli-ogrenci-smoke"
+}

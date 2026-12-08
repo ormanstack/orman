@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-composition-anatomy.json",
+  "kind": "report",
+  "name": "orman-context-composition-anatomy.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-composition-anatomy/reports/79f031e740a1866c4328aa112ca8ddb3cc40c011b88bbfecb00d2bc3b1bebc7b/part-0001.gz",
+      "sha256": "17e87cc4a0786fbe9711f304920ac44eb6ff01d2ea74ebb7f7253596d8db7439",
+      "size": 381252
+    }
+  ],
+  "schema": 1,
+  "sha256": "79f031e740a1866c4328aa112ca8ddb3cc40c011b88bbfecb00d2bc3b1bebc7b",
+  "size": 12684354
+}

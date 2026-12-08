@@ -1,0 +1,38 @@
+{
+  "config": {
+    "arms": {
+      "F": "Yerel hedef kontrolü",
+      "H": "Yerel hedef + doğal zayıf denetim",
+      "J": "Bağlamsal hedef + doğal zayıf denetim",
+      "P": "Döngü kontrolü"
+    },
+    "batch": 8,
+    "eval_arity": [
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "limitation": "Controlled four relation types, one property per entity, 48-word limit. F/H/J use synthetic token goals; H/J also marginalize human answer likelihood over ordered token anchors, not manual human goal labels. P extra heads inactive. H/J weak loss changes supervision/compute not example count. Reused natural exams; no natural goal oracle. Exact ordered source spans; repeated values require distinct provenance. No answer values or gold goal positions supplied at ordinary inference.",
+    "natural_steps": 2400,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5040,
+    "task": "multi-relation goal transfer and weak answer-supervised monotonic focus",
+    "train_arity": [
+      1,
+      2
+    ]
+  },
+  "display_name": "Anlamın Alanları",
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-domains-1"
+}

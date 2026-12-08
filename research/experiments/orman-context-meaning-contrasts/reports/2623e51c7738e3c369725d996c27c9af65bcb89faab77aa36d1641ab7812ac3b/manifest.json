@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-contrasts.json",
+  "kind": "report",
+  "name": "orman-context-meaning-contrasts.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-contrasts/reports/2623e51c7738e3c369725d996c27c9af65bcb89faab77aa36d1641ab7812ac3b/part-0001.gz",
+      "sha256": "ed1cc60ac4b915be31453c0cb7c86307e5f222def1938b60e320d57eece34767",
+      "size": 315323
+    }
+  ],
+  "schema": 1,
+  "sha256": "2623e51c7738e3c369725d996c27c9af65bcb89faab77aa36d1641ab7812ac3b",
+  "size": 2929599
+}

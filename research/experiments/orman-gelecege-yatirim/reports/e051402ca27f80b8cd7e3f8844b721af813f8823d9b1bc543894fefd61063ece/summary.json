@@ -1,0 +1,205 @@
+{
+  "config": {
+    "checkpoints": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "limitations": [
+      "Known two-feature rule grammar, known independent label noise, explicit task boundaries.",
+      "Shared worlds use the same hidden pair; unrelated worlds use a disjoint pair. Transfer assumes shared structure and does not infer relatedness.",
+      "Pair-information acquisition marginalizes per-task truth table; entropy comparator maximizes answer entropy at same label budget. Candidate computations and memory are not matched.",
+      "Stage 2 uses only pair prior, not source observations; full evidence is retained in evaluator report for audit. Fresh does not incur stage-1 acquisition cost.",
+      "Even-parity acquisition and odd-parity evaluation; fixed synthetic grammar; no natural language or independent corpus. Test results never choose queries. No final threshold or policy selection from test."
+    ],
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "policies": [
+      "fresh",
+      "random_transfer",
+      "entropy_transfer",
+      "pair_transfer",
+      "shuffled_transfer",
+      "soft_transfer"
+    ],
+    "primary": "paired accuracy after 8 target labels; pair_transfer vs random_transfer and fresh, reported separately for shared and unrelated worlds",
+    "rates": [
+      0.05,
+      0.2
+    ],
+    "relatedness": [
+      "shared",
+      "unrelated"
+    ],
+    "seeds": [
+      39001,
+      39002,
+      39003,
+      39004,
+      39005,
+      39006,
+      39007,
+      39008,
+      39009,
+      39010,
+      39011,
+      39012,
+      39013,
+      39014,
+      39015,
+      39016,
+      39017,
+      39018,
+      39019,
+      39020,
+      39021,
+      39022,
+      39023,
+      39024,
+      39025,
+      39026,
+      39027,
+      39028,
+      39029,
+      39030,
+      39031,
+      39032
+    ],
+    "source_budget_per_task": 8,
+    "source_tables": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "source_tasks": 3,
+    "target_tables": [
+      6,
+      7,
+      9,
+      11,
+      13,
+      14
+    ]
+  },
+  "elapsed_seconds": 3.8254582500085235,
+  "experiment": "Geleceğe Yatırım — Merakın Mirası",
+  "run_count": 128,
+  "state": "complete",
+  "version": "gelecege-yatirim-1"
+}

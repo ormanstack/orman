@@ -1,0 +1,30 @@
+{
+  "config": {
+    "arms": {
+      "B": "Tekil + birleşik ders",
+      "C": "Birleşik ders",
+      "N": "Kontrol · doğal tekrar",
+      "S": "Tekil ders"
+    },
+    "batch": 8,
+    "extra_steps": 360,
+    "human_common_steps": 720,
+    "limitation": "Synthetic controlled bank, not human/Grow data. Novel words and syntax relative to synthetic training only. Reused human diagnostics not independent. Equal input examples, not equal target slots or FLOPs. N extra human examples rather than synthetic. Single/multi split tests compositional instruction, not general intelligence.",
+    "natural_steps": 1080,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "pretraining": "All arms Q, exact shared atomic snapshot and initial head per seed; common 720 natural steps and 360 interleaved extra steps; same contexts and direction in synthetic arms; same replay.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 3060,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Birleşimin Anatomisi",
+  "run_count": 12,
+  "state": "complete",
+  "version": "composition-anatomy-1"
+}

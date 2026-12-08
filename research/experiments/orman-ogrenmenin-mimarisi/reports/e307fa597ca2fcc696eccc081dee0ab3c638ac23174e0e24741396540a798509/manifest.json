@@ -1,0 +1,31 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ogrenmenin-mimarisi.json",
+  "kind": "report",
+  "name": "orman-ogrenmenin-mimarisi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-mimarisi/reports/e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509/part-0001.bin",
+      "sha256": "e7e890883f487fd85d461081c794c21cb0ba81bc490a201c927337a18c150319",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-ogrenmenin-mimarisi/reports/e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509/part-0002.bin",
+      "sha256": "d53c511ebb54d71951e4658baeee41ea0579986c6ae510594a75d04f87a88473",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-ogrenmenin-mimarisi/reports/e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509/part-0003.bin",
+      "sha256": "8b8b88a08c4a54b6f059a178114c179bf48fd21745175e9ab6f5445b65b58ef1",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-ogrenmenin-mimarisi/reports/e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509/part-0004.bin",
+      "sha256": "3b16c975365b92d828c9413b4d6c347b8aa2f5186ea4ceb4db38777752b1398d",
+      "size": 6274504
+    }
+  ],
+  "schema": 1,
+  "sha256": "e307fa597ca2fcc696eccc081dee0ab3c638ac23174e0e24741396540a798509",
+  "size": 142315648
+}

@@ -1,0 +1,33 @@
+{
+  "config": {
+    "arms": {
+      "learned": "Akıllı Odalar",
+      "separate": "Ayrı Odalar",
+      "shared": "Ortak Oda"
+    },
+    "batch": 8,
+    "held_groups": {
+      "color": 72,
+      "location": 72,
+      "new_colors": 72,
+      "new_names": 72,
+      "pair": 72,
+      "status": 72,
+      "triple": 72
+    },
+    "limitations": "Same active three-feature bank and schedules as previous experiment; fresh matched weights within seed, shared baseline adds unused router. Room masking isolates compatibility subspaces only; shared encoder, source links, residual and reader can bypass separation. Guided control receives gold axis types, not targets. Learned router only sees question representation and selection loss; no axis labels. Weighted sum is not logical AND. Equal allocated parameter count, not equal active capacity or FLOPs. Fixed zero threshold primary; calibrated and oracle counts diagnostic. No real devices or unrestricted Turkish.",
+    "planned_examples": 216000,
+    "planned_runs": 9,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 3000,
+    "train_rows": 576
+  },
+  "display_name": "Anlamın Odaları Çalıştayı · Smoke",
+  "run_count": 9,
+  "state": "complete",
+  "version": "meaning-rooms-1"
+}

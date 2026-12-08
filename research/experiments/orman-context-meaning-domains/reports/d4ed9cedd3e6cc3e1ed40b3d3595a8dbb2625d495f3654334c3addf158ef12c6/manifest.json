@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-domains.json",
+  "kind": "report",
+  "name": "orman-context-meaning-domains.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-domains/reports/d4ed9cedd3e6cc3e1ed40b3d3595a8dbb2625d495f3654334c3addf158ef12c6/part-0001.gz",
+      "sha256": "cf0dbe28d512ecaaacd88714aa0b2bd49e6f4a4284083bcfd32acc871067e1dd",
+      "size": 1044409
+    }
+  ],
+  "schema": 1,
+  "sha256": "d4ed9cedd3e6cc3e1ed40b3d3595a8dbb2625d495f3654334c3addf158ef12c6",
+  "size": 25120335
+}

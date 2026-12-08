@@ -1,0 +1,348 @@
+{
+  "config": {
+    "arms": [
+      [
+        "whole",
+        "known"
+      ],
+      [
+        "whole",
+        "novel"
+      ],
+      [
+        "clause",
+        "known"
+      ],
+      [
+        "clause",
+        "novel"
+      ],
+      [
+        "hybrid",
+        "known"
+      ],
+      [
+        "hybrid",
+        "novel"
+      ]
+    ],
+    "banks": {
+      "known": [
+        [
+          [
+            "Evdeyim.",
+            "Şu an evde bulunuyorum.",
+            "Evimin içindeyim."
+          ],
+          [
+            "İş yerindeyim.",
+            "Şu an iş yerindeyim.",
+            "Ofiste çalışıyorum."
+          ]
+        ],
+        [
+          [
+            "Gündüz vakti.",
+            "Şu an gündüz.",
+            "Gün içinde yazıyorum."
+          ],
+          [
+            "Gece vakti.",
+            "Gece oldu.",
+            "Gece yazıyorum."
+          ]
+        ],
+        [
+          [
+            "Aileme ileteceğim.",
+            "Aileden birine gidecek.",
+            "Muhatap ailem."
+          ],
+          [
+            "İş arkadaşıma ileteceğim.",
+            "Bir meslektaşıma gidecek.",
+            "Muhatap iş arkadaşım."
+          ]
+        ],
+        [
+          [
+            "Acele değil.",
+            "Normal öncelikli.",
+            "Bekleyebilir."
+          ],
+          [
+            "Acil.",
+            "Önceliği yüksek.",
+            "Hemen iletilmeli."
+          ]
+        ]
+      ],
+      "novel": [
+        [
+          [
+            "Kendi evimin içindeyim.",
+            "Ev ortamındayım."
+          ],
+          [
+            "Şirkette bulunuyorum.",
+            "Çalıştığım kurumdayım."
+          ]
+        ],
+        [
+          [
+            "Henüz hava aydınlık.",
+            "Gün ortasındayız."
+          ],
+          [
+            "Hava karardı.",
+            "Gecenin ilerleyen saatleri."
+          ]
+        ],
+        [
+          [
+            "Alıcısı bir yakınım.",
+            "Ev halkından birine yollayacağım."
+          ],
+          [
+            "Alıcısı ekipten biri.",
+            "Bir çalışma arkadaşıma yollayacağım."
+          ]
+        ],
+        [
+          [
+            "Zaman baskısı yok.",
+            "Sonra da olur."
+          ],
+          [
+            "Vakit kaybetmemeliyiz.",
+            "Gecikmemesi gerekiyor."
+          ]
+        ]
+      ],
+      "unseen": [
+        [
+          [
+            "Kendi konutumdayım.",
+            "İkamet ettiğim yerdeyim."
+          ],
+          [
+            "Çalışma mekânındayım.",
+            "Mesai yaptığım yerdeyim."
+          ]
+        ],
+        [
+          [
+            "Güneş henüz batmadı.",
+            "Öğle saatlerindeyiz."
+          ],
+          [
+            "Güneş battı.",
+            "Saat gece yarısına yakın."
+          ]
+        ],
+        [
+          [
+            "Bir akrabama göndereceğim.",
+            "Alıcı ailemin bir üyesi."
+          ],
+          [
+            "Birlikte çalıştığım kişiye gidecek.",
+            "Alıcı çalışma ekibimden."
+          ]
+        ],
+        [
+          [
+            "Aceleye gerek yok.",
+            "Son teslim için daha zaman var."
+          ],
+          [
+            "Derhal iletilmesi lazım.",
+            "Bu iş ertelenemez."
+          ]
+        ]
+      ]
+    },
+    "checkpoints": [
+      0,
+      2,
+      4,
+      8,
+      16
+    ],
+    "limitations": [
+      "Controlled authored Turkish fragments with punctuation, four known fields and explicit sentence-level labels. Clause representation exploits punctuation, not learned segmentation; it also adds word tokens and removes cross-clause ngrams, so this is a representation bundle rather than isolated segmentation effect.",
+      "64 source labels per world, then up to 16 additional labels. Feedback known and novel matched semantic states, test odd-parity combinations, all source states present with known bank. Novel feedback bank reused in novel test but not exact full sentences. Third lexical bank never appears in training; lexical overlap remains possible.",
+      "No natural-language semantic discovery, ambiguity, negation, independent linguistic evaluation, source reliability or rule-learning claim. Independent random draws use one authored bank; repeated states and seeds are not independent language corpora. Equal label counts, not parameter/compute.",
+      "Predeclared primary: paired 8-label clause-novel vs clause-known on novel split; unseen split distinguishes within-bank reuse from cross-bank transfer. Whole and hybrid are secondary; compare known preservation. No tuning on final worlds."
+    ],
+    "seeds": [
+      53001,
+      53002,
+      53003,
+      53004,
+      53005,
+      53006,
+      53007,
+      53008,
+      53009,
+      53010,
+      53011,
+      53012,
+      53013,
+      53014,
+      53015,
+      53016,
+      53017,
+      53018,
+      53019,
+      53020,
+      53021,
+      53022,
+      53023,
+      53024,
+      53025,
+      53026,
+      53027,
+      53028,
+      53029,
+      53030,
+      53031,
+      53032,
+      53033,
+      53034,
+      53035,
+      53036,
+      53037,
+      53038,
+      53039,
+      53040,
+      53041,
+      53042,
+      53043,
+      53044,
+      53045,
+      53046,
+      53047,
+      53048,
+      53049,
+      53050,
+      53051,
+      53052,
+      53053,
+      53054,
+      53055,
+      53056,
+      53057,
+      53058,
+      53059,
+      53060,
+      53061,
+      53062,
+      53063,
+      53064
+    ],
+    "states": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "elapsed_seconds": 15.547553459007759,
+  "experiment": "Yeni Anlatımı Öğren",
+  "run_count": 64,
+  "state": "complete",
+  "version": "yeni-anlatim-1"
+}

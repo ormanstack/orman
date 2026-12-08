@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-bilginin-mahkemesi.json",
+  "kind": "report",
+  "name": "orman-bilginin-mahkemesi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-mahkemesi/reports/3b67a785e02686f6d3c14398150aff2d1c1b5d7481f67ee83fb9c430f91ff533/part-0001.gz",
+      "sha256": "29bd44567837a0c3623fe236738e84c8e7a2beabb9d7cd225ec6b7bc6e7a8feb",
+      "size": 503933
+    }
+  ],
+  "schema": 1,
+  "sha256": "3b67a785e02686f6d3c14398150aff2d1c1b5d7481f67ee83fb9c430f91ff533",
+  "size": 5887934
+}

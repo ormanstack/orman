@@ -1,0 +1,63 @@
+{
+  "config": {
+    "budget": 32,
+    "confidence_gate": 0.95,
+    "error_rates": [
+      0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "limitations": [
+      "Finite predefined hypothesis family is supplied to every method; not free-form rule discovery.",
+      "Verifier error rate is given to all methods; aware method also knows correlation parameter. This is an oracle-assumption diagnostic.",
+      "Change phase has independent errors and a fixed two-hypothesis mixture with equal prior, not learned real-world change rates.",
+      "Final query sets are disjoint from question pools and phase2; synthetic worlds only.",
+      "Same query budget, not equal computation. Error rates expected, not exact per run.",
+      "Per-run seed paired across methods; no test tuning."
+    ],
+    "phase2_budget": 16,
+    "policies": [
+      "random_unique",
+      "active_unique",
+      "repeat_naive",
+      "repeat_aware"
+    ],
+    "rho": [
+      0,
+      0.8
+    ],
+    "seeds": [
+      32001,
+      32002,
+      32003,
+      32004,
+      32005,
+      32006,
+      32007,
+      32008,
+      32009,
+      32010,
+      32011,
+      32012,
+      32013,
+      32014,
+      32015,
+      32016,
+      32017,
+      32018,
+      32019,
+      32020
+    ],
+    "worlds": [
+      "parity",
+      "majority",
+      "order"
+    ]
+  },
+  "elapsed_seconds": 26.323309166997205,
+  "experiment": "Bilginin Mahkemesi — Kusurlu Tanıklar",
+  "run_count": 240,
+  "state": "complete",
+  "version": "bilginin-mahkemesi-1"
+}

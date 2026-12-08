@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-sabirli-ogrenci-smoke.json",
+  "kind": "report",
+  "name": "orman-grow-sabirli-ogrenci-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-sabirli-ogrenci-smoke/reports/a352692ee1fddcc2ba46bd05725173088e077208b8037da4875936b939d7125c/part-0001.gz",
+      "sha256": "db12101a1c5b8540ba211d54e48fb5e84fc49ab93e5ef532ad673c2c62494efe",
+      "size": 25454
+    }
+  ],
+  "schema": 1,
+  "sha256": "a352692ee1fddcc2ba46bd05725173088e077208b8037da4875936b939d7125c",
+  "size": 211690
+}

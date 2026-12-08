@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ten-learning-studies.json",
+  "kind": "report",
+  "name": "orman-ten-learning-studies.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ten-learning-studies/reports/a8f40b67b326bcf1296dd1e4ad210112709cc9182194b22bea856fd459e94fe7/part-0001.gz",
+      "sha256": "a2e2ea014adaf7399dc66edec748f4f91861bb9b591a3bad03e739ad3891f7a9",
+      "size": 342360
+    }
+  ],
+  "schema": 1,
+  "sha256": "a8f40b67b326bcf1296dd1e4ad210112709cc9182194b22bea856fd459e94fe7",
+  "size": 2780425
+}

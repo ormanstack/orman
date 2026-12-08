@@ -1,0 +1,30 @@
+{
+  "config": {
+    "arms": {
+      "H": "İki insan ders bankası",
+      "HF": "Kontrol · köprü dersleri",
+      "HT": "İki banka + dağıtılmış konuşma",
+      "T": "Dağıtılmış sentetik konuşma"
+    },
+    "batch": 8,
+    "extra_steps": 1200,
+    "human_common_steps": 2400,
+    "limitation": "Three seeds. Both human banks previously used in research, no fresh independent human test. Replacement changes both corpus mix and frequency of bridge examples; not a pure diversity intervention. Split source adds role markers and acknowledgment. Equal examples and answer slots, not FLOPs. Synthetic evaluation reused for diagnosis. No parsing or gold count at inference.",
+    "natural_steps": 3600,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "pretraining": "Same PL snapshot and replay. 2x2: replace up to four human rows per batch with approved old human training rows of matched answer arity; independently split second-view synthetic source turns. 50% triple synthetic batches and synthetic focus loss .5. Equal examples and answer/STOP slots.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 6840,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Yaşayan Türkçe · Hazırlık",
+  "run_count": 12,
+  "state": "complete",
+  "version": "living-turkish-prep-1"
+}

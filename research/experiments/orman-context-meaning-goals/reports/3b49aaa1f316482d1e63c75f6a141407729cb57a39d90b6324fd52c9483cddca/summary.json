@@ -1,0 +1,37 @@
+{
+  "config": {
+    "arms": {
+      "F": "Yerel hedef seçimi",
+      "G": "Bağlamsal hedef seçimi",
+      "P": "Döngü kontrolü"
+    },
+    "batch": 8,
+    "eval_arity": [
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "limitation": "Color world only. F/G use extra synthetic goal labels and an extra reader; human training remains shared loop loss only, F/G human goal transfer exploratory. F/G stop by exhaustion of learned positive question token scores, not a learned EOS. Equal example budgets, not FLOPs or supervision. Oracle focus gives gold question positions only, no source values. Reused human exams. Encoder limit 48 words.",
+    "natural_steps": 2400,
+    "planned_runs": 9,
+    "pre_steps": 480,
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5040,
+    "task": "explicit learned token goals, shared focused source reader, exhaustion STOP vs loop control",
+    "train_arity": [
+      1,
+      2
+    ]
+  },
+  "display_name": "Anlamın Hedefleri",
+  "run_count": 9,
+  "state": "complete",
+  "version": "meaning-goals-1"
+}

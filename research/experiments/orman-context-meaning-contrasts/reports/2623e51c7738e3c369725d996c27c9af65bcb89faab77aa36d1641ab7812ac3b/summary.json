@@ -1,0 +1,24 @@
+{
+  "config": {
+    "batch": 8,
+    "blocks": 1,
+    "independent": "Each block starts new models; no learned weights or result-dependent decisions pass between blocks. Same seed/pretraining within each comparison.",
+    "limitation": "Controlled group scope and exclusion/only; 2×2 local source and per-source question attention, paired loss; 1–2 train targets; reused natural exams diagnostic; equal examples, not active compute.",
+    "natural_steps": 2700,
+    "planned_examples": 423360,
+    "planned_runs": 12,
+    "pre_steps_per_stage": 480,
+    "replay_steps": 1350,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5490
+  },
+  "display_name": "Anlamın Karşıtları",
+  "elapsed_seconds": 1912.8266822920123,
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-contrasts-1"
+}

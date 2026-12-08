@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-conversation-bridge.json",
+  "kind": "report",
+  "name": "orman-context-conversation-bridge.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-conversation-bridge/reports/ae6af190782f3ee64a6a262630a2281e7f743a4c1c1c8f22fc4b62fa490a809c/part-0001.gz",
+      "sha256": "5b4ca628b08514316e4c3362dba9d3cc3ded506e46d3d467f4155ea31cd64ba6",
+      "size": 1659418
+    }
+  ],
+  "schema": 1,
+  "sha256": "ae6af190782f3ee64a6a262630a2281e7f743a4c1c1c8f22fc4b62fa490a809c",
+  "size": 66841892
+}

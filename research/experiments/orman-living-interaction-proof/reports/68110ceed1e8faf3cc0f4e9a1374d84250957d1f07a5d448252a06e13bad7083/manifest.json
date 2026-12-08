@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-interaction-proof.json",
+  "kind": "report",
+  "name": "orman-living-interaction-proof.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-interaction-proof/reports/68110ceed1e8faf3cc0f4e9a1374d84250957d1f07a5d448252a06e13bad7083/part-0001.gz",
+      "sha256": "af4488743e6c6aea350c90e6b44899fb9b4e0efc94515a8ec84bec26050a01ee",
+      "size": 82253
+    }
+  ],
+  "schema": 1,
+  "sha256": "68110ceed1e8faf3cc0f4e9a1374d84250957d1f07a5d448252a06e13bad7083",
+  "size": 1484112
+}

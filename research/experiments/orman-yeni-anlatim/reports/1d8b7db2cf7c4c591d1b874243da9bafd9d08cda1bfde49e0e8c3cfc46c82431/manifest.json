@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-yeni-anlatim.json",
+  "kind": "report",
+  "name": "orman-yeni-anlatim.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yeni-anlatim/reports/1d8b7db2cf7c4c591d1b874243da9bafd9d08cda1bfde49e0e8c3cfc46c82431/part-0001.gz",
+      "sha256": "a051a5f4e4af35e1937620bf885b108c27408c3090ee705a28fcbff95c6f4bf6",
+      "size": 250116
+    }
+  ],
+  "schema": 1,
+  "sha256": "1d8b7db2cf7c4c591d1b874243da9bafd9d08cda1bfde49e0e8c3cfc46c82431",
+  "size": 3682924
+}
