@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "turkcenin-ogrenme-zinciri-1",
+  "label": "Türkçenin Öğrenme Zinciri",
+  "report": "orman-turkcenin-ogrenme-zinciri.json",
+  "steps": 5,
+  "total": 2048
+}
