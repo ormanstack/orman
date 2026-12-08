@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "atom-bridge-prep",
+  "label": "Anlamın Atomları — Köprüye Hazırlık",
+  "report": "orman-context-atom-bridge-prep.json",
+  "steps": 2160,
+  "total": 6
+}

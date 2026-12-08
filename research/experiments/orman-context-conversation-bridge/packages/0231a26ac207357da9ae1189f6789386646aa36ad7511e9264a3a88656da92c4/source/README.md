@@ -1,0 +1,5 @@
+# Konuşmanın Anatomisi · Lab API 1
+Orman Research 0.9.19: Labs → Import → Start. Core değişmez.
+4 kol × 3 seed; bütün kollarda PL, %50 üçlü sentetik batch, odak kaybı .5. HF önceki HF kontrolünü tekrarlar. R ikinci görünümde üçlü soruyu ve hedef sırasını ters çevirir. T ikinci görünümde kaynak gerçeklerini iki kullanıcı mesajına böler, araya Peki. ekler. RT ikisini birleştirir. Aynı insan dersleri, replay, başlangıç, örnek ve hedef slot bütçeleri. Eşit FLOP değil. Dönüşümler yalnız eğitim/sınav verisi üretiminde; çıkarımda etiket, parça ayrıştırma veya altın adet yok.
+2400 insan + 1200 sentetik adım, 1800 replay, batch 8, seed başına bir kez 3×480 ön eğitim; toplam 552960 gerçek örnek (12×5400×8+3×1440×8).
+96 yeni aktif eşleme × 6 soru × 2 kaynak sunumu (tek mesaj / iki mesaj) = 1152 yeni sentetik soru; eşleştirilmiş sunumlar bilerek aynı gerçekleri paylaşır. Önceki sentetik bankalardan aktif eşleme ayrıklığı; tüm geçmiş insan verisine göre ayrıklık iddia edilmez. İnsan doğal sınavı eski teşhis, bağımsız doğrulama değil. Kaynak bölme faktörü rol işaretleri ve ek onay cümlesini de değiştirir. MLX çalışma testi Mac gerektirir.

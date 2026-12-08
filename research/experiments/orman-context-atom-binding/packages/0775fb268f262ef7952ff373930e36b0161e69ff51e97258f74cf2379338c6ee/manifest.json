@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Atomları — Bağın Peşinde",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-atom-binding/packages/0775fb268f262ef7952ff373930e36b0161e69ff51e97258f74cf2379338c6ee/part-0001.zip",
+      "sha256": "0775fb268f262ef7952ff373930e36b0161e69ff51e97258f74cf2379338c6ee",
+      "size": 13486
+    }
+  ],
+  "schema": 1,
+  "sha256": "0775fb268f262ef7952ff373930e36b0161e69ff51e97258f74cf2379338c6ee",
+  "size": 13486
+}

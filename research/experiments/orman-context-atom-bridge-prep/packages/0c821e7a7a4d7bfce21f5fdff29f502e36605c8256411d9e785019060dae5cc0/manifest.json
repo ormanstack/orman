@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Atomları — Köprüye Hazırlık",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-atom-bridge-prep/packages/0c821e7a7a4d7bfce21f5fdff29f502e36605c8256411d9e785019060dae5cc0/part-0001.zip",
+      "sha256": "0c821e7a7a4d7bfce21f5fdff29f502e36605c8256411d9e785019060dae5cc0",
+      "size": 41233
+    }
+  ],
+  "schema": 1,
+  "sha256": "0c821e7a7a4d7bfce21f5fdff29f502e36605c8256411d9e785019060dae5cc0",
+  "size": 41233
+}

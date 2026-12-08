@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "atom-retention",
+  "label": "Anlamın Atomları — Öğrenileni Koru",
+  "report": "orman-context-atom-retention.json",
+  "steps": 3240,
+  "total": 9
+}

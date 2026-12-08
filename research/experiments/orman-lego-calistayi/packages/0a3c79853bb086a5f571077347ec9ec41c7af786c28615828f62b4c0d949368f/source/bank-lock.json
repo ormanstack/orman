@@ -1,0 +1,30 @@
+{
+  "train": {
+    "rows": 3840,
+    "pairs": 1920,
+    "axes": {
+      "train": 3840
+    },
+    "hash": "da2f62397c4fe08a70cd3d9735dcb4d23d301749978ee4ecf3e4a73d1b6f0c4d"
+  },
+  "dev": {
+    "rows": 3648,
+    "pairs": 1824,
+    "axes": {
+      "cell": 1152,
+      "wrapper": 1920,
+      "joint": 576
+    },
+    "hash": "b6bd89c0b1f0ce23eb179b5cf716eb144841a75d42147098dc69e51b15b778ed"
+  },
+  "test": {
+    "rows": 3648,
+    "pairs": 1824,
+    "axes": {
+      "cell": 1152,
+      "wrapper": 1920,
+      "joint": 576
+    },
+    "hash": "ccef3014fdeee98d9b27b0fec41c11abd4fad98e03de62561e57b442fbc07c27"
+  }
+}

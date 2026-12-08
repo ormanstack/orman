@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Merakın Tuzakları — Öğrenmeye Değer mi?",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-tuzaklari/packages/055e9145265a48504fd1a4a6dcdc9d43244dc73aef27f8a4363634029602b8b6/part-0001.zip",
+      "sha256": "055e9145265a48504fd1a4a6dcdc9d43244dc73aef27f8a4363634029602b8b6",
+      "size": 8557
+    }
+  ],
+  "schema": 1,
+  "sha256": "055e9145265a48504fd1a4a6dcdc9d43244dc73aef27f8a4363634029602b8b6",
+  "size": 8557
+}

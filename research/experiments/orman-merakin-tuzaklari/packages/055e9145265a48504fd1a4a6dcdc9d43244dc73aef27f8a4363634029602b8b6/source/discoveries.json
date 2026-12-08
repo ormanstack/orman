@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Bilginin Pusulası — Ne Bildiğimi Biliyor muyum?",
+    "source": "orman-bilginin-pusulasi.json.zip",
+    "sha256": "3252afc9f239dea62d997ed8c90c0832c72a4a5167f1f9ef52e73afeff6bff2e",
+    "report_sha256": "cf61ce146f810be3c9947204cd582231713d2d53c19c60a65e2002322e43b768",
+    "research_kind": "derinleştirme",
+    "id": "pusula-selective-risk",
+    "research_area": "uncertainty",
+    "title": "Susma kararı hatayı azaltıyor ama cevap kapsamı sınırlı",
+    "summary": "Robust aktif politika yanlış cevap riskini düşürdü, fakat soruların çoğunu yanıtsız bıraktı.",
+    "evidence": "60 koşu (20 seed × 3 tanık hata oranı), 17.280 vaka/politika. Hep cevapla: kapsam %100, verilen cevaplarda hata %48,19, ortalama maliyet 2,40943. Robust aktif: kapsam %42,78, verilen cevaplarda hata %15,04, maliyet 1,20830. Robust sorgusuz: kapsam %37,14, risk %16,00, maliyet 1,24013. Tüm özet sayımlar, maliyet denklemi ve tür alt toplamları yeniden denetlendi.",
+    "limitation": "Sentetik kayıt dünyası, altı eşit ağırlıklı durum. Hipotez ailesi ve bağlam/zaman eksenleri veriliyor. Maliyetler tasarım varsayımı. Düşük risk düşük kapsamdan ayrı okunmalı; gerçek dilde güvenlik kanıtı değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Pusulası — Ne Bildiğimi Biliyor muyum?",
+    "source": "orman-bilginin-pusulasi.json.zip",
+    "sha256": "3252afc9f239dea62d997ed8c90c0832c72a4a5167f1f9ef52e73afeff6bff2e",
+    "report_sha256": "cf61ce146f810be3c9947204cd582231713d2d53c19c60a65e2002322e43b768",
+    "research_kind": "derinleştirme",
+    "id": "pusula-query-selection",
+    "research_area": "curiosity",
+    "title": "Eşit sorgu sayısında hedefli bağlam sorusu daha faydalı",
+    "summary": "Aktif politika aynı sorgu sayısındaki rastgele dağılımdan daha düşük karar maliyeti elde etti.",
+    "evidence": "Robust aktif 975 bağlam sorusu, 0 doğrulama sorusu; eşleştirilmiş rastgele kontrol de 975 soru. Vaka başına maliyet 1,20830 vs 1,26143; fark −0,053125 [%95 GA −0,05822; −0,04783]. Sorgusuz kola fark −0,03183 [−0,03640; −0,02720]. 20 seed bloğunda 3 hata oranı ortalaması, 10.000 bootstrap. Aktif risk %15,04, rastgele %16,01; kapsam %42,78 vs %38,14.",
+    "limitation": "Rastgele kontrol toplam sorgu türü sayılarını eşler, vaka türlerini değil (eski README/config ifadesinin aksine). Aktif politika hiç doğrulama sorusu seçmedi; doğrulama başarısı çıkarılamaz. Hesaplama maliyeti eşit değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Pusulası — Ne Bildiğimi Biliyor muyum?",
+    "source": "orman-bilginin-pusulasi.json.zip",
+    "sha256": "3252afc9f239dea62d997ed8c90c0832c72a4a5167f1f9ef52e73afeff6bff2e",
+    "report_sha256": "cf61ce146f810be3c9947204cd582231713d2d53c19c60a65e2002322e43b768",
+    "research_kind": "derinleştirme",
+    "id": "pusula-conformal-shift",
+    "research_area": "uncertainty",
+    "title": "Kalibre edilmiş tahmin kümesi yeni kural ailesinde güvenilir değil",
+    "summary": "Dağılım kaymasında kapsama azaldı, tek etiketli tahminlerin hatası yükseldi.",
+    "evidence": "Nominal %20 hata kalibrasyonu, hedef kapsama %90, eşik 0,550231. Üç hata düzeyi birleştirildiğinde aile içi kapsama %89,09; tek etiketli kümelerde hata %18,93. Aile dışı kapsama %64,69; tek etiketli kümelerde hata %68,53. Kalibrasyon ve test başlangıçları ayrık.",
+    "limitation": "Toplam kapsama ile yalnız cevap verilen örneklerdeki hata farklı ölçülerdir. Farklı hata düzeyleri ve aile dışı kayma için standart conformal garanti iddia edilmiyor. Sonuç sentetik dağılımla sınırlı."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "merakin-tuzaklari-1",
+  "label": "Merakın Tuzakları — Öğrenmeye Değer mi?",
+  "entrypoint": "run.py",
+  "report": "orman-merakin-tuzaklari.json",
+  "steps": 6,
+  "total": 120
+}

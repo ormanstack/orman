@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Geleceğe Yatırım — Merakın Mirası",
+    "source": "orman-gelecege-yatirim.json.zip",
+    "sha256": "1510b4ae91883624e928afb22482e3e266e16b525d03d9175528d0304ccf8520",
+    "report_sha256": "e051402ca27f80b8cd7e3f8844b721af813f8823d9b1bc543894fefd61063ece",
+    "research_kind": "derinleştirme",
+    "limitation": "128 sentetik dünya: 32 seed × 2 ilişkili/ilişkisiz durum × 2 bilinen bağımsız gürültü oranı (%5/%20). Hazır iki özellikli Boole kural ailesi, açık görev sınırları. Kaynak 3×8 etiket; hedef tüm yöntemlerde aynı örnekler. Hedefe yalnız 28 boyutlu özellik çifti prioru aktarılır, ham kaynak örnekleri verilmez. Fresh kaynak etiket maliyetini ödemez. Eşit hedef etiketi eşit toplam maliyet değildir. Çift parite eğitim, tek parite sınav; doğal dil veya bağımsız veri kümesi değil. %95 GA 10.000 seed bloklu yüzdelik bootstrap, iki gürültü düzeyi seed içinde ortalanmış, çoklu karşılaştırma düzeltmesi yok. Aktarım ilişkisi öğreniciye açıkça verilmez ancak zorunlu aktarım varsayar; sonuçlar bu gramerle sınırlı.",
+    "id": "gelecege-yatirim-shared",
+    "research_area": "transfer",
+    "title": "İlişkili görevlerde eski yapı yeni öğrenmeyi hızlandırdı",
+    "summary": "Özellik çifti posteriorunu aktarmak, ilişkili görevlerde az hedef örneğiyle daha iyi tahmin sağladı.",
+    "evidence": "8 hedef etiketi: pair_transfer %88,074, fresh %73,254, random_transfer %81,189, entropy_transfer %88,782. Pair−fresh +14,819 puan [%95 GA 12,317;17,493]; pair−random +6,885 [2,930;11,219]; pair−entropy −0,708 [−3,687;2,185]. 32 etikette pair %95,789, fresh %93,896. 4608 checkpoint doğru sayısı kayıtlı tahminlerle yeniden hesaplandı; uyuşmazlık yok."
+  },
+  {
+    "status": "measured",
+    "experiment": "Geleceğe Yatırım — Merakın Mirası",
+    "source": "orman-gelecege-yatirim.json.zip",
+    "sha256": "1510b4ae91883624e928afb22482e3e266e16b525d03d9175528d0304ccf8520",
+    "report_sha256": "e051402ca27f80b8cd7e3f8844b721af813f8823d9b1bc543894fefd61063ece",
+    "research_kind": "derinleştirme",
+    "limitation": "128 sentetik dünya: 32 seed × 2 ilişkili/ilişkisiz durum × 2 bilinen bağımsız gürültü oranı (%5/%20). Hazır iki özellikli Boole kural ailesi, açık görev sınırları. Kaynak 3×8 etiket; hedef tüm yöntemlerde aynı örnekler. Hedefe yalnız 28 boyutlu özellik çifti prioru aktarılır, ham kaynak örnekleri verilmez. Fresh kaynak etiket maliyetini ödemez. Eşit hedef etiketi eşit toplam maliyet değildir. Çift parite eğitim, tek parite sınav; doğal dil veya bağımsız veri kümesi değil. %95 GA 10.000 seed bloklu yüzdelik bootstrap, iki gürültü düzeyi seed içinde ortalanmış, çoklu karşılaştırma düzeltmesi yok. Aktarım ilişkisi öğreniciye açıkça verilmez ancak zorunlu aktarım varsayar; sonuçlar bu gramerle sınırlı.",
+    "id": "gelecege-yatirim-negative",
+    "research_area": "transfer",
+    "title": "İlişkisiz görevde güçlü eski prior negatif aktarım oluşturdu",
+    "summary": "Kaynak ve hedef özellik çiftleri ayrıkken eski prioru doğrudan kullanmak yeni görevi bozdu.",
+    "evidence": "8 etiket: pair %63,416, fresh %73,975, random_transfer %66,345; pair−fresh −10,559 puan [%95 GA −14,722;−6,897]; pair−random −2,930 [−5,151;−0,916]. 32 etiket: pair %84,900, fresh %96,167. Yarı uniform prior 8 etikette %72,668 ve 32 etikette %95,667; ilişkili dünyada 8 etiket %85,315. Bu sabit yumuşatma, öğrenilmiş görev ilişkisi kapısı değildir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Geleceğe Yatırım — Merakın Mirası",
+    "source": "orman-gelecege-yatirim.json.zip",
+    "sha256": "1510b4ae91883624e928afb22482e3e266e16b525d03d9175528d0304ccf8520",
+    "report_sha256": "e051402ca27f80b8cd7e3f8844b721af813f8823d9b1bc543894fefd61063ece",
+    "research_kind": "derinleştirme",
+    "limitation": "128 sentetik dünya: 32 seed × 2 ilişkili/ilişkisiz durum × 2 bilinen bağımsız gürültü oranı (%5/%20). Hazır iki özellikli Boole kural ailesi, açık görev sınırları. Kaynak 3×8 etiket; hedef tüm yöntemlerde aynı örnekler. Hedefe yalnız 28 boyutlu özellik çifti prioru aktarılır, ham kaynak örnekleri verilmez. Fresh kaynak etiket maliyetini ödemez. Eşit hedef etiketi eşit toplam maliyet değildir. Çift parite eğitim, tek parite sınav; doğal dil veya bağımsız veri kümesi değil. %95 GA 10.000 seed bloklu yüzdelik bootstrap, iki gürültü düzeyi seed içinde ortalanmış, çoklu karşılaştırma düzeltmesi yok. Aktarım ilişkisi öğreniciye açıkça verilmez ancak zorunlu aktarım varsayar; sonuçlar bu gramerle sınırlı.",
+    "id": "gelecege-yatirim-curiosity",
+    "research_area": "curiosity",
+    "title": "Yapıya yönelik soru seçimi rastgele seçimi geçti fakat entropiyi geçmedi",
+    "summary": "Kaynak görevlerinde ortak özellik çiftine bilgi kazancı odaklı sorgulama aktarımı rastgele sorgudan iyileştirdi; sıradan entropi seçimine karşı üstünlük gösterilmedi.",
+    "evidence": "İlişkili hedefte 8 etiket: pair %88,074, entropy %88,782, random %81,189; pair−entropy −0,708 puan [%95 GA −3,687;2,185]. İlişkisiz hedefte pair %63,416, entropy %63,940. 32 etikette ilişkili pair %95,789, entropy %97,192. Her kaynak politikası 24 etiket kullanır; kaynak örnekleri hedefe aktarılmaz."
+  }
+]

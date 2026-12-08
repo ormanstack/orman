@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Etkileşimin Kanıtı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-interaction-proof/packages/024128eeafdcff54b223ec8db612e91b9b0c63356a79fd799a663875291bcd34/part-0001.zip",
+      "sha256": "024128eeafdcff54b223ec8db612e91b9b0c63356a79fd799a663875291bcd34",
+      "size": 56985
+    }
+  ],
+  "schema": 1,
+  "sha256": "024128eeafdcff54b223ec8db612e91b9b0c63356a79fd799a663875291bcd34",
+  "size": 56985
+}

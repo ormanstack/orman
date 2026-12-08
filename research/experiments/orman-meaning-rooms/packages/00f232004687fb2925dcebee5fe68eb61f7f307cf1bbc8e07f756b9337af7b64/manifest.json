@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Odaları Çalıştayı · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-rooms/packages/00f232004687fb2925dcebee5fe68eb61f7f307cf1bbc8e07f756b9337af7b64/part-0001.zip",
+      "sha256": "00f232004687fb2925dcebee5fe68eb61f7f307cf1bbc8e07f756b9337af7b64",
+      "size": 366874
+    }
+  ],
+  "schema": 1,
+  "sha256": "00f232004687fb2925dcebee5fe68eb61f7f307cf1bbc8e07f756b9337af7b64",
+  "size": 366874
+}

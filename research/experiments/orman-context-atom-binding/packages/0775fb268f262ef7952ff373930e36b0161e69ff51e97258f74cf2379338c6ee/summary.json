@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "context-atom-binding",
+  "label": "Anlamın Atomları — Bağın Peşinde",
+  "report": "orman-context-atom-binding.json",
+  "steps": 480,
+  "total": 27
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Merakın İlk Adımı",
+  "question": "Az sayıda deneyimden gerçek gözlemler arasında ilişki öğrenilebilir mi, soru seçimi yararlı mı?",
+  "experiment": "İki gerçek veri kümesi, üç seed, beş yöntem, 128 ikili geri bildirim; örnek bazında saklı test.",
+  "next": "Rapor denetimi, ayrı alanlar ve yeni ilişki türleri; Collect ve Brain kapalı.",
+  "runners": [
+    {
+      "method": "random",
+      "expected": 6,
+      "guided": false
+    },
+    {
+      "method": "uncertainty",
+      "expected": 6,
+      "guided": false
+    },
+    {
+      "method": "diversity",
+      "expected": 6,
+      "guided": false
+    },
+    {
+      "method": "distance",
+      "expected": 6,
+      "guided": false
+    },
+    {
+      "method": "shuffled",
+      "expected": 6,
+      "guided": false
+    }
+  ]
+}

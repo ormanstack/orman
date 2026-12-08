@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Lego Çalıştayı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-lego-calistayi/packages/0a3c79853bb086a5f571077347ec9ec41c7af786c28615828f62b4c0d949368f/part-0001.zip",
+      "sha256": "0a3c79853bb086a5f571077347ec9ec41c7af786c28615828f62b4c0d949368f",
+      "size": 10050
+    }
+  ],
+  "schema": 1,
+  "sha256": "0a3c79853bb086a5f571077347ec9ec41c7af786c28615828f62b4c0d949368f",
+  "size": 10050
+}

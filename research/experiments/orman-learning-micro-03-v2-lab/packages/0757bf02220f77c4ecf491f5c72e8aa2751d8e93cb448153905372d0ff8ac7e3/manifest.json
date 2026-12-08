@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Micro 03 v2 · Öğrenme araştırması",
+  "parts": [
+    {
+      "path": "research/experiments/orman-learning-micro-03-v2-lab/packages/0757bf02220f77c4ecf491f5c72e8aa2751d8e93cb448153905372d0ff8ac7e3/part-0001.zip",
+      "sha256": "0757bf02220f77c4ecf491f5c72e8aa2751d8e93cb448153905372d0ff8ac7e3",
+      "size": 14841
+    }
+  ],
+  "schema": 1,
+  "sha256": "0757bf02220f77c4ecf491f5c72e8aa2751d8e93cb448153905372d0ff8ac7e3",
+  "size": 14841
+}

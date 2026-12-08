@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "epistemik-butunlesme-1",
+  "label": "Bütünleşme — Bilginin Yolculuğu",
+  "entrypoint": "run.py",
+  "report": "orman-epistemik-butunlesme.json",
+  "steps": 12,
+  "total": 128
+}

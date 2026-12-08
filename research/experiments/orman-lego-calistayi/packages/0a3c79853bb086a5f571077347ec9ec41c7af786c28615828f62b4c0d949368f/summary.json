@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "lego-binding-01",
+  "label": "Lego Çalıştayı",
+  "report": "orman-lego-calistayi.json",
+  "steps": 1600,
+  "total": 8
+}

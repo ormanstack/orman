@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Birleştiren Beyin — Birlikte Hatırla",
+  "parts": [
+    {
+      "path": "research/experiments/orman-birlestiren-beyin-ana/packages/102dc8f1fc7ac860438ebd3900675acd8a091acd3deec82b28b243855e9f1a9f/part-0001.zip",
+      "sha256": "102dc8f1fc7ac860438ebd3900675acd8a091acd3deec82b28b243855e9f1a9f",
+      "size": 17681
+    }
+  ],
+  "schema": 1,
+  "sha256": "102dc8f1fc7ac860438ebd3900675acd8a091acd3deec82b28b243855e9f1a9f",
+  "size": 17681
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Bilginin Soy Ağacı",
+  "question": "Grow kendi raporlarını bağımsız kanıt saymadan doğrulama yapabilir mi?",
+  "experiment": "12 senaryo, 12 seed, 40 grafik; dört yöntem, eğitim yok.",
+  "next": "Köksüz döngüler, kaynak çekilmesi, yanlış kabul ve çekimserliği ayrı ölç.",
+  "runners": [
+    {
+      "method": "independent",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "copy_flood",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "self_loop",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "mutual_loop",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "grounded_loop",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "mixed_synthesis",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "unknown_lineage",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "withdrawal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "declared_alias",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "shared_error",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "indistinguishable",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "conflict",
+      "expected": 12,
+      "guided": false
+    }
+  ]
+}

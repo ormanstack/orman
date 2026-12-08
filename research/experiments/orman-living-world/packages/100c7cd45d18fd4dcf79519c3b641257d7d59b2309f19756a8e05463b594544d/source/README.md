@@ -1,0 +1,1 @@
+Core 0.9.26 / API 1. NumPy CPU. 64 koşu, 300 adım, 6 örnek/adım; 115200 gösterim. Ham metin hash özellikli MLP. Araştırma için kontrollü örnekler; Collect/Brain ve aday havuzu kullanılmaz. Meraklı kol tam Grow değil. Yeni kökler için bağlamda verilen olgudan çıkarım, sözlük anlamı keşfi değil. Ön test: python -m unittest -q. Import → Start. Yapay bekleme yok.

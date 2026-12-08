@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bütünleşme — Bilginin Yolculuğu",
+  "parts": [
+    {
+      "path": "research/experiments/orman-epistemik-butunlesme/packages/0a932c092d88c4a9432d86918d75e6a509562cdca96c4dfd74c7c78970d40906/part-0001.zip",
+      "sha256": "0a932c092d88c4a9432d86918d75e6a509562cdca96c4dfd74c7c78970d40906",
+      "size": 11876
+    }
+  ],
+  "schema": 1,
+  "sha256": "0a932c092d88c4a9432d86918d75e6a509562cdca96c4dfd74c7c78970d40906",
+  "size": 11876
+}

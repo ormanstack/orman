@@ -1,0 +1,50 @@
+{
+  "title": "Bütünleşme — Bilginin Yolculuğu",
+  "question": "Orman hangi eski bilgiyi kullanacağını ve hangi kaynağa güveneceğini yeni kanıtlardan öğrenebilir mi?",
+  "experiment": "128 dünya, 12 yöntem: aktarım prioru × soru seçimi × kaynak güveni. 32 sorgu; 4, 8, 16, 32 sorguda ölçüm.",
+  "next": "Eşlenmiş bileşen etkilerini değerlendir; zayıf mekanizmayı düzeltmeden mini öğreniciye geçme.",
+  "live": {
+    "api": 1,
+    "primary": "early",
+    "metrics": [
+      {
+        "id": "early",
+        "label": "8 sorguda başarı"
+      },
+      {
+        "id": "final",
+        "label": "32 sorguda başarı"
+      },
+      {
+        "id": "safe",
+        "label": "Yüksek güvenli cevap oranı"
+      },
+      {
+        "id": "memory",
+        "label": "Eski görev doğruluğu"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "shared / mixed",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "shared / hard",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "unrelated / mixed",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "unrelated / hard",
+      "guided": true,
+      "expected": 32
+    }
+  ]
+}

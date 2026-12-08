@@ -1,0 +1,60 @@
+{
+  "title": "Merakın Tuzakları — Öğrenmeye Değer mi?",
+  "question": "Hangi soru genel kuralı öğretir, hangisi sadece gürültü üretir?",
+  "experiment": "Üç kural dünyası, dört gizli kaynak türü ataması, altı sorgu politikası ve 8/16/32/64 soru bütçesi.",
+  "next": "Hazır havuz yerine kendi ayırt edici sorusunu kurma.",
+  "live": {
+    "api": 1,
+    "primary": "accuracy",
+    "metrics": [
+      {
+        "id": "accuracy",
+        "label": "Yeni birleşim doğruluğu"
+      },
+      {
+        "id": "rule",
+        "label": "Kural soruları"
+      },
+      {
+        "id": "noise",
+        "label": "Rastgele gürültüye harcanan sorular"
+      },
+      {
+        "id": "modes",
+        "label": "Kaynak türünü tanıma"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "literal / %5",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "literal / %20",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "xor / %5",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "xor / %20",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "and / %5",
+      "guided": true,
+      "expected": 20
+    },
+    {
+      "method": "and / %20",
+      "guided": true,
+      "expected": 20
+    }
+  ]
+}

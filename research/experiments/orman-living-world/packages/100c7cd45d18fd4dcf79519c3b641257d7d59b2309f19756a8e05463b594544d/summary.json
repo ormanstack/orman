@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "living-world-1",
+  "label": "Yaşayan Türkçe · Varlıkların Dünyası · Smoke",
+  "report": "orman-living-world.json",
+  "steps": 300,
+  "total": 64
+}

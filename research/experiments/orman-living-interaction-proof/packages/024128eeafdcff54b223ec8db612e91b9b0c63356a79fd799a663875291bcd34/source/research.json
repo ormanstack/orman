@@ -1,0 +1,72 @@
+{
+  "title": "Etkileşimin Kanıtı",
+  "question": "Öğrenilen etkileşim, iki bağlam rolünü ayırıp yeni üçlüleri öğrenilmiş istisnalardan ve çeldiricilerden ayırabiliyor mu?",
+  "experiment": "12 başlangıç, 4 mimari, 4 öğrenme biçimi, 8 ders; 128 üçlüden 32 saklı, 8 öğrenilmiş istisna. Hazır rol maskesi ve öğrenilebilir dikkat karşılaştırması.",
+  "next": "Yeni birleşimleri, istisnaları, çeldirici karşıolgularını ve eski bilgiyi ayrı yorumla. Gerçek Türkçe veya kaynak doğrulaması değildir.",
+  "runners": [
+    {
+      "method": "Sözcük Torbası · Birlikte",
+      "expected": 12
+    },
+    {
+      "method": "Sözcük Torbası · Sıralı",
+      "expected": 12
+    },
+    {
+      "method": "Sözcük Torbası · Dengeli Hatırlatma",
+      "expected": 12
+    },
+    {
+      "method": "Sözcük Torbası · Ek Hatırlatma",
+      "expected": 12
+    },
+    {
+      "method": "Yerel Bağ MLP · Birlikte",
+      "expected": 12
+    },
+    {
+      "method": "Yerel Bağ MLP · Sıralı",
+      "expected": 12
+    },
+    {
+      "method": "Yerel Bağ MLP · Dengeli Hatırlatma",
+      "expected": 12
+    },
+    {
+      "method": "Yerel Bağ MLP · Ek Hatırlatma",
+      "expected": 12
+    },
+    {
+      "method": "İşaretli Etkileşim · Birlikte",
+      "expected": 12
+    },
+    {
+      "method": "İşaretli Etkileşim · Sıralı",
+      "expected": 12
+    },
+    {
+      "method": "İşaretli Etkileşim · Dengeli Hatırlatma",
+      "expected": 12
+    },
+    {
+      "method": "İşaretli Etkileşim · Ek Hatırlatma",
+      "expected": 12
+    },
+    {
+      "method": "Öğrenilen Bağ ve Etkileşim · Birlikte",
+      "expected": 12
+    },
+    {
+      "method": "Öğrenilen Bağ ve Etkileşim · Sıralı",
+      "expected": 12
+    },
+    {
+      "method": "Öğrenilen Bağ ve Etkileşim · Dengeli Hatırlatma",
+      "expected": 12
+    },
+    {
+      "method": "Öğrenilen Bağ ve Etkileşim · Ek Hatırlatma",
+      "expected": 12
+    }
+  ]
+}

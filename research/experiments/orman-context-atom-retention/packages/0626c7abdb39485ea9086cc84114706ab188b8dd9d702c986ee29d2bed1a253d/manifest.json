@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Atomları — Öğrenileni Koru",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-atom-retention/packages/0626c7abdb39485ea9086cc84114706ab188b8dd9d702c986ee29d2bed1a253d/part-0001.zip",
+      "sha256": "0626c7abdb39485ea9086cc84114706ab188b8dd9d702c986ee29d2bed1a253d",
+      "size": 40022
+    }
+  ],
+  "schema": 1,
+  "sha256": "0626c7abdb39485ea9086cc84114706ab188b8dd9d702c986ee29d2bed1a253d",
+  "size": 40022
+}

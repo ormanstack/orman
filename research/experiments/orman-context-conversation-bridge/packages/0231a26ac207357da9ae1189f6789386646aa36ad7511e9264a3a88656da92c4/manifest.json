@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Konuşmanın Anatomisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-conversation-bridge/packages/0231a26ac207357da9ae1189f6789386646aa36ad7511e9264a3a88656da92c4/part-0001.zip",
+      "sha256": "0231a26ac207357da9ae1189f6789386646aa36ad7511e9264a3a88656da92c4",
+      "size": 96272
+    }
+  ],
+  "schema": 1,
+  "sha256": "0231a26ac207357da9ae1189f6789386646aa36ad7511e9264a3a88656da92c4",
+  "size": 96272
+}

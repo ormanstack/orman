@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Bilginin Soy Ağacı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-knowledge-lineage/packages/0566c931ceeaa1a1224fcac5fd187de1083f02fbc564c665150450073942e72d/part-0001.zip",
+      "sha256": "0566c931ceeaa1a1224fcac5fd187de1083f02fbc564c665150450073942e72d",
+      "size": 57798
+    }
+  ],
+  "schema": 1,
+  "sha256": "0566c931ceeaa1a1224fcac5fd187de1083f02fbc564c665150450073942e72d",
+  "size": 57798
+}

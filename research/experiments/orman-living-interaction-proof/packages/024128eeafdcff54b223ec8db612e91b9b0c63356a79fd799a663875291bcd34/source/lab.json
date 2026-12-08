@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "living-interaction-proof-1",
+  "label": "Yaşayan Türkçe · Etkileşimin Kanıtı",
+  "entrypoint": "run.py",
+  "report": "orman-living-interaction-proof.json",
+  "steps": 180,
+  "total": 192
+}

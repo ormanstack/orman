@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Anlamın Farkı · Geniş Lab",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-difference/packages/0fe4e1b9fe5b22493f9657e6465534e5498b3993a5cad1801c3467024380db0a/part-0001.zip",
+      "sha256": "0fe4e1b9fe5b22493f9657e6465534e5498b3993a5cad1801c3467024380db0a",
+      "size": 50740
+    }
+  ],
+  "schema": 1,
+  "sha256": "0fe4e1b9fe5b22493f9657e6465534e5498b3993a5cad1801c3467024380db0a",
+  "size": 50740
+}

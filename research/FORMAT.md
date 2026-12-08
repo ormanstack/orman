@@ -1,0 +1,3 @@
+# Orman archive formats (v0.9.43)
+
+Each manifest lists the original filename, size, SHA-256, encoding and ordered parts. Read parts in order, verify their individual SHA-256 and concatenate. For identity, the concatenated bytes are the original archive. For gzip, decompress the bytes. For zip-member, open the concatenated ZIP and extract the exact filename listed in the manifest; the ZIP parts may be shared with another archive manifest. Verify the extracted original size and SHA-256 before using it. Older manifests remain readable. A report JSON may be stored only inside its original ZIP; summary.json is a human-readable overview, not a substitute for the original.

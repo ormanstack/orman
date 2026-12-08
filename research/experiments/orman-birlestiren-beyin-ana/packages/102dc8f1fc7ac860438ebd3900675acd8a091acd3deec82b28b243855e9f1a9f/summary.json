@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "birlestiren-beyin-ana",
+  "label": "Birleştiren Beyin — Birlikte Hatırla",
+  "report": "orman-birlestiren-beyin-ana.json",
+  "steps": 780,
+  "total": 12
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Anlamın Farkı · Geniş Lab",
+  "question": "Aynı olaylar arasındaki anlam farkını eşli öğrenme ile daha iyi ayırt edebilir miyiz?",
+  "experiment": "Dört yöntem, sekiz başlangıç, iki genişlik, üç veri bütçesi. Aynı olayların farklı ilişkileri ile karışık olay eşleşmeleri karşılaştırılır.",
+  "next": "Uzak anlatım ve eşli sınav bulgularını incele; doğal bağlama aktarımı araştır.",
+  "runners": [
+    {
+      "method": "Düz Bakış",
+      "expected": 48
+    },
+    {
+      "method": "Sıralı Bakış",
+      "expected": 48
+    },
+    {
+      "method": "Eşli Fark",
+      "expected": 48
+    },
+    {
+      "method": "Karışık Fark",
+      "expected": 48
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "all",
+    "metrics": [
+      {
+        "id": "all",
+        "label": "Tümü"
+      },
+      {
+        "id": "cause",
+        "label": "Neden"
+      },
+      {
+        "id": "time",
+        "label": "Zaman sırası"
+      },
+      {
+        "id": "condition",
+        "label": "Koşul"
+      }
+    ]
+  }
+}

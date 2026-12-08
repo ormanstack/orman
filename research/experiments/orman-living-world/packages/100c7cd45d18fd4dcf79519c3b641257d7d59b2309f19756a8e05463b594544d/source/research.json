@@ -1,0 +1,46 @@
+{
+  "title": "Varlıkların Dünyası · Smoke",
+  "question": "Az sayıda Türkçe örnekle kavram, parça ve ek ilişkileri öğrenilebilir mi?",
+  "experiment": "4 yöntem, 4 başlangıç, aile başına 5/10/20/50 senaryo. 1800 örnek gösterimi/koşu. Ayrı geliştirme ve nihai sınav.",
+  "next": "Yeni anlatım ve yeni köklerde genelleme, karşı-olgusal soru çiftleri ve veri bütçesi.",
+  "runners": [
+    {
+      "method": "Serbest Öğrenme",
+      "expected": 16
+    },
+    {
+      "method": "Sıralı Öğrenme",
+      "expected": 16
+    },
+    {
+      "method": "İlişkisel Öğrenme",
+      "expected": 16
+    },
+    {
+      "method": "Meraklı Öğrenme",
+      "expected": 16
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "all",
+    "metrics": [
+      {
+        "id": "all",
+        "label": "Tümü"
+      },
+      {
+        "id": "kind",
+        "label": "Alt-üst kavram"
+      },
+      {
+        "id": "part",
+        "label": "Parça-bütün"
+      },
+      {
+        "id": "case",
+        "label": "Ekler ve roller"
+      }
+    ]
+  }
+}

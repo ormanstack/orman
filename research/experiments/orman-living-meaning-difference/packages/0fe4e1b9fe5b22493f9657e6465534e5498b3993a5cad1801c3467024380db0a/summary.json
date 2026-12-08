@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "living-meaning-difference-1",
+  "label": "Yaşayan Türkçe · Anlamın Farkı · Geniş Lab",
+  "report": "orman-living-meaning-difference.json",
+  "steps": 1500,
+  "total": 192
+}

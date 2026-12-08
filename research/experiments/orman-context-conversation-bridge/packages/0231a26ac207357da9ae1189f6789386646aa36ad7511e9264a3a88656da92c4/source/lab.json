@@ -1,0 +1,1 @@
+{"api": 1, "id": "conversation-bridge", "label": "Konuşmanın Anatomisi", "entrypoint": "run.py", "report": "orman-context-conversation-bridge.json", "steps": 6840, "total": 12}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Varlıkların Dünyası · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-world/packages/100c7cd45d18fd4dcf79519c3b641257d7d59b2309f19756a8e05463b594544d/part-0001.zip",
+      "sha256": "100c7cd45d18fd4dcf79519c3b641257d7d59b2309f19756a8e05463b594544d",
+      "size": 48214
+    }
+  ],
+  "schema": 1,
+  "sha256": "100c7cd45d18fd4dcf79519c3b641257d7d59b2309f19756a8e05463b594544d",
+  "size": 48214
+}
