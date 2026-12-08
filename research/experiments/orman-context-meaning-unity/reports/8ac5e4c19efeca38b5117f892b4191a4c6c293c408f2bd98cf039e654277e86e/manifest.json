@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-unity.json",
+  "kind": "report",
+  "name": "orman-context-meaning-unity.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-unity/reports/8ac5e4c19efeca38b5117f892b4191a4c6c293c408f2bd98cf039e654277e86e/part-0001.gz",
+      "sha256": "baa9a9894dd8825c5a64dcdb41d4a723f842c2c35bace22220b869a6f290c56e",
+      "size": 1619321
+    }
+  ],
+  "schema": 1,
+  "sha256": "8ac5e4c19efeca38b5117f892b4191a4c6c293c408f2bd98cf039e654277e86e",
+  "size": 63288309
+}

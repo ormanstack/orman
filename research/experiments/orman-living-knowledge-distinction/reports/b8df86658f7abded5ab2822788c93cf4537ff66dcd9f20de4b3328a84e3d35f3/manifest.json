@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-knowledge-distinction.json",
+  "kind": "report",
+  "name": "orman-living-knowledge-distinction.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-knowledge-distinction/reports/b8df86658f7abded5ab2822788c93cf4537ff66dcd9f20de4b3328a84e3d35f3/part-0001.gz",
+      "sha256": "b3aec367129245a4b866d2bfefe156104ff7e43b2d8fbc0a1b0c20614aa2549a",
+      "size": 33944
+    }
+  ],
+  "schema": 1,
+  "sha256": "b8df86658f7abded5ab2822788c93cf4537ff66dcd9f20de4b3328a84e3d35f3",
+  "size": 636763
+}

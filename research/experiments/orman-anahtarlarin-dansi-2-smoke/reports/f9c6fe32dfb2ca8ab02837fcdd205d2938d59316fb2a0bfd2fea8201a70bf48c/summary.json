@@ -1,0 +1,13 @@
+{
+  "config": {
+    "batch": 32,
+    "pretrain_steps": 1500,
+    "seed": 42,
+    "source_gate": 0.9,
+    "target_steps": 400
+  },
+  "display_name": "Anahtarların Dansı II — İkinci Şans",
+  "run_count": 5,
+  "state": "complete",
+  "version": "anahtarlarin-dansi-03-smoke"
+}

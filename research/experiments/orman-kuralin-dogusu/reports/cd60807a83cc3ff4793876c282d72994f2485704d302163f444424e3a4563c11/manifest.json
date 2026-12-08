@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kuralin-dogusu.json",
+  "kind": "report",
+  "name": "orman-kuralin-dogusu.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kuralin-dogusu/reports/cd60807a83cc3ff4793876c282d72994f2485704d302163f444424e3a4563c11/part-0001.gz",
+      "sha256": "dcf293b32371b37394e5dd4fbe0b64c4722de6b4a4207faf1f5fa40fa9fbc709",
+      "size": 3703660
+    }
+  ],
+  "schema": 1,
+  "sha256": "cd60807a83cc3ff4793876c282d72994f2485704d302163f444424e3a4563c11",
+  "size": 15501625
+}

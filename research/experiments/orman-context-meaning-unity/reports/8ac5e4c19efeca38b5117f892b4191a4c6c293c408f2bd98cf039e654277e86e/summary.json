@@ -1,0 +1,32 @@
+{
+  "config": {
+    "arms": {
+      "M": "Karışık kontrol · ikili",
+      "MT": "Karışık kontrol · üçlü",
+      "V": "Geniş + tutarlılık · ikili",
+      "VT": "Geniş + tutarlılık · üçlü",
+      "W": "Geniş anlatım · ikili",
+      "WT": "Geniş anlatım · üçlü"
+    },
+    "batch": 8,
+    "extra_steps": 1200,
+    "human_common_steps": 2400,
+    "limitation": "Synthetic controlled bank; 3 seeds; reused human diagnostics not independent. T changes grouping and answer cardinality, not only triple exposure in isolation. Equal examples and slots, not FLOPs. New held mappings disjoint from earlier synthetic banks only. New questions use held-out templates, not necessarily unseen tokens. No parsing or gold count at inference.",
+    "natural_steps": 3600,
+    "planned_runs": 18,
+    "pre_steps": 480,
+    "pretraining": "Same PL snapshot and shared human/replay schedule. M/MT mixed, W/WT expanded second views, V/VT same expanded data + both KL losses. T arms replace alternating synthetic batches by A,B,C,ABC in two views. Equal examples, answer slots and STOP slots; same context sampling. Triple consistency uses matching ordered slots, no inference annotations.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 6840,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Anlamın Katmanları",
+  "run_count": 18,
+  "state": "complete",
+  "version": "meaning-unity-1"
+}

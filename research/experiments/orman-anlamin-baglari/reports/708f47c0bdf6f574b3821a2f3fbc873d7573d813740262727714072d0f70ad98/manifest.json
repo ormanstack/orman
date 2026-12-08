@@ -1,0 +1,26 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-anlamin-baglari.json",
+  "kind": "report",
+  "name": "orman-anlamin-baglari.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-baglari/reports/708f47c0bdf6f574b3821a2f3fbc873d7573d813740262727714072d0f70ad98/part-0001.bin",
+      "sha256": "449b990d9030cd8b023d663f9a01ae621566f311b4ada50e2c38e1e6b7451d3c",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-anlamin-baglari/reports/708f47c0bdf6f574b3821a2f3fbc873d7573d813740262727714072d0f70ad98/part-0002.bin",
+      "sha256": "81b5c8b38f79c2918c7e69f8d256ec9a9a812d9a73bb850d3238ecee3126b5d4",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-anlamin-baglari/reports/708f47c0bdf6f574b3821a2f3fbc873d7573d813740262727714072d0f70ad98/part-0003.bin",
+      "sha256": "685300cca58d5a67128dbf8409c14815bad3f9cac6e0f965b22a5b6682376b50",
+      "size": 1281579
+    }
+  ],
+  "schema": 1,
+  "sha256": "708f47c0bdf6f574b3821a2f3fbc873d7573d813740262727714072d0f70ad98",
+  "size": 49106820
+}

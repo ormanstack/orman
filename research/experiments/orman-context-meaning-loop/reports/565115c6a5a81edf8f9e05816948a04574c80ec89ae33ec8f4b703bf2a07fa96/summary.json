@@ -1,0 +1,37 @@
+{
+  "config": {
+    "arms": {
+      "C": "Paylaşılan adım · geri besleme + kapsam",
+      "P": "Paylaşılan adım · konum",
+      "R": "Paylaşılan adım · geri besleme"
+    },
+    "batch": 8,
+    "eval_arity": [
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "limitation": "Fresh synthetic within this bank; human tests reused; synthetic same-property color world only. Oracle receives separate single questions, not gold values; no full natural answer generation. Absolute encoder word limit 48. Equal examples, not FLOPs. Unused P/R parameters retained for identical initialization. Fixed maximum 11 decoding steps at test is a safety cap, not gold answer count.",
+    "natural_steps": 2400,
+    "planned_runs": 9,
+    "pre_steps": 480,
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5040,
+    "task": "ordered source span selection, shared step, learned STOP",
+    "train_arity": [
+      1,
+      2
+    ]
+  },
+  "display_name": "Anlamın Döngüsü",
+  "run_count": 9,
+  "state": "complete",
+  "version": "meaning-loop-1"
+}

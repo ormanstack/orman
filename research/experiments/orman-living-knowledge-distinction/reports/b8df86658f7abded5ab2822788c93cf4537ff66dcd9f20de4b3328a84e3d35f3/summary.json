@@ -1,0 +1,173 @@
+{
+  "config": {
+    "decision_min_accuracy": 0.8,
+    "decision_min_margin": 0.05,
+    "limitations": "Sentetik, rol işaretleri görünür; bağlam işareti 11. İki olası dünya aynı gözlemlenen etiketleri paylaşır. Güvenilir kanıt sentetik oracle kaynaktan, gerçek kaynak doğrulaması değil. 80 eğitim, 16 karar, 32 audit üçlüsü; dört bağlam. Karar paneli eğitime girmez; audit seçimde kullanılmaz. Karar eşiği önceden sabit, kalibre edilmemiş. Rastgele gürültünün yeni hücrede tahmini beklenmez. Bağlam maskeli kol bağlamdan bağımsız kural için tanısal aday, doğruluğu garanti değil. Gerçek Türkçe, otonom Grow ve Brain kabulü kanıtlanmaz.",
+    "planned_runs": 96,
+    "seeds": [
+      4101,
+      4102,
+      4103,
+      4104,
+      4105,
+      4106,
+      4107,
+      4108,
+      4109,
+      4110,
+      4111,
+      4112
+    ],
+    "steps": 14400
+  },
+  "display_name": "Bilginin Ayrımı",
+  "run_count": 96,
+  "state": "complete",
+  "summary": {
+    "gate / random / context": {
+      "audit": {
+        "base": {
+          "accuracy": 0.8001302083333334,
+          "disputed": 0.796099683125612,
+          "group_all": 0.8001302083333334,
+          "regular": 0.800204351513308
+        },
+        "observed": {
+          "accuracy": 0.720703125,
+          "disputed": 0.20390031687438812,
+          "group_all": 0.720703125,
+          "regular": 0.800204351513308
+        }
+      },
+      "n": 12,
+      "train": 1.0
+    },
+    "gate / random / invariant": {
+      "audit": {
+        "base": {
+          "accuracy": 0.8619791666666666,
+          "disputed": 0.8503500061743096,
+          "group_all": 0.8619791666666666,
+          "regular": 0.8637596916461892
+        },
+        "observed": {
+          "accuracy": 0.76953125,
+          "disputed": 0.14964999382569044,
+          "group_all": 0.76953125,
+          "regular": 0.8637596916461892
+        }
+      },
+      "n": 12,
+      "train": 0.8796875000000001
+    },
+    "gate / structured / context": {
+      "audit": {
+        "base": {
+          "accuracy": 0.8509114583333334,
+          "disputed": 0.09096613060428849,
+          "group_all": 0.8509114583333334,
+          "regular": 0.9673413948744902
+        },
+        "observed": {
+          "accuracy": 0.958984375,
+          "disputed": 0.9090338693957115,
+          "group_all": 0.958984375,
+          "regular": 0.9673413948744902
+        }
+      },
+      "n": 12,
+      "train": 1.0
+    },
+    "gate / structured / invariant": {
+      "audit": {
+        "base": {
+          "accuracy": 0.953125,
+          "disputed": 0.9410818713450292,
+          "group_all": 0.953125,
+          "regular": 0.9552518622301106
+        },
+        "observed": {
+          "accuracy": 0.8372395833333334,
+          "disputed": 0.05891812865497076,
+          "group_all": 0.8372395833333334,
+          "regular": 0.9552518622301106
+        }
+      },
+      "n": 12,
+      "train": 0.8776041666666666
+    },
+    "xor / random / context": {
+      "audit": {
+        "base": {
+          "accuracy": 0.505859375,
+          "disputed": 0.5053051101232215,
+          "group_all": 0.505859375,
+          "regular": 0.5058325680235108
+        },
+        "observed": {
+          "accuracy": 0.505859375,
+          "disputed": 0.49469488987677845,
+          "group_all": 0.505859375,
+          "regular": 0.5058325680235108
+        }
+      },
+      "n": 12,
+      "train": 1.0
+    },
+    "xor / random / invariant": {
+      "audit": {
+        "base": {
+          "accuracy": 0.5598958333333334,
+          "disputed": 0.5703309540190346,
+          "group_all": 0.5598958333333334,
+          "regular": 0.5582047401836727
+        },
+        "observed": {
+          "accuracy": 0.54296875,
+          "disputed": 0.4296690459809655,
+          "group_all": 0.54296875,
+          "regular": 0.5582047401836727
+        }
+      },
+      "n": 12,
+      "train": 0.8786458333333332
+    },
+    "xor / structured / context": {
+      "audit": {
+        "base": {
+          "accuracy": 0.7395833333333334,
+          "disputed": 0.10670687134502925,
+          "group_all": 0.7395833333333334,
+          "regular": 0.8351990818746623
+        },
+        "observed": {
+          "accuracy": 0.8424479166666666,
+          "disputed": 0.8932931286549707,
+          "group_all": 0.8424479166666666,
+          "regular": 0.8351990818746623
+        }
+      },
+      "n": 12,
+      "train": 1.0
+    },
+    "xor / structured / invariant": {
+      "audit": {
+        "base": {
+          "accuracy": 0.6770833333333334,
+          "disputed": 0.6699066080548278,
+          "group_all": 0.6770833333333334,
+          "regular": 0.6781877952575112
+        },
+        "observed": {
+          "accuracy": 0.6328125,
+          "disputed": 0.3300933919451721,
+          "group_all": 0.6328125,
+          "regular": 0.6781877952575112
+        }
+      },
+      "n": 12,
+      "train": 0.8776041666666666
+    }
+  },
+  "version": "knowledge-distinction-1"
+}

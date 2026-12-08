@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-is-basinda-ana.json",
+  "kind": "report",
+  "name": "orman-is-basinda-ana.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-is-basinda-ana/reports/7cbb367666823a22329ba133b97993dfa8bbbac7e072b1c38a6b8823a422cda2/part-0001.gz",
+      "sha256": "701283d781ec0290fb52e68ed795cd2d0deef561ab30f31b22f3c470d26b6187",
+      "size": 33878
+    }
+  ],
+  "schema": 1,
+  "sha256": "7cbb367666823a22329ba133b97993dfa8bbbac7e072b1c38a6b8823a422cda2",
+  "size": 399558
+}

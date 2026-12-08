@@ -1,0 +1,32 @@
+{
+  "config": {
+    "arms": {
+      "B": "Dar anlatım kontrolü",
+      "C": "Karışım + birleşim tutarlılığı",
+      "E": "Karışım + eşanlam tutarlılığı",
+      "M": "Karışık anlatım kontrolü",
+      "V": "İki tutarlılık + geniş anlatım",
+      "X": "Karışım + iki tutarlılık"
+    },
+    "batch": 8,
+    "extra_steps": 1200,
+    "human_common_steps": 2400,
+    "limitation": "Synthetic controlled bank, not human/Grow data; held-out wording and final mappings relative to synthetic banks only. Reused human diagnostics not independent. Equal examples and slots, not equal FLOPs. Grouped sampling and longer budget differ from previous Lab. Pairing and slot correspondence training only; no parsing or gold count at inference. New triple diagnostic uses familiar syntax and is not zero-shot to all human data. Checkpoints are diagnostics, no early stopping or winner selection during training.",
+    "natural_steps": 3600,
+    "planned_runs": 18,
+    "pre_steps": 480,
+    "pretraining": "Identical PL model and shared atom/head snapshot per seed; 2400 common human steps + 1200 grouped synthetic steps; 1800 atom replay steps. B narrow/narrow; M mixed; E mixed + paraphrase KL; C mixed + single/composed KL; X both; V both + expanded wording on half of second views. All synthetic batches same abstract question IDs and target count.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 6840,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Anlamın Birliği",
+  "run_count": 18,
+  "state": "complete",
+  "version": "meaning-synthesis-1"
+}

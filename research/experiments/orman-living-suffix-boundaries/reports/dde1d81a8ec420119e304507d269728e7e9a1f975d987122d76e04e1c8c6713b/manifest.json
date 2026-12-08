@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-suffix-boundaries.json",
+  "kind": "report",
+  "name": "orman-living-suffix-boundaries.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-suffix-boundaries/reports/dde1d81a8ec420119e304507d269728e7e9a1f975d987122d76e04e1c8c6713b/part-0001.gz",
+      "sha256": "1dbb16a6938a8b01c4c5348ab11c8eba11f8aaa9498c3abb11596ff381a46a5a",
+      "size": 82273
+    }
+  ],
+  "schema": 1,
+  "sha256": "dde1d81a8ec420119e304507d269728e7e9a1f975d987122d76e04e1c8c6713b",
+  "size": 1529855
+}

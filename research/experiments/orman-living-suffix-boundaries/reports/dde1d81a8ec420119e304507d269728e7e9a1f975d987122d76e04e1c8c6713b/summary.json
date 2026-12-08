@@ -1,0 +1,1047 @@
+{
+  "config": {
+    "arms": {
+      "flat": "Düz Cümle",
+      "marked": "İşaretli Cümle",
+      "position": "Sıralı Cümle",
+      "target": "Tek Sözcük"
+    },
+    "batch": 24,
+    "budgets": [
+      8,
+      32,
+      96
+    ],
+    "limitations": "Kontrollü -dAn mikro-dünyası: kaynak, neden, karşılaştırma, miktar. Dört etiket her hedef biçimi için eşit. Tek Sözcük bağlamsız negatif kontrol; Düz ve Sıralı Cümle yalnız ham cümleyi görür; İşaretli Cümle ayrıca hedefi görür. Hedef bulma ayrı ölçülmez; cümlede tek hedef vardır. Kalıplar yapay ve yiyecek odaklı; bazı ifadeler bağlamsal olarak garip olabilir. Yeni kökler, yeni kalıplar ve uzak ipuçları ayrı; yakın panel eğitimdeki bazı sözcükleri kullanır. Gerçek doğal konuşma, çoklu hedef ve tüm -dAn işlevleri sınanmaz. Eşit gösterim, aynı başlangıç ve sıra; farklı özellikler farklı hesaplama maliyetine sahip olabilir. Collect kullanılmaz.",
+    "planned_runs": 192,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71,
+      89,
+      101,
+      113
+    ],
+    "steps": 2000,
+    "widths": [
+      64,
+      128
+    ]
+  },
+  "display_name": "Yaşayan Türkçe · Eklerin Sınırları",
+  "run_count": 192,
+  "state": "complete",
+  "summary": {
+    "32/128/flat": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.03125,
+        "Karşılaştırma": 0.609375,
+        "Kaynak": 0.4609375,
+        "Miktar": 0.6953125,
+        "Neden": 0.3359375,
+        "Tümü": 0.525390625
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.609375,
+        "Kaynak": 0.5390625,
+        "Miktar": 0.8046875,
+        "Neden": 0.2109375,
+        "Tümü": 0.541015625
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.6666666666666666,
+        "Karşılaştırma": 0.8958333333333334,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 1.0,
+        "Tümü": 0.890625
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.65625,
+        "Karşılaştırma": 0.921875,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.9895833333333334,
+        "Tümü": 0.89453125
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.6666666666666666,
+        "Karşılaştırma": 0.8802083333333334,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 1.0,
+        "Tümü": 0.88671875
+      }
+    },
+    "32/128/marked": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0625,
+        "Karşılaştırma": 0.96875,
+        "Kaynak": 0.7578125,
+        "Miktar": 0.890625,
+        "Neden": 0.15625,
+        "Tümü": 0.693359375
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0546875,
+        "Karşılaştırma": 0.8359375,
+        "Kaynak": 0.7265625,
+        "Miktar": 0.9296875,
+        "Neden": 0.109375,
+        "Tümü": 0.650390625
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.515625,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.8489583333333334,
+        "Tümü": 0.87890625
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.5052083333333334,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.8385416666666666,
+        "Tümü": 0.8763020833333334
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.5729166666666666,
+        "Karşılaştırma": 0.9791666666666666,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.90625,
+        "Tümü": 0.8880208333333334
+      }
+    },
+    "32/128/position": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0078125,
+        "Karşılaştırma": 0.6484375,
+        "Kaynak": 0.7890625,
+        "Miktar": 0.5625,
+        "Neden": 0.109375,
+        "Tümü": 0.52734375
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0390625,
+        "Karşılaştırma": 0.609375,
+        "Kaynak": 0.8359375,
+        "Miktar": 0.5234375,
+        "Neden": 0.09375,
+        "Tümü": 0.515625
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.546875,
+        "Karşılaştırma": 0.9895833333333334,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.8802083333333334,
+        "Tümü": 0.8841145833333334
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.5625,
+        "Karşılaştırma": 0.984375,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.8958333333333334,
+        "Tümü": 0.88671875
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.5625,
+        "Karşılaştırma": 0.9583333333333334,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.8958333333333334,
+        "Tümü": 0.8802083333333334
+      }
+    },
+    "32/128/target": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.296875,
+        "Kaynak": 0.328125,
+        "Miktar": 0.15625,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.140625,
+        "Kaynak": 0.328125,
+        "Miktar": 0.3125,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.109375,
+        "Kaynak": 0.140625,
+        "Miktar": 0.390625,
+        "Neden": 0.359375,
+        "Tümü": 0.25
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.296875,
+        "Kaynak": 0.328125,
+        "Miktar": 0.15625,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.140625,
+        "Kaynak": 0.328125,
+        "Miktar": 0.3125,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      }
+    },
+    "32/64/flat": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.6015625,
+        "Kaynak": 0.4296875,
+        "Miktar": 0.6953125,
+        "Neden": 0.2734375,
+        "Tümü": 0.5
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0390625,
+        "Karşılaştırma": 0.6171875,
+        "Kaynak": 0.4609375,
+        "Miktar": 0.8203125,
+        "Neden": 0.1328125,
+        "Tümü": 0.5078125
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.6666666666666666,
+        "Karşılaştırma": 0.9427083333333334,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 1.0,
+        "Tümü": 0.90234375
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.6614583333333334,
+        "Karşılaştırma": 0.9739583333333334,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9088541666666666
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.6666666666666666,
+        "Karşılaştırma": 0.9427083333333334,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 1.0,
+        "Tümü": 0.90234375
+      }
+    },
+    "32/64/marked": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.03125,
+        "Karşılaştırma": 0.921875,
+        "Kaynak": 0.7421875,
+        "Miktar": 0.75,
+        "Neden": 0.109375,
+        "Tümü": 0.630859375
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0625,
+        "Karşılaştırma": 0.796875,
+        "Kaynak": 0.7421875,
+        "Miktar": 0.8671875,
+        "Neden": 0.109375,
+        "Tümü": 0.62890625
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.5416666666666666,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.875,
+        "Tümü": 0.8854166666666666
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.5104166666666666,
+        "Karşılaştırma": 0.9947916666666666,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.84375,
+        "Tümü": 0.8763020833333334
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.5885416666666666,
+        "Karşılaştırma": 0.984375,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.921875,
+        "Tümü": 0.8932291666666666
+      }
+    },
+    "32/64/position": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.6328125,
+        "Kaynak": 0.8203125,
+        "Miktar": 0.578125,
+        "Neden": 0.046875,
+        "Tümü": 0.51953125
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0234375,
+        "Karşılaştırma": 0.6171875,
+        "Kaynak": 0.8359375,
+        "Miktar": 0.484375,
+        "Neden": 0.0546875,
+        "Tümü": 0.498046875
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.578125,
+        "Karşılaştırma": 0.9895833333333334,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.9114583333333334,
+        "Tümü": 0.8919270833333334
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.5729166666666666,
+        "Karşılaştırma": 0.984375,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.90625,
+        "Tümü": 0.8893229166666666
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.5989583333333334,
+        "Karşılaştırma": 0.9739583333333334,
+        "Kaynak": 1.0,
+        "Miktar": 0.6666666666666666,
+        "Neden": 0.9322916666666666,
+        "Tümü": 0.8932291666666666
+      }
+    },
+    "32/64/target": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.265625,
+        "Kaynak": 0.234375,
+        "Miktar": 0.3125,
+        "Neden": 0.1875,
+        "Tümü": 0.25
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.1875,
+        "Kaynak": 0.265625,
+        "Miktar": 0.25,
+        "Neden": 0.296875,
+        "Tümü": 0.25
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.15625,
+        "Kaynak": 0.0625,
+        "Miktar": 0.53125,
+        "Neden": 0.25,
+        "Tümü": 0.25
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.265625,
+        "Kaynak": 0.234375,
+        "Miktar": 0.3125,
+        "Neden": 0.1875,
+        "Tümü": 0.25
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.1875,
+        "Kaynak": 0.265625,
+        "Miktar": 0.25,
+        "Neden": 0.296875,
+        "Tümü": 0.25
+      }
+    },
+    "8/128/flat": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.7265625,
+        "Kaynak": 0.0078125,
+        "Miktar": 0.9375,
+        "Neden": 0.140625,
+        "Tümü": 0.453125
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.625,
+        "Kaynak": 0.0078125,
+        "Miktar": 0.953125,
+        "Neden": 0.375,
+        "Tümü": 0.490234375
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.3541666666666667,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.8072916666666666,
+        "Miktar": 0.3802083333333333,
+        "Neden": 0.703125,
+        "Tümü": 0.72265625
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.3333333333333333,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.734375,
+        "Miktar": 0.34375,
+        "Neden": 0.671875,
+        "Tümü": 0.6875
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.3489583333333333,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.7395833333333334,
+        "Miktar": 0.375,
+        "Neden": 0.7916666666666666,
+        "Tümü": 0.7265625
+      }
+    },
+    "8/128/marked": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.9453125,
+        "Kaynak": 0.0078125,
+        "Miktar": 0.453125,
+        "Neden": 0.140625,
+        "Tümü": 0.38671875
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.8203125,
+        "Kaynak": 0.0234375,
+        "Miktar": 0.4140625,
+        "Neden": 0.375,
+        "Tümü": 0.408203125
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.3645833333333333,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.6927083333333334,
+        "Miktar": 0.4583333333333333,
+        "Neden": 0.7708333333333334,
+        "Tümü": 0.73046875
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.3541666666666667,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.6770833333333334,
+        "Miktar": 0.40625,
+        "Neden": 0.7291666666666666,
+        "Tümü": 0.703125
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.359375,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.703125,
+        "Miktar": 0.40625,
+        "Neden": 0.84375,
+        "Tümü": 0.73828125
+      }
+    },
+    "8/128/position": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.9453125,
+        "Kaynak": 0.0078125,
+        "Miktar": 0.3984375,
+        "Neden": 0.0625,
+        "Tümü": 0.353515625
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.7421875,
+        "Kaynak": 0.0078125,
+        "Miktar": 0.4375,
+        "Neden": 0.3515625,
+        "Tümü": 0.384765625
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.3489583333333333,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.6979166666666666,
+        "Miktar": 0.40625,
+        "Neden": 0.7239583333333334,
+        "Tümü": 0.70703125
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.3333333333333333,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.6770833333333334,
+        "Miktar": 0.3802083333333333,
+        "Neden": 0.6979166666666666,
+        "Tümü": 0.6888020833333334
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.359375,
+        "Karşılaştırma": 0.9791666666666666,
+        "Kaynak": 0.6875,
+        "Miktar": 0.3802083333333333,
+        "Neden": 0.828125,
+        "Tümü": 0.71875
+      }
+    },
+    "8/128/target": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.265625,
+        "Kaynak": 0.359375,
+        "Miktar": 0.15625,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.140625,
+        "Kaynak": 0.34375,
+        "Miktar": 0.296875,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.1875,
+        "Kaynak": 0.296875,
+        "Miktar": 0.25,
+        "Neden": 0.265625,
+        "Tümü": 0.25
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.265625,
+        "Kaynak": 0.359375,
+        "Miktar": 0.15625,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.140625,
+        "Kaynak": 0.34375,
+        "Miktar": 0.296875,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      }
+    },
+    "8/64/flat": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.6015625,
+        "Kaynak": 0.0,
+        "Miktar": 0.796875,
+        "Neden": 0.0625,
+        "Tümü": 0.365234375
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.5625,
+        "Kaynak": 0.0078125,
+        "Miktar": 0.859375,
+        "Neden": 0.3203125,
+        "Tümü": 0.4375
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.3385416666666667,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.8645833333333334,
+        "Miktar": 0.3802083333333333,
+        "Neden": 0.625,
+        "Tümü": 0.7174479166666666
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.3333333333333333,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.7708333333333334,
+        "Miktar": 0.34375,
+        "Neden": 0.5625,
+        "Tümü": 0.6692708333333334
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.3489583333333333,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.8072916666666666,
+        "Miktar": 0.421875,
+        "Neden": 0.7083333333333334,
+        "Tümü": 0.734375
+      }
+    },
+    "8/64/marked": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.90625,
+        "Kaynak": 0.0,
+        "Miktar": 0.453125,
+        "Neden": 0.125,
+        "Tümü": 0.37109375
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.7734375,
+        "Kaynak": 0.0078125,
+        "Miktar": 0.4921875,
+        "Neden": 0.3203125,
+        "Tümü": 0.3984375
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.34375,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.7135416666666666,
+        "Miktar": 0.5,
+        "Neden": 0.6302083333333334,
+        "Tümü": 0.7109375
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.3333333333333333,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.6770833333333334,
+        "Miktar": 0.4583333333333333,
+        "Neden": 0.546875,
+        "Tümü": 0.6705729166666666
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.359375,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.7135416666666666,
+        "Miktar": 0.46875,
+        "Neden": 0.6822916666666666,
+        "Tümü": 0.7161458333333334
+      }
+    },
+    "8/64/position": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.8515625,
+        "Kaynak": 0.0,
+        "Miktar": 0.359375,
+        "Neden": 0.09375,
+        "Tümü": 0.326171875
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.71875,
+        "Kaynak": 0.0078125,
+        "Miktar": 0.5078125,
+        "Neden": 0.3046875,
+        "Tümü": 0.384765625
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.3489583333333333,
+        "Karşılaştırma": 0.9947916666666666,
+        "Kaynak": 0.7291666666666666,
+        "Miktar": 0.4479166666666667,
+        "Neden": 0.5989583333333334,
+        "Tümü": 0.6927083333333334
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.3333333333333333,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.6666666666666666,
+        "Miktar": 0.3958333333333333,
+        "Neden": 0.5416666666666666,
+        "Tümü": 0.6510416666666666
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.3385416666666667,
+        "Karşılaştırma": 0.9947916666666666,
+        "Kaynak": 0.734375,
+        "Miktar": 0.4270833333333333,
+        "Neden": 0.6927083333333334,
+        "Tümü": 0.7122395833333334
+      }
+    },
+    "8/64/target": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.234375,
+        "Kaynak": 0.28125,
+        "Miktar": 0.296875,
+        "Neden": 0.1875,
+        "Tümü": 0.25
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.1875,
+        "Kaynak": 0.28125,
+        "Miktar": 0.25,
+        "Neden": 0.28125,
+        "Tümü": 0.25
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.140625,
+        "Kaynak": 0.296875,
+        "Miktar": 0.265625,
+        "Neden": 0.296875,
+        "Tümü": 0.25
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.234375,
+        "Kaynak": 0.28125,
+        "Miktar": 0.296875,
+        "Neden": 0.1875,
+        "Tümü": 0.25
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.1875,
+        "Kaynak": 0.28125,
+        "Miktar": 0.25,
+        "Neden": 0.28125,
+        "Tümü": 0.25
+      }
+    },
+    "96/128/flat": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.53125,
+        "Miktar": 0.875,
+        "Neden": 0.15625,
+        "Tümü": 0.640625
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.71875,
+        "Miktar": 0.9375,
+        "Neden": 0.046875,
+        "Tümü": 0.67578125
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 1.0,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.9791666666666666,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.984375,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9947916666666666
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 1.0,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0
+      }
+    },
+    "96/128/marked": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0703125,
+        "Karşılaştırma": 0.8984375,
+        "Kaynak": 0.8671875,
+        "Miktar": 0.7890625,
+        "Neden": 0.125,
+        "Tümü": 0.669921875
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.03125,
+        "Karşılaştırma": 0.90625,
+        "Kaynak": 0.9453125,
+        "Miktar": 0.8046875,
+        "Neden": 0.0546875,
+        "Tümü": 0.677734375
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.8229166666666666,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.8229166666666666,
+        "Neden": 1.0,
+        "Tümü": 0.9557291666666666
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.7864583333333334,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.8125,
+        "Neden": 0.9739583333333334,
+        "Tümü": 0.9466145833333334
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.7760416666666666,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.7864583333333334,
+        "Neden": 0.9895833333333334,
+        "Tümü": 0.9440104166666666
+      }
+    },
+    "96/128/position": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.984375,
+        "Kaynak": 0.90625,
+        "Miktar": 0.5546875,
+        "Neden": 0.0703125,
+        "Tümü": 0.62890625
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.015625,
+        "Karşılaştırma": 0.9453125,
+        "Kaynak": 0.96875,
+        "Miktar": 0.609375,
+        "Neden": 0.046875,
+        "Tümü": 0.642578125
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.953125,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.9583333333333334,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.98828125
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.8958333333333334,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.9166666666666666,
+        "Neden": 0.9791666666666666,
+        "Tümü": 0.9739583333333334
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.9166666666666666,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.921875,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9791666666666666
+      }
+    },
+    "96/128/target": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.28125,
+        "Kaynak": 0.359375,
+        "Miktar": 0.140625,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.15625,
+        "Kaynak": 0.34375,
+        "Miktar": 0.28125,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.28125,
+        "Kaynak": 0.359375,
+        "Miktar": 0.125,
+        "Neden": 0.234375,
+        "Tümü": 0.25
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.28125,
+        "Kaynak": 0.359375,
+        "Miktar": 0.140625,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.15625,
+        "Kaynak": 0.34375,
+        "Miktar": 0.28125,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      }
+    },
+    "96/64/flat": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.03125,
+        "Karşılaştırma": 0.9921875,
+        "Kaynak": 0.515625,
+        "Miktar": 0.8671875,
+        "Neden": 0.140625,
+        "Tümü": 0.62890625
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.03125,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 0.6171875,
+        "Miktar": 0.9375,
+        "Neden": 0.046875,
+        "Tümü": 0.650390625
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 1.0,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.9791666666666666,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.984375,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9947916666666666
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 1.0,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0
+      }
+    },
+    "96/64/marked": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0703125,
+        "Karşılaştırma": 0.9921875,
+        "Kaynak": 0.8515625,
+        "Miktar": 0.7578125,
+        "Neden": 0.109375,
+        "Tümü": 0.677734375
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0546875,
+        "Karşılaştırma": 0.96875,
+        "Kaynak": 0.921875,
+        "Miktar": 0.75,
+        "Neden": 0.0703125,
+        "Tümü": 0.677734375
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.8541666666666666,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.8541666666666666,
+        "Neden": 1.0,
+        "Tümü": 0.9635416666666666
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.8645833333333334,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.8645833333333334,
+        "Neden": 1.0,
+        "Tümü": 0.9661458333333334
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.8385416666666666,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.8385416666666666,
+        "Neden": 1.0,
+        "Tümü": 0.9596354166666666
+      }
+    },
+    "96/64/position": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0390625,
+        "Karşılaştırma": 0.9296875,
+        "Kaynak": 0.9140625,
+        "Miktar": 0.6171875,
+        "Neden": 0.09375,
+        "Tümü": 0.638671875
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.046875,
+        "Karşılaştırma": 0.8984375,
+        "Kaynak": 0.984375,
+        "Miktar": 0.6484375,
+        "Neden": 0.0703125,
+        "Tümü": 0.650390625
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.9322916666666666,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.9375,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9830729166666666
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.9114583333333334,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.9114583333333334,
+        "Neden": 1.0,
+        "Tümü": 0.9778645833333334
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.90625,
+        "Karşılaştırma": 1.0,
+        "Kaynak": 1.0,
+        "Miktar": 0.9114583333333334,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9765625
+      }
+    },
+    "96/64/target": {
+      "far_real": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.21875,
+        "Kaynak": 0.296875,
+        "Miktar": 0.28125,
+        "Neden": 0.203125,
+        "Tümü": 0.25
+      },
+      "far_wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.234375,
+        "Kaynak": 0.3125,
+        "Miktar": 0.234375,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      },
+      "known_new_sentence": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.3125,
+        "Kaynak": 0.375,
+        "Miktar": 0.125,
+        "Neden": 0.1875,
+        "Tümü": 0.25
+      },
+      "new_real_root": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.21875,
+        "Kaynak": 0.296875,
+        "Miktar": 0.28125,
+        "Neden": 0.203125,
+        "Tümü": 0.25
+      },
+      "wug": {
+        "Bütün ek biçimleri doğru": 0.0,
+        "Karşılaştırma": 0.234375,
+        "Kaynak": 0.3125,
+        "Miktar": 0.234375,
+        "Neden": 0.21875,
+        "Tümü": 0.25
+      }
+    }
+  },
+  "version": "living-suffix-boundaries-1"
+}

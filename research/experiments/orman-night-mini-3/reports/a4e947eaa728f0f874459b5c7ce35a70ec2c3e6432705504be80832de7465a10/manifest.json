@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-night-mini-3.json",
+  "kind": "report",
+  "name": "orman-night-mini-3.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-night-mini-3/reports/a4e947eaa728f0f874459b5c7ce35a70ec2c3e6432705504be80832de7465a10/part-0001.gz",
+      "sha256": "f225f0100ef00185903760cd1a9a101e1d3fe1afc66d7cebc2ff48c72d9b8a1a",
+      "size": 4370772
+    }
+  ],
+  "schema": 1,
+  "sha256": "a4e947eaa728f0f874459b5c7ce35a70ec2c3e6432705504be80832de7465a10",
+  "size": 15958697
+}

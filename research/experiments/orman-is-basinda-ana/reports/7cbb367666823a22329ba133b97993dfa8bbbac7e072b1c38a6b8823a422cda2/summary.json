@@ -1,0 +1,25 @@
+{
+  "config": {
+    "batch": 32,
+    "bucket_probs": [
+      0.15,
+      0.15,
+      0.15,
+      0.15,
+      0.25,
+      0.1,
+      0.05
+    ],
+    "seeds": [
+      42,
+      73,
+      101,
+      137
+    ],
+    "steps": 600
+  },
+  "display_name": "İş Başında — Binbir Komut",
+  "run_count": 16,
+  "state": "complete",
+  "version": "is-basinda-ana"
+}
