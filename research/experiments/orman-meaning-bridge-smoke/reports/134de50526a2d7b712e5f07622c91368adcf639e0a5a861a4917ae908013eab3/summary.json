@@ -1,0 +1,388 @@
+{
+  "config": {
+    "arms": [
+      "scratch",
+      "concept_first",
+      "shuffled_first",
+      "mixed",
+      "text_budget_matched"
+    ],
+    "batch": 32,
+    "dim": 512,
+    "limitations": "Yazar tarafından oluşturulmuş dar Türkçe şablonları; bağımsız doğal dil paneli değil. Kavramsal ön eğitim yeni bir yapay gösterimdir; eski Lab ağırlıkları veya mimarisi aktarılmıyor. Çıktı ilk/ikinci kişi sırasına göre kaynak rolü ve olumlu/olumsuz eylem; serbest varlık çıkarımı veya gerçek dünya doğruluğu değil. Ortak görev ve sıralı girdi temsili tasarım gereği verilmiş; aktarım başarısızlığı tüm kavramsal öğrenmeyi çürütmez. Seed tekrarları aynı veri üzerinde; smoke sonuçları model seçimi veya Brain kabulü değildir.",
+    "planned_runs": 15,
+    "seeds": [
+      7201,
+      7202,
+      7203
+    ],
+    "steps": 800,
+    "width": 64
+  },
+  "display_name": "Anlam Köprüsü · İlk Geçiş",
+  "run_count": 15,
+  "state": "complete",
+  "summary": {
+    "concept_first": {
+      "combined": {
+        "mean_exact": 0.7111111111111111,
+        "mean_polarity": 0.7722222222222221,
+        "mean_role": 0.9250000000000002,
+        "seed_exact": [
+          0.7,
+          0.725,
+          0.7083333333333334
+        ]
+      },
+      "composition": {
+        "mean_exact": 0.9047619047619048,
+        "mean_polarity": 0.9047619047619048,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          0.7142857142857143
+        ]
+      },
+      "concept": {
+        "mean_exact": 1.0,
+        "mean_polarity": 1.0,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "held_pair": {
+        "mean_exact": 0.9851190476190476,
+        "mean_polarity": 0.9851190476190476,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          0.9553571428571429
+        ]
+      },
+      "new_names": {
+        "mean_exact": 0.8833333333333333,
+        "mean_polarity": 0.975,
+        "mean_role": 0.9055555555555556,
+        "seed_exact": [
+          0.9083333333333333,
+          0.9166666666666666,
+          0.825
+        ]
+      },
+      "new_verb": {
+        "mean_exact": 0.6726190476190476,
+        "mean_polarity": 0.6726190476190476,
+        "mean_role": 1.0,
+        "seed_exact": [
+          0.7142857142857143,
+          0.7321428571428571,
+          0.5714285714285714
+        ]
+      },
+      "train": {
+        "mean_exact": 1.0,
+        "mean_polarity": 1.0,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "mixed": {
+      "combined": {
+        "mean_exact": 0.6972222222222223,
+        "mean_polarity": 0.7583333333333333,
+        "mean_role": 0.9333333333333332,
+        "seed_exact": [
+          0.6416666666666667,
+          0.7416666666666667,
+          0.7083333333333334
+        ]
+      },
+      "composition": {
+        "mean_exact": 1.0,
+        "mean_polarity": 1.0,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "concept": {
+        "mean_exact": 1.0,
+        "mean_polarity": 1.0,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "held_pair": {
+        "mean_exact": 1.0,
+        "mean_polarity": 1.0,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "new_names": {
+        "mean_exact": 0.9541666666666666,
+        "mean_polarity": 1.0,
+        "mean_role": 0.9541666666666666,
+        "seed_exact": [
+          0.9583333333333334,
+          0.9583333333333334,
+          0.9458333333333333
+        ]
+      },
+      "new_verb": {
+        "mean_exact": 0.7023809523809524,
+        "mean_polarity": 0.7023809523809524,
+        "mean_role": 1.0,
+        "seed_exact": [
+          0.6785714285714286,
+          0.7142857142857143,
+          0.7142857142857143
+        ]
+      },
+      "train": {
+        "mean_exact": 1.0,
+        "mean_polarity": 1.0,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "scratch": {
+      "combined": {
+        "mean_exact": 0.6638888888888889,
+        "mean_polarity": 0.6833333333333332,
+        "mean_role": 0.861111111111111,
+        "seed_exact": [
+          0.6833333333333333,
+          0.6666666666666666,
+          0.6416666666666667
+        ]
+      },
+      "composition": {
+        "mean_exact": 0.0,
+        "mean_polarity": 0.003968253968253968,
+        "mean_role": 0.1626984126984127,
+        "seed_exact": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "concept": {
+        "mean_exact": 0.287202380952381,
+        "mean_polarity": 0.5297619047619048,
+        "mean_role": 0.5357142857142857,
+        "seed_exact": [
+          0.29017857142857145,
+          0.29017857142857145,
+          0.28125
+        ]
+      },
+      "held_pair": {
+        "mean_exact": 0.75,
+        "mean_polarity": 0.7529761904761904,
+        "mean_role": 0.7827380952380952,
+        "seed_exact": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      },
+      "new_names": {
+        "mean_exact": 0.7166666666666667,
+        "mean_polarity": 0.8527777777777779,
+        "mean_role": 0.7611111111111111,
+        "seed_exact": [
+          0.7166666666666667,
+          0.7166666666666667,
+          0.7166666666666667
+        ]
+      },
+      "new_verb": {
+        "mean_exact": 0.6726190476190476,
+        "mean_polarity": 0.6726190476190476,
+        "mean_role": 1.0,
+        "seed_exact": [
+          0.75,
+          0.75,
+          0.5178571428571429
+        ]
+      },
+      "train": {
+        "mean_exact": 1.0,
+        "mean_polarity": 1.0,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "shuffled_first": {
+      "combined": {
+        "mean_exact": 0.7000000000000001,
+        "mean_polarity": 0.7666666666666666,
+        "mean_role": 0.9305555555555555,
+        "seed_exact": [
+          0.725,
+          0.7083333333333334,
+          0.6666666666666666
+        ]
+      },
+      "composition": {
+        "mean_exact": 0.5793650793650794,
+        "mean_polarity": 0.5793650793650794,
+        "mean_role": 1.0,
+        "seed_exact": [
+          0.6785714285714286,
+          0.42857142857142855,
+          0.6309523809523809
+        ]
+      },
+      "concept": {
+        "mean_exact": 0.2604166666666667,
+        "mean_polarity": 0.4739583333333333,
+        "mean_role": 0.5558035714285715,
+        "seed_exact": [
+          0.27901785714285715,
+          0.2857142857142857,
+          0.21651785714285715
+        ]
+      },
+      "held_pair": {
+        "mean_exact": 0.9047619047619048,
+        "mean_polarity": 0.9047619047619048,
+        "mean_role": 1.0,
+        "seed_exact": [
+          0.9375,
+          0.8571428571428571,
+          0.9196428571428571
+        ]
+      },
+      "new_names": {
+        "mean_exact": 0.7708333333333334,
+        "mean_polarity": 0.936111111111111,
+        "mean_role": 0.8347222222222221,
+        "seed_exact": [
+          0.7708333333333334,
+          0.7916666666666666,
+          0.75
+        ]
+      },
+      "new_verb": {
+        "mean_exact": 0.75,
+        "mean_polarity": 0.75,
+        "mean_role": 1.0,
+        "seed_exact": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      },
+      "train": {
+        "mean_exact": 1.0,
+        "mean_polarity": 1.0,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "text_budget_matched": {
+      "combined": {
+        "mean_exact": 0.6888888888888888,
+        "mean_polarity": 0.7027777777777778,
+        "mean_role": 0.8833333333333333,
+        "seed_exact": [
+          0.7166666666666667,
+          0.6833333333333333,
+          0.6666666666666666
+        ]
+      },
+      "composition": {
+        "mean_exact": 0.0,
+        "mean_polarity": 0.01984126984126984,
+        "mean_role": 0.2777777777777778,
+        "seed_exact": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "concept": {
+        "mean_exact": 0.2864583333333333,
+        "mean_polarity": 0.5275297619047619,
+        "mean_role": 0.5386904761904762,
+        "seed_exact": [
+          0.29017857142857145,
+          0.28348214285714285,
+          0.2857142857142857
+        ]
+      },
+      "held_pair": {
+        "mean_exact": 0.7529761904761904,
+        "mean_polarity": 0.7648809523809524,
+        "mean_role": 0.8214285714285715,
+        "seed_exact": [
+          0.7589285714285714,
+          0.75,
+          0.75
+        ]
+      },
+      "new_names": {
+        "mean_exact": 0.7166666666666667,
+        "mean_polarity": 0.8805555555555555,
+        "mean_role": 0.7624999999999998,
+        "seed_exact": [
+          0.7166666666666667,
+          0.7166666666666667,
+          0.7166666666666667
+        ]
+      },
+      "new_verb": {
+        "mean_exact": 0.75,
+        "mean_polarity": 0.75,
+        "mean_role": 1.0,
+        "seed_exact": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      },
+      "train": {
+        "mean_exact": 1.0,
+        "mean_polarity": 1.0,
+        "mean_role": 1.0,
+        "seed_exact": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  },
+  "version": "meaning-bridge-smoke-1"
+}

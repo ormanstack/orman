@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-merakin-zamani.json",
+  "kind": "report",
+  "name": "orman-merakin-zamani.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-zamani/reports/82a498480b9574bb813dba97ff073dd23847978dae662fd057f1d1d7926185f3/part-0001.gz",
+      "sha256": "b0e6ea7761b68cbe9070580222b22dc292b6aacffe73388e6a9cb347f87be3b7",
+      "size": 1894747
+    }
+  ],
+  "schema": 1,
+  "sha256": "82a498480b9574bb813dba97ff073dd23847978dae662fd057f1d1d7926185f3",
+  "size": 12453328
+}

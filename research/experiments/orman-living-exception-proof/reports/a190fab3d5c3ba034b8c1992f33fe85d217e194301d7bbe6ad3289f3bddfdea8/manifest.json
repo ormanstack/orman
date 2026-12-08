@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-exception-proof.json",
+  "kind": "report",
+  "name": "orman-living-exception-proof.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-exception-proof/reports/a190fab3d5c3ba034b8c1992f33fe85d217e194301d7bbe6ad3289f3bddfdea8/part-0001.gz",
+      "sha256": "068ed239ef945dd191c39f30730db9d056d7d7f5c2ea11a92f5876b851c91d80",
+      "size": 51612
+    }
+  ],
+  "schema": 1,
+  "sha256": "a190fab3d5c3ba034b8c1992f33fe85d217e194301d7bbe6ad3289f3bddfdea8",
+  "size": 879958
+}

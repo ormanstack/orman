@@ -1,0 +1,19 @@
+{
+  "config": {
+    "actual_optimizer_steps": 20000,
+    "batch": 32,
+    "pretrain_steps": 1500,
+    "seeds": [
+      42,
+      137,
+      271,
+      509
+    ],
+    "source_gate": 0.9,
+    "target_steps": 400
+  },
+  "display_name": "Anahtarların Dansı II — İkinci Şans / Ana araştırma",
+  "run_count": 20,
+  "state": "complete",
+  "version": "anahtarlarin-dansi-03-ana"
+}

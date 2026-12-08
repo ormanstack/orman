@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-meaning-bridge-smoke.json",
+  "kind": "report",
+  "name": "orman-meaning-bridge-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-bridge-smoke/reports/134de50526a2d7b712e5f07622c91368adcf639e0a5a861a4917ae908013eab3/part-0001.gz",
+      "sha256": "a978cbf15a08d014ee5a4235d3abfd400ef7b630e59efa4c4655d0ca6fb5416e",
+      "size": 6794
+    }
+  ],
+  "schema": 1,
+  "sha256": "134de50526a2d7b712e5f07622c91368adcf639e0a5a861a4917ae908013eab3",
+  "size": 112281
+}

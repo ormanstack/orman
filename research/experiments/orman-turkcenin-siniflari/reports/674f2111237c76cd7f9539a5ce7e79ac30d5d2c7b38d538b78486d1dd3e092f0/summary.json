@@ -1,0 +1,2599 @@
+{
+  "config": {
+    "arms": [
+      "raw",
+      "induced",
+      "shuffled",
+      "oracle"
+    ],
+    "checkpoints": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "limitations": [
+      "Operation identity, root/affix boundary, vowel inventory, output cue positions and chain order are supplied; grouping memberships alone learned.",
+      "Auxiliary PL/LOC 40 each; ABL 2/4/8/16; same evidence for all arms but grouping methods use auxiliary supervision differently.",
+      "Regular generator, not natural conversation; synthetic noise; unseen symbol categories cannot be identified without evidence.",
+      "Shuffled comparator preserves learned class cardinalities but may coincidentally retain memberships. Shared finite root pool, paired seed intervals conditional on protocol."
+    ],
+    "scenarios": [
+      "regular",
+      "noisy",
+      "held-vowel",
+      "held-final"
+    ],
+    "seeds": [
+      87000,
+      87001,
+      87002,
+      87003,
+      87004,
+      87005,
+      87006,
+      87007,
+      87008,
+      87009,
+      87010,
+      87011,
+      87012,
+      87013,
+      87014,
+      87015,
+      87016,
+      87017,
+      87018,
+      87019,
+      87020,
+      87021,
+      87022,
+      87023,
+      87024,
+      87025,
+      87026,
+      87027,
+      87028,
+      87029,
+      87030,
+      87031,
+      87032,
+      87033,
+      87034,
+      87035,
+      87036,
+      87037,
+      87038,
+      87039,
+      87040,
+      87041,
+      87042,
+      87043,
+      87044,
+      87045,
+      87046,
+      87047,
+      87048,
+      87049,
+      87050,
+      87051,
+      87052,
+      87053,
+      87054,
+      87055,
+      87056,
+      87057,
+      87058,
+      87059,
+      87060,
+      87061,
+      87062,
+      87063,
+      87064,
+      87065,
+      87066,
+      87067,
+      87068,
+      87069,
+      87070,
+      87071,
+      87072,
+      87073,
+      87074,
+      87075,
+      87076,
+      87077,
+      87078,
+      87079,
+      87080,
+      87081,
+      87082,
+      87083,
+      87084,
+      87085,
+      87086,
+      87087,
+      87088,
+      87089,
+      87090,
+      87091,
+      87092,
+      87093,
+      87094,
+      87095
+    ]
+  },
+  "display_name": "Türkçenin Sınıfları",
+  "elapsed_seconds": 47.24845533299958,
+  "experiment": "Türkçenin Sınıfları",
+  "run_count": 384,
+  "state": "complete",
+  "summary": {
+    "aggregates": [
+      {
+        "accuracy": 0.31494140625,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 1935,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4112955729166667,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 2527,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.3035481770833333,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 1865,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4397786458333333,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 2702,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5716959635416666,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 7025,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7252604166666666,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 8912,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.558349609375,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 6861,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7503255208333334,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 9220,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": null,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": 0.49021768162393164,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 14683,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.6339810363247863,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 18989,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.47475961538461536,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 14220,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.6537793803418803,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 19582,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.3439127604166667,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 2113,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5621744791666666,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 3454,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.3447265625,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 2118,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.6490885416666666,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 3988,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5791829427083334,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 7117,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.814453125,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 10008,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5645345052083334,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 6937,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8439127604166666,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 10370,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": null,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": 0.5045739850427351,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 15113,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.7467948717948718,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 22368,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.4952590811965812,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 14834,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.7836872329059829,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 23473,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.423828125,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 2604,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.7351888020833334,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 4517,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4298502604166667,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 2641,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.9002278645833334,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 5531,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.6300455729166666,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 7742,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.9329427083333334,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 11464,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.6446126302083334,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 7921,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.96728515625,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 11886,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": null,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": 0.5675080128205128,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 16998,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.8860844017094017,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 26540,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.5769898504273504,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 17282,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.9458133012820513,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 28329,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.5105794270833334,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 3137,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.7942708333333334,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 4880,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.51513671875,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 3165,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.9860026041666666,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 6058,
+        "group": "nonce-abl",
+        "scenario": "regular",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.6936848958333334,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 8524,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.9573567708333334,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 11764,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7027994791666666,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 8636,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 12288,
+        "group": "nonce-combo",
+        "scenario": "regular",
+        "total": 12288
+      },
+      {
+        "accuracy": null,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 0,
+        "group": "held",
+        "scenario": "regular",
+        "total": 0
+      },
+      {
+        "accuracy": 0.635917467948718,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 19047,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.9252804487179487,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 27714,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.6419604700854701,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 19228,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.9959602029914529,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 29831,
+        "group": "known",
+        "scenario": "regular",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.3336588541666667,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 2050,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4085286458333333,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 2510,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.318359375,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 1956,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4401041666666667,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 2704,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4800618489583333,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 5899,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.669921875,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 8232,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.4763997395833333,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 5854,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.736328125,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 9048,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": null,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": 0.43599759615384615,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 13059,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.5943843482905983,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 17803,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.4286858974358974,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 12840,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.641426282051282,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 19212,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.34765625,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 2136,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5125325520833334,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 3149,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.34814453125,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 2139,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.6142578125,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 3774,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4839680989583333,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 5947,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7281901041666666,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 8948,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.495849609375,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 6093,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8046875,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 9888,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": null,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": 0.44367654914529914,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 13289,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.6731436965811965,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 20162,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.45252403846153844,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 13554,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.7450921474358975,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 22317,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.4114583333333333,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 2528,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.64697265625,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 3975,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.41650390625,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 2559,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.8160807291666666,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 5014,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5183919270833334,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 6370,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8197428385416666,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 10073,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5426432291666666,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 6668,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.90576171875,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 11130,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": null,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": 0.4887152777777778,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 14638,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.7813167735042735,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 23402,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.5072115384615384,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 15192,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.8784722222222222,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 26312,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.4775390625,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 2934,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.7013346354166666,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 4309,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4705403645833333,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 2891,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.90234375,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 5544,
+        "group": "nonce-abl",
+        "scenario": "noisy",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5345052083333334,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 6568,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8623046875,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 10596,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.561279296875,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 6897,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.940673828125,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 11559,
+        "group": "nonce-combo",
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": null,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": null,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 0,
+        "group": "held",
+        "scenario": "noisy",
+        "total": 0
+      },
+      {
+        "accuracy": 0.5210336538461539,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 15606,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.8314302884615384,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 24903,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.5380275106837606,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 16115,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.9291199252136753,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 27829,
+        "group": "known",
+        "scenario": "noisy",
+        "total": 29952
+      },
+      {
+        "accuracy": 0.3294270833333333,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 2024,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4176432291666667,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 2566,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.3175455729166667,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 1951,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4519856770833333,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 2777,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5303548177083334,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 6517,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.643310546875,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 7905,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5183919270833334,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 6370,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7578125,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 9312,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.2471131639722864,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 1284,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.2503849114703618,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 1301,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.24653579676674364,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 1281,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.6225943033102387,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 3235,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.4901034092745193,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 12133,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.6187590887057683,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 15318,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.4758846340281144,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 11781,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.659112942317014,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 16317,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.3649088541666667,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 2242,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5712890625,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 3510,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.3671875,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 2256,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.6744791666666666,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 4144,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5423177083333334,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 6664,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7257486979166666,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 8918,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5352376302083334,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 6577,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.855712890625,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 10515,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.2434565050038491,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 1265,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.26539645881447266,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 1379,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.21439568899153194,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 1114,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.7677059276366436,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 3989,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.5135320730328001,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 12713,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.7420827274196155,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 18371,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.5115123606398448,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 12663,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.7965341735336888,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 19719,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.4295247395833333,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 2639,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.69140625,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 4248,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4251302083333333,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 2612,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.9020182291666666,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 5542,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5782063802083334,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 7105,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.807861328125,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 9927,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.556396484375,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 6837,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.9825032552083334,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 12073,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.24422632794457275,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 1269,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.2363356428021555,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 1228,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.2251732101616628,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 1170,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.9355273287143957,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 4861,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.5688721925997738,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 14083,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.8674664727742769,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 21475,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.5563095815155922,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 13772,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.9587170786879948,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 23734,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.4933268229166667,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 3031,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.7390950520833334,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 4541,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4884440104166667,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 3001,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.97998046875,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 6021,
+        "group": "nonce-abl",
+        "scenario": "held-vowel",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.6197102864583334,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 7615,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.81298828125,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 9990,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.6048177083333334,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 7432,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 12288,
+        "group": "nonce-combo",
+        "scenario": "held-vowel",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.2526943802925327,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 1313,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.21247113163972287,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 1104,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.24923017705927636,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 1295,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.9905696689761355,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 5147,
+        "group": "held",
+        "scenario": "held-vowel",
+        "total": 5196
+      },
+      {
+        "accuracy": 0.62364679269672,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 15439,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.8940054936177089,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 22132,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.6116497010825659,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 15142,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.9943044110518662,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 24615,
+        "group": "known",
+        "scenario": "held-vowel",
+        "total": 24756
+      },
+      {
+        "accuracy": 0.3250325520833333,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 1997,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4222005208333333,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 2594,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.3121744791666667,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 1918,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4479166666666667,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 2752,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5860188802083334,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 7201,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.715576171875,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 8793,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.572509765625,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 7035,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7555338541666666,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 9284,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.49136939010356734,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 1281,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.5914844649021864,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 1542,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.4702723436900652,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 1226,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.6313770617568086,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 1646,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.49979886633753884,
+        "arm": "raw",
+        "budget": 2,
+        "correct": 13667,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.6268787712561712,
+        "arm": "induced",
+        "budget": 2,
+        "correct": 17142,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.4828670689339916,
+        "arm": "shuffled",
+        "budget": 2,
+        "correct": 13204,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.6563905650027427,
+        "arm": "oracle",
+        "budget": 2,
+        "correct": 17949,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.3541666666666667,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 2176,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5963541666666666,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 3664,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.3580729166666667,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 2200,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.7003580729166666,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 4303,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.591796875,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 7272,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8224283854166666,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 10106,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.6005045572916666,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 7379,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.87939453125,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 10806,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.49597238204833144,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 1293,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.6892980437284235,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 1797,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.4967395473724588,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 1295,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.8028385116992712,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 2093,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.5155604315231304,
+        "arm": "raw",
+        "budget": 4,
+        "correct": 14098,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.7630645456207716,
+        "arm": "induced",
+        "budget": 4,
+        "correct": 20866,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.521082464801609,
+        "arm": "shuffled",
+        "budget": 4,
+        "correct": 14249,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.8206619125982813,
+        "arm": "oracle",
+        "budget": 4,
+        "correct": 22441,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.4371744791666667,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 2686,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.7044270833333334,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 4328,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.4375,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 2688,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.86474609375,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 5313,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.644775390625,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 7923,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.89697265625,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 11022,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.6630045572916666,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 8147,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.9576822916666666,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 11768,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5473724587648638,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 1427,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.7410817031070196,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 1932,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.5538933640199463,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 1444,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.903337169159954,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 2355,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.5812397147558969,
+        "arm": "raw",
+        "budget": 8,
+        "correct": 15894,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.8529530078624977,
+        "arm": "induced",
+        "budget": 8,
+        "correct": 23324,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.590638142256354,
+        "arm": "shuffled",
+        "budget": 8,
+        "correct": 16151,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.9255074053757543,
+        "arm": "oracle",
+        "budget": 8,
+        "correct": 25308,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.51806640625,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 3183,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.7734375,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 4752,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.5203450520833334,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 3197,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.9822591145833334,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 6035,
+        "group": "nonce-abl",
+        "scenario": "held-final",
+        "total": 6144
+      },
+      {
+        "accuracy": 0.6997884114583334,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 8599,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.9246419270833334,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 11362,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7005208333333334,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 8608,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 12288,
+        "group": "nonce-combo",
+        "scenario": "held-final",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.602608362102033,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 1571,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.7518220176448025,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 1960,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.5945531261986958,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 1550,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.9911775987725355,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 2584,
+        "group": "held",
+        "scenario": "held-final",
+        "total": 2607
+      },
+      {
+        "accuracy": 0.6413238251965624,
+        "arm": "raw",
+        "budget": 16,
+        "correct": 17537,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.9014445053940391,
+        "arm": "induced",
+        "budget": 16,
+        "correct": 24650,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.6420186505759736,
+        "arm": "shuffled",
+        "budget": 16,
+        "correct": 17556,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      },
+      {
+        "accuracy": 0.994404827207899,
+        "arm": "oracle",
+        "budget": 16,
+        "correct": 27192,
+        "group": "known",
+        "scenario": "held-final",
+        "total": 27345
+      }
+    ],
+    "conclusion": "Ana ölçüt 8 ABL örneğinde yeni yapay köklerde doğruluk. Öğrenilen sınıflar ham ve karıştırılmış kontrollerden üstünse aktarım lehine kanıt; oracle karşılaştırması kalan boşluğu gösterir. Eksik sembollerde sınıf genellemesi ayrıca ölçülür. Bu yorum yalnızca tanımlı çekim üreticisi için geçerlidir.",
+    "paired_seed_bootstrap": [
+      {
+        "budget": 8,
+        "ci95": [
+          0.2916666666666667,
+          0.3307291666666667
+        ],
+        "comparison": "induced-minus-raw",
+        "difference": 0.3113606770833333,
+        "group": "nonce-abl",
+        "interpretation": "üstünlük sinyali",
+        "n_seeds": 96,
+        "scenario": "regular"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          0.2838541666666667,
+          0.3263346354166667
+        ],
+        "comparison": "induced-minus-shuffled",
+        "difference": 0.3053385416666667,
+        "group": "nonce-abl",
+        "interpretation": "üstünlük sinyali",
+        "n_seeds": 96,
+        "scenario": "regular"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          -0.18294270833333334,
+          -0.14794921875
+        ],
+        "comparison": "induced-minus-oracle",
+        "difference": -0.1650390625,
+        "group": "nonce-abl",
+        "interpretation": "geride kalma sinyali",
+        "n_seeds": 96,
+        "scenario": "regular"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          0.21223958333333334,
+          0.2589518229166667
+        ],
+        "comparison": "induced-minus-raw",
+        "difference": 0.23551432291666666,
+        "group": "nonce-abl",
+        "interpretation": "üstünlük sinyali",
+        "n_seeds": 96,
+        "scenario": "noisy"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          0.20703125,
+          0.2542317708333333
+        ],
+        "comparison": "induced-minus-shuffled",
+        "difference": 0.23046875,
+        "group": "nonce-abl",
+        "interpretation": "üstünlük sinyali",
+        "n_seeds": 96,
+        "scenario": "noisy"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          -0.19222005208333334,
+          -0.146484375
+        ],
+        "comparison": "induced-minus-oracle",
+        "difference": -0.16910807291666666,
+        "group": "nonce-abl",
+        "interpretation": "geride kalma sinyali",
+        "n_seeds": 96,
+        "scenario": "noisy"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          0.24625651041666666,
+          0.2775065104166667
+        ],
+        "comparison": "induced-minus-raw",
+        "difference": 0.2618815104166667,
+        "group": "nonce-abl",
+        "interpretation": "üstünlük sinyali",
+        "n_seeds": 96,
+        "scenario": "held-vowel"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          0.248046875,
+          0.2843424479166667
+        ],
+        "comparison": "induced-minus-shuffled",
+        "difference": 0.2662760416666667,
+        "group": "nonce-abl",
+        "interpretation": "üstünlük sinyali",
+        "n_seeds": 96,
+        "scenario": "held-vowel"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          -0.23291015625,
+          -0.18880208333333334
+        ],
+        "comparison": "induced-minus-oracle",
+        "difference": -0.21061197916666666,
+        "group": "nonce-abl",
+        "interpretation": "geride kalma sinyali",
+        "n_seeds": 96,
+        "scenario": "held-vowel"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          0.24723307291666666,
+          0.2872721354166667
+        ],
+        "comparison": "induced-minus-raw",
+        "difference": 0.2672526041666667,
+        "group": "nonce-abl",
+        "interpretation": "üstünlük sinyali",
+        "n_seeds": 96,
+        "scenario": "held-final"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          0.24527587890625,
+          0.2889038085937499
+        ],
+        "comparison": "induced-minus-shuffled",
+        "difference": 0.2669270833333333,
+        "group": "nonce-abl",
+        "interpretation": "üstünlük sinyali",
+        "n_seeds": 96,
+        "scenario": "held-final"
+      },
+      {
+        "budget": 8,
+        "ci95": [
+          -0.17969156901041666,
+          -0.1416015625
+        ],
+        "comparison": "induced-minus-oracle",
+        "difference": -0.16031901041666666,
+        "group": "nonce-abl",
+        "interpretation": "geride kalma sinyali",
+        "n_seeds": 96,
+        "scenario": "held-final"
+      }
+    ]
+  },
+  "version": "turkcenin-siniflari-1"
+}

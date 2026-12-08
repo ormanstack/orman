@@ -1,0 +1,13 @@
+{
+  "config": {
+    "eval_every": 5,
+    "seeds": [
+      42
+    ],
+    "smoke": true,
+    "steps": 10
+  },
+  "run_count": 5,
+  "state": "complete",
+  "version": "learning-micro-03-v2"
+}

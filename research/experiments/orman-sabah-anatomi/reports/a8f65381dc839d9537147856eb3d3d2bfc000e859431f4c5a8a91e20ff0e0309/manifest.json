@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-sabah-anatomi.json",
+  "kind": "report",
+  "name": "orman-sabah-anatomi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-sabah-anatomi/reports/a8f65381dc839d9537147856eb3d3d2bfc000e859431f4c5a8a91e20ff0e0309/part-0001.gz",
+      "sha256": "9d1a83387049f5eead34e0813854c163e204706d20ccb0632266ad043b5d5d7d",
+      "size": 1304921
+    }
+  ],
+  "schema": 1,
+  "sha256": "a8f65381dc839d9537147856eb3d3d2bfc000e859431f4c5a8a91e20ff0e0309",
+  "size": 9236557
+}

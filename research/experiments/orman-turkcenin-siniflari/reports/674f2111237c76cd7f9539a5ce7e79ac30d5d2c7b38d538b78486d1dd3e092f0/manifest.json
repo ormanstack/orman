@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-turkcenin-siniflari.json",
+  "kind": "report",
+  "name": "orman-turkcenin-siniflari.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkcenin-siniflari/reports/674f2111237c76cd7f9539a5ce7e79ac30d5d2c7b38d538b78486d1dd3e092f0/part-0001.gz",
+      "sha256": "b33e062632745a39a1db410bda3da9ad6b4d1850871df2af2f447e1f144752a3",
+      "size": 7856562
+    }
+  ],
+  "schema": 1,
+  "sha256": "674f2111237c76cd7f9539a5ce7e79ac30d5d2c7b38d538b78486d1dd3e092f0",
+  "size": 62634957
+}

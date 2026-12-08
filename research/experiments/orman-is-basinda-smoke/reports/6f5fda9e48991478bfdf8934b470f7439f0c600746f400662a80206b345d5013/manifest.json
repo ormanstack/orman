@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-is-basinda-smoke.json",
+  "kind": "report",
+  "name": "orman-is-basinda-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-is-basinda-smoke/reports/6f5fda9e48991478bfdf8934b470f7439f0c600746f400662a80206b345d5013/part-0001.gz",
+      "sha256": "5607628173114d7052f54a773a42979ea0b92784d230593d6d97d5377079e464",
+      "size": 4293
+    }
+  ],
+  "schema": 1,
+  "sha256": "6f5fda9e48991478bfdf8934b470f7439f0c600746f400662a80206b345d5013",
+  "size": 40065
+}

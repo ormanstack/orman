@@ -1,0 +1,25 @@
+{
+  "config": {
+    "actual_optimizer_steps": 27600,
+    "batch": 32,
+    "pretrain_steps": [
+      0,
+      400,
+      1500,
+      3000
+    ],
+    "progress_slots_per_run": 3400,
+    "seeds": [
+      42,
+      137,
+      271,
+      509
+    ],
+    "source_reference_threshold": 0.9,
+    "target_steps": 400
+  },
+  "display_name": "Anahtarların Dansı — Sembol Köprüsü / Ana araştırma",
+  "run_count": 20,
+  "state": "complete",
+  "version": "anahtarlarin-dansi-02-ana"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-foundations.json",
+  "kind": "report",
+  "name": "orman-grow-foundations.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-foundations/reports/4c0c86d59f3d307837dd38a2e19eff84ae0e8682d90291af483514126ca1200b/part-0001.gz",
+      "sha256": "ba9d8a0a706796dc44e40803b47271595766fc2b1b18aaa366a5bf0fb1e5f7b2",
+      "size": 3544113
+    }
+  ],
+  "schema": 1,
+  "sha256": "4c0c86d59f3d307837dd38a2e19eff84ae0e8682d90291af483514126ca1200b",
+  "size": 46333239
+}

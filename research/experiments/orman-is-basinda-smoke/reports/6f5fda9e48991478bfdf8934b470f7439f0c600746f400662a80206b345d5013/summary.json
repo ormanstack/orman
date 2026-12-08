@@ -1,0 +1,11 @@
+{
+  "config": {
+    "batch": 32,
+    "seed": 42,
+    "steps": 240
+  },
+  "display_name": "İş Başında — İlk Alet Çantası",
+  "run_count": 2,
+  "state": "complete",
+  "version": "is-basinda-smoke"
+}

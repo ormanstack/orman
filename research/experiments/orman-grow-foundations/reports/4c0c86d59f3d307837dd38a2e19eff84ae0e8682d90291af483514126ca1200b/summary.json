@@ -1,0 +1,246 @@
+{
+  "config": {
+    "bank_seed": 2026120684,
+    "batch": 8,
+    "held_groups": {
+      "color": 72,
+      "location": 72,
+      "new_colors": 72,
+      "new_names": 72,
+      "pair": 72,
+      "status": 72,
+      "triple": 72
+    },
+    "limitations": "Fresh worlds in same synthetic template family. Gold route only separate control; taught router gets axis labels during training only, not inference. Three pair types trained in mixed branch; triple never trained. Supplied subquestions and logical intersection are diagnostic only, not learned decomposition. Replay equal total updates, fewer new lessons as old fraction grows. Old/new pools share training worlds, not held worlds. Adaptive schedule uses dev accuracy only, not self-generated questions or held labels; 2 pair examples per batch in both curricula. All stages reset optimizer, exact parent weights verified. No true autonomous Grow, no real devices, no natural Turkish transfer. Confidence min absolute decision logit is heuristic, not probability; threshold chosen on development only. Fixed zero threshold primary. Technical pilot uses training batch only.",
+    "plan": [
+      {
+        "id": "shared",
+        "kind": "single",
+        "label": "Mimari · Ortak Oda",
+        "mode": "shared",
+        "parent": null,
+        "replay": 0,
+        "weight": 0
+      },
+      {
+        "id": "guided",
+        "kind": "single",
+        "label": "Mimari · Hazır Yön",
+        "mode": "separate",
+        "parent": null,
+        "replay": 0,
+        "weight": 0
+      },
+      {
+        "id": "free",
+        "kind": "single",
+        "label": "Mimari · Serbest Yön",
+        "mode": "learned",
+        "parent": null,
+        "replay": 0,
+        "weight": 0
+      },
+      {
+        "id": "weak",
+        "kind": "single",
+        "label": "Mimari · Hafif Rehber",
+        "mode": "learned",
+        "parent": null,
+        "replay": 0,
+        "weight": 0.1
+      },
+      {
+        "id": "taught",
+        "kind": "single",
+        "label": "Mimari · Öğretilen Yön",
+        "mode": "learned",
+        "parent": null,
+        "replay": 0,
+        "weight": 0.5
+      },
+      {
+        "id": "strong",
+        "kind": "single",
+        "label": "Mimari · Güçlü Rehber",
+        "mode": "learned",
+        "parent": null,
+        "replay": 0,
+        "weight": 1.0
+      },
+      {
+        "id": "guided-single",
+        "kind": "single",
+        "label": "Birleştirme · Hazır Yön · Tekil Ders",
+        "mode": "separate",
+        "parent": "guided",
+        "replay": 0,
+        "weight": 0
+      },
+      {
+        "id": "guided-mixed",
+        "kind": "mixed",
+        "label": "Birleştirme · Hazır Yön · İkili Ders",
+        "mode": "separate",
+        "parent": "guided",
+        "replay": 0,
+        "weight": 0
+      },
+      {
+        "id": "taught-single",
+        "kind": "single",
+        "label": "Birleştirme · Öğretilen Yön · Tekil Ders",
+        "mode": "learned",
+        "parent": "taught",
+        "replay": 0,
+        "weight": 0.5
+      },
+      {
+        "id": "taught-mixed",
+        "kind": "mixed",
+        "label": "Birleştirme · Öğretilen Yön · İkili Ders",
+        "mode": "learned",
+        "parent": "taught",
+        "replay": 0,
+        "weight": 0.5
+      },
+      {
+        "id": "guided-old",
+        "kind": "old",
+        "label": "Hafıza · Hazır Yön · Eski Dersler",
+        "mode": "separate",
+        "parent": null,
+        "replay": 0,
+        "weight": 0
+      },
+      {
+        "id": "guided-old-0",
+        "kind": "replay",
+        "label": "Hafıza · Hazır Yön · %0",
+        "mode": "separate",
+        "parent": "guided-old",
+        "replay": 0,
+        "weight": 0
+      },
+      {
+        "id": "guided-old-1",
+        "kind": "replay",
+        "label": "Hafıza · Hazır Yön · %12,5",
+        "mode": "separate",
+        "parent": "guided-old",
+        "replay": 1,
+        "weight": 0
+      },
+      {
+        "id": "guided-old-2",
+        "kind": "replay",
+        "label": "Hafıza · Hazır Yön · %25",
+        "mode": "separate",
+        "parent": "guided-old",
+        "replay": 2,
+        "weight": 0
+      },
+      {
+        "id": "guided-old-4",
+        "kind": "replay",
+        "label": "Hafıza · Hazır Yön · %50",
+        "mode": "separate",
+        "parent": "guided-old",
+        "replay": 4,
+        "weight": 0
+      },
+      {
+        "id": "taught-old",
+        "kind": "old",
+        "label": "Hafıza · Öğretilen Yön · Eski Dersler",
+        "mode": "learned",
+        "parent": null,
+        "replay": 0,
+        "weight": 0.5
+      },
+      {
+        "id": "taught-old-0",
+        "kind": "replay",
+        "label": "Hafıza · Öğretilen Yön · %0",
+        "mode": "learned",
+        "parent": "taught-old",
+        "replay": 0,
+        "weight": 0.5
+      },
+      {
+        "id": "taught-old-1",
+        "kind": "replay",
+        "label": "Hafıza · Öğretilen Yön · %12,5",
+        "mode": "learned",
+        "parent": "taught-old",
+        "replay": 1,
+        "weight": 0.5
+      },
+      {
+        "id": "taught-old-2",
+        "kind": "replay",
+        "label": "Hafıza · Öğretilen Yön · %25",
+        "mode": "learned",
+        "parent": "taught-old",
+        "replay": 2,
+        "weight": 0.5
+      },
+      {
+        "id": "taught-old-4",
+        "kind": "replay",
+        "label": "Hafıza · Öğretilen Yön · %50",
+        "mode": "learned",
+        "parent": "taught-old",
+        "replay": 4,
+        "weight": 0.5
+      },
+      {
+        "id": "guided-uniform",
+        "kind": "uniform",
+        "label": "Grow Provası · Hazır Yön · Eşit Ders",
+        "mode": "separate",
+        "parent": "guided-mixed",
+        "replay": 0,
+        "weight": 0
+      },
+      {
+        "id": "guided-adaptive",
+        "kind": "adaptive",
+        "label": "Grow Provası · Hazır Yön · Eksik Odaklı",
+        "mode": "separate",
+        "parent": "guided-mixed",
+        "replay": 0,
+        "weight": 0
+      },
+      {
+        "id": "taught-uniform",
+        "kind": "uniform",
+        "label": "Grow Provası · Öğretilen Yön · Eşit Ders",
+        "mode": "learned",
+        "parent": "taught-mixed",
+        "replay": 0,
+        "weight": 0.5
+      },
+      {
+        "id": "taught-adaptive",
+        "kind": "adaptive",
+        "label": "Grow Provası · Öğretilen Yön · Eksik Odaklı",
+        "mode": "learned",
+        "parent": "taught-mixed",
+        "replay": 0,
+        "weight": 0.5
+      }
+    ],
+    "planned_examples": 5184000,
+    "planned_runs": 72,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 9000
+  },
+  "display_name": "Grow Temelleri · Gece Vardiyası",
+  "run_count": 72,
+  "state": "complete",
+  "version": "grow-foundations-1"
+}

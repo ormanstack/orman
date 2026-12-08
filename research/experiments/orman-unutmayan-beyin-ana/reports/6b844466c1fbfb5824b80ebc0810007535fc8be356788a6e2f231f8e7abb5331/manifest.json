@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-unutmayan-beyin-ana.json",
+  "kind": "report",
+  "name": "orman-unutmayan-beyin-ana.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-unutmayan-beyin-ana/reports/6b844466c1fbfb5824b80ebc0810007535fc8be356788a6e2f231f8e7abb5331/part-0001.gz",
+      "sha256": "aea455723176be169ac9a1cade99bd4245a4b750964fe2d5a032e9555efd93cb",
+      "size": 91158
+    }
+  ],
+  "schema": 1,
+  "sha256": "6b844466c1fbfb5824b80ebc0810007535fc8be356788a6e2f231f8e7abb5331",
+  "size": 752695
+}

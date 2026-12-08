@@ -1,0 +1,19 @@
+{
+  "config": {
+    "actual_optimizer_steps": 10400,
+    "extra_replay_batch": 8,
+    "new_batch": 32,
+    "pretrain_steps": 600,
+    "seeds": [
+      42,
+      137,
+      271,
+      509
+    ],
+    "target_steps": 400
+  },
+  "display_name": "Unutmayan Beyin — Hatırlayan Ahraz",
+  "run_count": 20,
+  "state": "complete",
+  "version": "unutmayan-beyin-ana"
+}

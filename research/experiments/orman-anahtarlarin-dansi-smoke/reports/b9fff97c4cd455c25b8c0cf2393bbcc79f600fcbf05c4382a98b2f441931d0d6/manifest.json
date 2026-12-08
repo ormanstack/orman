@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-anahtarlarin-dansi-smoke.json",
+  "kind": "report",
+  "name": "orman-anahtarlarin-dansi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anahtarlarin-dansi-smoke/reports/b9fff97c4cd455c25b8c0cf2393bbcc79f600fcbf05c4382a98b2f441931d0d6/part-0001.gz",
+      "sha256": "75cc5a8e5e9f2ed8a938d11ee9d914c55a7275cb768617287cce8d4589f228b7",
+      "size": 3991
+    }
+  ],
+  "schema": 1,
+  "sha256": "b9fff97c4cd455c25b8c0cf2393bbcc79f600fcbf05c4382a98b2f441931d0d6",
+  "size": 25189
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-transfer-proof.json",
+  "kind": "report",
+  "name": "orman-living-transfer-proof.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-transfer-proof/reports/5c15ccd784c9071c35aca8a4798170a878fec77da749a65b19290bba0cfdac20/part-0001.gz",
+      "sha256": "9474519b2bb4b1d9b43d11356f718c3f433f9df527518113d8d572e43bb91ad9",
+      "size": 263798
+    }
+  ],
+  "schema": 1,
+  "sha256": "5c15ccd784c9071c35aca8a4798170a878fec77da749a65b19290bba0cfdac20",
+  "size": 6855656
+}

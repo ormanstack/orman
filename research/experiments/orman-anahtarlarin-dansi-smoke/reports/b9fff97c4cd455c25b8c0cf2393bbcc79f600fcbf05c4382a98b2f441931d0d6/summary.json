@@ -1,0 +1,13 @@
+{
+  "config": {
+    "batch": 32,
+    "pretrain_steps": 400,
+    "seed": 42,
+    "source_gate": 0.9,
+    "target_steps": 160
+  },
+  "display_name": "Anahtarların Dansı — Sembol Köprüsü",
+  "run_count": 3,
+  "state": "complete",
+  "version": "anahtarlarin-dansi-01-smoke"
+}

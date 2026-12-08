@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-anahtarlarin-dansi-2-ana.json",
+  "kind": "report",
+  "name": "orman-anahtarlarin-dansi-2-ana.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anahtarlarin-dansi-2-ana/reports/2e0b8f324eda19362ddf4057bfdeb826071753543c708fa6688ebd0d7cd5627e/part-0001.gz",
+      "sha256": "9f85705d0e0de0d6d0aba59958601127f8a4220faae1088338e9ccfa7c082d1a",
+      "size": 54168
+    }
+  ],
+  "schema": 1,
+  "sha256": "2e0b8f324eda19362ddf4057bfdeb826071753543c708fa6688ebd0d7cd5627e",
+  "size": 452487
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-bicimden-anlama.json",
+  "kind": "report",
+  "name": "orman-bicimden-anlama.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bicimden-anlama/reports/4ea4b1a32e562f0fa8915364310b7d6e3177d8c81563f3fe117c706be967dacc/part-0001.gz",
+      "sha256": "3b1fa0fe9fd9fc401bc125e0da5587ba2a318e40fa6bde38f433ff9936b897fb",
+      "size": 6253990
+    }
+  ],
+  "schema": 1,
+  "sha256": "4ea4b1a32e562f0fa8915364310b7d6e3177d8c81563f3fe117c706be967dacc",
+  "size": 21309477
+}
