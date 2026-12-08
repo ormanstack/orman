@@ -1,0 +1,158 @@
+{
+  "config": {
+    "checkpoints": [
+      0,
+      2,
+      4,
+      8,
+      16,
+      24
+    ],
+    "devices": [
+      "avize",
+      "kitaplık",
+      "akvaryum",
+      "televizyon"
+    ],
+    "hypotheses": 17280,
+    "limitations": [
+      "Controlled artificial vocabulary in Turkish command shells, with explicit two-token command boundaries and vocabulary group membership, no natural language understanding claim. Alias mappings are randomly chosen per seed; before/after physical states are observed, not role or operation labels. Four of six predefined operators, unique mapping prior; outside-family includes an indistinguishable-at-training-state operator.",
+      "Independent state-grounding subexperiment is a separate RNG world with explicit device and verb slots. Chain uses inferred lexical hypothesis posterior, never truth labels, for composition and revision. Composition grammar (execute in presented order) is given, not learned. Revision uses supplied context boundary; no autonomous change detection claim.",
+      "Training observations only use initial levels 0–2 and 12/16 token pairs. All final single-command probes use four held-out pairs or an initial level 3; development probes use separately sampled held-out pair/state tuples. Source error channel is supplied (uniform replacement of entire state); no reliability learning claim. Active and passive use same candidate shortlist budget and observation count; active compute larger. Oracle-role only restricts orientation, not alias labels.",
+      "Primary contrasts: active versus passive at 8 observations on held-out pairs, forward versus reversed composition on order-sensitive cases, adaptive versus fresh at 8 new observations in changed worlds. Cluster by 64 seeds across conditions, compare paired differences and intervals. No final feedback or hyperparameter tuning; independent natural corpus absent.",
+      "Grounding knowledge, composition, and contextual revision are measured separately. Revision baseline frozen old posterior, fresh, and fixed strong prior and fixed-weight mixture share new observations; adaptive mixture is Bayesian updating of a 50:50 old/fresh prior, not a separate learned gate. Prior structure and operation vocabulary are supplied, not discovered."
+    ],
+    "ops": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        3
+      ]
+    ],
+    "revision_checkpoints": [
+      0,
+      2,
+      4,
+      8,
+      16
+    ],
+    "scenarios": [
+      "clean-stable",
+      "noisy-stable",
+      "noisy-change",
+      "outside-change"
+    ],
+    "seeds": [
+      56001,
+      56002,
+      56003,
+      56004,
+      56005,
+      56006,
+      56007,
+      56008,
+      56009,
+      56010,
+      56011,
+      56012,
+      56013,
+      56014,
+      56015,
+      56016,
+      56017,
+      56018,
+      56019,
+      56020,
+      56021,
+      56022,
+      56023,
+      56024,
+      56025,
+      56026,
+      56027,
+      56028,
+      56029,
+      56030,
+      56031,
+      56032,
+      56033,
+      56034,
+      56035,
+      56036,
+      56037,
+      56038,
+      56039,
+      56040,
+      56041,
+      56042,
+      56043,
+      56044,
+      56045,
+      56046,
+      56047,
+      56048,
+      56049,
+      56050,
+      56051,
+      56052,
+      56053,
+      56054,
+      56055,
+      56056,
+      56057,
+      56058,
+      56059,
+      56060,
+      56061,
+      56062,
+      56063,
+      56064
+    ],
+    "words": [
+      "zef",
+      "nup",
+      "miv",
+      "töş",
+      "ral",
+      "pük",
+      "gev",
+      "sün"
+    ]
+  },
+  "elapsed_seconds": 383.19732887501596,
+  "experiment": "Gündüz Vardiyası · Anlamın Dayanağı",
+  "run_count": 256,
+  "state": "complete",
+  "version": "gunduz-vardiyasi-1"
+}

@@ -1,0 +1,21 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kanitin-kaniti.json",
+  "kind": "report",
+  "name": "orman-kanitin-kaniti.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-kaniti/reports/726e29dc267758682e53954dd725e192d6c809f37aa7591ed1d334c70395d53e/part-0001.bin",
+      "sha256": "da3cabde03b25f45b7024933a18b0161b31952cc3e595336bddd2219147c3276",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-kanitin-kaniti/reports/726e29dc267758682e53954dd725e192d6c809f37aa7591ed1d334c70395d53e/part-0002.bin",
+      "sha256": "ae76433bddd17c1ae5a95f0f2dd3f2400d4dc5ecc939fe897e978de549e23f8b",
+      "size": 3650937
+    }
+  ],
+  "schema": 1,
+  "sha256": "726e29dc267758682e53954dd725e192d6c809f37aa7591ed1d334c70395d53e",
+  "size": 60472466
+}

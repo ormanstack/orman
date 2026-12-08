@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-experience-discovery.json",
+  "kind": "report",
+  "name": "orman-experience-discovery.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-experience-discovery/reports/d7dc2212b0d4006c0f8056f01598b9d9a42b524dbf81220a4b4a8b9737447da6/part-0001.gz",
+      "sha256": "c9dd4fe86c41a70f282f726617892c86286467654a29d2f4618e32cb9b948b30",
+      "size": 85826
+    }
+  ],
+  "schema": 1,
+  "sha256": "d7dc2212b0d4006c0f8056f01598b9d9a42b524dbf81220a4b4a8b9737447da6",
+  "size": 775815
+}

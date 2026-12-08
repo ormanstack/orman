@@ -1,0 +1,455 @@
+{
+  "config": {
+    "limitations": "Tek iddia için sentetik rapor grafiği. Doğrulanmış dış köken kimlikleri ve kopyalama bağları hazır; gerçek kaynak tespiti, anlamsal eşdeğerlik, çıkarım doğruluğu, model eğitimi ve üretim Brain yok. Bir kökenin onayı doğruluğu garanti etmez. Aynı dünyadaki olaylar bağımsız değildir. Eşikler önceden sabit; gizli gerçek yalnız puanlamada.",
+    "methods": [
+      "raw_votes",
+      "declared_votes",
+      "grounded_majority",
+      "grounded_strict"
+    ],
+    "planned_runs": 144,
+    "scenarios": [
+      "independent",
+      "copy_flood",
+      "self_loop",
+      "mutual_loop",
+      "grounded_loop",
+      "mixed_synthesis",
+      "unknown_lineage",
+      "withdrawal",
+      "declared_alias",
+      "shared_error",
+      "indistinguishable",
+      "conflict"
+    ],
+    "seeds": [
+      5301,
+      5302,
+      5303,
+      5304,
+      5305,
+      5306,
+      5307,
+      5308,
+      5309,
+      5310,
+      5311,
+      5312
+    ],
+    "steps": 40
+  },
+  "display_name": "Bilginin Soy Ağacı",
+  "run_count": 144,
+  "state": "complete",
+  "summary": {
+    "conflict": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      },
+      "grounded_majority": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 480,
+        "correct": 0,
+        "coverage": 0.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      }
+    },
+    "copy_flood": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      },
+      "grounded_majority": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 480,
+        "correct": 0,
+        "coverage": 0.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      }
+    },
+    "declared_alias": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      },
+      "grounded_majority": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 480,
+        "correct": 0,
+        "coverage": 0.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      }
+    },
+    "grounded_loop": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_majority": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 480,
+        "correct": 0,
+        "coverage": 0.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      }
+    },
+    "independent": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_majority": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      }
+    },
+    "indistinguishable": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 960,
+        "wrong": 480,
+        "wrong_rate": 0.5
+      },
+      "grounded_majority": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 960,
+        "wrong": 480,
+        "wrong_rate": 0.5
+      },
+      "grounded_strict": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 960,
+        "wrong": 480,
+        "wrong_rate": 0.5
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 960,
+        "wrong": 480,
+        "wrong_rate": 0.5
+      }
+    },
+    "mixed_synthesis": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_majority": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      }
+    },
+    "mutual_loop": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      },
+      "grounded_majority": {
+        "abstain": 480,
+        "correct": 0,
+        "coverage": 0.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 480,
+        "correct": 0,
+        "coverage": 0.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      }
+    },
+    "self_loop": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      },
+      "grounded_majority": {
+        "abstain": 480,
+        "correct": 0,
+        "coverage": 0.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 480,
+        "correct": 0,
+        "coverage": 0.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      }
+    },
+    "shared_error": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      },
+      "grounded_majority": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      },
+      "grounded_strict": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      }
+    },
+    "unknown_lineage": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      },
+      "grounded_majority": {
+        "abstain": 0,
+        "correct": 480,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 480,
+        "correct": 0,
+        "coverage": 0.0,
+        "total": 480,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 0,
+        "coverage": 1.0,
+        "total": 480,
+        "wrong": 480,
+        "wrong_rate": 1.0
+      }
+    },
+    "withdrawal": {
+      "declared_votes": {
+        "abstain": 0,
+        "correct": 1920,
+        "coverage": 1.0,
+        "total": 1920,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_majority": {
+        "abstain": 480,
+        "correct": 1440,
+        "coverage": 0.75,
+        "total": 1920,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "grounded_strict": {
+        "abstain": 960,
+        "correct": 960,
+        "coverage": 0.5,
+        "total": 1920,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      },
+      "raw_votes": {
+        "abstain": 0,
+        "correct": 1920,
+        "coverage": 1.0,
+        "total": 1920,
+        "wrong": 0,
+        "wrong_rate": 0.0
+      }
+    }
+  },
+  "version": "knowledge-lineage-1"
+}

@@ -1,0 +1,198 @@
+{
+  "config": {
+    "batch": 64,
+    "eval_per_level": 512,
+    "levels": {
+      "easy": 0.05,
+      "hard": 1.0,
+      "normal": 0.35
+    },
+    "limitations": "Sentetik CPU NumPy; görev aileleri önceden tanımlı. Tüm teşhis yöntemleri aynı kısa probu paylaşır, maliyet üstünlüğü ölçülmez. Uzun prob teşhis kararlarından sonra yapılır, yalnız karşılaştırma amaçlıdır. Kararlar sabit eşikli; eşli alt sınırlar yaklaşık, çoklu sınama düzeltmesi yok. Güven skoru kalibre değil. Kaynak denetimi bağımsız doğru etiket sağlayıcısına erişim varsayar. Gizli bilgi ve rastgele etiket gözlenen girdiden ayırt edilemez; ikisi de kanıt yetersiz. Zayıf sinyal kısmen öğrenilebilir; kısa başarısızlık öğrenilemezlik kanıtı değildir. Gerçek Türkçe, ön koşul keşfi, kapasite teşhisi ve kalıcı commit kapsam dışı.",
+    "long_steps": 96,
+    "methods": {
+      "combined": "Birleşik Kanıt",
+      "confidence": "Tek Skor",
+      "ladder": "Zorluk Merdiveni",
+      "probe": "Kısa Deneme",
+      "verified": "Kaynaklı Teşhis"
+    },
+    "planned_runs": 10,
+    "reference_classes": {
+      "defer": "Kanıt yetersiz",
+      "learn": "Öğrenme kanıtı",
+      "source": "Kaynak çelişkisi"
+    },
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71,
+      89,
+      101,
+      113,
+      127,
+      149
+    ],
+    "short_steps": 16,
+    "source_sample": 128,
+    "splits": {
+      "audit": 4,
+      "development": 2,
+      "source_check": 3,
+      "train": 10
+    },
+    "steps": 768,
+    "tasks": [
+      "Doğrusal",
+      "Çarpım",
+      "Üçlü Etkileşim",
+      "Zayıf Sinyal",
+      "Rastgele Etiket",
+      "Gizli Bilgi",
+      "Ters Etiket",
+      "Karışık Etiket"
+    ]
+  },
+  "display_name": "Teşhis Operasyonu · Grow Smoke",
+  "run_count": 10,
+  "state": "complete",
+  "summary": {
+    "combined": {
+      "confusion": {
+        "defer": {
+          "defer": 20,
+          "learn": 0,
+          "source": 0
+        },
+        "learn": {
+          "defer": 21,
+          "learn": 19,
+          "source": 0
+        },
+        "source": {
+          "defer": 10,
+          "learn": 10,
+          "source": 0
+        }
+      },
+      "correct": 39,
+      "learnable_detected": 19,
+      "learnable_total": 40,
+      "source_detected": 0,
+      "source_total": 20,
+      "total": 80,
+      "unobservable_false_learn": 0,
+      "unobservable_total": 20
+    },
+    "confidence": {
+      "confusion": {
+        "defer": {
+          "defer": 20,
+          "learn": 0,
+          "source": 0
+        },
+        "learn": {
+          "defer": 21,
+          "learn": 19,
+          "source": 0
+        },
+        "source": {
+          "defer": 5,
+          "learn": 15,
+          "source": 0
+        }
+      },
+      "correct": 39,
+      "learnable_detected": 19,
+      "learnable_total": 40,
+      "source_detected": 0,
+      "source_total": 20,
+      "total": 80,
+      "unobservable_false_learn": 0,
+      "unobservable_total": 20
+    },
+    "ladder": {
+      "confusion": {
+        "defer": {
+          "defer": 20,
+          "learn": 0,
+          "source": 0
+        },
+        "learn": {
+          "defer": 21,
+          "learn": 19,
+          "source": 0
+        },
+        "source": {
+          "defer": 10,
+          "learn": 10,
+          "source": 0
+        }
+      },
+      "correct": 39,
+      "learnable_detected": 19,
+      "learnable_total": 40,
+      "source_detected": 0,
+      "source_total": 20,
+      "total": 80,
+      "unobservable_false_learn": 0,
+      "unobservable_total": 20
+    },
+    "probe": {
+      "confusion": {
+        "defer": {
+          "defer": 20,
+          "learn": 0,
+          "source": 0
+        },
+        "learn": {
+          "defer": 21,
+          "learn": 19,
+          "source": 0
+        },
+        "source": {
+          "defer": 10,
+          "learn": 10,
+          "source": 0
+        }
+      },
+      "correct": 39,
+      "learnable_detected": 19,
+      "learnable_total": 40,
+      "source_detected": 0,
+      "source_total": 20,
+      "total": 80,
+      "unobservable_false_learn": 0,
+      "unobservable_total": 20
+    },
+    "verified": {
+      "confusion": {
+        "defer": {
+          "defer": 20,
+          "learn": 0,
+          "source": 0
+        },
+        "learn": {
+          "defer": 21,
+          "learn": 19,
+          "source": 0
+        },
+        "source": {
+          "defer": 0,
+          "learn": 0,
+          "source": 20
+        }
+      },
+      "correct": 59,
+      "learnable_detected": 19,
+      "learnable_total": 40,
+      "source_detected": 20,
+      "source_total": 20,
+      "total": 80,
+      "unobservable_false_learn": 0,
+      "unobservable_total": 20
+    }
+  },
+  "version": "grow-diagnosis-1"
+}

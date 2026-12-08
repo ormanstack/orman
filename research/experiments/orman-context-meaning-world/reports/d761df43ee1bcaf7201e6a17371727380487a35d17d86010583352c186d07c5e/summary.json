@@ -1,0 +1,50 @@
+{
+  "config": {
+    "arms": {
+      "A": [
+        false,
+        false
+      ],
+      "B": [
+        true,
+        false
+      ],
+      "C": [
+        false,
+        true
+      ],
+      "D": [
+        true,
+        true
+      ]
+    },
+    "bank_seed": 2026120609,
+    "batch": 8,
+    "eval_arity": [
+      0,
+      1,
+      2,
+      3,
+      5
+    ],
+    "limitations": "Source phrasing only; questions identical in style across arms. Single-property worlds have four entities; multi-property worlds two. Null is untrained diagnostic. All group questions specify source order. No morphology generation. Legacy human/atom replay common to all arms.",
+    "natural_steps": 2700,
+    "planned_examples": 527040,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5490,
+    "train_arity": [
+      1,
+      2
+    ]
+  },
+  "display_name": "Anlamın Dünyası",
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-world-1"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-diagnosis.json",
+  "kind": "report",
+  "name": "orman-grow-diagnosis.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-diagnosis/reports/729f1028256895dd83edc9d161c9b44f43fa0acce9e5f51a5b94500cca00e932/part-0001.gz",
+      "sha256": "357cc1f46ef6d422ac5b90b88ebbfa1996c3e4226d4e222e9c8e8c73559af866",
+      "size": 50197
+    }
+  ],
+  "schema": 1,
+  "sha256": "729f1028256895dd83edc9d161c9b44f43fa0acce9e5f51a5b94500cca00e932",
+  "size": 352416
+}

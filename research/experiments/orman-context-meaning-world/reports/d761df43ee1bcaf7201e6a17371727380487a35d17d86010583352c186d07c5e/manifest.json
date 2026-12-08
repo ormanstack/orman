@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-world.json",
+  "kind": "report",
+  "name": "orman-context-meaning-world.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-world/reports/d761df43ee1bcaf7201e6a17371727380487a35d17d86010583352c186d07c5e/part-0001.gz",
+      "sha256": "f4fbd5f4349b3cf73972d8e1782ee306d5b6e9c65734c6336c9e4501288e2b7a",
+      "size": 1489769
+    }
+  ],
+  "schema": 1,
+  "sha256": "d761df43ee1bcaf7201e6a17371727380487a35d17d86010583352c186d07c5e",
+  "size": 42110440
+}

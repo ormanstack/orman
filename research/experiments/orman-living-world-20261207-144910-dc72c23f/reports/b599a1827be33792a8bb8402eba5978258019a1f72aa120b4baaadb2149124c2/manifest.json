@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-world-20261207-144910-dc72c23f.json",
+  "kind": "report",
+  "name": "orman-living-world-20261207-144910-dc72c23f.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-world-20261207-144910-dc72c23f/reports/b599a1827be33792a8bb8402eba5978258019a1f72aa120b4baaadb2149124c2/part-0001.gz",
+      "sha256": "9abea638ea0ac590a2d42b69f44c536495364e2442729eb73ea5d70961eb719b",
+      "size": 189665
+    }
+  ],
+  "schema": 1,
+  "sha256": "b599a1827be33792a8bb8402eba5978258019a1f72aa120b4baaadb2149124c2",
+  "size": 3718249
+}

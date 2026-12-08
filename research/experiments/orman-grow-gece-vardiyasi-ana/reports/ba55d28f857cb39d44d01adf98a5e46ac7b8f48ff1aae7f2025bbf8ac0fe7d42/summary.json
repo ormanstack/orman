@@ -1,0 +1,103 @@
+{
+  "config": {
+    "adaptive_interval": 600,
+    "adaptive_warmup": 1200,
+    "arms": [
+      "48 — Eski dersler",
+      "48 — Karma aileler",
+      "96 — Eski dersler",
+      "96 — Karma aileler",
+      "160 — Eski dersler",
+      "160 — Karma aileler",
+      "320 — Eski dersler",
+      "320 — Karma aileler",
+      "96 — Aile + Transfer",
+      "96 — Kademeli / tekrarsız",
+      "96 — Kademeli / çapa",
+      "96 — Hedefli öğretmen"
+    ],
+    "base_slots": 4,
+    "batch": 8,
+    "calc_slots": 2,
+    "chat_slots": 2,
+    "conditions": [
+      [
+        "48 — Eski dersler",
+        48,
+        "old"
+      ],
+      [
+        "48 — Karma aileler",
+        48,
+        "family"
+      ],
+      [
+        "96 — Eski dersler",
+        96,
+        "old"
+      ],
+      [
+        "96 — Karma aileler",
+        96,
+        "family"
+      ],
+      [
+        "160 — Eski dersler",
+        160,
+        "old"
+      ],
+      [
+        "160 — Karma aileler",
+        160,
+        "family"
+      ],
+      [
+        "320 — Eski dersler",
+        320,
+        "old"
+      ],
+      [
+        "320 — Karma aileler",
+        320,
+        "family"
+      ],
+      [
+        "96 — Aile + Transfer",
+        96,
+        "transfer"
+      ],
+      [
+        "96 — Kademeli / tekrarsız",
+        96,
+        "staged_no_replay"
+      ],
+      [
+        "96 — Kademeli / çapa",
+        96,
+        "staged_replay"
+      ],
+      [
+        "96 — Hedefli öğretmen",
+        96,
+        "adaptive"
+      ]
+    ],
+    "deadline_seconds": 13800,
+    "loss_normalization": "per_response",
+    "planned_runs": 60,
+    "practice_probe_only": true,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "steps": 4800,
+    "transfer_fraction_of_lesson_slots": 0.1
+  },
+  "display_name": "Grow — Gece Vardiyası I",
+  "run_count": 2,
+  "state": "running",
+  "version": "grow-gece-vardiyasi-ana"
+}

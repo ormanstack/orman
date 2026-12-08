@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kural-ve-istisna.json",
+  "kind": "report",
+  "name": "orman-kural-ve-istisna.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kural-ve-istisna/reports/82cec2a2a8c5f6af525ccfd7bd42fbe1febd4d24bf2e5ae54c68020dcc6f82e1/part-0001.gz",
+      "sha256": "b522efdfd59e66d12cdd77a9b9e1b18b5ba36f57896b8c041603bad9745dcfe5",
+      "size": 4622246
+    }
+  ],
+  "schema": 1,
+  "sha256": "82cec2a2a8c5f6af525ccfd7bd42fbe1febd4d24bf2e5ae54c68020dcc6f82e1",
+  "size": 17305968
+}

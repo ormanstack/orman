@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-integrated-learning.json",
+  "kind": "report",
+  "name": "orman-integrated-learning.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-integrated-learning/reports/a757eab62d847fe5d40d65a57eab1b26883f0cbb091e322c9e7f1ec049c81ecb/part-0001.gz",
+      "sha256": "5a7292d361fada559066f740c6851a177c140a08792c0867e47ef8434409c1bb",
+      "size": 103509
+    }
+  ],
+  "schema": 1,
+  "sha256": "a757eab62d847fe5d40d65a57eab1b26883f0cbb091e322c9e7f1ec049c81ecb",
+  "size": 976659
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-gece-vardiyasi-ana.json",
+  "kind": "report",
+  "name": "orman-grow-gece-vardiyasi-ana.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-gece-vardiyasi-ana/reports/ba55d28f857cb39d44d01adf98a5e46ac7b8f48ff1aae7f2025bbf8ac0fe7d42/part-0001.gz",
+      "sha256": "97281905e915c7e2c80dc8fb04699190d80b7530f333b924ba1e39bb9ee0be1b",
+      "size": 42547
+    }
+  ],
+  "schema": 1,
+  "sha256": "ba55d28f857cb39d44d01adf98a5e46ac7b8f48ff1aae7f2025bbf8ac0fe7d42",
+  "size": 340617
+}

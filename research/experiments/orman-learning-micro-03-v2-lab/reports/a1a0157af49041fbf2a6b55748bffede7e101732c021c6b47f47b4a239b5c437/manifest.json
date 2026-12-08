@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-learning-micro-03-v2-lab.json",
+  "kind": "report",
+  "name": "orman-learning-micro-03-v2-lab.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-learning-micro-03-v2-lab/reports/a1a0157af49041fbf2a6b55748bffede7e101732c021c6b47f47b4a239b5c437/part-0001.gz",
+      "sha256": "c12c5fbdab3cc40b82604f105eecfa0b5b733000d047a66f0f7469a8331e2c49",
+      "size": 404699
+    }
+  ],
+  "schema": 1,
+  "sha256": "a1a0157af49041fbf2a6b55748bffede7e101732c021c6b47f47b4a239b5c437",
+  "size": 5645239
+}

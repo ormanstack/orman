@@ -1,0 +1,30 @@
+{
+  "config": {
+    "arms": {
+      "H": "Kontrol · iki eski insan bankası",
+      "N25": "Yeni insan dersleri · %25",
+      "N50": "Yeni insan dersleri · %50",
+      "NS50": "Yeni dersler %50 + eski değer cezası"
+    },
+    "batch": 8,
+    "extra_steps": 1200,
+    "human_common_steps": 2400,
+    "limitation": "Three seeds. New held-out human questions not trained; exact conversation disjointness only, not proof of semantic novelty or globally unseen vocabulary. Source labels are surface spans, not answer-form generation. Eight ambiguous/reasoning examples held. Copy-exact uses normalized tokenizer text; source-form correctness and desired-form correctness reported separately. Old stale annotations incomplete; negative loss is limited to explicit spans. No labels at inference. Equal examples and answer slots, not FLOPs.",
+    "natural_steps": 3600,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "pretraining": "Same PL snapshot and replay. Common old-human H schedule; replace 0, 2, or 4 of 8 human rows with third-bank rows of equal answer arity. N50 and NS50 identical schedules; NS50 adds explicit stale-span unlikelihood at .5 weight on human batches. Synthetic flat pair/triple data and focus loss fixed.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 6840,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Yaşayan Türkçe · Anlamın Kaynağı",
+  "run_count": 12,
+  "state": "complete",
+  "version": "living-turkish-source-1"
+}

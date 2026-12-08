@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-gunduz-vardiyasi-anlam.json",
+  "kind": "report",
+  "name": "orman-gunduz-vardiyasi-anlam.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gunduz-vardiyasi-anlam/reports/e666cb45c3d1fe17f378dc77c4a22856e669535aa4d290bc29634ccd5dbf5f35/part-0001.gz",
+      "sha256": "07e86dcdc1a4ba8590ad2c4a00bff5aac7cf15b3fe758b7b285258cdf3544989",
+      "size": 6226891
+    }
+  ],
+  "schema": 1,
+  "sha256": "e666cb45c3d1fe17f378dc77c4a22856e669535aa4d290bc29634ccd5dbf5f35",
+  "size": 75084836
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-meaning-proof.json",
+  "kind": "report",
+  "name": "orman-living-meaning-proof.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-proof/reports/1d274e0190e383df3699b0f7018a3891c5ba1bbc458dd7ec12bfbad808994f9a/part-0001.gz",
+      "sha256": "90f474604c105e0a357f90c65eb1789eead201a82cca9c8e0aff09da837e2b61",
+      "size": 250902
+    }
+  ],
+  "schema": 1,
+  "sha256": "1d274e0190e383df3699b0f7018a3891c5ba1bbc458dd7ec12bfbad808994f9a",
+  "size": 8044384
+}

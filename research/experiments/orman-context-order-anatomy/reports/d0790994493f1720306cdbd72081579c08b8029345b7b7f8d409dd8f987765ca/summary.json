@@ -1,0 +1,31 @@
+{
+  "config": {
+    "arms": {
+      "L": "Seçime özel hizalama",
+      "P": "Göreli sıra",
+      "PL": "Sıra + hizalama",
+      "Q": "Kontrol · ayrı odak",
+      "T": "Sıra + hizalama + eşli ders"
+    },
+    "batch": 8,
+    "extra_steps": 360,
+    "human_common_steps": 720,
+    "limitation": "Synthetic controlled bank, not human/Grow data. Novel words and syntax relative to synthetic training only. Reused human diagnostics not independent. Equal examples and target slots, not equal FLOPs. Paired arm changes minibatch grouping and order together. Fresh contexts are held out from previous synthetic bank, not independent human tests.",
+    "natural_steps": 1080,
+    "planned_runs": 15,
+    "pre_steps": 480,
+    "pretraining": "Exact shared atomic snapshot and common head per seed; 720 common human steps and 360 synthetic steps; equal multiset of synthetic examples; T groups four related questions in same batch; same replay.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 3060,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Sıranın Anatomisi",
+  "run_count": 15,
+  "state": "complete",
+  "version": "order-anatomy-1"
+}

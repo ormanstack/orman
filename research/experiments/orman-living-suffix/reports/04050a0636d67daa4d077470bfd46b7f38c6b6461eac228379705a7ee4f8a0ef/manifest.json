@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-suffix.json",
+  "kind": "report",
+  "name": "orman-living-suffix.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-suffix/reports/04050a0636d67daa4d077470bfd46b7f38c6b6461eac228379705a7ee4f8a0ef/part-0001.gz",
+      "sha256": "2ac9157844e10638bb5cab9293aca0dbdd10d87b1463404773d0f4a0d9ffde9e",
+      "size": 54660
+    }
+  ],
+  "schema": 1,
+  "sha256": "04050a0636d67daa4d077470bfd46b7f38c6b6461eac228379705a7ee4f8a0ef",
+  "size": 980698
+}

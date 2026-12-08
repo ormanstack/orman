@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-birlestiren-beyin-ana.json",
+  "kind": "report",
+  "name": "orman-birlestiren-beyin-ana.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-birlestiren-beyin-ana/reports/3cf4bfc25f21b25c64095b161d4b83f0c477ad903efb3952b20b79d7b261bade/part-0001.gz",
+      "sha256": "f18fa54e258650df9a3412e74095a295d250e4f12fcc111230ccedfd993e39a8",
+      "size": 111437
+    }
+  ],
+  "schema": 1,
+  "sha256": "3cf4bfc25f21b25c64095b161d4b83f0c477ad903efb3952b20b79d7b261bade",
+  "size": 994721
+}

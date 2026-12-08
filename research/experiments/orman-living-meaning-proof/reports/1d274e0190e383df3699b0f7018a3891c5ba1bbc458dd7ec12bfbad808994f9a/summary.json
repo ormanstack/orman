@@ -1,0 +1,458 @@
+{
+  "config": {
+    "batch": 32,
+    "limitations": "Elle hazırlanmış kontrollü iki açık ilişki; doğal Türkçe, örtük anlam, koşul ve kaynak doğrulaması ölçülmez. Olay ve kip/yön dengeli, ama anlamsal uygunluk bağımsız uzman tarafından doğrulanmadı. Yeni ifade aileleri iki adet; bağımsız kör panel değil, bu deney için önceden dondurulmuş geliştirme panelidir. Sözcük/alt-sözcük örtüşmesi mümkündür. Model girdisinde altın bağlaç, olay konumu, kip veya sınıf yok; sözlük referansı yalnızca eğitimde etiketlenmiş bağlaç listesini bilir. Tam sözlük tüm kollarda OOV atar; parametre sayıları eşit değildir. Null sahne içi birleşik etiket permütasyonu ve gerçek yeniden eğitimdir; aynı veri, başlangıç ve eğitim sırası kullanılır. Güven aralıkları seed ve olay yeniden örneklemesine koşulludur; iki yeni ifade ailesine genellenmez. Collect değişmez.",
+    "nulls_per_seed_arm": 5,
+    "panel_hashes": {
+      "audit_new": "e8102d7504e040a5784f047a94815ce2faf6c2a28004aa6a30b10b06a7212b3a",
+      "audit_seen": "1c3d2bde7d8363a443973d8e6ff1ab9d3c771185e119bd06e51fa5b4040009c5",
+      "dev_new": "840ed77630dc66e703f2e8b7a56ec2563ec89c41cb2152656e94992402fcf87a",
+      "dev_seen": "e18cfd879cd5f4a7b6dadbc9f18357214287b20b8ad57fb8f0db1fba1bf882ea"
+    },
+    "planned_runs": 240,
+    "seeds": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310
+    ],
+    "steps": 400,
+    "train_hash": "2609f430abab4af30e4799d702ae30cdb4ff05346589ca84053721de884eb16e"
+  },
+  "display_name": "Anlamın Kanıtı",
+  "run_count": 240,
+  "state": "complete",
+  "summary": {
+    "linear_ordered": {
+      "audit_new": {
+        "best_simple_relation_reference": "majority",
+        "means": {
+          "all": 0.4252604166666667,
+          "direction": 0.6578125,
+          "direction_first_joint": 0.29375000000000007,
+          "direction_second_joint": 0.5567708333333332,
+          "minimal_all": 0.15833333333333335,
+          "paired_all": 0.2015625,
+          "relation": 0.4833333333333333,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.3704427083333333,
+          0.5,
+          0.5720052083333333,
+          0.5795572916666666
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.04090494791666666,
+            0.005735677083333327
+          ],
+          "delta": -0.016666666666666666
+        }
+      },
+      "audit_seen": {
+        "best_simple_relation_reference": "marker_dictionary",
+        "means": {
+          "all": 0.8376041666666666,
+          "direction": 0.8582291666666666,
+          "direction_first_joint": 0.9322916666666666,
+          "direction_second_joint": 0.7429166666666667,
+          "minimal_all": 0.734375,
+          "paired_all": 0.6945833333333333,
+          "relation": 0.9490624999999999,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.3484114583333333,
+          0.51875,
+          0.7110416666666667,
+          0.7368489583333333
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.08500520833333333,
+            -0.02635416666666667
+          ],
+          "delta": -0.0509375
+        }
+      },
+      "dev_new": {
+        "best_simple_relation_reference": "nearest_ordered",
+        "means": {
+          "all": 0.7125,
+          "direction": 0.8390625,
+          "direction_first_joint": 0.69375,
+          "direction_second_joint": 0.73125,
+          "minimal_all": 0.44375,
+          "paired_all": 0.44375,
+          "relation": 0.8421875,
+          "scene_all": 0.1875
+        },
+        "null_relation_quantiles": [
+          0.362890625,
+          0.5,
+          0.75,
+          0.762109375
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.00625,
+            0.15625
+          ],
+          "delta": 0.0765625
+        }
+      },
+      "dev_seen": {
+        "best_simple_relation_reference": "marker_dictionary",
+        "means": {
+          "all": 0.86,
+          "direction": 0.874375,
+          "direction_first_joint": 0.9112500000000001,
+          "direction_second_joint": 0.8087500000000001,
+          "minimal_all": 0.7606250000000001,
+          "paired_all": 0.7293749999999999,
+          "relation": 0.9609375,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.33375,
+          0.5046875,
+          0.6859374999999999,
+          0.7121093749999999
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.08499999999999999,
+            -0.008117187500000006
+          ],
+          "delta": -0.03906249999999999
+        }
+      }
+    },
+    "linear_plain": {
+      "audit_new": {
+        "best_simple_relation_reference": "majority",
+        "means": {
+          "all": 0.40703125,
+          "direction": 0.6463541666666666,
+          "direction_first_joint": 0.2734375,
+          "direction_second_joint": 0.540625,
+          "minimal_all": 0.12864583333333335,
+          "paired_all": 0.19739583333333335,
+          "relation": 0.4736979166666667,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.3897786458333333,
+          0.5,
+          0.5665364583333333,
+          0.57578125
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.051569010416666665,
+            -0.003632812500000012
+          ],
+          "delta": -0.026302083333333334
+        }
+      },
+      "audit_seen": {
+        "best_simple_relation_reference": "marker_dictionary",
+        "means": {
+          "all": 0.7875,
+          "direction": 0.8207291666666666,
+          "direction_first_joint": 0.88125,
+          "direction_second_joint": 0.69375,
+          "minimal_all": 0.6529166666666666,
+          "paired_all": 0.6029166666666665,
+          "relation": 0.9341666666666667,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.35049479166666664,
+          0.5145833333333334,
+          0.7118229166666666,
+          0.7302864583333333
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.10292187500000001,
+            -0.036664062500000004
+          ],
+          "delta": -0.06583333333333333
+        }
+      },
+      "dev_new": {
+        "best_simple_relation_reference": "nearest_ordered",
+        "means": {
+          "all": 0.7015625,
+          "direction": 0.83125,
+          "direction_first_joint": 0.678125,
+          "direction_second_joint": 0.725,
+          "minimal_all": 0.434375,
+          "paired_all": 0.45625,
+          "relation": 0.8296875,
+          "scene_all": 0.1875
+        },
+        "null_relation_quantiles": [
+          0.314453125,
+          0.5,
+          0.734375,
+          0.734375
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.0109375,
+            0.14378906249999995
+          ],
+          "delta": 0.0640625
+        }
+      },
+      "dev_seen": {
+        "best_simple_relation_reference": "marker_dictionary",
+        "means": {
+          "all": 0.7993750000000002,
+          "direction": 0.8225,
+          "direction_first_joint": 0.8706249999999999,
+          "direction_second_joint": 0.728125,
+          "minimal_all": 0.670625,
+          "paired_all": 0.6143750000000001,
+          "relation": 0.95,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.3465625,
+          0.50625,
+          0.6901562499999999,
+          0.7
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.09874999999999999,
+            -0.017492187500000006
+          ],
+          "delta": -0.05
+        }
+      }
+    },
+    "mlp_ordered": {
+      "audit_new": {
+        "best_simple_relation_reference": "majority",
+        "means": {
+          "all": 0.45078125,
+          "direction": 0.6705729166666666,
+          "direction_first_joint": 0.2916666666666667,
+          "direction_second_joint": 0.6098958333333333,
+          "minimal_all": 0.18541666666666667,
+          "paired_all": 0.221875,
+          "relation": 0.5216145833333334,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.371875,
+          0.5,
+          0.5471354166666667,
+          0.5615885416666666
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            0.0010416666666666667,
+            0.038808593749999995
+          ],
+          "delta": 0.021614583333333333
+        }
+      },
+      "audit_seen": {
+        "best_simple_relation_reference": "marker_dictionary",
+        "means": {
+          "all": 0.875625,
+          "direction": 0.8844791666666666,
+          "direction_first_joint": 0.9514583333333333,
+          "direction_second_joint": 0.7997916666666667,
+          "minimal_all": 0.7931250000000001,
+          "paired_all": 0.7560416666666667,
+          "relation": 0.9804166666666667,
+          "scene_all": 0.020833333333333336
+        },
+        "null_relation_quantiles": [
+          0.40752604166666667,
+          0.503125,
+          0.6299479166666667,
+          0.6476302083333333
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.037609374999999994,
+            -0.006973958333333337
+          ],
+          "delta": -0.019583333333333338
+        }
+      },
+      "dev_new": {
+        "best_simple_relation_reference": "nearest_ordered",
+        "means": {
+          "all": 0.71875,
+          "direction": 0.8421875,
+          "direction_first_joint": 0.684375,
+          "direction_second_joint": 0.753125,
+          "minimal_all": 0.44375,
+          "paired_all": 0.44375,
+          "relation": 0.8578125,
+          "scene_all": 0.1
+        },
+        "null_relation_quantiles": [
+          0.4046875,
+          0.5,
+          0.68046875,
+          0.699609375
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            0.0046875,
+            0.17191406249999996
+          ],
+          "delta": 0.0921875
+        }
+      },
+      "dev_seen": {
+        "best_simple_relation_reference": "marker_dictionary",
+        "means": {
+          "all": 0.9065625,
+          "direction": 0.913125,
+          "direction_first_joint": 0.915625,
+          "direction_second_joint": 0.8975,
+          "minimal_all": 0.8393749999999999,
+          "paired_all": 0.8143750000000001,
+          "relation": 0.984375,
+          "scene_all": 0.05
+        },
+        "null_relation_quantiles": [
+          0.36640625,
+          0.5,
+          0.6543749999999999,
+          0.6801562499999999
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.030624999999999996,
+            -0.0018671875000000075
+          ],
+          "delta": -0.015625
+        }
+      }
+    },
+    "mlp_plain": {
+      "audit_new": {
+        "best_simple_relation_reference": "majority",
+        "means": {
+          "all": 0.425,
+          "direction": 0.6406249999999999,
+          "direction_first_joint": 0.24635416666666665,
+          "direction_second_joint": 0.6036458333333333,
+          "minimal_all": 0.15208333333333332,
+          "paired_all": 0.19583333333333333,
+          "relation": 0.5177083333333333,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.3990234375,
+          0.5,
+          0.5502604166666666,
+          0.561328125
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            0.0026041666666666665,
+            0.03203125
+          ],
+          "delta": 0.017708333333333333
+        }
+      },
+      "audit_seen": {
+        "best_simple_relation_reference": "marker_dictionary",
+        "means": {
+          "all": 0.8195833333333333,
+          "direction": 0.8337499999999999,
+          "direction_first_joint": 0.898125,
+          "direction_second_joint": 0.7410416666666666,
+          "minimal_all": 0.7066666666666667,
+          "paired_all": 0.6475,
+          "relation": 0.9712499999999998,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.41669270833333333,
+          0.5052083333333334,
+          0.6396354166666666,
+          0.6665885416666667
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.05355208333333334,
+            -0.011455729166666668
+          ],
+          "delta": -0.02875
+        }
+      },
+      "dev_new": {
+        "best_simple_relation_reference": "nearest_ordered",
+        "means": {
+          "all": 0.7,
+          "direction": 0.8203125,
+          "direction_first_joint": 0.678125,
+          "direction_second_joint": 0.721875,
+          "minimal_all": 0.421875,
+          "paired_all": 0.43125,
+          "relation": 0.8328125,
+          "scene_all": 0.1
+        },
+        "null_relation_quantiles": [
+          0.325,
+          0.515625,
+          0.671875,
+          0.7082031249999999
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.009375,
+            0.1375
+          ],
+          "delta": 0.0671875
+        }
+      },
+      "dev_seen": {
+        "best_simple_relation_reference": "marker_dictionary",
+        "means": {
+          "all": 0.820625,
+          "direction": 0.8300000000000001,
+          "direction_first_joint": 0.86875,
+          "direction_second_joint": 0.7725,
+          "minimal_all": 0.71,
+          "paired_all": 0.64625,
+          "relation": 0.9734375,
+          "scene_all": 0.0
+        },
+        "null_relation_quantiles": [
+          0.415625,
+          0.5078125,
+          0.65625,
+          0.6659375
+        ],
+        "vs_best_reference_relation": {
+          "ci95": [
+            -0.05439062500000002,
+            -0.0053125
+          ],
+          "delta": -0.026562500000000006
+        }
+      }
+    }
+  },
+  "version": "living-meaning-proof-1"
+}

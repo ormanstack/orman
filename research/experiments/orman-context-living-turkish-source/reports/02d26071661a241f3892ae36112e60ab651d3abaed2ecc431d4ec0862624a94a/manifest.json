@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-living-turkish-source.json",
+  "kind": "report",
+  "name": "orman-context-living-turkish-source.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-living-turkish-source/reports/02d26071661a241f3892ae36112e60ab651d3abaed2ecc431d4ec0862624a94a/part-0001.gz",
+      "sha256": "563388a2b082b3b070103d788a079d2cdf5fccc52725520c6644b896e00b573b",
+      "size": 1804697
+    }
+  ],
+  "schema": 1,
+  "sha256": "02d26071661a241f3892ae36112e60ab651d3abaed2ecc431d4ec0862624a94a",
+  "size": 69806159
+}

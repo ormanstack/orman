@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-knowledge-lineage.json",
+  "kind": "report",
+  "name": "orman-knowledge-lineage.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-knowledge-lineage/reports/a0fcc3b1362337aaf5edc4f93228fdf3c4b2baec46ae37fda6ec30448bcf0e4b/part-0001.gz",
+      "sha256": "69d58280ab30e23d83f401c7fcc0b14e26767df8f536febca02f5987612b320c",
+      "size": 6344
+    }
+  ],
+  "schema": 1,
+  "sha256": "a0fcc3b1362337aaf5edc4f93228fdf3c4b2baec46ae37fda6ec30448bcf0e4b",
+  "size": 222759
+}
