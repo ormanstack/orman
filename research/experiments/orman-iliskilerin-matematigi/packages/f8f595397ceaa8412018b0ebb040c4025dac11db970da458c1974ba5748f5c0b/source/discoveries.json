@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Öğrenicilerin Karşılaşması",
+    "source": "orman-ogreniciler-karsilasmasi.json.zip",
+    "sha256": "e9da57117d154ad9dc941da833458b5301d20db3ed074b68a508c103fc329fc9",
+    "report_sha256": "a91cd56ca8f983c95ef075dfb28acf98b418393f5a69b8dd3e36f2885c0dee3e",
+    "research_kind": "derinleştirme",
+    "id": "ogrenici-pair-position",
+    "research_area": "transfer",
+    "title": "Konumlu kodlama karşıt çiftleri daha iyi ayırıyor",
+    "summary": "Konumlu yöntemler ham prototipten daha çok karşıt çifti doğru cevapladı.",
+    "evidence": "Final çift başarısı: ham 68/768; konumlu prototip 270/768; HDC 264/768; ridge 271/768.",
+    "limitation": "Tekil doğruluk yaklaşık %49–53; çift artışı tek başına anlama değil. 6 seed; sentetik veri."
+  },
+  {
+    "status": "measured",
+    "experiment": "Öğrenicilerin Karşılaşması",
+    "source": "orman-ogreniciler-karsilasmasi.json.zip",
+    "sha256": "e9da57117d154ad9dc941da833458b5301d20db3ed074b68a508c103fc329fc9",
+    "report_sha256": "a91cd56ca8f983c95ef075dfb28acf98b418393f5a69b8dd3e36f2885c0dee3e",
+    "research_kind": "derinleştirme",
+    "id": "ogrenici-neural-limit",
+    "research_area": "learning",
+    "title": "Küçük sıralı öğreniciler bu sınavı çözemedi",
+    "summary": "Bu eğitim bütçesinde ağlar konumlu kontrolleri geçemedi.",
+    "evidence": "Final çift başarısı: sıralı ağ 139/768; durum-operatör 65/768; konumlu prototip 270/768.",
+    "limitation": "120 adım ×24 örnek, tek aday mimari; durum-operatör ailesinin genel reddi değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Öğrenicilerin Karşılaşması",
+    "source": "orman-ogreniciler-karsilasmasi.json.zip",
+    "sha256": "e9da57117d154ad9dc941da833458b5301d20db3ed074b68a508c103fc329fc9",
+    "report_sha256": "a91cd56ca8f983c95ef075dfb28acf98b418393f5a69b8dd3e36f2885c0dee3e",
+    "research_kind": "derinleştirme",
+    "id": "ogrenici-pair-vs-single",
+    "research_area": "audit",
+    "title": "Karşıt çift başarısı tekil doğrulukla birlikte okunmalı",
+    "summary": "Çift artışına karşın tekil doğru oranları şans düzeyine yakın.",
+    "evidence": "Altı yöntemin final tekil doğruluğu %49,41–52,86; çift doğruluğu %8,46–35,29.",
+    "limitation": "Dengeli iki seçenekli sentetik soru; bağımlı çift tahminleri; yeni doğal korpus değil."
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "config": {
+    "arms": {
+      "mixed": "Karışık Ders",
+      "single": "Tekil Ders"
+    },
+    "batch": 8,
+    "held_groups": {
+      "novel_colors": 72,
+      "novel_names": 72,
+      "pair_new": 72,
+      "pair_seen": 72,
+      "single": 72,
+      "triple": 72
+    },
+    "limitations": "Fresh hybrid weights, not continuation of previous checkpoints. Same 576 worlds and sampled indices, same total updates; mixed arm replaces half of single questions with color+location or color+state, so per-axis target distributions and single exposures differ. Location+state and triples never trained. Source-only output mask in both arms, fixed zero threshold. Guided intersection is an inference-only diagnostic using externally supplied subquestions and hard AND over predicted source positions, first component reader; no gold source anchors, target counts or property values from outside question. Not evidence of autonomous parsing. No adaptive replay or real devices, fixed 4-object controlled Turkish. Dev for monitoring only, held once at end.",
+    "planned_examples": 48000,
+    "planned_runs": 6,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 1000,
+    "train_rows": {
+      "mixed": 576,
+      "single": 576
+    }
+  },
+  "display_name": "Bilgileri Birleştirme Çalıştayı · Smoke",
+  "run_count": 6,
+  "state": "complete",
+  "version": "combine-workshop-1"
+}

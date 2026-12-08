@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-relation-transfer.json",
+  "kind": "report",
+  "name": "orman-relation-transfer.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-relation-transfer/reports/04c750114bfc33e8db236b3aa4b0cbf9a83c6d03ad954df61c0cf28e235da38f/part-0001.gz",
+      "sha256": "1fa8d225af7b0e4a275055af6e8e5b9d1476a200fa300dd0f2899f90da7ff6f7",
+      "size": 132275
+    }
+  ],
+  "schema": 1,
+  "sha256": "04c750114bfc33e8db236b3aa4b0cbf9a83c6d03ad954df61c0cf28e235da38f",
+  "size": 1014338
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-living-turkish-boundary.json",
+  "kind": "report",
+  "name": "orman-context-living-turkish-boundary.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-living-turkish-boundary/reports/c845ece39fc58234dc33c59818858bc869bf00c098df33fc0628a4f83f865b38/part-0001.gz",
+      "sha256": "dc51b87d08ba6547be52c04b2626140431a136d4fc33ee6ae16e50d78b75872d",
+      "size": 1836444
+    }
+  ],
+  "schema": 1,
+  "sha256": "c845ece39fc58234dc33c59818858bc869bf00c098df33fc0628a4f83f865b38",
+  "size": 70634601
+}

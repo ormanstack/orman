@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "iliski-matematigi-1",
+  "label": "İlişkilerin Matematiği",
+  "entrypoint": "run.py",
+  "report": "orman-iliskilerin-matematigi.json",
+  "steps": 4,
+  "total": 24
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "grow-learning-chain-1",
+  "label": "Grow · Öğrenmenin Zinciri",
+  "report": "orman-grow-learning-chain.json",
+  "steps": 100,
+  "total": 2180
+}

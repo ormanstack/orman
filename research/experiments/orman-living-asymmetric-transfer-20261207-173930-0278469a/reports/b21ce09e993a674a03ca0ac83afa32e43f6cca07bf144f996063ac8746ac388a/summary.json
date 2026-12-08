@@ -1,0 +1,251 @@
+{
+  "config": {
+    "base_steps": 400,
+    "batch": 16,
+    "limitations": "Geliştirme pilotu, iki ilişki ve iki yeni belirteç çifti. Yeni zaman ifadeleri eski belirteçlerle örtüşür; gerçek sözcüksel sıfır-örnek testi değildir. Aynı belirteç her iki yönde, ancak köprü yalnız öncül ilk konumda. Eğitim/denetim olayları ayrık; yeni olaylar elle yazıldı, uzman onayı yok. Devrik anlatım ve geniş zaman doğallığı değişebilir. Biçim/konum ipuçları hâlâ vardır: belirteç-sonda kuralı güçlü teşhis referansıdır. İki aileye koşullu GA, doğal Türkçeye genellenmez. Kaynak güveni ve ardışık gerçek commit/rollback bu deneyin konusu değil. Collect değişmez.",
+    "old_hash": "8af16df86cfe186fdbd900966facfcb70579d4e01082996b196d8ea7a8a3d298",
+    "panel_hashes": {
+      "2": "5af8684998244ace18cab8cbe169e0420016af2f4bd23cdfc91046d365994a78",
+      "3": "6fd98c24135c2783bd94b475788297fdc73ac78e1eebb9fcb1be2157e9a45391"
+    },
+    "planned_runs": 240,
+    "seeds": [
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520
+    ],
+    "steps": 200,
+    "train_hash": "4b6ec3133cf24d6bcfa5a2352b50e34cf3bc1b94426bcc765b7c4e4c4fc9ac39"
+  },
+  "display_name": "Öğrenmenin Kaynağı",
+  "run_count": 200,
+  "state": "complete",
+  "summary": {
+    "2": {
+      "methods": {
+        "full": {
+          "direction": 0.5,
+          "joint": 0.5,
+          "old_delta": -0.345703125,
+          "pos1_joint": 1.0,
+          "pos2_joint": 0.0,
+          "relation": 1.0,
+          "scene_all": 0.0,
+          "zero_pos2": 0.61796875
+        },
+        "null_bridge": {
+          "direction": 0.5,
+          "joint": 0.255859375,
+          "old_delta": 0.0013671875,
+          "pos1_joint": 0.51171875,
+          "pos2_joint": 0.0,
+          "relation": 0.5876953125,
+          "scene_all": 0.0,
+          "zero_pos2": 0.61796875
+        },
+        "null_parent": {
+          "direction": 0.5,
+          "joint": 0.5,
+          "old_delta": 0.000390625,
+          "pos1_joint": 1.0,
+          "pos2_joint": 0.0,
+          "relation": 0.9998046875,
+          "scene_all": 0.0,
+          "zero_pos2": 0.18515625
+        },
+        "random_parent": {
+          "direction": 0.50234375,
+          "joint": 0.5001953125,
+          "old_delta": 0.001171875,
+          "pos1_joint": 0.998828125,
+          "pos2_joint": 0.0015625,
+          "relation": 0.997265625,
+          "scene_all": 0.0,
+          "zero_pos2": 0.271484375
+        },
+        "trained": {
+          "direction": 0.5,
+          "joint": 0.5,
+          "old_delta": 0.001171875,
+          "pos1_joint": 1.0,
+          "pos2_joint": 0.0,
+          "relation": 1.0,
+          "scene_all": 0.0,
+          "zero_pos2": 0.61796875
+        }
+      },
+      "paired_reverse": {
+        "full": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0
+        },
+        "null_bridge": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0
+        },
+        "null_parent": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0
+        },
+        "random_parent": {
+          "ci95": [
+            -0.00625,
+            0.0
+          ],
+          "delta": -0.0015625
+        }
+      },
+      "references": {
+        "marker": {
+          "direction": 0.5,
+          "joint": 0.5,
+          "pos2_joint": 0.0,
+          "relation": 1.0
+        },
+        "marker_end_rule": {
+          "direction": 1.0,
+          "joint": 1.0,
+          "pos2_joint": 1.0,
+          "relation": 1.0
+        },
+        "nearest": {
+          "direction": 0.5,
+          "joint": 0.5,
+          "pos2_joint": 0.0,
+          "relation": 1.0
+        }
+      }
+    },
+    "3": {
+      "methods": {
+        "full": {
+          "direction": 0.5,
+          "joint": 0.5,
+          "old_delta": -0.345703125,
+          "pos1_joint": 1.0,
+          "pos2_joint": 0.0,
+          "relation": 1.0,
+          "scene_all": 0.0,
+          "zero_pos2": 0.53125
+        },
+        "null_bridge": {
+          "direction": 0.5,
+          "joint": 0.2384765625,
+          "old_delta": 0.0013671875,
+          "pos1_joint": 0.476953125,
+          "pos2_joint": 0.0,
+          "relation": 0.52734375,
+          "scene_all": 0.0,
+          "zero_pos2": 0.53125
+        },
+        "null_parent": {
+          "direction": 0.5013671875,
+          "joint": 0.5013671875,
+          "old_delta": 0.0001953125,
+          "pos1_joint": 1.0,
+          "pos2_joint": 0.002734375,
+          "relation": 0.9994140625,
+          "scene_all": 0.0,
+          "zero_pos2": 0.26484375
+        },
+        "random_parent": {
+          "direction": 0.505078125,
+          "joint": 0.4994140625,
+          "old_delta": 0.0009765625,
+          "pos1_joint": 0.99609375,
+          "pos2_joint": 0.002734375,
+          "relation": 0.9919921875,
+          "scene_all": 0.0,
+          "zero_pos2": 0.27578125
+        },
+        "trained": {
+          "direction": 0.5,
+          "joint": 0.5,
+          "old_delta": 0.00078125,
+          "pos1_joint": 1.0,
+          "pos2_joint": 0.0,
+          "relation": 1.0,
+          "scene_all": 0.0,
+          "zero_pos2": 0.53125
+        }
+      },
+      "paired_reverse": {
+        "full": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0
+        },
+        "null_bridge": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0
+        },
+        "null_parent": {
+          "ci95": [
+            -0.010546875,
+            0.0
+          ],
+          "delta": -0.002734375
+        },
+        "random_parent": {
+          "ci95": [
+            -0.01015625,
+            0.0
+          ],
+          "delta": -0.002734375
+        }
+      },
+      "references": {
+        "marker": {
+          "direction": 0.5,
+          "joint": 0.5,
+          "pos2_joint": 0.0,
+          "relation": 1.0
+        },
+        "marker_end_rule": {
+          "direction": 1.0,
+          "joint": 1.0,
+          "pos2_joint": 1.0,
+          "relation": 1.0
+        },
+        "nearest": {
+          "direction": 0.5,
+          "joint": 0.5,
+          "pos2_joint": 0.0,
+          "relation": 1.0
+        }
+      }
+    }
+  },
+  "version": "living-asymmetric-transfer-1"
+}

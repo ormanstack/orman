@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-representation.json",
+  "kind": "report",
+  "name": "orman-living-representation.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-representation/reports/bc8956b350e25a348144ff0045fa104f7e0cb63c4a2b56f10bdd789f4e393afd/part-0001.gz",
+      "sha256": "4854b6d89c50824ef6231fcc3c4d1d176055286421a64ad1e358cc7434f0109e",
+      "size": 135666
+    }
+  ],
+  "schema": 1,
+  "sha256": "bc8956b350e25a348144ff0045fa104f7e0cb63c4a2b56f10bdd789f4e393afd",
+  "size": 3159167
+}

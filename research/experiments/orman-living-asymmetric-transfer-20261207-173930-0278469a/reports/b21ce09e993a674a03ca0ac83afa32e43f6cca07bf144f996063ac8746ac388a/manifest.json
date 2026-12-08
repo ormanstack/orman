@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-asymmetric-transfer-20261207-173930-0278469a.json",
+  "kind": "report",
+  "name": "orman-living-asymmetric-transfer-20261207-173930-0278469a.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-asymmetric-transfer-20261207-173930-0278469a/reports/b21ce09e993a674a03ca0ac83afa32e43f6cca07bf144f996063ac8746ac388a/part-0001.gz",
+      "sha256": "18385ebf11a25617b1fcef3fbaf06bc4e6754f98b7181736b5321638e6c7fd6f",
+      "size": 120954
+    }
+  ],
+  "schema": 1,
+  "sha256": "b21ce09e993a674a03ca0ac83afa32e43f6cca07bf144f996063ac8746ac388a",
+  "size": 4110792
+}

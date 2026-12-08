@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-combine-workshop.json",
+  "kind": "report",
+  "name": "orman-combine-workshop.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-combine-workshop/reports/5991457bc3bffccc1a55f911aa3e1d27df74b762260a3a1d507d1f7b9be584b1/part-0001.gz",
+      "sha256": "81b87d9363c1aea303227805a1d5bb62a6906499f6298d5ceaed2073ed1e16fb",
+      "size": 376092
+    }
+  ],
+  "schema": 1,
+  "sha256": "5991457bc3bffccc1a55f911aa3e1d27df74b762260a3a1d507d1f7b9be584b1",
+  "size": 5326814
+}

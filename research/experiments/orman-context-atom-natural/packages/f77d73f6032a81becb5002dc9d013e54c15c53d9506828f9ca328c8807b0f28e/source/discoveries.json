@@ -1,0 +1,57 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Anlamın Atomları — Bağın Peşinde",
+    "source": "orman-context-atom-binding.json.zip",
+    "sha256": "e6a854913d0d8030efcfe7a658b2c3d9826752441ca3c9c5bb7a922d06e1a852",
+    "id": "binding-alignment-01",
+    "title": "Öğrenilebilir hizalama ayırma başarısını yükseltti",
+    "summary": "Öğrenilebilir içerik hizalaması ve göreli konum ağırlıkları, soru odaklı kontrolü belirgin biçimde geçti.",
+    "evidence": "B 493/1032; C 1031/1032; D 1028/1032. Parametreler B 68.688, C/D 71.384.",
+    "limitation": "344 farklı sentetik soru × 3 başlangıç. Mimari değişikliği çok bileşenli; hangi alt bileşenin etkili olduğu ayrı sınanmadı."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Atomları — Bağın Peşinde",
+    "source": "orman-context-atom-binding.json.zip",
+    "sha256": "e6a854913d0d8030efcfe7a658b2c3d9826752441ca3c9c5bb7a922d06e1a852",
+    "id": "binding-alignment-02",
+    "title": "Yeni sözcüklerde bağlama genellemesi",
+    "summary": "C aynı kısa şablonlarda görülmemiş sözcükler ve kurmaca sözcüklerde başarılı oldu.",
+    "evidence": "Yeni birleşim 576/576; yeni sözcük 360/360; kurmaca 95/96; karşıt çift 514/516.",
+    "limitation": "Şablonlar ortak; karşıt çiftler örtüşebilir. Gerçek doğal dil veya bağımsız sınav değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Atomları — Bağın Peşinde",
+    "source": "orman-context-atom-binding.json.zip",
+    "sha256": "e6a854913d0d8030efcfe7a658b2c3d9826752441ca3c9c5bb7a922d06e1a852",
+    "id": "binding-alignment-03",
+    "title": "Seçici güncelleme büyük ölçüde öğrenildi",
+    "summary": "Hizalama, güncellenen ile korunan bilgiyi ayırt etmeye katkı sağladı.",
+    "evidence": "Koruma B 561/1368, C 1270/1368, D 1248/1368. C yeni birleşim 528/528; yeni sözcük 413/480; fiyat alanı transferi 224/240; kurmaca 105/120.",
+    "limitation": "456 farklı soru × 3 başlangıç. Fiyat daha önceki aşamalarda görüldü; tamamen yeni alan değil, yeni ilişki-alan birleşimi."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Atomları — Bağın Peşinde",
+    "source": "orman-context-atom-binding.json.zip",
+    "sha256": "e6a854913d0d8030efcfe7a658b2c3d9826752441ca3c9c5bb7a922d06e1a852",
+    "id": "binding-alignment-04",
+    "title": "Yardımcı etiket zorunlu görünmüyor",
+    "summary": "C ek hizalama hedefi olmadan güçlü sonuç verdi; D tekli güncellemede daha iyi, C korumada daha iyi.",
+    "evidence": "Güncelleme C 679/702, D 692/702; koruma C 1270/1368, D 1248/1368.",
+    "limitation": "Üç eşleşmiş başlangıç, farkın istatistiksel güvenilirliği belirlenmedi."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Atomları — Bağın Peşinde",
+    "source": "orman-context-atom-binding.json.zip",
+    "sha256": "e6a854913d0d8030efcfe7a658b2c3d9826752441ca3c9c5bb7a922d06e1a852",
+    "id": "binding-alignment-05",
+    "title": "Koruma eğitimi öncesi bile kısmi birleşim transferi",
+    "summary": "Ayırma ve tekli güncelleme derslerinden sonra koruma aşamasına ilk kez geçmeden önce C ve D önemli başarı gösterdi.",
+    "evidence": "Önce B 453/1368, C 973/1368, D 1033/1368; sonra B 561, C 1270, D 1248. C son ayırma 1010/1032, güncelleme 678/702.",
+    "limitation": "Aynı sentetik şablon ailesi, üç ardışık öğrenme yolu. Önceki aşamalarda görülmeyen birleşim; bağımsız doğal dil kanıtı değil."
+  }
+]

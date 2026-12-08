@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "İlişkilerin Matematiği",
+  "parts": [
+    {
+      "path": "research/experiments/orman-iliskilerin-matematigi/packages/f8f595397ceaa8412018b0ebb040c4025dac11db970da458c1974ba5748f5c0b/part-0001.zip",
+      "sha256": "f8f595397ceaa8412018b0ebb040c4025dac11db970da458c1974ba5748f5c0b",
+      "size": 5880
+    }
+  ],
+  "schema": 1,
+  "sha256": "f8f595397ceaa8412018b0ebb040c4025dac11db970da458c1974ba5748f5c0b",
+  "size": 5880
+}

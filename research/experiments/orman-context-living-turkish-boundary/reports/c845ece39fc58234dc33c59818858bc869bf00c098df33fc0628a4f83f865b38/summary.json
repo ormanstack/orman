@@ -1,0 +1,30 @@
+{
+  "config": {
+    "arms": {
+      "B": "Başlangıç/bitiş öğrenimi",
+      "M": "Kaynak alanı sınırı",
+      "MB": "Kaynak alanı + sınır öğrenimi",
+      "N": "N25 kontrol"
+    },
+    "batch": 8,
+    "extra_steps": 1200,
+    "human_common_steps": 2400,
+    "limitation": "Three seeds. Reused human and synthetic diagnostics, not fresh independent confirmation. Source-only task constraint is not learned; form probe is example-based, not a neural decoder. Oracle receives gold source only for diagnostic. Form outputs normalized, not full natural response. Old D8 has its gold span inside the final question: full legacy score retained, source_only_diagnostic excludes D8. Equal examples not FLOPs.",
+    "natural_steps": 3600,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "pretraining": "Same PL initialization and replay; all arms use identical N25 schedules. M/MB remove current question spans from candidates (STOP preserved) at train and inference; B/MB add marginal start/end loss on human batches. Form probe separate training-only five-neighbor suffix-edit memory, no gradients into selector.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 6840,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Yaşayan Türkçe · Kelimenin İzinde",
+  "run_count": 12,
+  "state": "complete",
+  "version": "living-turkish-boundary-1"
+}

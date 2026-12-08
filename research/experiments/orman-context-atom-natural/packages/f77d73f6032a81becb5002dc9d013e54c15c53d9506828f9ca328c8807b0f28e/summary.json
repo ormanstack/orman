@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "atom-natural-transfer",
+  "label": "Anlamın Atomları — Türkçeye Dönüş",
+  "report": "orman-context-atom-natural.json",
+  "steps": 2640,
+  "total": 9
+}

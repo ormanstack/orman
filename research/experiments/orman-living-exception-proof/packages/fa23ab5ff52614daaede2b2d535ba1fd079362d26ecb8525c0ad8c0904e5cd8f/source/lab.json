@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "exception-proof-1",
+  "label": "Yaşayan Türkçe · Anlamın İstisnaları",
+  "entrypoint": "run.py",
+  "report": "orman-living-exception-proof.json",
+  "steps": 14400,
+  "total": 288
+}

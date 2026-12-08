@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlam Köprüsü",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-bridge/packages/fc602113b413a895c132a039057b23f594ce05bfb4ef848e5e732111dd2aea0e/part-0001.zip",
+      "sha256": "fc602113b413a895c132a039057b23f594ce05bfb4ef848e5e732111dd2aea0e",
+      "size": 57982
+    }
+  ],
+  "schema": 1,
+  "sha256": "fc602113b413a895c132a039057b23f594ce05bfb4ef848e5e732111dd2aea0e",
+  "size": 57982
+}

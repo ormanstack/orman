@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Anlamın İstisnaları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-exception-proof/packages/fa23ab5ff52614daaede2b2d535ba1fd079362d26ecb8525c0ad8c0904e5cd8f/part-0001.zip",
+      "sha256": "fa23ab5ff52614daaede2b2d535ba1fd079362d26ecb8525c0ad8c0904e5cd8f",
+      "size": 63740
+    }
+  ],
+  "schema": 1,
+  "sha256": "fa23ab5ff52614daaede2b2d535ba1fd079362d26ecb8525c0ad8c0904e5cd8f",
+  "size": 63740
+}

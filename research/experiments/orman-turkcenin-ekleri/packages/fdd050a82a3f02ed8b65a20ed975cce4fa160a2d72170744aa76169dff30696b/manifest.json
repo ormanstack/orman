@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Türkçenin Ekleri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkcenin-ekleri/packages/fdd050a82a3f02ed8b65a20ed975cce4fa160a2d72170744aa76169dff30696b/part-0001.zip",
+      "sha256": "fdd050a82a3f02ed8b65a20ed975cce4fa160a2d72170744aa76169dff30696b",
+      "size": 8411
+    }
+  ],
+  "schema": 1,
+  "sha256": "fdd050a82a3f02ed8b65a20ed975cce4fa160a2d72170744aa76169dff30696b",
+  "size": 8411
+}

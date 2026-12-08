@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Kuralın Keşfi",
+    "source": "orman-kuralin-kesfi.json.zip",
+    "sha256": "d4d570504cd16a4e3e5dcc18903b44b240ea24e772be157b8ceeeac770056efa",
+    "report_sha256": "51733dfacd86d69540dfac9a62b8ccfbf14783b1f1c73ff848791bba51a6ecfe",
+    "research_kind": "derinleştirme",
+    "id": "kesif-hedefli-kural",
+    "research_area": "learning",
+    "title": "Tek etkileşimde hedefli genişleme hazır aileye üstün",
+    "summary": "Yeni tekli etkileşimleri içeren banka, dar hazır aileye göre yüksek doğruluk sağladı.",
+    "evidence": "1.280 dünya (64 tohum ×10 senaryo ×2 anchor), 12.800 checkpoint tahmin, seçici metrik ve Brier yeniden hesaplandı; 4 anchor/48 gözlem new-pair: fixed %68,49, all-single %99,50, beam %99,50, exhaustive %99,50. 72 ayrık test girdisi/dünya. 74,453 saniye rapor süresi.",
+    "limitation": "21 ikili özellik ve affine temel hazır; gerçek aile dahil ediliyor. Yeni temel işlem keşfi veya doğal dil değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kuralın Keşfi",
+    "source": "orman-kuralin-kesfi.json.zip",
+    "sha256": "d4d570504cd16a4e3e5dcc18903b44b240ea24e772be157b8ceeeac770056efa",
+    "report_sha256": "51733dfacd86d69540dfac9a62b8ccfbf14783b1f1c73ff848791bba51a6ecfe",
+    "research_kind": "derinleştirme",
+    "id": "kesif-eksik-ikili-arama",
+    "research_area": "learning",
+    "title": "Tekli kanıta dayalı kısıtlı arama ikili kuralları kaçırdı",
+    "summary": "96 grupluk hedefli arama 232 grupluk tam aramadan geride kaldı.",
+    "evidence": "4 anchor/48 gözlem: two-disjoint beam %89,21 vs exhaustive %98,96; fark −9,744 puan, 10.000 eşli seed bootstrap %95 GA [−14,518;−5,425]; two-shared %86,91 vs %98,59, fark −11,675 [−16,341;−7,335]. Gerçek grup beam kapsamı sırasıyla %76,56 ve %60,94. Partial-copy %87,28 vs %98,11.",
+    "limitation": "Tekli gruplar kanıta göre seçiliyor; aile önselleri farklı ve aynı veri seçim/uyum için kullanılıyor. Tam banka kodda paylaşıldığı için hesaplama zamanı avantajı ölçülmedi; 96/232 mantıksal grup sayısı."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kuralın Keşfi",
+    "source": "orman-kuralin-kesfi.json.zip",
+    "sha256": "d4d570504cd16a4e3e5dcc18903b44b240ea24e772be157b8ceeeac770056efa",
+    "report_sha256": "51733dfacd86d69540dfac9a62b8ccfbf14783b1f1c73ff848791bba51a6ecfe",
+    "research_kind": "derinleştirme",
+    "id": "kesif-temsil-disi-guven",
+    "research_area": "uncertainty",
+    "title": "Kural genişlemesi temsil dışı dünyada yanlış güveni çözmedi",
+    "summary": "Rastgele etiketler ve üçüncü dereceden kurallar karşısında genişleyen aile hâlâ yanlış güven üretti.",
+    "evidence": "4 anchor/48 gözlemde cubic-outside beam doğruluk %82,88, yüksek güvenli yanlış tüm testte %5,08, exhaustive %82,34 ve %5,36; random-truth beam %49,87, yanlış güven %1,93; fixed %49,91 ve %0. Beam-split cubic %73,87 ve %1,39 yanlış güven; iki etkileşimde %66,43/%67,12 doğruluk.",
+    "limitation": "Split yarım destekle uyum sağlıyor; güven farkı tek başına veri sızıntısı/kalibrasyon etkisi olarak yorumlanamaz. Null önseli hazır, rastgele truth/temsil dışı ayrımı bağımsız öğrenilmedi."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow · Öğrenmenin Zinciri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-learning-chain/packages/f85f8e11502d2a95fe388d7dec37d38672bb5354f33f8869bdf6ef165054ebbd/part-0001.zip",
+      "sha256": "f85f8e11502d2a95fe388d7dec37d38672bb5354f33f8869bdf6ef165054ebbd",
+      "size": 57143
+    }
+  ],
+  "schema": 1,
+  "sha256": "f85f8e11502d2a95fe388d7dec37d38672bb5354f33f8869bdf6ef165054ebbd",
+  "size": 57143
+}

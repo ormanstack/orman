@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-atom-bridge-prep.json",
+  "kind": "report",
+  "name": "orman-context-atom-bridge-prep.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-atom-bridge-prep/reports/6fc0edc8928c3d0e71fc897bbb215829181e5d7b49289773f0444a6a5b5fa6b1/part-0001.gz",
+      "sha256": "6b8441261cec02da0322de9d1f0aa8a467c83c7bd86ddb5f9ab57c2480d99996",
+      "size": 24539
+    }
+  ],
+  "schema": 1,
+  "sha256": "6fc0edc8928c3d0e71fc897bbb215829181e5d7b49289773f0444a6a5b5fa6b1",
+  "size": 491037
+}

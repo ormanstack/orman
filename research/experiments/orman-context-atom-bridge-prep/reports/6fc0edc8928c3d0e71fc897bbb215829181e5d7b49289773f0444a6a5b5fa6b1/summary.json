@@ -1,0 +1,26 @@
+{
+  "config": {
+    "arms": {
+      "J": "Tekrar · ortak kelime ve span hedefi",
+      "R": "Tekrar · span seçimi"
+    },
+    "batch": 8,
+    "limitation": "Repeated 32-case diagnostic and synthetic tests; matched updates/exposures, J extra loss compute; not natural generation",
+    "natural_steps": 480,
+    "planned_runs": 6,
+    "pre_steps": 480,
+    "pretraining": "Shared exact pretrained snapshot per seed, stages 2,4,5. Both arms replay every two natural steps. J adds word pointer auxiliary using existing span annotations.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 2160,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Anlamın Atomları — Köprüye Hazırlık",
+  "run_count": 6,
+  "state": "complete",
+  "version": "atom-bridge-prep-1"
+}

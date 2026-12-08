@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "turkcenin-ekleri-1",
+  "label": "Türkçenin Ekleri",
+  "report": "orman-turkcenin-ekleri.json",
+  "steps": 4,
+  "total": 192
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Atomları — Türkçeye Dönüş",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-atom-natural/packages/f77d73f6032a81becb5002dc9d013e54c15c53d9506828f9ca328c8807b0f28e/part-0001.zip",
+      "sha256": "f77d73f6032a81becb5002dc9d013e54c15c53d9506828f9ca328c8807b0f28e",
+      "size": 39185
+    }
+  ],
+  "schema": 1,
+  "sha256": "f77d73f6032a81becb5002dc9d013e54c15c53d9506828f9ca328c8807b0f28e",
+  "size": 39185
+}

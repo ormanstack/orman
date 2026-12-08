@@ -1,0 +1,28 @@
+{
+  "title": "Öğrenmenin Zinciri",
+  "question": "Art arda öğrenirken önceki becerileri ve model dosyasını koruyabiliyor muyuz?",
+  "experiment": "20 başlangıç × 3 yöntem × 4 sıralı ders; beş aday ve dört yeniden eğitim null; iki uyumlu, iki bağlama göre çelişen yapay ders. 512 bağımsız olay grubu/gate ve audit.",
+  "next": "Gerçek commit/koruma, aday türüne göre kabul, eski beceri ve yeni yön başarısını ayrı yorumla. Doğal Türkçe veya kaynak güvenliği kanıtı değil.",
+  "runners": [
+    {
+      "method": "Temel Eğitim",
+      "expected": 20
+    },
+    {
+      "method": "Tam Güncelleme",
+      "expected": 400
+    },
+    {
+      "method": "Hatırlatma",
+      "expected": 400
+    },
+    {
+      "method": "Yeni Ağırlıklar",
+      "expected": 400
+    },
+    {
+      "method": "Yeniden Eğitim Null",
+      "expected": 960
+    }
+  ]
+}

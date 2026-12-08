@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-text-boundary.json",
+  "kind": "report",
+  "name": "orman-text-boundary.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-text-boundary/reports/f13418d4091423dd895f28243d7909619d50038665c03492c4ef9744fce336e0/part-0001.gz",
+      "sha256": "239229692518aa7f60ed97de42edb0aa3ba8bd8fe57fc60958fd190296946c28",
+      "size": 1574525
+    }
+  ],
+  "schema": 1,
+  "sha256": "f13418d4091423dd895f28243d7909619d50038665c03492c4ef9744fce336e0",
+  "size": 4277706
+}

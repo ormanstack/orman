@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-merakin-tuzaklari.json",
+  "kind": "report",
+  "name": "orman-merakin-tuzaklari.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-tuzaklari/reports/cbf76bd219918fe6d698c5ea86754731f20033cbbc2ade11d221318b3a14fff2/part-0001.gz",
+      "sha256": "20dddddeccdce2d4eabd10691802fed3ba5a9b39545666f7d98fb22444375133",
+      "size": 226921
+    }
+  ],
+  "schema": 1,
+  "sha256": "cbf76bd219918fe6d698c5ea86754731f20033cbbc2ade11d221318b3a14fff2",
+  "size": 1890228
+}

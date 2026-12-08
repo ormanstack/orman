@@ -1,0 +1,40 @@
+{
+  "title": "İlişkilerin Matematiği",
+  "question": "Bağlar saklanabiliyor ve yeni varlıklara taşınabiliyor mu?",
+  "experiment": "Bağımsız ve ilişkili bipolar kodlar; kapasite, rol tersleme, temiz ve bozuk dönüşüm örnekleri.",
+  "next": "Hangi bağlama mekanizması ne zaman çalışıyor? Türkçe durum görevine geçmeden sınırlarını öğren.",
+  "live": {
+    "api": 1,
+    "primary": "role",
+    "metrics": [
+      {
+        "id": "capacity",
+        "label": "128 bağ · 1024 boyut"
+      },
+      {
+        "id": "role",
+        "label": "Rol tersleme · çift"
+      },
+      {
+        "id": "clean",
+        "label": "Temiz dönüşüm · 4 örnek"
+      },
+      {
+        "id": "noise",
+        "label": "Bozuk dönüşüm · 4 örnek"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "Bağımsız kodlar",
+      "guided": true,
+      "expected": 12
+    },
+    {
+      "method": "İlişkili kodlar",
+      "guided": true,
+      "expected": 12
+    }
+  ]
+}

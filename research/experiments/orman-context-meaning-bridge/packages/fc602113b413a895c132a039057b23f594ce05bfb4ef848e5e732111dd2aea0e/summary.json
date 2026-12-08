@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-bridge",
+  "label": "Anlam Köprüsü",
+  "report": "orman-context-meaning-bridge.json",
+  "steps": 2520,
+  "total": 9
+}

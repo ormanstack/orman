@@ -1,0 +1,24 @@
+{
+  "config": {
+    "batch": 8,
+    "blocks": 11,
+    "independent": "Each block starts new models; no learned weights or result-dependent decisions pass between blocks. Same seed/pretraining within each comparison.",
+    "limitation": "Synthetic 48-word worlds; 14 requests only uniform relation. New linguist bank assessed independently; only block 11 HUMAN trains on new lessons. Timing estimate not a guarantee. Blocks run sequentially, not concurrently.",
+    "natural_steps": 10800,
+    "planned_examples": 8933760,
+    "planned_runs": 66,
+    "pre_steps_per_stage": 480,
+    "replay_steps": 5400,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 17640
+  },
+  "display_name": "Gece Vardiyası · Anlamın On Bir Yolu",
+  "elapsed_seconds": 21155.208855167002,
+  "run_count": 66,
+  "state": "complete",
+  "version": "meaning-night-2"
+}

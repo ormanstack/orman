@@ -1,0 +1,128 @@
+{
+  "title": "Anlamın İstisnaları",
+  "question": "Genel kuralı bozmadan istisnalar öğrenilebilir mi?",
+  "experiment": "Normal CE ve iki dayanıklı kayıp; 0, 2, 8, 16 istisna. Ayrı tanısal hücre hafızası. 12 dünya.",
+  "next": "Genel kural ve istisna başarısını ayrı değerlendir. Hazır hücre kimliği kullanan kontrolü gerçek öğrenme olarak yorumlama.",
+  "runners": [
+    {
+      "method": "xor / 0 istisna / normal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 0 istisna / robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 0 istisna / warm_robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 2 istisna / normal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 2 istisna / robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 2 istisna / warm_robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 8 istisna / normal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 8 istisna / robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 8 istisna / warm_robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 16 istisna / normal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 16 istisna / robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "xor / 16 istisna / warm_robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 0 istisna / normal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 0 istisna / robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 0 istisna / warm_robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 2 istisna / normal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 2 istisna / robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 2 istisna / warm_robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 8 istisna / normal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 8 istisna / robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 8 istisna / warm_robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 16 istisna / normal",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 16 istisna / robust",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "gate / 16 istisna / warm_robust",
+      "expected": 12,
+      "guided": false
+    }
+  ]
+}

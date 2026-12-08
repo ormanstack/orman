@@ -1,0 +1,340 @@
+{
+  "config": {
+    "arms": [
+      "nearest",
+      "centroid",
+      "propagation",
+      "shuffled_propagation"
+    ],
+    "budgets": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "domains": [
+      "digits",
+      "wine"
+    ],
+    "limitations": "Gerçek ölçüm veri kümeleri; kategori isimleri, kategori sayısı ve örnek seçimi oracle ile verilir. Sınıf başına eşit etiket bütçesi, hesaplama bütçeleri farklı. Graf yalnız havuz verisiyle kurulur; sınav graf dışında. Aynı veri kaynakları önceki deneylerde kullanıldı, bağımsız yeni alanlar değil. Yazar/parti kimliği yok. Üç seed betimsel; semantik sözlük, yeni kategori keşfi, doğal dil veya nedensellik ölçülmez. Karıştırılmış kontrol tüm anchor sınıflarını döngüsel yanlış etiketler.",
+    "seeds": [
+      9401,
+      9402,
+      9403
+    ]
+  },
+  "display_name": "Bilginin Çekirdeği",
+  "run_count": 96,
+  "state": "complete",
+  "summary": {
+    "digits": {
+      "centroid": {
+        "1": {
+          "mean_balanced_accuracy": 0.5830190112408832,
+          "n": 3,
+          "seed_values": [
+            0.497792218783634,
+            0.5941869229319765,
+            0.6570778920070389
+          ]
+        },
+        "2": {
+          "mean_balanced_accuracy": 0.6222260866417769,
+          "n": 3,
+          "seed_values": [
+            0.5783022423214623,
+            0.5187741486300473,
+            0.7696018689738209
+          ]
+        },
+        "4": {
+          "mean_balanced_accuracy": 0.7384197451612251,
+          "n": 3,
+          "seed_values": [
+            0.7565571694563943,
+            0.7305380805012887,
+            0.7281639855259922
+          ]
+        },
+        "8": {
+          "mean_balanced_accuracy": 0.8112765199784103,
+          "n": 3,
+          "seed_values": [
+            0.8148410158632826,
+            0.7875260528946418,
+            0.8314624911773066
+          ]
+        }
+      },
+      "nearest": {
+        "1": {
+          "mean_balanced_accuracy": 0.5830190112408832,
+          "n": 3,
+          "seed_values": [
+            0.497792218783634,
+            0.5941869229319765,
+            0.6570778920070389
+          ]
+        },
+        "2": {
+          "mean_balanced_accuracy": 0.6661002524115361,
+          "n": 3,
+          "seed_values": [
+            0.5776532593664269,
+            0.6535206459010006,
+            0.7671268519671811
+          ]
+        },
+        "4": {
+          "mean_balanced_accuracy": 0.8094968429927855,
+          "n": 3,
+          "seed_values": [
+            0.8128974204201039,
+            0.8072933892875735,
+            0.8082997192706787
+          ]
+        },
+        "8": {
+          "mean_balanced_accuracy": 0.8667892635140242,
+          "n": 3,
+          "seed_values": [
+            0.8774346322254265,
+            0.8824326840469734,
+            0.8405004742696726
+          ]
+        }
+      },
+      "propagation": {
+        "1": {
+          "mean_balanced_accuracy": 0.5942577120719996,
+          "n": 3,
+          "seed_values": [
+            0.553027517222217,
+            0.5801695394314513,
+            0.6495760795623304
+          ]
+        },
+        "2": {
+          "mean_balanced_accuracy": 0.6878449739657354,
+          "n": 3,
+          "seed_values": [
+            0.6609702886817219,
+            0.6687308096438028,
+            0.7338338235716818
+          ]
+        },
+        "4": {
+          "mean_balanced_accuracy": 0.8360722593227791,
+          "n": 3,
+          "seed_values": [
+            0.832328169063565,
+            0.8231053964543152,
+            0.8527832124504572
+          ]
+        },
+        "8": {
+          "mean_balanced_accuracy": 0.8886754143072948,
+          "n": 3,
+          "seed_values": [
+            0.8960609268858208,
+            0.8917807309182308,
+            0.8781845851178328
+          ]
+        }
+      },
+      "shuffled_propagation": {
+        "1": {
+          "mean_balanced_accuracy": 0.005593545035391907,
+          "n": 3,
+          "seed_values": [
+            0.005028248587570621,
+            0.0017241379310344827,
+            0.01002824858757062
+          ]
+        },
+        "2": {
+          "mean_balanced_accuracy": 0.006742320929930515,
+          "n": 3,
+          "seed_values": [
+            0.008418079096045198,
+            0.0017241379310344827,
+            0.010084745762711863
+          ]
+        },
+        "4": {
+          "mean_balanced_accuracy": 0.006195856873822975,
+          "n": 3,
+          "seed_values": [
+            0.011836158192090395,
+            0.0016666666666666666,
+            0.005084745762711865
+          ]
+        },
+        "8": {
+          "mean_balanced_accuracy": 0.0045012503473187,
+          "n": 3,
+          "seed_values": [
+            0.005084745762711865,
+            0.0033342595165323703,
+            0.005084745762711865
+          ]
+        }
+      }
+    },
+    "wine": {
+      "centroid": {
+        "1": {
+          "mean_balanced_accuracy": 0.8757627765064836,
+          "n": 3,
+          "seed_values": [
+            0.8375286041189932,
+            0.8477307398932113,
+            0.9420289855072465
+          ]
+        },
+        "2": {
+          "mean_balanced_accuracy": 0.9116132723112128,
+          "n": 3,
+          "seed_values": [
+            0.9130434782608695,
+            0.8797673531655225,
+            0.9420289855072465
+          ]
+        },
+        "4": {
+          "mean_balanced_accuracy": 0.9255021612001016,
+          "n": 3,
+          "seed_values": [
+            0.9130434782608695,
+            0.9069412662090007,
+            0.9565217391304347
+          ]
+        },
+        "8": {
+          "mean_balanced_accuracy": 0.973811339944063,
+          "n": 3,
+          "seed_values": [
+            0.9855072463768115,
+            0.9504195270785659,
+            0.9855072463768115
+          ]
+        }
+      },
+      "nearest": {
+        "1": {
+          "mean_balanced_accuracy": 0.8757627765064836,
+          "n": 3,
+          "seed_values": [
+            0.8375286041189932,
+            0.8477307398932113,
+            0.9420289855072465
+          ]
+        },
+        "2": {
+          "mean_balanced_accuracy": 0.8922896008136282,
+          "n": 3,
+          "seed_values": [
+            0.8550724637681159,
+            0.865274599542334,
+            0.9565217391304347
+          ]
+        },
+        "4": {
+          "mean_balanced_accuracy": 0.9168573607932875,
+          "n": 3,
+          "seed_values": [
+            0.8695652173913043,
+            0.9244851258581236,
+            0.9565217391304347
+          ]
+        },
+        "8": {
+          "mean_balanced_accuracy": 0.9458428680396643,
+          "n": 3,
+          "seed_values": [
+            0.927536231884058,
+            0.9244851258581236,
+            0.9855072463768115
+          ]
+        }
+      },
+      "propagation": {
+        "1": {
+          "mean_balanced_accuracy": 0.7635869565217391,
+          "n": 3,
+          "seed_values": [
+            0.6666666666666666,
+            0.8115942028985508,
+            0.8125
+          ]
+        },
+        "2": {
+          "mean_balanced_accuracy": 0.8550724637681159,
+          "n": 3,
+          "seed_values": [
+            0.6811594202898551,
+            0.9130434782608695,
+            0.9710144927536232
+          ]
+        },
+        "4": {
+          "mean_balanced_accuracy": 0.9227053140096618,
+          "n": 3,
+          "seed_values": [
+            0.8985507246376812,
+            0.8985507246376812,
+            0.9710144927536232
+          ]
+        },
+        "8": {
+          "mean_balanced_accuracy": 0.9565217391304347,
+          "n": 3,
+          "seed_values": [
+            0.9565217391304347,
+            0.9420289855072465,
+            0.9710144927536232
+          ]
+        }
+      },
+      "shuffled_propagation": {
+        "1": {
+          "mean_balanced_accuracy": 0.12530193236714976,
+          "n": 3,
+          "seed_values": [
+            0.043478260869565216,
+            0.14492753623188406,
+            0.1875
+          ]
+        },
+        "2": {
+          "mean_balanced_accuracy": 0.10628019323671496,
+          "n": 3,
+          "seed_values": [
+            0.24637681159420288,
+            0.057971014492753624,
+            0.014492753623188406
+          ]
+        },
+        "4": {
+          "mean_balanced_accuracy": 0.03864734299516908,
+          "n": 3,
+          "seed_values": [
+            0.043478260869565216,
+            0.057971014492753624,
+            0.014492753623188406
+          ]
+        },
+        "8": {
+          "mean_balanced_accuracy": 0.01932367149758454,
+          "n": 3,
+          "seed_values": [
+            0.014492753623188406,
+            0.028985507246376812,
+            0.014492753623188406
+          ]
+        }
+      }
+    }
+  },
+  "version": "dictionary-anchors-smoke-1"
+}

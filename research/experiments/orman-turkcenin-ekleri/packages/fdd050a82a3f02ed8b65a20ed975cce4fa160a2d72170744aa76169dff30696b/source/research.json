@@ -1,0 +1,35 @@
+{
+  "title": "Türkçenin Ekleri",
+  "question": "Az sayıda örnekten ek kullanımını öğrenip yeni köklere ve ek birleşimlerine aktarabilir mi?",
+  "experiment": "192 dünya, 6 yöntem, 4 örnek bütçesi. Gerçek kökler ve yapay köklerde çoğul ve hâl eklerini karşılaştır.",
+  "next": "Kök ve ek sınırları ile işlem kimlikleri hazır verilmediğinde öğrenmenin ne kadar değiştiğini sınamak.",
+  "runners": [
+    {
+      "method": "Ek öğrenme ve birleşim",
+      "guided": true,
+      "expected": 192
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "features",
+    "metrics": [
+      {
+        "id": "features",
+        "label": "Ardışık dilbilgisel özellik"
+      },
+      {
+        "id": "raw",
+        "label": "Ardışık yüzey özellikleri"
+      },
+      {
+        "id": "direct",
+        "label": "Doğrudan birleşim"
+      },
+      {
+        "id": "static",
+        "label": "Sabit kök kontrolü"
+      }
+    ]
+  }
+}

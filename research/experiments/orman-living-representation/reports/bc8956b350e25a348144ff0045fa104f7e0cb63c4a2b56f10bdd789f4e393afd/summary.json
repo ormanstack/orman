@@ -1,0 +1,139 @@
+{
+  "config": {
+    "arms": {
+      "exact": "Sözcük Bağı",
+      "ordered": "Yönlü Bağ",
+      "prefix": "Uç Parçalar",
+      "raw": "Düz Temsil"
+    },
+    "batch": 6,
+    "budgets": [
+      5,
+      20,
+      50
+    ],
+    "families": [
+      "Alt-üst kavram",
+      "Parça-bütün",
+      "Ekler ve roller"
+    ],
+    "limitations": "Aynı MLP, aynı başlangıç ağırlıkları, aynı mini-batch sırası ve aynı örnekler. Yalnız girdi özellikleri değişir; hepsi 768 boyutlu hash uzayına yazılır, çakışmalar olabilir. Sözcük Bağı tam dizi eşleşmeleri; Uç Parçalar genel ön/son karakter dizileri ve ortak ön ek uzunluğu (dilbilgisel kök/ek ayrıştırıcısı değildir); Yönlü Bağ bunlara sözcüklerin karşılıklı sıralanma özelliklerini ekler. Hazır ilişki, rol, doğru cevap, kök veya ek etiketi girdi değildir. Yönlü Bağ daha fazla özellik içerir; hesap maliyeti tam eşit değildir. Eski sınav artık regresyon, yeni uydurma kök ve anlatımlar ayrı taze panel; bu bir bağımsız insan değerlendirmesi değildir. İki seçenekli çıkarım, tersi desteklenmiyor demektir; gerçek dünya yanlışlığı değil. Collect/Brain yok.",
+    "parameters": 36961,
+    "planned_runs": 48,
+    "seeds": [
+      11,
+      23,
+      37,
+      53
+    ],
+    "steps": 300
+  },
+  "display_name": "Yaşayan Türkçe · Anlamın Temsili",
+  "run_count": 48,
+  "state": "complete",
+  "summary": {
+    "20": {
+      "exact": {
+        "counterfactual_all_four": 0.12037037037037036,
+        "fresh": 0.5023148148148148,
+        "fresh_pair": 0.14351851851851852,
+        "fresh_reverse": 0.5393518518518519,
+        "regression_near": 0.6194444444444445,
+        "regression_novel": 0.6296296296296297
+      },
+      "ordered": {
+        "counterfactual_all_four": 0.09259259259259259,
+        "fresh": 0.4791666666666667,
+        "fresh_pair": 0.12962962962962962,
+        "fresh_reverse": 0.49537037037037035,
+        "regression_near": 0.6319444444444444,
+        "regression_novel": 0.6087962962962963
+      },
+      "prefix": {
+        "counterfactual_all_four": 0.12037037037037036,
+        "fresh": 0.5300925925925926,
+        "fresh_pair": 0.19444444444444445,
+        "fresh_reverse": 0.49537037037037035,
+        "regression_near": 0.6319444444444444,
+        "regression_novel": 0.625
+      },
+      "raw": {
+        "counterfactual_all_four": 0.0,
+        "fresh": 0.4976851851851852,
+        "fresh_pair": 0.05555555555555555,
+        "fresh_reverse": 0.49537037037037035,
+        "regression_near": 0.5555555555555556,
+        "regression_novel": 0.4837962962962963
+      }
+    },
+    "5": {
+      "exact": {
+        "counterfactual_all_four": 0.16666666666666666,
+        "fresh": 0.5509259259259259,
+        "fresh_pair": 0.2037037037037037,
+        "fresh_reverse": 0.5625,
+        "regression_near": 0.6166666666666667,
+        "regression_novel": 0.5671296296296297
+      },
+      "ordered": {
+        "counterfactual_all_four": 0.18055555555555555,
+        "fresh": 0.5300925925925926,
+        "fresh_pair": 0.20833333333333334,
+        "fresh_reverse": 0.5277777777777778,
+        "regression_near": 0.5763888888888888,
+        "regression_novel": 0.5833333333333334
+      },
+      "prefix": {
+        "counterfactual_all_four": 0.1388888888888889,
+        "fresh": 0.5277777777777778,
+        "fresh_pair": 0.2037037037037037,
+        "fresh_reverse": 0.5185185185185185,
+        "regression_near": 0.5888888888888889,
+        "regression_novel": 0.5763888888888888
+      },
+      "raw": {
+        "counterfactual_all_four": 0.0,
+        "fresh": 0.5092592592592593,
+        "fresh_pair": 0.06481481481481481,
+        "fresh_reverse": 0.48842592592592593,
+        "regression_near": 0.5486111111111112,
+        "regression_novel": 0.5023148148148148
+      }
+    },
+    "50": {
+      "exact": {
+        "counterfactual_all_four": 0.3101851851851852,
+        "fresh": 0.6064814814814815,
+        "fresh_pair": 0.3333333333333333,
+        "fresh_reverse": 0.625,
+        "regression_near": 0.6263888888888889,
+        "regression_novel": 0.625
+      },
+      "ordered": {
+        "counterfactual_all_four": 0.20833333333333334,
+        "fresh": 0.5833333333333334,
+        "fresh_pair": 0.28703703703703703,
+        "fresh_reverse": 0.5555555555555556,
+        "regression_near": 0.5125,
+        "regression_novel": 0.49074074074074076
+      },
+      "prefix": {
+        "counterfactual_all_four": 0.2962962962962963,
+        "fresh": 0.6412037037037037,
+        "fresh_pair": 0.35185185185185186,
+        "fresh_reverse": 0.6504629629629629,
+        "regression_near": 0.6041666666666666,
+        "regression_novel": 0.6296296296296297
+      },
+      "raw": {
+        "counterfactual_all_four": 0.0,
+        "fresh": 0.49074074074074076,
+        "fresh_pair": 0.037037037037037035,
+        "fresh_reverse": 0.5046296296296297,
+        "regression_near": 0.5513888888888889,
+        "regression_novel": 0.49074074074074076
+      }
+    }
+  },
+  "version": "living-representation-1"
+}

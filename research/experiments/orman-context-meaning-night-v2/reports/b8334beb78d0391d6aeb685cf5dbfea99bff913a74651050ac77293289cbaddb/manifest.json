@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-night-v2.json",
+  "kind": "report",
+  "name": "orman-context-meaning-night-v2.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-night-v2/reports/b8334beb78d0391d6aeb685cf5dbfea99bff913a74651050ac77293289cbaddb/part-0001.gz",
+      "sha256": "d715576a006aa6926644152c8bfcec70cc931022b2c2d08d6d3747d14a436e1b",
+      "size": 828803
+    }
+  ],
+  "schema": 1,
+  "sha256": "b8334beb78d0391d6aeb685cf5dbfea99bff913a74651050ac77293289cbaddb",
+  "size": 6900882
+}
