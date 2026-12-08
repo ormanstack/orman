@@ -1,0 +1,1 @@
+{"title": "Yaşayan Türkçe · Anlamın Kaynağı", "question": "Yeni insan verisi ve açıkça geçersiz kalan eski değerlerin cezası kaynak seçimini iyileştirir mi?", "experiment": "H/N25/N50/NS50 × 3 seed. 552960 gerçek örnek. 115 yeni eğitim, 57 yeni sınav; kaynak ve biçim ayrı ölçülür.", "next": "Öğrenilebilir Türkçe ek/biçim dönüşümü; kaynak seçiminden ayrı doğrulama."}

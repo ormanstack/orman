@@ -1,0 +1,48 @@
+{
+  "title": "Anlamın Teşhisi",
+  "question": "Eski modelde ölçüm kısayolu, hash ve sözcük konumu ne kadar etkili?",
+  "experiment": "Eski referanslar, 60 koşu, 6 tekrar eşleşmesi/kol; kip eşlenmiş tanı paneli, gradyan ve erken adım kayıtları.",
+  "next": "Dengeli kip ve yön hedefli yeni veri, aynı bağlaçla köprü dozları; sonra mimari karşılaştırma.",
+  "runners": [
+    {
+      "method": "Düz 1024",
+      "expected": 6
+    },
+    {
+      "method": "Sıralı 1024",
+      "expected": 6
+    },
+    {
+      "method": "Eşli 1024",
+      "expected": 6
+    },
+    {
+      "method": "Sıralı 4096",
+      "expected": 6
+    },
+    {
+      "method": "Sıralı 16384",
+      "expected": 6
+    },
+    {
+      "method": "Eşit bütçe 4096",
+      "expected": 6
+    },
+    {
+      "method": "Tam sözlük düz",
+      "expected": 6
+    },
+    {
+      "method": "Tam sözlük sıralı",
+      "expected": 6
+    },
+    {
+      "method": "Yalnız konum ekleri",
+      "expected": 6
+    },
+    {
+      "method": "Yalnız komşuluk ekleri",
+      "expected": 6
+    }
+  ]
+}

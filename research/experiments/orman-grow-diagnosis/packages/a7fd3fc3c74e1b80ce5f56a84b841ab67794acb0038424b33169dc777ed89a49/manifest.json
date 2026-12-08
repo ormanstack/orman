@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Teşhis Operasyonu · Grow Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-diagnosis/packages/a7fd3fc3c74e1b80ce5f56a84b841ab67794acb0038424b33169dc777ed89a49/part-0001.zip",
+      "sha256": "a7fd3fc3c74e1b80ce5f56a84b841ab67794acb0038424b33169dc777ed89a49",
+      "size": 41412
+    }
+  ],
+  "schema": 1,
+  "sha256": "a7fd3fc3c74e1b80ce5f56a84b841ab67794acb0038424b33169dc777ed89a49",
+  "size": 41412
+}

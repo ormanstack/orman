@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Anlamın Dayanıklılığı · Ana Deney",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-robustness/packages/b6dcf3a61943d6f87a7201d10fa2d267d92888808602cb588677db0a16afed36/part-0001.zip",
+      "sha256": "b6dcf3a61943d6f87a7201d10fa2d267d92888808602cb588677db0a16afed36",
+      "size": 55234
+    }
+  ],
+  "schema": 1,
+  "sha256": "b6dcf3a61943d6f87a7201d10fa2d267d92888808602cb588677db0a16afed36",
+  "size": 55234
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Anlamın Kaynağı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-living-turkish-source/packages/c07951ca77f2932c5500b46218ee23f7f37c742eb91948fe798e6ef2ef1be4b2/part-0001.zip",
+      "sha256": "c07951ca77f2932c5500b46218ee23f7f37c742eb91948fe798e6ef2ef1be4b2",
+      "size": 122315
+    }
+  ],
+  "schema": 1,
+  "sha256": "c07951ca77f2932c5500b46218ee23f7f37c742eb91948fe798e6ef2ef1be4b2",
+  "size": 122315
+}

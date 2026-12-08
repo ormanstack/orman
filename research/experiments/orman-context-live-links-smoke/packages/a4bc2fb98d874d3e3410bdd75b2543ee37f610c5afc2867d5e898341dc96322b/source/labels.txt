@@ -1,0 +1,115 @@
+# ID|ordered target spans separated by ; (aliases ~)|additional active spans|stale spans
+E1.1|45||
+E1.2|6||
+E1.3|85|50|
+E1.4|12||
+E1.5|39||
+E1.6|laciverte||
+E1.7|sarı||
+E1.8|beyaz||
+E1.9|bej||
+E1.10|bordo||
+E1.11|Hakan~Hakan'a||
+E1.12|Zeynep|Emre|
+E1.13|İhsan Efendi'ye||
+E1.14|Derya||
+E1.15|Oğuz||
+E1.16|salata||
+E1.17|şemsiye||
+E1.18|zımba||
+E1.19|battaniye|bantla|
+E1.20|menemen|çay|
+E2.1|40|30;10|
+E2.2|60|15;45|
+E2.3|22|14;36|
+E2.4|10|50;40|
+E2.5|90|70|
+E2.6|Selin|Murat|
+E2.7|Pelin|Kemal Bey|
+E2.8|Tarık|Burcu|
+E2.9|Caner'i|Sinan|
+E2.10|Kaan'a|Melis'ten|
+E2.11|Beşiktaş'a|Kadıköy'deydim|
+E2.12|Bursa'da|Antalya'da|
+E2.13|kantin|kütüphane|
+E2.14|Kayseri'ye|Trabzon'dan;Sivas|
+E2.15|okula|markete|
+E2.16|makas|yapıştırıcı|
+E2.17|şapka|gözlük|
+E2.18|tencere|tepsi|
+E2.19|telefon|cüzdan~cüzdanı|
+E2.20|çaydanlık|cezve|
+E3.1|21||18
+E3.2|6||4
+E3.3|10||9
+E3.4|290||340
+E3.5|25||15
+E3.6|krem||gri
+E3.7|füme||siyah
+E3.8|yeşil||kırmızı
+E3.9|turuncu||mor
+E3.10|lila||pembe
+E3.11|Polonezköy'deki||Belgrad Ormanı'nda
+E3.12|iş yerime~iş yeri||ev~evde~ev adresime~ev adresinizi
+E3.13|Salon C'ye||Salon A'da
+E3.14|Çanakkale'ye||Muğla'ya
+E3.15|antredeymiş||mutfakta
+E3.16|su||ayran~ayranı
+E3.17|parfümle||saat
+E3.18|ıslak mendil||silgiyle~silgi
+E3.19|tabure||koltuk
+E3.20|börek||poğaça~poğaçadan
+E4.1|siyah;beyaz||mavi
+E4.2|gri|ahşap rengine|yeşil
+E4.3|lacivert;açık gri||sarı
+E4.4|kiremit rengi;yeşile||kahverengi
+E4.5|turkuaz|füme|krem
+E4.6|Hasan;Yasin||İlker
+E4.7|Onur|Tolga~Тolga|Seda~Seda'nın
+E4.8|Ece;Cenk||Fırat~Fırat'ın
+E4.9|Barış;Mert'i||Volkan
+E4.10|Bora|Arda|Tuna
+E4.11|Şişli'de;Beykoz'a||Sarıyer'de
+E4.12|Ankara'dan|Dalaman'a|İzmir'e
+E4.13|Kars'a;Sinop'a||Edirne'ye
+E4.14|Levent'te|Gebze'ye|Tuzla'da
+E4.15|yatak odasında;antredeki~vestiyere~antredeki vestiyere||salonda
+E4.16|köfte;baklava||sütlaç
+E4.17|şemsiye|çantayı|poşet~poşeti
+E4.18|defter;kurşun kalem||tükenmez kalem~tükenmez
+E4.19|ıhlamur;süt||kahve
+E4.20|un|pirinç|şeker~şekeri
+D1|Eskişehir'de||
+D2|koltuğun altına|balkon kapısı|
+D3|eczanede||
+D4|garajda||
+D5|turuncu|mor|
+D6|beyaz|yeşildi|
+D7|gümüş rengi|lacivert|
+D8|sarı|kırmızı|
+D9|Berk||Kerem
+D10|Nihan||Aslı
+D11|dayım||amcam~amcamın
+D12|Engin||Haluk
+D13|5;2||3
+D14|400;100||150;550
+D15|3|15|14;17
+D16|10;20||25
+D17|60||40
+D18|40;60||
+D19|montu|çantayı|
+D20|çantayı|montu|
+D21|mavi||
+D22|sarı||mavi
+D23|çatal;bıçak||kaşık~kaşığı
+D24|tabak||çatal;kaşık
+D25|100|70;30|
+D26|70|30;100|
+D27|kehribar~kehribar rengine||zümrüt yeşili
+D28|erlenmayer||beherglas
+D29|sedir;çam~çam fidanı||ardıç
+D30|16||24
+D31|Irmak|Çağrı~Çağrı'nın|
+D32|Midyat'ta||Mardin merkezde
+D33|40|120;160|
+D34|ansiklopedi;sözlük;dergi||roman

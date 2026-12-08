@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Öğrenmenin Bütünleşmesi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-integrated-learning/packages/a4fa81fd2cfc9453c95a13a55a82f948490ce92b7d21a3d310e49ef048f8895c/part-0001.zip",
+      "sha256": "a4fa81fd2cfc9453c95a13a55a82f948490ce92b7d21a3d310e49ef048f8895c",
+      "size": 197349
+    }
+  ],
+  "schema": 1,
+  "sha256": "a4fa81fd2cfc9453c95a13a55a82f948490ce92b7d21a3d310e49ef048f8895c",
+  "size": 197349
+}

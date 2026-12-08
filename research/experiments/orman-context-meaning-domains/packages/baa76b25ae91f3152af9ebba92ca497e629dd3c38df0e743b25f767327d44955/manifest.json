@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Alanları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-domains/packages/baa76b25ae91f3152af9ebba92ca497e629dd3c38df0e743b25f767327d44955/part-0001.zip",
+      "sha256": "baa76b25ae91f3152af9ebba92ca497e629dd3c38df0e743b25f767327d44955",
+      "size": 156054
+    }
+  ],
+  "schema": 1,
+  "sha256": "baa76b25ae91f3152af9ebba92ca497e629dd3c38df0e743b25f767327d44955",
+  "size": 156054
+}

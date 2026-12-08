@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-goals",
+  "label": "Anlamın Hedefleri",
+  "report": "orman-context-meaning-goals.json",
+  "steps": 5040,
+  "total": 9
+}

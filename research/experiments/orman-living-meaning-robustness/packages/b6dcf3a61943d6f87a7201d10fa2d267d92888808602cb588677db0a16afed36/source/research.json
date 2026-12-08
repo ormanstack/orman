@@ -1,0 +1,46 @@
+{
+  "title": "Anlamın Dayanıklılığı · Ana Deney",
+  "question": "Aynı anlamı yeni olay, uzak anlatım, ters sıra ve yazım hatasında koruyabiliyor muyuz?",
+  "experiment": "Dört yöntem, 12 başlangıç, üç genişlik, üç veri bütçesi; 10 ayrı sınav paneli, eşli karşılaştırmalar.",
+  "next": "Anlamın Farkı ve Dayanıklılık sonuçlarını birlikte incele; en iyi temsil ve öğrenme yöntemini doğrula.",
+  "runners": [
+    {
+      "method": "Düz Bakış",
+      "expected": 108
+    },
+    {
+      "method": "Sıralı Bakış",
+      "expected": 108
+    },
+    {
+      "method": "Eşli Fark",
+      "expected": 108
+    },
+    {
+      "method": "Karışık Fark",
+      "expected": 108
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "all",
+    "metrics": [
+      {
+        "id": "all",
+        "label": "Tümü"
+      },
+      {
+        "id": "cause",
+        "label": "Neden"
+      },
+      {
+        "id": "time",
+        "label": "Zaman sırası"
+      },
+      {
+        "id": "condition",
+        "label": "Koşul"
+      }
+    ]
+  }
+}

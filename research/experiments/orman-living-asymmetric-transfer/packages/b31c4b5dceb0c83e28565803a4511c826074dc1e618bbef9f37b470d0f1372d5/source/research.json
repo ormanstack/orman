@@ -1,0 +1,36 @@
+{
+  "title": "Öğrenmenin Kaynağı",
+  "question": "Önceki öğrenme yeni ifadeyi hiç öğretilmemiş yönde kullanmayı kolaylaştırıyor mu?",
+  "experiment": "20 seed, 2 temel eğitim kolu + 2 ifade ailesi × 5 çocuk kolu; 4 olay × 4 cümle tek yönlü köprü, 32 yeni olayda iki yön, 16 ayrı eski olay.",
+  "next": "Doğru ebeveyn ile null/eğitimsiz ebeveyn eşli farkını ve konum referansını incele; yalnız kontrollü aktarım iddiası, doğal Türkçe anlam kanıtı değil. Ardışık Grow güvenliğini ayrı sınamak.",
+  "runners": [
+    {
+      "method": "Doğru temel",
+      "expected": 20
+    },
+    {
+      "method": "Karışık temel",
+      "expected": 20
+    },
+    {
+      "method": "Öğrenmiş ebeveyn · dondur",
+      "expected": 40
+    },
+    {
+      "method": "Karışık ebeveyn · dondur",
+      "expected": 40
+    },
+    {
+      "method": "Eğitimsiz ebeveyn · dondur",
+      "expected": 40
+    },
+    {
+      "method": "Öğrenmiş ebeveyn · tam güncelle",
+      "expected": 40
+    },
+    {
+      "method": "Öğrenmiş ebeveyn · karışık ders",
+      "expected": 40
+    }
+  ]
+}

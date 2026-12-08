@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Anlamın Teşhisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-diagnosis/packages/af20f449d3efc460e3cc9a426ca37a7f9836149442552e6e78f0d9f2dc25808a/part-0001.zip",
+      "sha256": "af20f449d3efc460e3cc9a426ca37a7f9836149442552e6e78f0d9f2dc25808a",
+      "size": 62324
+    }
+  ],
+  "schema": 1,
+  "sha256": "af20f449d3efc460e3cc9a426ca37a7f9836149442552e6e78f0d9f2dc25808a",
+  "size": 62324
+}

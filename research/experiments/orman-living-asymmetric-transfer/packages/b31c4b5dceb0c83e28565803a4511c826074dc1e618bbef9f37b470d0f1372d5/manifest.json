@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Öğrenmenin Kaynağı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-asymmetric-transfer/packages/b31c4b5dceb0c83e28565803a4511c826074dc1e618bbef9f37b470d0f1372d5/part-0001.zip",
+      "sha256": "b31c4b5dceb0c83e28565803a4511c826074dc1e618bbef9f37b470d0f1372d5",
+      "size": 63121
+    }
+  ],
+  "schema": 1,
+  "sha256": "b31c4b5dceb0c83e28565803a4511c826074dc1e618bbef9f37b470d0f1372d5",
+  "size": 63121
+}

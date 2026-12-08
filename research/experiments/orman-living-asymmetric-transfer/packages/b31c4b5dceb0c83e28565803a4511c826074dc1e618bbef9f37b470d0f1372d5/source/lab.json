@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "living-asymmetric-transfer-1",
+  "label": "Yaşayan Türkçe · Öğrenmenin Kaynağı",
+  "entrypoint": "run.py",
+  "report": "orman-living-asymmetric-transfer.json",
+  "steps": 200,
+  "total": 240
+}

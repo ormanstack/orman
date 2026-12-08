@@ -1,0 +1,17 @@
+{
+  "train": {
+    "rows": 360,
+    "groups": 144,
+    "hash": "266d18993984a46612d38938f8ba810e0ffb032303c86c00e584072bec870499"
+  },
+  "dev": {
+    "rows": 280,
+    "groups": 112,
+    "hash": "990fca0e59057dc480ae77d6c4c7e3946b3a88b8817bfa75f4296b98c61fcf95"
+  },
+  "test": {
+    "rows": 280,
+    "groups": 112,
+    "hash": "6896c2d144d87f36b697f26d6ff19f74b41db936e6d87864afa8c54274d32033"
+  }
+}

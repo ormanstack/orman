@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow — Gece Vardiyası / Sınırsız",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-gece-vardiyasi-sinirsiz/packages/c35dac45deb492b506a9085a4f718ab0ea6881798b8f485bc11a75c62a53283f/part-0001.zip",
+      "sha256": "c35dac45deb492b506a9085a4f718ab0ea6881798b8f485bc11a75c62a53283f",
+      "size": 54191
+    }
+  ],
+  "schema": 1,
+  "sha256": "c35dac45deb492b506a9085a4f718ab0ea6881798b8f485bc11a75c62a53283f",
+  "size": 54191
+}

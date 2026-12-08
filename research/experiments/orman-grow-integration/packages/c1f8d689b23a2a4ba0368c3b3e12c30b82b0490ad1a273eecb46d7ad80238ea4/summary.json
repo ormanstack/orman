@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "integration_run.py",
+  "id": "grow-integration-1",
+  "label": "Grow Bütünleşme Operasyonu · Uzun Lab",
+  "report": "orman-grow-integration.json",
+  "steps": 14400,
+  "total": 32
+}

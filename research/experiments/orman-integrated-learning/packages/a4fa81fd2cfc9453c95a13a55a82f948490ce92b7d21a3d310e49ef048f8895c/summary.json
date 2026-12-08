@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "integrated-learning-1",
+  "label": "Öğrenmenin Bütünleşmesi",
+  "report": "orman-integrated-learning.json",
+  "steps": 32,
+  "total": 120
+}

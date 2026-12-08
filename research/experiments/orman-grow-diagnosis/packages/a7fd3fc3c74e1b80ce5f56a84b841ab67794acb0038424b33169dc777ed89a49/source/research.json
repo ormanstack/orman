@@ -1,0 +1,30 @@
+{
+  "title": "Teşhis Operasyonu · Grow Smoke",
+  "question": "Orman öğrenilebilir ders, yetersiz kanıt ve kaynak çelişkisini ayırt edebilir mi?",
+  "experiment": "On başlangıç, sekiz görev, beş teşhis yöntemi; aynı kısa deneme, uzun denetim ve bağımsız kaynak etiketi.",
+  "next": "Kısa denemede kaçırılan öğrenilebilir konuları ölç; sonra hatırlama ve seçici tekrar.",
+  "runners": [
+    {
+      "method": "Teşhis Karşılaştırması",
+      "expected": 10
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "diagnosis",
+    "metrics": [
+      {
+        "id": "diagnosis",
+        "label": "Kaynaklı teşhis"
+      },
+      {
+        "id": "probe",
+        "label": "Kısa deneme"
+      },
+      {
+        "id": "source",
+        "label": "Kaynak çelişkisi"
+      }
+    ]
+  }
+}

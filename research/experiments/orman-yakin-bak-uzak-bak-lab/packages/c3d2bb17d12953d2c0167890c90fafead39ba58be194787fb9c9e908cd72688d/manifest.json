@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yakın Bak, Uzak Bak Çalıştayı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yakin-bak-uzak-bak-lab/packages/c3d2bb17d12953d2c0167890c90fafead39ba58be194787fb9c9e908cd72688d/part-0001.zip",
+      "sha256": "c3d2bb17d12953d2c0167890c90fafead39ba58be194787fb9c9e908cd72688d",
+      "size": 8481
+    }
+  ],
+  "schema": 1,
+  "sha256": "c3d2bb17d12953d2c0167890c90fafead39ba58be194787fb9c9e908cd72688d",
+  "size": 8481
+}

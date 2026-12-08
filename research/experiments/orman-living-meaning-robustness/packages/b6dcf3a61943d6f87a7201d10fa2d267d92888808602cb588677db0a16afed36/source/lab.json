@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "living-meaning-robustness-1",
+  "label": "Yaşayan Türkçe · Anlamın Dayanıklılığı · Ana Deney",
+  "entrypoint": "run.py",
+  "report": "orman-living-meaning-robustness.json",
+  "steps": 2500,
+  "total": 432
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow Bütünleşme Operasyonu · Uzun Lab",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-integration/packages/c1f8d689b23a2a4ba0368c3b3e12c30b82b0490ad1a273eecb46d7ad80238ea4/part-0001.zip",
+      "sha256": "c1f8d689b23a2a4ba0368c3b3e12c30b82b0490ad1a273eecb46d7ad80238ea4",
+      "size": 49748
+    }
+  ],
+  "schema": 1,
+  "sha256": "c1f8d689b23a2a4ba0368c3b3e12c30b82b0490ad1a273eecb46d7ad80238ea4",
+  "size": 49748
+}

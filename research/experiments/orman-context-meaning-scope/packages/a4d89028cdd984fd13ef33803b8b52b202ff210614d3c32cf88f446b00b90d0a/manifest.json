@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Kapsamı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-scope/packages/a4d89028cdd984fd13ef33803b8b52b202ff210614d3c32cf88f446b00b90d0a/part-0001.zip",
+      "sha256": "a4d89028cdd984fd13ef33803b8b52b202ff210614d3c32cf88f446b00b90d0a",
+      "size": 198865
+    }
+  ],
+  "schema": 1,
+  "sha256": "a4d89028cdd984fd13ef33803b8b52b202ff210614d3c32cf88f446b00b90d0a",
+  "size": 198865
+}

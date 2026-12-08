@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Hedefleri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-goals/packages/ac88e9278506a34845410d2b1af3ca17caff350af0d4013b72a81efa75656f82/part-0001.zip",
+      "sha256": "ac88e9278506a34845410d2b1af3ca17caff350af0d4013b72a81efa75656f82",
+      "size": 145629
+    }
+  ],
+  "schema": 1,
+  "sha256": "ac88e9278506a34845410d2b1af3ca17caff350af0d4013b72a81efa75656f82",
+  "size": 145629
+}

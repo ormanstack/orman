@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "İş Başında — Binbir Komut",
+  "parts": [
+    {
+      "path": "research/experiments/orman-is-basinda-ana/packages/b57eb31811cb65f492ec294973291a464c52ce0dfd0d880587bb60ac3ac7b507/part-0001.zip",
+      "sha256": "b57eb31811cb65f492ec294973291a464c52ce0dfd0d880587bb60ac3ac7b507",
+      "size": 11719
+    }
+  ],
+  "schema": 1,
+  "sha256": "b57eb31811cb65f492ec294973291a464c52ce0dfd0d880587bb60ac3ac7b507",
+  "size": 11719
+}

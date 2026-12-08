@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "diagnosis_run.py",
+  "id": "grow-diagnosis-1",
+  "label": "Teşhis Operasyonu · Grow Smoke",
+  "report": "orman-grow-diagnosis.json",
+  "steps": 768,
+  "total": 10
+}

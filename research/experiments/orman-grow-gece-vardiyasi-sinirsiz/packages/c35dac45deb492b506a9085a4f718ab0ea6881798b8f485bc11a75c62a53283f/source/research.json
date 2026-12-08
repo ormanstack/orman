@@ -1,0 +1,6 @@
+{
+  "title": "Grow — Gece Vardiyası / Sınırsız",
+  "question": "Kapasite, öğretmen, yardımcı hedefler, paylaşımlı derinlik ve sayı seçimi öğrenmeyi nasıl etkiliyor?",
+  "experiment": "60 kapasite/öğretmen + 10 Anlam Haritası + 10 Döngüsel Beyin + 10 Doğru Sayıyı Bul. 5 seed, 4800 adım, batch 8. Eski koşu sıfırdan başlar; süre sınırı yok; 90 koşu sırayla yürütülür.",
+  "next": "Tamamlanmış eşlenik seed sonuçlarını karşılaştır; yeni bağımsız sınav ve eşit hesap/parametre kontrolleri ile doğrula."
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bağlamın Anatomisi II — Canlı Bağlar / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-live-links-smoke/packages/a4bc2fb98d874d3e3410bdd75b2543ee37f610c5afc2867d5e898341dc96322b/part-0001.zip",
+      "sha256": "a4bc2fb98d874d3e3410bdd75b2543ee37f610c5afc2867d5e898341dc96322b",
+      "size": 35086
+    }
+  ],
+  "schema": 1,
+  "sha256": "a4bc2fb98d874d3e3410bdd75b2543ee37f610c5afc2867d5e898341dc96322b",
+  "size": 35086
+}

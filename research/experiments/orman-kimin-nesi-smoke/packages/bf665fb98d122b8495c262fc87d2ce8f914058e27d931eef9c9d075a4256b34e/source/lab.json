@@ -1,0 +1,1 @@
+{"api": 1, "id": "kimin-nesi-smoke", "label": "Kimin Nesi? — Bağ Avcısı (Kısa Kontrol)", "entrypoint": "run.py", "report": "orman-kimin-nesi-smoke.json", "steps": 10, "total": 3}

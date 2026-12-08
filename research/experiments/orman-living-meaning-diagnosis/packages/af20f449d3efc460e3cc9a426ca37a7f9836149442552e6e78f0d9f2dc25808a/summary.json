@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "living-meaning-diagnosis-1",
+  "label": "Yaşayan Türkçe · Anlamın Teşhisi",
+  "report": "orman-living-meaning-diagnosis.json",
+  "steps": 2500,
+  "total": 60
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "is-basinda-ana",
+  "label": "İş Başında — Binbir Komut",
+  "report": "orman-is-basinda-ana.json",
+  "steps": 600,
+  "total": 16
+}

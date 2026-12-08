@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-domains",
+  "label": "Anlamın Alanları",
+  "report": "orman-context-meaning-domains.json",
+  "steps": 5040,
+  "total": 12
+}

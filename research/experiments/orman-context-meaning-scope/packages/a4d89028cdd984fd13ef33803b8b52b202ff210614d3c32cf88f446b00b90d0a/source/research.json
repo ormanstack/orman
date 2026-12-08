@@ -1,0 +1,13 @@
+{
+  "title": "Anlamın Kapsamı",
+  "question": "Toplu istekte hangi kaynakların seçileceğini öğrenen hedef başlığı nasıl genellenebilir?",
+  "hypothesis": "Explicit question interaction, calibrated binary loss or same-world contrasted questions can improve scope selection.",
+  "controls": [
+    "B original group focus",
+    "Q query interaction",
+    "U Q with per-token BCE",
+    "PAIR Q with paired training contexts"
+  ],
+  "primary": "Exact source selection by group arity 1,2,3,5,10; joint contrast success; count histogram.",
+  "limitations": "Synthetic worlds, source selection only, no gold target count at inference; previous human banks diagnostic."
+}

@@ -1,0 +1,5 @@
+# Öğrenmenin Bütünleşmesi
+Yeni: ayrı bulguların birleşik öğrenme döngüsünde sınanması. Dayanak: ten-query, ten-correction, ten-memory, ten-balance, ten-capacity, ten-reject.
+120 koşu; 4 önceki gerçek sayısal veri kümesi, 5 yeni seed. İki bilgi dalgası. Her dalgada 2 güvenilir çapa/sınıf, 16 gürültülü soru, 4 kusursuz bağımsız doğrulama.
+random: rastgele soru ve doğrulama; uncertain: belirsizlik sorgusu, rastgele doğrulama; verify: belirsizlik + komşu uyuşmazlığı; bounded: verify + 8 kayıt/sınıf sınırı; linear: aynı sınırlı bellek, doğrusal tahminci; no_replay: bounded ancak önceki dalga kayıtları silinir. Ölçek yalnız ilk dalga çapalarından. Etiket gürültüsü yapay, oracle çapalar ve doğrulama gerçek insan geri bildirimi değildir. Etiketler yalnız sorgu ve doğrulama anında açılır; oracle tarafından dalga ve çapa seçimi yapılır. Önceden görülen benchmarklar kullanılır; bağımsız dış doğrulama veya sohbet yeteneği ölçülmez. Ölçülenler: eski/yeni doğruluk, unutma, bilinmeyen reddi, yanlış reddetme, kalan etiket hatası, bellek ve sorgu maliyeti.
+Eğitim burada çalıştırılmadı. Collect/Dictionary/Brain erişimi yok. Import → Start.

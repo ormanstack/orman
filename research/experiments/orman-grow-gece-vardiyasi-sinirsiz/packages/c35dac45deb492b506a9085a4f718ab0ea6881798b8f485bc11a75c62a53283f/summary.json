@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "grow-gece-vardiyasi-sinirsiz",
+  "label": "Grow — Gece Vardiyası / Sınırsız",
+  "report": "orman-grow-gece-vardiyasi-sinirsiz.json",
+  "steps": 4800,
+  "total": 90
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bağlamın Anatomisi I — Canlı Bilgi / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-live-state-smoke/packages/c07ce7387053e684a26b57c6d761b867a2107f9162d188ab54af468869648a19/part-0001.zip",
+      "sha256": "c07ce7387053e684a26b57c6d761b867a2107f9162d188ab54af468869648a19",
+      "size": 31888
+    }
+  ],
+  "schema": 1,
+  "sha256": "c07ce7387053e684a26b57c6d761b867a2107f9162d188ab54af468869648a19",
+  "size": 31888
+}

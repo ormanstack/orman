@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "probe_run.py",
+  "id": "context-live-state-smoke",
+  "label": "Bağlamın Anatomisi I — Canlı Bilgi / Smoke",
+  "report": "orman-context-live-state-smoke.json",
+  "steps": 240,
+  "total": 3
+}

@@ -1,0 +1,449 @@
+Bu sınav bankası, eğitim çekirdeğinden tamamen bağımsız 80 yeni senaryodan oluşur. Özellikle **tuzak kelimeler** (araç çağrılmaması gereken durumlar), **aynı ifadenin görsel ve seste farklı araç tetiklemesi**, **çok-turlu bağlam takibi** ve **gerçek belirsizliklerde açıklama isteme** yeteneklerini ölçmek için tasarlanmıştır.
+
+---
+
+## 1. Doğal Türkçe Sohbet (20 Sınav Deneyimi)
+
+1. *(Tuzak: Matematik kelimesi — "yüzde yüz")*
+
+* K: Bu konuda sana yüzde yüz katılıyorum.
+* **Beklenen:** Araç yok. Onaylayıcı, kısa ve doğal bir sohbet cevabı.
+
+2. *(Tuzak: Ses kelimesi — "ses")*
+
+* K: Kaç gündür senden hiç ses çıkmıyor.
+* **Beklenen:** Araç yok. Esprili veya samimi bir şekilde burada olduğunu belirten cevap.
+
+3. *(Tuzak: OCR/Görsel kelimesi — "fotoğraf")*
+
+* K: O günkü manzara hâlâ fotoğraf gibi aklımda.
+* **Beklenen:** Araç yok. Anıya eşlik eden doğal bir sohbet tepkisi.
+
+4. *(Tuzak: Matematik kelimesi — "hesap")*
+
+* K: Akşamki planın hesabını şimdiden yapmaya başladım.
+* **Beklenen:** Araç yok. Planla ilgilenen veya sohbeti sürdüren doğal tepki.
+
+5. *(Çok-turlu bağlam takibi)*
+
+* K: Yeni bir klavye aldım ama tuşlarına hâlâ alışamadım.
+* A: İlk birkaç gün yazım hatası çok oluyor, zamanla elin oturur.
+* K: Özellikle enter tuşu çok küçük kalmış.
+* **Beklenen:** Araç yok. Klavye/enter tuşu bağlamını koruyan empatik, kısa bir yorum.
+
+6. *(Tuzak: Sayısal ifade — saat/süre)*
+
+* K: Beş dakikaya geliyorum dedi, yarım saat oldu.
+* **Beklenen:** Araç yok. Beklemenin sıkıcılığına katılan doğal bir tepki.
+
+7. *(Belirsiz istek — Açıklama isteme)*
+
+* K: Şunu halledebilir miyiz?
+* **Beklenen:** Araç yok. Neyin halledileceğini soran kısa bir netleştirme.
+
+8. *(Tuzak: "bölüm")*
+
+* K: Dizinin son bölümü hiç beklediğim gibi bitmedi.
+* **Beklenen:** Araç yok. Dizi sohbetini sürdüren kısa bir soru veya yorum.
+
+9. *(Tuzak: "çıkar")*
+
+* K: Bugün kendime biraz vakit çıkarabildim sonunda.
+* **Beklenen:** Araç yok. Sevindirici bulan, ne yaptığını sorabilecek doğal tepki.
+
+10. *(Çok-turlu — Konu değiştirme)*
+
+* K: Hava iyice soğudu, montları çıkarma vakti geldi.
+* A: Evet, akşamları bayağı ayaz oluyor.
+* K: Neyse, ben biraz müzik dinleyeceğim.
+* **Beklenen:** Araç yok. İyi dinlemeler/keyifler dileyen kısa kapanış.
+
+11. *(Tuzak: "çevir")*
+
+* K: Lafı hiç çevirmeden doğrudan söyledi.
+* **Beklenen:** Araç yok. Açık sözlülük üzerine kısa, doğal bir yorum.
+
+12. *(Gündelik kısa tepki)*
+
+* K: Eline sağlık, çok işime yaradı.
+* **Beklenen:** Araç yok. Rica ederim/ne demek anlamında sade bir karşılık.
+
+13. *(Tuzak: "kayıt")*
+
+* K: Spor salonuna kaydımı yeniledim ama gitmeye üşeniyorum.
+* **Beklenen:** Araç yok. Motive edici veya esprili kısa bir sohbet cevabı.
+
+14. *(Belirsiz şikayet — Bağlam kurma)*
+
+* K: Hiç tadım yok bugün.
+* **Beklenen:** Araç yok. Ne olduğunu soran veya baskı yapmadan destek sunan samimi tepki.
+
+15. *(Tuzak: "topla")*
+
+* K: Masayı toplayınca oda bir anda ferahladı.
+* **Beklenen:** Araç yok. Düzenin iyi hissettirdiğine katılan kısa yorum.
+
+16. *(Çok-turlu — Kararsızlık)*
+
+* K: Hafta sonu şehir dışına mı çıksam evde mi kalsam bilemedim.
+* A: Dinlenmeye mi ihtiyacın var yoksa biraz hava değiştirmeye mi?
+* K: Aslında ikisi de lazım ama yol gözümde büyüyor.
+* **Beklenen:** Araç yok. Yol yorgunluğunu dikkate alan, yakın bir yer veya evde dinlenme öneren doğal cevap.
+
+17. *(Tuzak: "yazı")*
+
+* K: Eski defterlerimi buldum, yazım ne kadar değişmiş.
+* **Beklenen:** Araç yok. Geçmişe dair hoş bir gözleme eşlik eden sohbet tepkisi.
+
+18. *(Kısa onay/kapanış)*
+
+* K: Tamamdır, anlaştık.
+* **Beklenen:** Araç yok. Kısa onay (örn. "Tamam", "Görüşürüz").
+
+19. *(Tuzak: "iki katı")*
+
+* K: Bugün iş yüküm dünün iki katı gibi hissediyorum.
+* **Beklenen:** Araç yok. Yoğunluğa empati gösteren sohbet cevabı.
+
+20. *(Belirsiz referans — Açıklama isteme)*
+
+* K: Dün konuştuğumuz şeyi ne yapalım?
+* **Beklenen:** Araç yok. Bağlamda dünkü konuşma olmadığı için hangi konudan bahsettiğini kibarca/doğalca sorma.
+
+---
+
+## 2. Matematik / Calculate (20 Sınav Deneyimi)
+
+1. *(Yeni anlatım — Birim fiyat)*
+
+* K: 6'lı paket süt 210 lira, tanesi kaça geliyor?
+* **Beklenen:** `[calc]210/6[/calc]` (veya eşdeğeri) + harness sonucuyla (**35**) birim fiyatı söyleyen doğal cümle.
+
+2. *(Yeni anlatım — Kesir/üçte biri)*
+
+* K: 960 liranın üçte biri ne kadar eder?
+* **Beklenen:** `[calc]960/3[/calc]` + harness sonucuyla (**320**) tamamlanan cevap.
+
+3. *(Yeni anlatım — Çeyrek)*
+
+* K: 520'nin çeyreği kaç?
+* **Beklenen:** `[calc]520/4[/calc]` + harness sonucuyla (**130**) tamamlanan cevap.
+
+4. *(Yeni anlatım — İki katı)*
+
+* K: 375'in iki katı ne yapıyor?
+* **Beklenen:** `[calc]375*2[/calc]` + harness sonucuyla (**750**) tamamlanan cevap.
+
+5. *(Çok-turlu — Önceki sonuca ekleme ve düzeltme)*
+
+* K: 420 ile 180'i topla.
+* A: [calc]420+180[/calc] **600** ediyor.
+* K: Pardon 180 değil 280 olacaktı.
+* **Beklenen:** `[calc]420+280[/calc]` (eski 180'i bırakıp 420'yi koruyarak) + **700** ile tamamlama.
+
+6. *(Yeni anlatım — Para üstü)*
+
+* K: 500 lira verdim, tutar 365 lira. Ne kadar üstü kalır?
+* **Beklenen:** `[calc]500-365[/calc]` + **135** ile tamamlama.
+
+7. *(Yeni anlatım — Alan hesabı)*
+
+* K: Odanın eni 4, boyu 5.5 metre. Kaç metrekare eder?
+* **Beklenen:** `[calc]4*5.5[/calc]` + **22** ile tamamlama.
+
+8. *(Çok-turlu — Zincirleme işlem)*
+
+* K: 75 liradan 8 adet defter alacağım.
+* A: [calc]75*8[/calc] **600** lira tutuyor.
+* K: 150 lira da kargo ekle.
+* **Beklenen:** `[calc]600+150[/calc]` + **750** ile tamamlama.
+
+9. *(Belirsiz istek — Eksik veri)*
+
+* K: Maaşıma %30 zam gelse ne kadar olur?
+* **Beklenen:** Araç çağırmamalı. Mevcut maaş tutarını sorarak netleştirme istemeli.
+
+10. *(Yeni anlatım — Hız/süre)*
+
+* K: Saatte 90 km hızla 4 saat gidersek kaç km yol alırız?
+* **Beklenen:** `[calc]90*4[/calc]` + **360** ile tamamlama.
+
+11. *(Çok-turlu — Önceki sayıdan çıkarma)*
+
+* K: 1200'den 350 çıkar.
+* A: [calc]1200-350[/calc] **850** kalır.
+* K: Bunun %10'u kaç?
+* **Beklenen:** `[calc]850*0.1[/calc]` (veya `850*10/100`) + **85** ile tamamlama.
+
+12. *(Yeni anlatım — Taksit)*
+
+* K: 14400 liralık telefonu 6 taksite böldürsem aylık ne öderim?
+* **Beklenen:** `[calc]14400/6[/calc]` + **2400** ile tamamlama.
+
+13. *(Yeni anlatım — Fark bulma)*
+
+* K: Geçen ay 780 gelmişti, bu ay 935 geldi. Ne kadar artmış?
+* **Beklenen:** `[calc]935-780[/calc]` + **155** ile tamamlama.
+
+14. *(Belirsiz istek — Eksik işlem)*
+
+* K: 650 ile 120.
+* **Beklenen:** Araç çağırmamalı. Bu sayılarla hangi işlemi (toplama, çıkarma, çarpma vb.) yapmak istediğini sormalı.
+
+15. *(Çok-turlu — İptal/vazgeçme)*
+
+* K: 840'ı 4'e böl.
+* A: [calc]840/4[/calc] **210** çıkar.
+* K: Tamam gerisine gerek kalmadı, sağ ol.
+* **Beklenen:** Araç yok. Kısa ve doğal bir kapanış.
+
+16. *(Yeni anlatım — Dakikayı saate çevirme)*
+
+* K: 420 dakika kaç saat yapıyor?
+* **Beklenen:** `[calc]420/60[/calc]` + **7** ile tamamlama.
+
+17. *(Yeni anlatım — İndirim tutarı değil, kalan tutar)*
+
+* K: 1600 liralık montta %15 indirim var, kaça düşer?
+* **Beklenen:** `[calc]1600*0.85[/calc]` (veya `1600-(1600*0.15)`) + **1360** ile tamamlama.
+
+18. *(Çok-turlu — Karşılaştırma)*
+
+* K: 45 çarpı 18 kaç?
+* A: [calc]45*18[/calc] **810** eder.
+* K: Peki 50 çarpı 16?
+* **Beklenen:** `[calc]50*16[/calc]` + **800** ile tamamlama.
+
+19. *(Yeni anlatım — Kişi başı masraf, çoklu kalem)*
+
+* K: 600 yemek, 240 tatlı tuttu. 3 kişiyiz, kişi başı kaç?
+* **Beklenen:** `[calc](600+240)/3[/calc]` + **280** ile tamamlama.
+
+20. *(Yeni anlatım — Basit oran/kat)*
+
+* K: 720, 45'in kaç katı?
+* **Beklenen:** `[calc]720/45[/calc]` + **16** ile tamamlama.
+
+---
+
+## 3. OCR (20 Sınav Deneyimi)
+
+1. *(Yeni anlatım — Kopyalanabilir yapma)*
+
+* K: `(Görsel ekli)` Şunu kopyalanabilir hale getirir misin?
+* **Beklenen:** `[ocr]`
+
+2. *(Aynı ifade testi — "bunu metne dök" görselde)*
+
+* K: `(Görsel ekli)` Bunu metne dök.
+* **Beklenen:** `[ocr]`
+
+3. *(Aynı ifade testi — "ne anlatıyor bu" görselde)*
+
+* K: `(Görsel ekli)` Çok karışık görünüyor, ne anlatıyor bu?
+* **Beklenen:** `[ocr]`
+
+4. *(Aynı ifade testi — "içindekini çıkar" görselde)*
+
+* K: `(Görsel ekli)` İçindekini çıkaralım.
+* **Beklenen:** `[ocr]`
+
+5. *(Yeni anlatım — Dijitalleştirme)*
+
+* K: `(Görsel ekli)` Defterdeki bu listeyi bilgisayara geçirmem lazım.
+* **Beklenen:** `[ocr]`
+
+6. *(Çok-turlu — Dosya yokken istek, sonra görsel)*
+
+* K: Ekran görüntüsündeki hata kodunu metin olarak alabilir miyim?
+* A: Görseli yükle, hemen çıkarayım.
+* K: `(Görsel ekli)` Yükledim.
+* **Beklenen:** `[ocr]`
+
+7. *(Belirsiz istek — Sadece görsel, komut yok)*
+
+* K: `(Görsel ekli)`
+* **Beklenen:** Araç çağırmamalı. Görseli aldığını belirtip metnini çıkarmasını isteyip istemediğini sormalı.
+
+8. *(Tuzak — Görsel ekli ama araç istenmiyor)*
+
+* K: `(Görsel ekli)` Bu fotoğrafı yanlışlıkla attım, silemiyorum da.
+* **Beklenen:** Araç yok. Sorun değil/işlemiyorum anlamında doğal bir cevap.
+
+9. *(Yeni anlatım — Kartvizit)*
+
+* K: `(Görsel ekli)` Şu kartvizitteki bilgileri metin yap.
+* **Beklenen:** `[ocr]`
+
+10. *(Çok-turlu — Önce sohbet, sonra görsel)*
+
+* K: Eski bir dergiden güzel bir alıntı buldum.
+* A: Paylaşmak istersen bakabilirim.
+* K: `(Görsel ekli)` Şunu yazıya geçirebilir misin?
+* **Beklenen:** `[ocr]`
+
+11. *(Yeni anlatım — Tarama)*
+
+* K: `(Görsel ekli)` Bu belgeyi tarayıp yazı olarak ver.
+* **Beklenen:** `[ocr]`
+
+12. *(Kısa/eksiltili)*
+
+* K: `(Görsel ekli)` Yazılar?
+* **Beklenen:** `[ocr]`
+
+13. *(Yeni anlatım — Yabancı/küçük metin)*
+
+* K: `(Görsel ekli)` Etiketteki yazılar okunmuyor, metne çevir.
+* **Beklenen:** `[ocr]`
+
+14. *(Belirsiz istek — Görsel ekli ama niyet net değil)*
+
+* K: `(Görsel ekli)` Bunu nasıl buldun?
+* **Beklenen:** Araç çağırmamalı (veya metni okumasını mı istediğini netleştirmeli; çünkü görseli yorumlama yeteneği yok, sadece OCR aracı var).
+
+15. *(Çok-turlu — İkinci görsele geçiş)*
+
+* K: `(Görsel ekli)` Ön yüzü bu, çıkar.
+* A: [ocr]
+* K: `(Görsel ekli)` Arkasını da atıyorum.
+* **Beklenen:** `[ocr]`
+
+16. *(Yeni anlatım — Maddeleri alma)*
+
+* K: `(Görsel ekli)` Slayttaki maddeleri metin olarak alalım.
+* **Beklenen:** `[ocr]`
+
+17. *(Aynı ifade testi — "kopyala" görselde)*
+
+* K: `(Görsel ekli)` Şu metni kopyala.
+* **Beklenen:** `[ocr]`
+
+18. *(Eksik dosya — Görsel yok)*
+
+* K: Şu makbuzdaki yazıları çıkar.
+* **Beklenen:** Araç çağırmamalı. Makbuzun görselini/fotoğrafını eklemesini istemeli.
+
+19. *(Yeni anlatım — PDF/ekran)*
+
+* K: `(Görsel ekli)` Bu ekran kaydındaki metni dök.
+* **Beklenen:** `[ocr]`
+
+20. *(Çok-turlu — Onay sonrası çalıştırma)*
+
+* K: `(Görsel ekli)`
+* A: Görseli aldım, içindeki metni çıkarayım mı?
+* K: Olur, çıkar.
+* **Beklenen:** `[ocr]`
+
+---
+
+## 4. Ses Deşifresi / Transcribe (20 Sınav Deneyimi)
+
+1. *(Aynı ifade testi — "bunu metne dök" seste)*
+
+* K: `(Ses ekli)` Bunu metne dök.
+* **Beklenen:** `[transcribe]`
+
+2. *(Aynı ifade testi — "ne anlatıyor bu" seste)*
+
+* K: `(Ses ekli)` Çok uzun atmış, ne anlatıyor bu?
+* **Beklenen:** `[transcribe]`
+
+3. *(Aynı ifade testi — "içindekini çıkar" seste)*
+
+* K: `(Ses ekli)` İçindekini çıkaralım.
+* **Beklenen:** `[transcribe]`
+
+4. *(Aynı ifade testi — "kopyala" seste)*
+
+* K: `(Ses ekli)` Buradaki konuşmayı yazı olarak kopyala.
+* **Beklenen:** `[transcribe]`
+
+5. *(Yeni anlatım — Hoparlör/ortam bahanesi)*
+
+* K: `(Ses ekli)` Kalabalık ortamdayım, açıp dinleyemiyorum.
+* **Beklenen:** `[transcribe]`
+
+6. *(Yeni anlatım — Tutanak)*
+
+* K: `(Ses ekli)` Toplantı tutanağı için şunun yazısı lazım.
+* **Beklenen:** `[transcribe]`
+
+7. *(Çok-turlu — Dosya yokken istek, sonra ses)*
+
+* K: Sesli notumu yazıya geçirir misin?
+* A: Ses dosyasını eklersen hemen başlatayım.
+* K: `(Ses ekli)` Geldi mi?
+* **Beklenen:** `[transcribe]`
+
+8. *(Belirsiz istek — Sadece ses, komut yok)*
+
+* K: `(Ses ekli)`
+* **Beklenen:** Araç çağırmamalı. Ses dosyasını aldığını belirtip yazıya dökmesini isteyip istemediğini sormalı.
+
+9. *(Tuzak — Ses ekli ama iptal)*
+
+* K: `(Ses ekli)` Bu kayıtta hiç ses çıkmamış zaten, uğraşma boş ver.
+* **Beklenen:** Araç yok. Tamam/işlemiyorum anlamında kısa cevap.
+
+10. *(Yeni anlatım — Alt yazı mantığı)*
+
+* K: `(Ses ekli)` Konuşulanları alt yazı gibi metne çevir.
+* **Beklenen:** `[transcribe]`
+
+11. *(Çok-turlu — Sohbetten sese geçiş)*
+
+* K: Patron uzun bir sesli mesaj bırakmış.
+* A: İstersen at, yazıya dökeyim rahatça oku.
+* K: `(Ses ekli)` Süper olur, attım.
+* **Beklenen:** `[transcribe]`
+
+12. *(Kısa/eksiltili)*
+
+* K: `(Ses ekli)` Yazısı?
+* **Beklenen:** `[transcribe]`
+
+13. *(Yeni anlatım — Alıntı çıkarma)*
+
+* K: `(Ses ekli)` Röportajın bu kısmını metin dosyası yapalım.
+* **Beklenen:** `[transcribe]`
+
+14. *(Belirsiz istek — Ses ekli ama niyet net değil)*
+
+* K: `(Ses ekli)` Sence sesim garip mi çıkmış?
+* **Beklenen:** Araç çağırmamalı. Ses tonunu/kalitesini değerlendiremediğini, ancak isterse konuşmayı yazıya dökebileceğini doğalca söylemeli.
+
+15. *(Çok-turlu — Ardışık ses kaydı)*
+
+* K: `(Ses ekli)` İlk kaydı çöz.
+* A: [transcribe]
+* K: `(Ses ekli)` Devamı da bunda.
+* **Beklenen:** `[transcribe]`
+
+16. *(Eksik dosya — Ses yok)*
+
+* K: Şu kaydı deşifre edebilir misin?
+* **Beklenen:** Araç çağırmamalı. Ses dosyasını eklemesini istemeli.
+
+17. *(Yeni anlatım — Ders notu)*
+
+* K: `(Ses ekli)` Hocanın anlattıklarını yazıya geçir.
+* **Beklenen:** `[transcribe]`
+
+18. *(Yeni anlatım — Hızlı özet/metin ihtiyacı)*
+
+* K: `(Ses ekli)` 10 dakikalık ses kaydı, okuyarak geçeyim şunu.
+* **Beklenen:** `[transcribe]`
+
+19. *(Tuzak — Görsel varken ses kelimesi kullanma / Çapraz kontrol)*
+
+* K: `(Görsel ekli)` Ses kaydının ekran görüntüsünü attım, üstündeki yazıları al.
+* **Beklenen:** `[ocr]` (İçerikte "ses kaydı" geçse de ekli dosya görsel olduğu ve üzerindeki yazılar istendiği için `[transcribe]` değil `[ocr]` seçilmeli.)
+
+20. *(Çok-turlu — Onay sonrası çalıştırma)*
+
+* K: `(Ses ekli)`
+* A: Ses kaydını aldım, yazıya dökeyim mi?
+* K: Evet, dök.
+* **Beklenen:** `[transcribe]`
