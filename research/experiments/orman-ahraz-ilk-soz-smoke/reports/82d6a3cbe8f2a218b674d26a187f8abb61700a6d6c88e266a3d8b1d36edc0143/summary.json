@@ -1,0 +1,16 @@
+{
+  "config": {
+    "batch": 32,
+    "components_per_step": 40,
+    "initial_hash": "a3db6972ec4459fdee6f1aed4dc5e04abeb8c690b4e7bb62e9f9e5da9169881d",
+    "max_output_tokens": 32,
+    "output_vocabulary": 49,
+    "seed": 42,
+    "steps": 600,
+    "total_input_presentations": 19200
+  },
+  "display_name": "Ahraz — İlk Söz",
+  "run_count": 1,
+  "state": "complete",
+  "version": "ahraz-ilk-soz-smoke"
+}

@@ -1,0 +1,32 @@
+{
+  "config": {
+    "arms": {
+      "H": "%50 üçlü · kontrol",
+      "HF": "%50 üçlü · odak",
+      "Q": "%25 üçlü · kontrol",
+      "QF": "%25 üçlü · odak",
+      "W": "İkili · kontrol",
+      "WF": "İkili · odak"
+    },
+    "batch": 8,
+    "extra_steps": 1200,
+    "human_common_steps": 2400,
+    "limitation": "Synthetic controlled bank; 3 seeds; reused human diagnostics not independent. Triple ratio changes grouping and answer cardinality together. Focus supervision only synthetic. Equal examples and slots, not FLOPs. New held mappings disjoint from earlier synthetic banks only. New questions use held-out templates, not necessarily unseen tokens. No parsing or gold count at inference.",
+    "natural_steps": 3600,
+    "planned_runs": 18,
+    "pre_steps": 480,
+    "pretraining": "Same PL snapshot, human and replay schedule, wide synthetic views for all arms. 0%, 25%, 50% triple batches crossed with offline clause-focus loss (0.5) on synthetic rows only. Same examples, answer slots and STOP slots, same sampled contexts. No consistency KL losses.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 6840,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Anlamın Dengesi",
+  "run_count": 18,
+  "state": "complete",
+  "version": "meaning-balance-1"
+}

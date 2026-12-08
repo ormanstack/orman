@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-world.json",
+  "kind": "report",
+  "name": "orman-living-world.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-world/reports/df9a5c42a6baaa4754e9296988e42ab7bac8730cab35e2147936363cdba45808/part-0001.gz",
+      "sha256": "5f9386c0b5345f9044f36defaa6778a87bf3bcb394a532a6cf77f136bb2615cc",
+      "size": 189665
+    }
+  ],
+  "schema": 1,
+  "sha256": "df9a5c42a6baaa4754e9296988e42ab7bac8730cab35e2147936363cdba45808",
+  "size": 3718248
+}

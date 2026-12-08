@@ -1,0 +1,57 @@
+{
+  "config": {
+    "batch": 24,
+    "final_policy": "fixed new entity pools and fresh sampling, same generator, no checkpoint/hyperparameter selection; all arms predeclared",
+    "input": "shared signed token character hash 128; same token sequence",
+    "limitations": [
+      "Synthetic templates, not independent natural corpus; same template family across splits.",
+      "Position HDC encodes positions only; no learned semantic relation unbinding in this lab.",
+      "State operator is a token-conditioned low-rank residual recurrent candidate, not gold morphology or symbolic state.",
+      "Parameter, memory and compute costs differ; exposure counts are reported; no budget parity claim across method families.",
+      "6 paired seeds exploratory; no final promotion.",
+      "Each world trained separately; not cross-world transfer."
+    ],
+    "methods": [
+      "Ham prototip",
+      "Konumlu prototip",
+      "HDC konum bağlama",
+      "Konumlu ridge",
+      "Sıralı ağ",
+      "Durum-operatör adayı"
+    ],
+    "seeds": [
+      28001,
+      28002,
+      28003,
+      28004,
+      28005,
+      28006
+    ],
+    "steps_per_neural_world": 120,
+    "test_pairs_per_split": 32,
+    "train_pairs": 64,
+    "worlds": [
+      [
+        "role",
+        "Kim yaptı?"
+      ],
+      [
+        "time",
+        "Olay sırası"
+      ],
+      [
+        "scope",
+        "Olumsuzluk kapsamı"
+      ],
+      [
+        "plural",
+        "Yeni kökte çoğul"
+      ]
+    ]
+  },
+  "elapsed_seconds": 7.897086916025728,
+  "experiment": "Öğrenicilerin Karşılaşması",
+  "run_count": 36,
+  "state": "complete",
+  "version": "ogreniciler-karsilasmasi-1"
+}

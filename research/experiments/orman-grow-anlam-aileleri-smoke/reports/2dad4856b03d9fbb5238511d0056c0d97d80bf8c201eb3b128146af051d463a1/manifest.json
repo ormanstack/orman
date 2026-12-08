@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-anlam-aileleri-smoke.json",
+  "kind": "report",
+  "name": "orman-grow-anlam-aileleri-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-anlam-aileleri-smoke/reports/2dad4856b03d9fbb5238511d0056c0d97d80bf8c201eb3b128146af051d463a1/part-0001.gz",
+      "sha256": "9b60a411be1d216dca74fe0b0a3243814c382327848a7a3d8572ff9642971b23",
+      "size": 53604
+    }
+  ],
+  "schema": 1,
+  "sha256": "2dad4856b03d9fbb5238511d0056c0d97d80bf8c201eb3b128146af051d463a1",
+  "size": 375431
+}

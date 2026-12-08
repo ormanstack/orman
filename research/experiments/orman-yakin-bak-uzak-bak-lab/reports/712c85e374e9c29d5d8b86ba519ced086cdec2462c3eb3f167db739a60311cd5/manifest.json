@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-yakin-bak-uzak-bak-lab.json",
+  "kind": "report",
+  "name": "orman-yakin-bak-uzak-bak-lab.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yakin-bak-uzak-bak-lab/reports/712c85e374e9c29d5d8b86ba519ced086cdec2462c3eb3f167db739a60311cd5/part-0001.gz",
+      "sha256": "8bc446d50e0b262049e8b312bad02794f415267ae02253c487df4044c0f91e3c",
+      "size": 4760
+    }
+  ],
+  "schema": 1,
+  "sha256": "712c85e374e9c29d5d8b86ba519ced086cdec2462c3eb3f167db739a60311cd5",
+  "size": 110858
+}

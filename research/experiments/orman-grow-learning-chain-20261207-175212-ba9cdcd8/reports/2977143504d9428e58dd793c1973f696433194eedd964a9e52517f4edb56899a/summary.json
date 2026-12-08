@@ -1,0 +1,212 @@
+{
+  "config": {
+    "base_steps": 200,
+    "groups": 512,
+    "limitations": "Sentetik sayısal pilot; belirteç ve bağlam kimlikleri, yön işareti hazır özelliklerdir. Doğal Türkçe veya soyut anlam kanıtı değil. Her ailede bağlam gözlenebilir; çelişki yalnız yapay dünyada. Gate ve audit bağımsız rastgele olay grupları, aynı üretici; dış kör panel ve gerçek kaynak doğrulaması yok. Gate alt sınırı grup düzeyinde normal yaklaşım (z=2.58), ardışık veya çoklu karar için resmi hata garantisi yok. Dört null sonlu referans; adaylar ve kollar aynı seed/ebeveyni paylaşır, bağımsız deneme sayılmaz. Hatırlatma aynı yeni maruziyet + ek eski maruziyet; toplam hesap eşit değil. Dondurma eski özellik satırlarını ve başlığı kilitler; ayrı mimari değil. Gerçek atomik dosya snapshot/yeniden okuma yalnız Lab geçici dizininde; üretim Grow, Collect, Brain değişmez. Audit tüm zincir kararları bittikten sonra okunur; çökme sırasında devam, eşzamanlı yazar ve güç kesintisi kapsam dışı.",
+    "methods": [
+      "full",
+      "replay",
+      "freeze"
+    ],
+    "nulls": 4,
+    "planned_runs": 2180,
+    "seeds": [
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807,
+      808,
+      809,
+      810,
+      811,
+      812,
+      813,
+      814,
+      815,
+      816,
+      817,
+      818,
+      819,
+      820
+    ],
+    "stages": 4,
+    "steps": 100
+  },
+  "display_name": "Öğrenmenin Zinciri",
+  "run_count": 2160,
+  "state": "complete",
+  "summary": {
+    "freeze": {
+      "audit_regressions": 0,
+      "by_family": {
+        "1": {
+          "clean_audit_dir1": 1.0,
+          "clean_audit_joint": 1.0
+        },
+        "2": {
+          "clean_audit_dir1": 1.0,
+          "clean_audit_joint": 1.0
+        },
+        "3": {
+          "clean_audit_dir1": 0.037548828125,
+          "clean_audit_joint": 0.0200439453125
+        },
+        "4": {
+          "clean_audit_dir1": 0.020166015625,
+          "clean_audit_joint": 0.030126953125
+        }
+      },
+      "candidate_accept": {
+        "clean": {
+          "accepted": 32,
+          "selected": 12,
+          "total": 80
+        },
+        "flipped": {
+          "accepted": 0,
+          "selected": 0,
+          "total": 80
+        },
+        "noise30": {
+          "accepted": 32,
+          "selected": 10,
+          "total": 80
+        },
+        "partial": {
+          "accepted": 32,
+          "selected": 10,
+          "total": 80
+        },
+        "shuffled": {
+          "accepted": 2,
+          "selected": 0,
+          "total": 80
+        }
+      },
+      "commits": 32,
+      "mean_base_delta": 0.0,
+      "mean_final_all_families": 0.5599609375,
+      "null_leave_one_out": {
+        "accepted": 17,
+        "total": 320
+      },
+      "transactions": 80
+    },
+    "full": {
+      "audit_regressions": 0,
+      "by_family": {
+        "1": {
+          "clean_audit_dir1": 1.0,
+          "clean_audit_joint": 1.0
+        },
+        "2": {
+          "clean_audit_dir1": 1.0,
+          "clean_audit_joint": 1.0
+        },
+        "3": {
+          "clean_audit_dir1": 1.0,
+          "clean_audit_joint": 0.9999267578125
+        },
+        "4": {
+          "clean_audit_dir1": 1.0,
+          "clean_audit_joint": 1.0
+        }
+      },
+      "candidate_accept": {
+        "clean": {
+          "accepted": 40,
+          "selected": 23,
+          "total": 80
+        },
+        "flipped": {
+          "accepted": 0,
+          "selected": 0,
+          "total": 80
+        },
+        "noise30": {
+          "accepted": 40,
+          "selected": 0,
+          "total": 80
+        },
+        "partial": {
+          "accepted": 40,
+          "selected": 17,
+          "total": 80
+        },
+        "shuffled": {
+          "accepted": 0,
+          "selected": 0,
+          "total": 80
+        }
+      },
+      "commits": 40,
+      "mean_base_delta": 0.0,
+      "mean_final_all_families": 0.6,
+      "null_leave_one_out": {
+        "accepted": 0,
+        "total": 320
+      },
+      "transactions": 80
+    },
+    "replay": {
+      "audit_regressions": 0,
+      "by_family": {
+        "1": {
+          "clean_audit_dir1": 1.0,
+          "clean_audit_joint": 1.0
+        },
+        "2": {
+          "clean_audit_dir1": 1.0,
+          "clean_audit_joint": 1.0
+        },
+        "3": {
+          "clean_audit_dir1": 0.635400390625,
+          "clean_audit_joint": 0.639599609375
+        },
+        "4": {
+          "clean_audit_dir1": 0.670751953125,
+          "clean_audit_joint": 0.6797119140625
+        }
+      },
+      "candidate_accept": {
+        "clean": {
+          "accepted": 40,
+          "selected": 23,
+          "total": 80
+        },
+        "flipped": {
+          "accepted": 0,
+          "selected": 0,
+          "total": 80
+        },
+        "noise30": {
+          "accepted": 34,
+          "selected": 0,
+          "total": 80
+        },
+        "partial": {
+          "accepted": 40,
+          "selected": 17,
+          "total": 80
+        },
+        "shuffled": {
+          "accepted": 1,
+          "selected": 0,
+          "total": 80
+        }
+      },
+      "commits": 40,
+      "mean_base_delta": 0.0,
+      "mean_final_all_families": 0.6,
+      "null_leave_one_out": {
+        "accepted": 14,
+        "total": 320
+      },
+      "transactions": 80
+    }
+  },
+  "version": "grow-learning-chain-1"
+}

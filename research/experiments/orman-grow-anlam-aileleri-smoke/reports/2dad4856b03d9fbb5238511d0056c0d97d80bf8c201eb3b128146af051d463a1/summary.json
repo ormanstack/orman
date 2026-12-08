@@ -1,0 +1,21 @@
+{
+  "config": {
+    "arms": [
+      "Eski dersler",
+      "Anlam Aileleri",
+      "Aileler + Transfer"
+    ],
+    "base_slots": 4,
+    "batch": 8,
+    "calc_slots": 2,
+    "chat_slots": 2,
+    "loss_normalization": "per_response",
+    "seed": 42,
+    "steps": 1200,
+    "transfer_fraction_of_lesson_slots": 0.1
+  },
+  "display_name": "Grow — Anlam Aileleri",
+  "run_count": 3,
+  "state": "complete",
+  "version": "grow-anlam-aileleri-smoke"
+}

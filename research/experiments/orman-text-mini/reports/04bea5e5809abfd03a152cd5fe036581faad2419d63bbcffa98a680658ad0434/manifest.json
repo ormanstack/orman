@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-text-mini.json",
+  "kind": "report",
+  "name": "orman-text-mini.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-text-mini/reports/04bea5e5809abfd03a152cd5fe036581faad2419d63bbcffa98a680658ad0434/part-0001.gz",
+      "sha256": "4b46e2891b4393ab75472697669aa023a3ddf50ccb43e8eef4343f7dd83cf38b",
+      "size": 2782857
+    }
+  ],
+  "schema": 1,
+  "sha256": "04bea5e5809abfd03a152cd5fe036581faad2419d63bbcffa98a680658ad0434",
+  "size": 7812600
+}

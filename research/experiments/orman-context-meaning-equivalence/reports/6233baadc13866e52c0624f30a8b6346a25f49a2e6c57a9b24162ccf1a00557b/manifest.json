@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-equivalence.json",
+  "kind": "report",
+  "name": "orman-context-meaning-equivalence.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-equivalence/reports/6233baadc13866e52c0624f30a8b6346a25f49a2e6c57a9b24162ccf1a00557b/part-0001.gz",
+      "sha256": "91b2dc4a6087cc2d61afc7e8b13d53b0cc1078911d22411da4b9e593c775925c",
+      "size": 686180
+    }
+  ],
+  "schema": 1,
+  "sha256": "6233baadc13866e52c0624f30a8b6346a25f49a2e6c57a9b24162ccf1a00557b",
+  "size": 26033947
+}

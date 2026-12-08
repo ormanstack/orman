@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-balance.json",
+  "kind": "report",
+  "name": "orman-context-meaning-balance.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-balance/reports/539d3c865c05550f32c7a98f02b34aa4dee62288f305603085e5f3b146c0b981/part-0001.gz",
+      "sha256": "39feb94f2dc2914de9c3fc06c8bd2dd1acc7a60165212711d049d685fcbf9dd7",
+      "size": 1935009
+    }
+  ],
+  "schema": 1,
+  "sha256": "539d3c865c05550f32c7a98f02b34aa4dee62288f305603085e5f3b146c0b981",
+  "size": 75661573
+}

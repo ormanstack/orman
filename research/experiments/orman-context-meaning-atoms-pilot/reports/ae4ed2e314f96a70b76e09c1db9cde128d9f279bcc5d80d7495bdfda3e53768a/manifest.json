@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-atoms-pilot.json",
+  "kind": "report",
+  "name": "orman-context-meaning-atoms-pilot.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-atoms-pilot/reports/ae4ed2e314f96a70b76e09c1db9cde128d9f279bcc5d80d7495bdfda3e53768a/part-0001.gz",
+      "sha256": "02555275b8ca7c0f3225e5afd4fda8e495d10e0b139a60a8c8083c9ff2ab163f",
+      "size": 354652
+    }
+  ],
+  "schema": 1,
+  "sha256": "ae4ed2e314f96a70b76e09c1db9cde128d9f279bcc5d80d7495bdfda3e53768a",
+  "size": 10456545
+}

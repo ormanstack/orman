@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kuralin-kesfi.json",
+  "kind": "report",
+  "name": "orman-kuralin-kesfi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kuralin-kesfi/reports/51733dfacd86d69540dfac9a62b8ccfbf14783b1f1c73ff848791bba51a6ecfe/part-0001.gz",
+      "sha256": "260e81b9c22269ed2d012751ebf4796adbae9a0eb32ed32d30c5c9bc697770f7",
+      "size": 7856243
+    }
+  ],
+  "schema": 1,
+  "sha256": "51733dfacd86d69540dfac9a62b8ccfbf14783b1f1c73ff848791bba51a6ecfe",
+  "size": 24813243
+}

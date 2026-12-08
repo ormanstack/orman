@@ -1,0 +1,32 @@
+{
+  "config": {
+    "arms": {
+      "A": "Ortak özet",
+      "B": "Soru odaklı"
+    },
+    "batch": 16,
+    "closed_world_negation": "denying another value does not change asserted value",
+    "diagnostic_only": true,
+    "planned_runs": 20,
+    "seeds": [
+      42,
+      43
+    ],
+    "stages": [
+      "Bağlama",
+      "Ayırma",
+      "Tanıma",
+      "Güncelleme",
+      "Koruma"
+    ],
+    "steps": 240,
+    "synthetic_source": "linguist-proposed templates, programmatic substitutions; no Grow ingestion",
+    "task": "single word source copy; no answer count/grammar oracle; question boundary only",
+    "test_metric": "unique context-question accuracy; pair counts separate",
+    "training": "cumulative phases; 50% current and 50% equal-probability earlier stages after stage 1"
+  },
+  "display_name": "Bağlamın Anatomisi III — Anlamın Atomları",
+  "run_count": 20,
+  "state": "complete",
+  "version": "atom-pilot-1"
+}

@@ -1,0 +1,20 @@
+{
+  "config": {
+    "arms": [
+      "Doğrudan seçim",
+      "Yardımcı durum öğrenimi",
+      "Öğrenilen durumla seçim"
+    ],
+    "aux_weight": 0.35,
+    "batch": 8,
+    "planned_runs": 3,
+    "seed": 42,
+    "steps": 240,
+    "task": "ordered source-span selection; no natural answer decoder, no tool execution",
+    "width": 48
+  },
+  "display_name": "Bağlamın Anatomisi I — Canlı Bilgi / Smoke",
+  "run_count": 3,
+  "state": "complete",
+  "version": "context-live-state-smoke-1"
+}

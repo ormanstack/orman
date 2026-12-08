@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-ilk-soz-smoke.json",
+  "kind": "report",
+  "name": "orman-ahraz-ilk-soz-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-ilk-soz-smoke/reports/82d6a3cbe8f2a218b674d26a187f8abb61700a6d6c88e266a3d8b1d36edc0143/part-0001.gz",
+      "sha256": "5d84dc1fbca2c28f23bd49115a2036d6bf521dcb3c0f2c730541380696276351",
+      "size": 9610
+    }
+  ],
+  "schema": 1,
+  "sha256": "82d6a3cbe8f2a218b674d26a187f8abb61700a6d6c88e266a3d8b1d36edc0143",
+  "size": 87534
+}

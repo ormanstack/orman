@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-learning-chain-20261207-175212-ba9cdcd8.json",
+  "kind": "report",
+  "name": "orman-grow-learning-chain-20261207-175212-ba9cdcd8.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-learning-chain-20261207-175212-ba9cdcd8/reports/2977143504d9428e58dd793c1973f696433194eedd964a9e52517f4edb56899a/part-0001.gz",
+      "sha256": "ee680b45d70cd3db35c13b85217e8d289fd62848fed2dc4df4c7995619ff6724",
+      "size": 404193
+    }
+  ],
+  "schema": 1,
+  "sha256": "2977143504d9428e58dd793c1973f696433194eedd964a9e52517f4edb56899a",
+  "size": 5147952
+}

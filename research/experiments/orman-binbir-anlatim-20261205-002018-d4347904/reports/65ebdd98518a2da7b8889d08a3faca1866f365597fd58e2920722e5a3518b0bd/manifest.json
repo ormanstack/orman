@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-binbir-anlatim-20261205-002018-d4347904.json",
+  "kind": "report",
+  "name": "orman-binbir-anlatim-20261205-002018-d4347904.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-binbir-anlatim-20261205-002018-d4347904/reports/65ebdd98518a2da7b8889d08a3faca1866f365597fd58e2920722e5a3518b0bd/part-0001.gz",
+      "sha256": "fa0916f1fbc6a1671723f22aa59082043e3eec2ff1bebd6c245e17213cd0055d",
+      "size": 353560
+    }
+  ],
+  "schema": 1,
+  "sha256": "65ebdd98518a2da7b8889d08a3faca1866f365597fd58e2920722e5a3518b0bd",
+  "size": 5046204
+}

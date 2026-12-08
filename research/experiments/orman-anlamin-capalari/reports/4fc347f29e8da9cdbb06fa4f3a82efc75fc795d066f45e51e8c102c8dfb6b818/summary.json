@@ -1,0 +1,312 @@
+{
+  "config": {
+    "arms": [
+      [
+        "free",
+        "ordinary"
+      ],
+      [
+        "free",
+        "contrast"
+      ],
+      [
+        "paired",
+        "ordinary"
+      ],
+      [
+        "paired",
+        "contrast"
+      ]
+    ],
+    "banks": {
+      "known": [
+        [
+          [
+            "Evdeyim.",
+            "Şu an evde bulunuyorum.",
+            "Evimin içindeyim."
+          ],
+          [
+            "İş yerindeyim.",
+            "Şu an iş yerindeyim.",
+            "Ofiste çalışıyorum."
+          ]
+        ],
+        [
+          [
+            "Gündüz vakti.",
+            "Şu an gündüz.",
+            "Gün içinde yazıyorum."
+          ],
+          [
+            "Gece vakti.",
+            "Gece oldu.",
+            "Gece yazıyorum."
+          ]
+        ],
+        [
+          [
+            "Aileme ileteceğim.",
+            "Aileden birine gidecek.",
+            "Muhatap ailem."
+          ],
+          [
+            "İş arkadaşıma ileteceğim.",
+            "Bir meslektaşıma gidecek.",
+            "Muhatap iş arkadaşım."
+          ]
+        ],
+        [
+          [
+            "Acele değil.",
+            "Normal öncelikli.",
+            "Bekleyebilir."
+          ],
+          [
+            "Acil.",
+            "Önceliği yüksek.",
+            "Hemen iletilmeli."
+          ]
+        ]
+      ],
+      "novel": [
+        [
+          [
+            "Kendi evimin içindeyim.",
+            "Ev ortamındayım."
+          ],
+          [
+            "Şirkette bulunuyorum.",
+            "Çalıştığım kurumdayım."
+          ]
+        ],
+        [
+          [
+            "Henüz hava aydınlık.",
+            "Gün ortasındayız."
+          ],
+          [
+            "Hava karardı.",
+            "Gecenin ilerleyen saatleri."
+          ]
+        ],
+        [
+          [
+            "Alıcısı bir yakınım.",
+            "Ev halkından birine yollayacağım."
+          ],
+          [
+            "Alıcısı ekipten biri.",
+            "Bir çalışma arkadaşıma yollayacağım."
+          ]
+        ],
+        [
+          [
+            "Zaman baskısı yok.",
+            "Sonra da olur."
+          ],
+          [
+            "Vakit kaybetmemeliyiz.",
+            "Gecikmemesi gerekiyor."
+          ]
+        ]
+      ],
+      "third": [
+        [
+          [
+            "Kendi konutumdayım.",
+            "İkamet ettiğim yerdeyim."
+          ],
+          [
+            "Çalışma mekânındayım.",
+            "Mesai yaptığım yerdeyim."
+          ]
+        ],
+        [
+          [
+            "Güneş henüz batmadı.",
+            "Öğle saatlerindeyiz."
+          ],
+          [
+            "Güneş battı.",
+            "Saat gece yarısına yakın."
+          ]
+        ],
+        [
+          [
+            "Bir akrabama göndereceğim.",
+            "Alıcı ailemin bir üyesi."
+          ],
+          [
+            "Birlikte çalıştığım kişiye gidecek.",
+            "Alıcı çalışma ekibimden."
+          ]
+        ],
+        [
+          [
+            "Aceleye gerek yok.",
+            "Son teslim için daha zaman var."
+          ],
+          [
+            "Derhal iletilmesi lazım.",
+            "Bu iş ertelenemez."
+          ]
+        ]
+      ]
+    },
+    "checkpoints": [
+      0,
+      2,
+      4,
+      8,
+      16
+    ],
+    "directions": [
+      "novel-to-third",
+      "third-to-novel"
+    ],
+    "limitations": [
+      "Authored four-field sentence fragments, explicit state labels, given punctuation-based boundaries, controlled counterfactual construction. No independent linguistic validation. Same phrase banks as preceding study, not independent corpus. Bank direction paired within each of 32 seeds.",
+      "64 source sentences spanning all semantic states. Target feedback 0–16 pairs (0–32 sentence labels), target test states excluded from feedback, not from known-bank source. Target and unseen lexical banks exchanged across directions. Unseen bank never used for training within a direction. Mixed test uses two clauses from each target/unseen bank. Punctuation stress derived from target test, not independent.",
+      "Matched target state pairs and number of labels across all four methods. Free pairs share first sentence with matched pairs but second sentence is independently worded and ordered. Contrast adds derived difference equations with fixed weight 0.5; compute differs, labels do not. Contrast constraints do not use test data. No learned segmentation or open-ended language discovery.",
+      "Primary endpoint: paired vs free contrast at 8 pairs, on unseen bank; secondary within paired data contrast vs ordinary, target/mixed/punctuation/known and changed-field pair accuracy. No tuning or selection on results. Use seed-cluster paired intervals; 64 worlds are 32 seed clusters; report conditional on shared authored banks."
+    ],
+    "seeds": [
+      54001,
+      54002,
+      54003,
+      54004,
+      54005,
+      54006,
+      54007,
+      54008,
+      54009,
+      54010,
+      54011,
+      54012,
+      54013,
+      54014,
+      54015,
+      54016,
+      54017,
+      54018,
+      54019,
+      54020,
+      54021,
+      54022,
+      54023,
+      54024,
+      54025,
+      54026,
+      54027,
+      54028,
+      54029,
+      54030,
+      54031,
+      54032
+    ],
+    "states": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ]
+  },
+  "elapsed_seconds": 8.549012583040167,
+  "experiment": "Anlamın Çapaları",
+  "run_count": 64,
+  "state": "complete",
+  "version": "anlamin-capalari-1"
+}

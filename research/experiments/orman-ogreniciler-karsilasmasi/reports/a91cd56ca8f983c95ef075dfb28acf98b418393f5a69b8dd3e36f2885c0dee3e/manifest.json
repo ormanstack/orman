@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ogreniciler-karsilasmasi.json",
+  "kind": "report",
+  "name": "orman-ogreniciler-karsilasmasi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogreniciler-karsilasmasi/reports/a91cd56ca8f983c95ef075dfb28acf98b418393f5a69b8dd3e36f2885c0dee3e/part-0001.gz",
+      "sha256": "b26777d8b24ddf6204fb920c6de18152f879cce164fb60b258b4f3382730c376",
+      "size": 451296
+    }
+  ],
+  "schema": 1,
+  "sha256": "a91cd56ca8f983c95ef075dfb28acf98b418393f5a69b8dd3e36f2885c0dee3e",
+  "size": 5760930
+}

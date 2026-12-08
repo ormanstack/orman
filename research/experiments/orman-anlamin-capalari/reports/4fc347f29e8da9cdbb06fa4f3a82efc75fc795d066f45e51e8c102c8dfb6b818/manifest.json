@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-anlamin-capalari.json",
+  "kind": "report",
+  "name": "orman-anlamin-capalari.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-capalari/reports/4fc347f29e8da9cdbb06fa4f3a82efc75fc795d066f45e51e8c102c8dfb6b818/part-0001.gz",
+      "sha256": "b0cd705c3498384fb45b64aa57f86141cbd5bcfe3fe86e76a620f5cf2ff97b6c",
+      "size": 375452
+    }
+  ],
+  "schema": 1,
+  "sha256": "4fc347f29e8da9cdbb06fa4f3a82efc75fc795d066f45e51e8c102c8dfb6b818",
+  "size": 5139195
+}

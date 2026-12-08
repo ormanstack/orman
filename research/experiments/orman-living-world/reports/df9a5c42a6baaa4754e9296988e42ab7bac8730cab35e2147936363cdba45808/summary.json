@@ -1,0 +1,126 @@
+{
+  "config": {
+    "arms": {
+      "curious": "Meraklı Öğrenme",
+      "mixed": "Serbest Öğrenme",
+      "ordered": "Sıralı Öğrenme",
+      "paired": "İlişkisel Öğrenme"
+    },
+    "batch": 6,
+    "budgets": [
+      5,
+      10,
+      20,
+      50
+    ],
+    "families": [
+      "Alt-üst kavram",
+      "Parça-bütün",
+      "Ekler ve roller"
+    ],
+    "limitations": "Kontrollü, elle yazılmış Türkçe mikro-dünya; iki seçenekli kanıt sorusu (çıkarılabilir/çıkarılamaz), ters ilişki yanlış olmak zorunda değil. Modelin girdisi ham metin; hazır ilişki/rol etiketi yok. Üç aile, sınırlı şablon ve sentetik kelime. 5/10/20/50 senaryo/aile, her senaryoda iki soru. Sabit 1800 gösterim/koşu; farklı veri bütçelerinde tekrar oranı farklı. Sıralı bloklar tekrar sırasını; ilişkisel kol aynı senaryonun iki sorusunu aynı mini-batch içinde; Meraklı kol geliştirme başarısına göre aile seçimini değiştirir, tam Grow kabul/geri alma yok. Eğitimde eşit veri setleri; Meraklı farklı tekrar dağılımı kullanır. Geliştirme ve audit şablonları ayrı, yakın panelde aynı olgular yer alabilir; yeni kök paneli sentetik, sözcüklerin gerçek anlamını keşfetme testi değil. Basit hash özellikli MLP, mimari başarısızlığı öğrenme imkânsızlığı değildir. Gerçek Collect/Brain kullanılmaz.",
+    "parameters": 36961,
+    "planned_runs": 64,
+    "seeds": [
+      11,
+      23,
+      37,
+      53
+    ],
+    "steps": 300
+  },
+  "display_name": "Yaşayan Türkçe · Varlıkların Dünyası",
+  "run_count": 64,
+  "state": "complete",
+  "summary": {
+    "10": {
+      "curious": {
+        "near": 0.5541666666666667,
+        "novel": 0.49537037037037035,
+        "novel_pair": 0.07407407407407407
+      },
+      "mixed": {
+        "near": 0.5444444444444444,
+        "novel": 0.5,
+        "novel_pair": 0.07407407407407407
+      },
+      "ordered": {
+        "near": 0.5583333333333333,
+        "novel": 0.5162037037037037,
+        "novel_pair": 0.10648148148148148
+      },
+      "paired": {
+        "near": 0.5527777777777778,
+        "novel": 0.5069444444444444,
+        "novel_pair": 0.09259259259259259
+      }
+    },
+    "20": {
+      "curious": {
+        "near": 0.5555555555555556,
+        "novel": 0.48842592592592593,
+        "novel_pair": 0.06018518518518518
+      },
+      "mixed": {
+        "near": 0.5555555555555556,
+        "novel": 0.4837962962962963,
+        "novel_pair": 0.06018518518518518
+      },
+      "ordered": {
+        "near": 0.5569444444444445,
+        "novel": 0.5,
+        "novel_pair": 0.06481481481481481
+      },
+      "paired": {
+        "near": 0.5694444444444444,
+        "novel": 0.49074074074074076,
+        "novel_pair": 0.06481481481481481
+      }
+    },
+    "5": {
+      "curious": {
+        "near": 0.5513888888888889,
+        "novel": 0.5046296296296297,
+        "novel_pair": 0.06944444444444445
+      },
+      "mixed": {
+        "near": 0.5486111111111112,
+        "novel": 0.5023148148148148,
+        "novel_pair": 0.08796296296296297
+      },
+      "ordered": {
+        "near": 0.5486111111111112,
+        "novel": 0.5069444444444444,
+        "novel_pair": 0.07407407407407407
+      },
+      "paired": {
+        "near": 0.5486111111111112,
+        "novel": 0.5046296296296297,
+        "novel_pair": 0.08333333333333333
+      }
+    },
+    "50": {
+      "curious": {
+        "near": 0.55,
+        "novel": 0.5046296296296297,
+        "novel_pair": 0.06481481481481481
+      },
+      "mixed": {
+        "near": 0.5513888888888889,
+        "novel": 0.49074074074074076,
+        "novel_pair": 0.041666666666666664
+      },
+      "ordered": {
+        "near": 0.5444444444444444,
+        "novel": 0.4930555555555556,
+        "novel_pair": 0.06018518518518518
+      },
+      "paired": {
+        "near": 0.5458333333333333,
+        "novel": 0.4861111111111111,
+        "novel_pair": 0.032407407407407406
+      }
+    }
+  },
+  "version": "living-world-1"
+}

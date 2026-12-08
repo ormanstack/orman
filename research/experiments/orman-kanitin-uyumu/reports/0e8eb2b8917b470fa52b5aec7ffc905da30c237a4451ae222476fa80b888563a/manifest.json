@@ -1,0 +1,21 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kanitin-uyumu.json",
+  "kind": "report",
+  "name": "orman-kanitin-uyumu.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-uyumu/reports/0e8eb2b8917b470fa52b5aec7ffc905da30c237a4451ae222476fa80b888563a/part-0001.bin",
+      "sha256": "888e1f7ba4b5f34ee83644b3952a87f91e24e241f0c811c6fd70a2889fea422e",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-kanitin-uyumu/reports/0e8eb2b8917b470fa52b5aec7ffc905da30c237a4451ae222476fa80b888563a/part-0002.bin",
+      "sha256": "29e311d9361dd5c406dcef8bd94ec65ba6c02d0999aa1183c11639e484bb8a39",
+      "size": 843189
+    }
+  ],
+  "schema": 1,
+  "sha256": "0e8eb2b8917b470fa52b5aec7ffc905da30c237a4451ae222476fa80b888563a",
+  "size": 62992208
+}
