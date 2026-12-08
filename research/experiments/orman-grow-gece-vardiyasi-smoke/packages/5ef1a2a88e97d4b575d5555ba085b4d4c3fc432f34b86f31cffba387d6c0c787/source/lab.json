@@ -1,0 +1,1 @@
+{"api": 1, "id": "grow-gece-vardiyasi-smoke", "label": "Grow — Gece Vardiyası (Teknik Smoke)", "entrypoint": "run.py", "report": "orman-grow-gece-vardiyasi-smoke.json", "steps": 60, "total": 9}

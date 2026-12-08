@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "text-mini-1",
+  "label": "Metne İlk Adım",
+  "report": "orman-text-mini.json",
+  "steps": 100,
+  "total": 90
+}

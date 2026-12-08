@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "bilginin-mahkemesi-1",
+  "label": "Bilginin Mahkemesi — Kusurlu Tanıklar",
+  "report": "orman-bilginin-mahkemesi.json",
+  "steps": 8,
+  "total": 240
+}

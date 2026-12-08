@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Merakın Dengesi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-dengesi/packages/47265410b894e4276979b28505cc9a55ba41dd2748d1feed4655a6197cbae6be/part-0001.zip",
+      "sha256": "47265410b894e4276979b28505cc9a55ba41dd2748d1feed4655a6197cbae6be",
+      "size": 10893
+    }
+  ],
+  "schema": 1,
+  "sha256": "47265410b894e4276979b28505cc9a55ba41dd2748d1feed4655a6197cbae6be",
+  "size": 10893
+}

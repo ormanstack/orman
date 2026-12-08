@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-bridge-smoke-1",
+  "label": "Anlam Köprüsü · İlk Geçiş (Smoke)",
+  "report": "orman-meaning-bridge-smoke.json",
+  "steps": 800,
+  "total": 15
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlam Köprüsü · İlk Geçiş (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-bridge-smoke/packages/662bd2c58905d5bb6058bb5e8d2e2e6c285f83e7ca281d2a3ce0b83bf83a67bf/part-0001.zip",
+      "sha256": "662bd2c58905d5bb6058bb5e8d2e2e6c285f83e7ca281d2a3ce0b83bf83a67bf",
+      "size": 62721
+    }
+  ],
+  "schema": 1,
+  "sha256": "662bd2c58905d5bb6058bb5e8d2e2e6c285f83e7ca281d2a3ce0b83bf83a67bf",
+  "size": 62721
+}

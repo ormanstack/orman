@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Seçimin Ölçeği · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-selection-scale/packages/4fb4f0de04d7cd20a5c02fc2c02aabcb5e76ac5495fd220a0c1fdcc542e2ff09/part-0001.zip",
+      "sha256": "4fb4f0de04d7cd20a5c02fc2c02aabcb5e76ac5495fd220a0c1fdcc542e2ff09",
+      "size": 327713
+    }
+  ],
+  "schema": 1,
+  "sha256": "4fb4f0de04d7cd20a5c02fc2c02aabcb5e76ac5495fd220a0c1fdcc542e2ff09",
+  "size": 327713
+}

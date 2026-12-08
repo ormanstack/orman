@@ -1,0 +1,65 @@
+{
+  "title": "Merakın Dengesi",
+  "question": "Yeni örnek mi, aynı gözlemi tekrar mı?",
+  "experiment": "Aynı öğrenici, eşit gözlem bütçesi, beş soru politikası ve yedi yapay dünya.",
+  "next": "Soru başına fayda, risk, kapsam ve gözlem çeşitliliğini karşılaştır.",
+  "runners": [
+    {
+      "method": "clean",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "noisy",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "fixed-exceptions",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "context-exceptions",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "conditional-rule",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "stable-random",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "fresh-random",
+      "guided": true,
+      "expected": 32
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "accuracy",
+    "metrics": [
+      {
+        "id": "accuracy",
+        "label": "Gerçek çıktı"
+      },
+      {
+        "id": "selective",
+        "label": "Seçilen cevap doğruluğu"
+      },
+      {
+        "id": "coverage",
+        "label": "Cevap kapsamı"
+      },
+      {
+        "id": "diversity",
+        "label": "Gözlem çeşitliliği"
+      }
+    ]
+  }
+}

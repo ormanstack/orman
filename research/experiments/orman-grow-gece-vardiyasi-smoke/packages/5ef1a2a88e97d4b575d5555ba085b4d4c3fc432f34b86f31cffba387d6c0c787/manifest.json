@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Grow — Gece Vardiyası (Teknik Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-gece-vardiyasi-smoke/packages/5ef1a2a88e97d4b575d5555ba085b4d4c3fc432f34b86f31cffba387d6c0c787/part-0001.zip",
+      "sha256": "5ef1a2a88e97d4b575d5555ba085b4d4c3fc432f34b86f31cffba387d6c0c787",
+      "size": 49258
+    }
+  ],
+  "schema": 1,
+  "sha256": "5ef1a2a88e97d4b575d5555ba085b4d4c3fc432f34b86f31cffba387d6c0c787",
+  "size": 49258
+}

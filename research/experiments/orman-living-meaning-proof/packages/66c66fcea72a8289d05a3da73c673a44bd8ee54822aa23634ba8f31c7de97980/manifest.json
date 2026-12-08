@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Anlamın Kanıtı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-proof/packages/66c66fcea72a8289d05a3da73c673a44bd8ee54822aa23634ba8f31c7de97980/part-0001.zip",
+      "sha256": "66c66fcea72a8289d05a3da73c673a44bd8ee54822aa23634ba8f31c7de97980",
+      "size": 54437
+    }
+  ],
+  "schema": 1,
+  "sha256": "66c66fcea72a8289d05a3da73c673a44bd8ee54822aa23634ba8f31c7de97980",
+  "size": 54437
+}

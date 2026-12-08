@@ -1,0 +1,181 @@
+{
+  "train_A": {
+    "rows": 2400,
+    "kinds": {
+      "calc": 1320,
+      "ocr": 240,
+      "chat": 480,
+      "transcribe": 240,
+      "clarify": 120
+    },
+    "source_tokens": 22440,
+    "supervised_tokens": 23640,
+    "sha256": "81d9fb5ee3b21f37eb2dcad8fee941fcafe576cc16cf99bcb51caabf15cf6efb"
+  },
+  "train_B": {
+    "rows": 2400,
+    "kinds": {
+      "calc": 1320,
+      "ocr": 240,
+      "chat": 480,
+      "transcribe": 240,
+      "clarify": 120
+    },
+    "source_tokens": 23100,
+    "supervised_tokens": 23640,
+    "sha256": "04dd1618f74574d0d9e6b3de372251c522d97309d3564ee30c41ca514c42af60"
+  },
+  "train_C": {
+    "rows": 2400,
+    "kinds": {
+      "calc": 1320,
+      "ocr": 240,
+      "chat": 480,
+      "transcribe": 240,
+      "clarify": 120
+    },
+    "source_tokens": 38880,
+    "supervised_tokens": 23640,
+    "sha256": "7d121f37cfffa862a0abed709b6e55f54c94bbd3d2731515581bb3f18929b095"
+  },
+  "dev_A": {
+    "rows": 120,
+    "kinds": {
+      "calc": 66,
+      "ocr": 12,
+      "chat": 24,
+      "transcribe": 12,
+      "clarify": 6
+    },
+    "source_tokens": 1122,
+    "supervised_tokens": 1182,
+    "sha256": "8a11c2de657a58f119b7421d7d52182606b537314a6495f9787ada74fd0d0fd1"
+  },
+  "dev_B": {
+    "rows": 120,
+    "kinds": {
+      "calc": 66,
+      "ocr": 12,
+      "chat": 24,
+      "transcribe": 12,
+      "clarify": 6
+    },
+    "source_tokens": 1155,
+    "supervised_tokens": 1182,
+    "sha256": "93171eb3f7ec20877859104826fe27517313c06385113c9c375923371b5706bc"
+  },
+  "dev_C": {
+    "rows": 120,
+    "kinds": {
+      "calc": 66,
+      "ocr": 12,
+      "chat": 24,
+      "transcribe": 12,
+      "clarify": 6
+    },
+    "source_tokens": 1944,
+    "supervised_tokens": 1182,
+    "sha256": "2a091046bdd92e66cd5d045a54a876f3a59c4e26416ebec0d9258b3d2abb1cb8"
+  },
+  "final_A": {
+    "rows": 240,
+    "kinds": {
+      "calc": 132,
+      "ocr": 24,
+      "chat": 48,
+      "transcribe": 24,
+      "clarify": 12
+    },
+    "source_tokens": 2334,
+    "supervised_tokens": 2364,
+    "sha256": "ef13496c6e9b44b332eac11bd33d68af4c5088d221397ceb8549cbbf906306e8"
+  },
+  "final_B": {
+    "rows": 240,
+    "kinds": {
+      "calc": 132,
+      "ocr": 24,
+      "chat": 48,
+      "transcribe": 24,
+      "clarify": 12
+    },
+    "source_tokens": 2328,
+    "supervised_tokens": 2364,
+    "sha256": "7c589a5b3540221e24e8fa93576dd8aeac1a1863aa5498eeac3e6f3119e6c13f"
+  },
+  "final_C": {
+    "rows": 240,
+    "kinds": {
+      "calc": 132,
+      "ocr": 24,
+      "chat": 48,
+      "transcribe": 24,
+      "clarify": 12
+    },
+    "source_tokens": 3948,
+    "supervised_tokens": 2364,
+    "sha256": "4760c1f9e90d32572d6eee380844f2597f75de5576d348128b8459ae21083683"
+  },
+  "train_D": {
+    "rows": 2400,
+    "kinds": {
+      "calc": 1320,
+      "ocr": 240,
+      "chat": 480,
+      "transcribe": 240,
+      "clarify": 120
+    },
+    "source_tokens": 30888,
+    "supervised_tokens": 23640,
+    "sha256": "ea2d2694c1b51c4ac610e0663ea5f51a0909e993efc0da4b95f7cccf0c968f78"
+  },
+  "type_swap": {
+    "rows": 12,
+    "kinds": {
+      "ocr": 6,
+      "transcribe": 6
+    },
+    "source_tokens": 134,
+    "supervised_tokens": 84,
+    "sha256": "bb325cf1c55b53902c754ce58d679d8ffa1940f85cdd16fc09ffe2ca3cea74c0"
+  },
+  "new_A": {
+    "rows": 240,
+    "kinds": {
+      "calc": 132,
+      "ocr": 24,
+      "chat": 48,
+      "transcribe": 24,
+      "clarify": 12
+    },
+    "source_tokens": 2628,
+    "supervised_tokens": 2364,
+    "sha256": "4dccbedec6b095305118b0c5f59ebae1b5df317a65288701b55821b60a789177"
+  },
+  "new_B": {
+    "rows": 240,
+    "kinds": {
+      "calc": 132,
+      "ocr": 24,
+      "chat": 48,
+      "transcribe": 24,
+      "clarify": 12
+    },
+    "source_tokens": 2604,
+    "supervised_tokens": 2364,
+    "sha256": "f503508d6c98b4ef57c03f5a3ac1aa21d14679d53ee280d891f42f4bff2f3c09"
+  },
+  "new_C": {
+    "rows": 240,
+    "kinds": {
+      "calc": 132,
+      "ocr": 24,
+      "chat": 48,
+      "transcribe": 24,
+      "clarify": 12
+    },
+    "source_tokens": 4308,
+    "supervised_tokens": 2364,
+    "sha256": "75a66ed54816d4809ed4bd8dbdca7032ff4d4935933f18e7d42a20125a59840c"
+  }
+}

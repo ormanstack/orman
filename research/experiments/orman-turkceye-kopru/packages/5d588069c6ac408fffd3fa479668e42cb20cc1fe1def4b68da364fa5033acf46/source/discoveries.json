@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Bütünleşme — Bilginin Yolculuğu",
+    "source": "orman-epistemik-butunlesme.json.zip",
+    "sha256": "499da2fe2a3eef462ea67f0091799e590b32adfff2f173ad25a22047ce6294e0",
+    "report_sha256": "2fd97dd33d50fef3c714b05b8ec892bc28db7345d67dc50c566984fb51a003d8",
+    "research_kind": "derinleştirme",
+    "limitation": "128 sentetik dünya, 32 eşlenmiş seed × iki ilişki türü × iki kaynak gürültüsü rejimi; iki özellikli hazır Boole kural ailesi, görev sınırları açık. Kaynak güveni modelinde ayrık oran ızgarası biliniyor; iki kaynak koşullu bağımsız ve aynı kaynak-girdi tekrarı yok. 50/50 karışım sabit, öğrenilmiş bağlam kapısı değil. Etiket bütçesi eşit, toplam işlem maliyeti eşit değil. Tek parite test, çift parite sorgu; doğal dil değil. 10.000 seed bloklu yüzdelik bootstrap, iki rejim seed içinde ortalandı; çoklu karşılaştırma düzeltmesi yok. 6144 checkpoint doğru sayısı ham tahminlerle yeniden hesaplandı; uyuşmazlık yok.",
+    "id": "epistemik-butunlesme-shared",
+    "research_area": "transfer",
+    "title": "İlişkili bilgi 8 sorguda aktarımı iyileştirdi",
+    "summary": "İlişkili dünyalarda sabit karışım prioru ve zorunlu eski prior, aynı aktif sorgu ve kaynak kestirimi koşulunda fresh prioru geçti.",
+    "evidence": "8 sorguda fresh-active-infer %71,228; forced-active-infer %89,844; mixture-active-infer %82,349. Mixture−fresh +11,121 puan [%95 GA +5,383;+17,151]; forced−fresh +18,616 [+11,499;+25,745]; mixture−forced −7,495 [−15,576;+0,403]. 32 sorguda mixture %99,097, fresh %91,724; fark +7,373 [+4,626;+10,327]."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bütünleşme — Bilginin Yolculuğu",
+    "source": "orman-epistemik-butunlesme.json.zip",
+    "sha256": "499da2fe2a3eef462ea67f0091799e590b32adfff2f173ad25a22047ce6294e0",
+    "report_sha256": "2fd97dd33d50fef3c714b05b8ec892bc28db7345d67dc50c566984fb51a003d8",
+    "research_kind": "derinleştirme",
+    "limitation": "128 sentetik dünya, 32 eşlenmiş seed × iki ilişki türü × iki kaynak gürültüsü rejimi; iki özellikli hazır Boole kural ailesi, görev sınırları açık. Kaynak güveni modelinde ayrık oran ızgarası biliniyor; iki kaynak koşullu bağımsız ve aynı kaynak-girdi tekrarı yok. 50/50 karışım sabit, öğrenilmiş bağlam kapısı değil. Etiket bütçesi eşit, toplam işlem maliyeti eşit değil. Tek parite test, çift parite sorgu; doğal dil değil. 10.000 seed bloklu yüzdelik bootstrap, iki rejim seed içinde ortalandı; çoklu karşılaştırma düzeltmesi yok. 6144 checkpoint doğru sayısı ham tahminlerle yeniden hesaplandı; uyuşmazlık yok.",
+    "id": "epistemik-butunlesme-negative",
+    "research_area": "transfer",
+    "title": "Sabit karışım negatif aktarımı azalttı, ortadan kaldırmadı",
+    "summary": "İlişkisiz kaynakta sabit uniform/aktarılmış prior karışımı zorunlu aktarımı iyileştirdi, fakat erken öğrenmede sıfırdan öğrenmeye göre zarar devam etti.",
+    "evidence": "8 sorguda fresh-active-infer %74,194, forced %60,132, mixture %68,066. Mixture−forced +7,935 [%95 GA +5,200;+10,815]; mixture−fresh −6,128 [−9,204;−2,929]. 32 sorguda fresh %92,188, forced %60,706, mixture %90,881. Mixture−forced +30,176 [+25,842;+34,607]; mixture−fresh −1,306 [−5,042;+2,307]."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bütünleşme — Bilginin Yolculuğu",
+    "source": "orman-epistemik-butunlesme.json.zip",
+    "sha256": "499da2fe2a3eef462ea67f0091799e590b32adfff2f173ad25a22047ce6294e0",
+    "report_sha256": "2fd97dd33d50fef3c714b05b8ec892bc28db7345d67dc50c566984fb51a003d8",
+    "research_kind": "derinleştirme",
+    "limitation": "128 sentetik dünya, 32 eşlenmiş seed × iki ilişki türü × iki kaynak gürültüsü rejimi; iki özellikli hazır Boole kural ailesi, görev sınırları açık. Kaynak güveni modelinde ayrık oran ızgarası biliniyor; iki kaynak koşullu bağımsız ve aynı kaynak-girdi tekrarı yok. 50/50 karışım sabit, öğrenilmiş bağlam kapısı değil. Etiket bütçesi eşit, toplam işlem maliyeti eşit değil. Tek parite test, çift parite sorgu; doğal dil değil. 10.000 seed bloklu yüzdelik bootstrap, iki rejim seed içinde ortalandı; çoklu karşılaştırma düzeltmesi yok. 6144 checkpoint doğru sayısı ham tahminlerle yeniden hesaplandı; uyuşmazlık yok.",
+    "id": "epistemik-butunlesme-active-source",
+    "research_area": "integration",
+    "title": "Aktif sorgu faydası gözlendi, kaynak kestirimi tek başına kesin üstün değil",
+    "summary": "Sabit karışım priorunda, diğer koşullar sabitken aktif sorgu 32 etikette rastgele seçimi geçti; kaynak hata oranı kestiriminin etkisi daha belirsiz.",
+    "evidence": "32 sorguda mixture-active-infer−mixture-random-infer: ilişkili +3,979 [%95 GA +1,208;+7,104], ilişkisiz +8,374 [+3,198;+13,574]. Aynı aktif sorguda infer−fixed: ilişkili +2,478 [−0,146;+5,322], ilişkisiz +3,149 [−1,477;+8,252]. 8 sorguda infer−fixed ilişkili −4,932 [−11,377;+0,818]. Kaynak kestirimi için kesin üstünlük çıkarılamaz."
+  }
+]

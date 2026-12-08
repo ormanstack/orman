@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "bilginin-siniri-1",
+  "label": "Bilginin Sınırı",
+  "entrypoint": "run.py",
+  "report": "orman-bilginin-siniri.json",
+  "steps": 5,
+  "total": 384
+}

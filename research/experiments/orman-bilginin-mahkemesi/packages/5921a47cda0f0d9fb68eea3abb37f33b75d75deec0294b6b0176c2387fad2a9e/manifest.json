@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bilginin Mahkemesi — Kusurlu Tanıklar",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-mahkemesi/packages/5921a47cda0f0d9fb68eea3abb37f33b75d75deec0294b6b0176c2387fad2a9e/part-0001.zip",
+      "sha256": "5921a47cda0f0d9fb68eea3abb37f33b75d75deec0294b6b0176c2387fad2a9e",
+      "size": 6958
+    }
+  ],
+  "schema": 1,
+  "sha256": "5921a47cda0f0d9fb68eea3abb37f33b75d75deec0294b6b0176c2387fad2a9e",
+  "size": 6958
+}

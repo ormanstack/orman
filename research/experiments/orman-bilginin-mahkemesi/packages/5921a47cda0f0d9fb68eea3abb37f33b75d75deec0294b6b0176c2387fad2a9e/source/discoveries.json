@@ -1,0 +1,58 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Öğrenmenin Kalıcılığı — Kuralların Vardiyası",
+    "source": "orman-kalicilik-kurallar.json.zip",
+    "sha256": "cd706ff27a958134cb010af491e8e810d3f7d35b83cd6a2d677d144010e452e0",
+    "report_sha256": "4d9ed279462c8aeb04fe95cffb67191f815e39fcf744ceb25b74873e83f6715a",
+    "research_kind": "derinleştirme",
+    "id": "kalicilik-kurallar-dose",
+    "research_area": "learning",
+    "title": "Verilen kural ailesinde az örnekle dönüşüm öğreniliyor",
+    "summary": "Otomatik aile seçimi temiz dünyalarda 32 destekle üç ailede de %100 tam çıktı üretti; en yakın örnek kontrolü %0.",
+    "evidence": "240 koşu; 20 seed, 3 boyut, 4 gürültü düzeyi. Temiz 32 örnek: üç aile %100; %20 gürültüde 64 örnek: yeniden sıralama tam çıktı %38,27, aday %97,24.",
+    "limitation": "Yapay bipolar dönüşümler, hazır hipotez aileleri; doğal dil veya açık uçlu kural keşfi değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Öğrenmenin Kalıcılığı — Kuralların Vardiyası",
+    "source": "orman-kalicilik-kurallar.json.zip",
+    "sha256": "cd706ff27a958134cb010af491e8e810d3f7d35b83cd6a2d677d144010e452e0",
+    "report_sha256": "4d9ed279462c8aeb04fe95cffb67191f815e39fcf744ceb25b74873e83f6715a",
+    "research_kind": "derinleştirme",
+    "id": "kalicilik-kurallar-composition",
+    "research_area": "transfer",
+    "title": "Öğrenilmiş dönüşümler yeni sıralarda uygulanabiliyor",
+    "summary": "Temiz veride seçilen kuralların yeni bileşimleri üç dünyada da %100 tam çıktı verdi.",
+    "evidence": "%20 gürültüde bileşim: işaret %98,13, kaydırma %100, yeniden sıralama %16,94.",
+    "limitation": "Kural kimlikleri ve uygulanma sırası dışarıdan veriliyor; işaret dönüşümleri değişmeli olduğundan sıra testi ayırt edici değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Öğrenmenin Kalıcılığı — Kuralların Vardiyası",
+    "source": "orman-kalicilik-kurallar.json.zip",
+    "sha256": "cd706ff27a958134cb010af491e8e810d3f7d35b83cd6a2d677d144010e452e0",
+    "report_sha256": "4d9ed279462c8aeb04fe95cffb67191f815e39fcf744ceb25b74873e83f6715a",
+    "research_kind": "derinleştirme",
+    "id": "kalicilik-kurallar-reload",
+    "research_area": "retention",
+    "title": "Örnek olmadan saklanan parametreler tahmini koruyor",
+    "summary": "Otomatik seçilmiş dönüşümlerin 2880/2880 yeniden açma işleminde tahminler bit özdeş.",
+    "evidence": "Kural yükü ortalama 448 bayt; destek yükü 19114,67 bayt; oran 42,67.",
+    "limitation": "Dosya biçimi ve çalışma zamanı ek yükü hariç. Yanlış kurallar da korunuyor; gerçek dağıtım veya sinir ağı ağırlığı testi değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Öğrenmenin Kalıcılığı — Kuralların Vardiyası",
+    "source": "orman-kalicilik-kurallar.json.zip",
+    "sha256": "cd706ff27a958134cb010af491e8e810d3f7d35b83cd6a2d677d144010e452e0",
+    "report_sha256": "4d9ed279462c8aeb04fe95cffb67191f815e39fcf744ceb25b74873e83f6715a",
+    "research_kind": "derinleştirme",
+    "id": "kalicilik-kurallar-slots",
+    "research_area": "retention",
+    "title": "Ayrı kural bölmeleri girişimden koruyor",
+    "summary": "Dördüncü dalgada ayrı bölmeler %85,16; FIFO2 %42,50; ortak bütün örnek %1,91; yalnız yeni %21,20.",
+    "evidence": "Seçilen yöntem, 240 koşu × 3 boyut × 4 kural × 128 sorgu = 368640 sorgu/kol.",
+    "limitation": "Bellek bütçesi ve kural kimliği erişimi eşit değil; ayrı bölmeler doğru kural ID ile çağrılıyor."
+  }
+]

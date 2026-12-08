@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "merakin-dengesi-1",
+  "label": "Merakın Dengesi",
+  "report": "orman-merakin-dengesi.json",
+  "steps": 5,
+  "total": 224
+}

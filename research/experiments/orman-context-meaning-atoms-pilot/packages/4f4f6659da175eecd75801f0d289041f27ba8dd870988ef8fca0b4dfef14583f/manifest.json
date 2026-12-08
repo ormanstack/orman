@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bağlamın Anatomisi III — Anlamın Atomları / Pilot",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-atoms-pilot/packages/4f4f6659da175eecd75801f0d289041f27ba8dd870988ef8fca0b4dfef14583f/part-0001.zip",
+      "sha256": "4f4f6659da175eecd75801f0d289041f27ba8dd870988ef8fca0b4dfef14583f",
+      "size": 12092
+    }
+  ],
+  "schema": 1,
+  "sha256": "4f4f6659da175eecd75801f0d289041f27ba8dd870988ef8fca0b4dfef14583f",
+  "size": 12092
+}

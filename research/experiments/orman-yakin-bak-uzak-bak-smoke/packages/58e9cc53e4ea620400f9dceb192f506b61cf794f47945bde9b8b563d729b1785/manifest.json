@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yakın Bak, Uzak Bak Çalıştayı — Kısa Kontrol",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yakin-bak-uzak-bak-smoke/packages/58e9cc53e4ea620400f9dceb192f506b61cf794f47945bde9b8b563d729b1785/part-0001.zip",
+      "sha256": "58e9cc53e4ea620400f9dceb192f506b61cf794f47945bde9b8b563d729b1785",
+      "size": 8473
+    }
+  ],
+  "schema": 1,
+  "sha256": "58e9cc53e4ea620400f9dceb192f506b61cf794f47945bde9b8b563d729b1785",
+  "size": 8473
+}

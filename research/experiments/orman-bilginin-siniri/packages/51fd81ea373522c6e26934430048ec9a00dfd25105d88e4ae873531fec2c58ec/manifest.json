@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bilginin Sınırı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-siniri/packages/51fd81ea373522c6e26934430048ec9a00dfd25105d88e4ae873531fec2c58ec/part-0001.zip",
+      "sha256": "51fd81ea373522c6e26934430048ec9a00dfd25105d88e4ae873531fec2c58ec",
+      "size": 7791
+    }
+  ],
+  "schema": 1,
+  "sha256": "51fd81ea373522c6e26934430048ec9a00dfd25105d88e4ae873531fec2c58ec",
+  "size": 7791
+}

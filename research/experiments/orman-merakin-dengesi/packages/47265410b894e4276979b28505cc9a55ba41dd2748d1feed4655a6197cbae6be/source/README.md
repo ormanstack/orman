@@ -1,0 +1,2 @@
+Merakın Dengesi
+224 dünya (32 tohum × 7 senaryo), 5 politika, 4 ölçüm bütçesi; toplam 4480 ölçüm. Aynı Bayesçi öğrenici. Rastgele, önce çeşitlilik, önce tekrar, hipotez bilgi kazancı, diğer destek anahtarlarında beklenen Brier kazancı + 0.05 bilgi kazancı. Test anahtarları soru seçiminde kullanılmaz. 64 ücretli gözlem, her anahtara en çok 4. Kontrollü yapay dünya; süre sınırı yok. Karşılaştırma gözlem bütçesinde eşit, işlem bütçesinde değil. Tam koşu yerelde. python -B run.py --self-test

@@ -1,0 +1,40 @@
+{
+  "title": "Türkçeye Köprü — Bağlamın Sınavı",
+  "question": "Orman Türkçe ifadeden bağlamı çıkarıp eski bilgiyi doğru yerde kullanabiliyor mu?",
+  "experiment": "64 dünya × 9 yöntem. Her dünyada 16 hedef sorgusu; yeni birleşimler ve yeni anlatımlar ayrı ölçülür. Dört gösterge her dünya bitince güncellenir.",
+  "next": "Bağlam çıkarımı hatalarını ve aktarım farkını ayır; dilbilimci denetimiyle yeni dünyayı tasarla.",
+  "runners": [
+    {
+      "method": "İlişkili eski bilgi",
+      "guided": true,
+      "expected": 32
+    },
+    {
+      "method": "İlişkisiz eski bilgi",
+      "guided": true,
+      "expected": 32
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "novel",
+    "metrics": [
+      {
+        "id": "known",
+        "label": "Bilinen anlatımlar"
+      },
+      {
+        "id": "novel",
+        "label": "Yeni anlatımlar"
+      },
+      {
+        "id": "ground",
+        "label": "Yeni anlatımda doğru bağlam"
+      },
+      {
+        "id": "safe",
+        "label": "Yüksek güvenli cevap kapsamı"
+      }
+    ]
+  }
+}

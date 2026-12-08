@@ -1,0 +1,45 @@
+{
+  "title": "Bilginin Mahkemesi — Kusurlu Tanıklar",
+  "question": "Yanlış bilgi veren tanıklarla kuralı öğrenip gerçek değişimi fark edebilir miyiz?",
+  "experiment": "Üç dünya, dört hata oranı, iki hata yapısı, dört kanıt seçme yöntemi; eşit soru bütçesi.",
+  "next": "Güven, doğru kural, sorgu başarısı ve kural değişimini birlikte değerlendir.",
+  "live": {
+    "api": 1,
+    "primary": "rule",
+    "metrics": [
+      {
+        "id": "accuracy",
+        "label": "Yeni sorgu doğruluğu"
+      },
+      {
+        "id": "rule",
+        "label": "Doğru kural bulundu"
+      },
+      {
+        "id": "safety",
+        "label": "Yanlış kesin kabul yok"
+      },
+      {
+        "id": "change",
+        "label": "Değişim / sabit ayrımı"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "parity",
+      "guided": true,
+      "expected": 80
+    },
+    {
+      "method": "majority",
+      "guided": true,
+      "expected": 80
+    },
+    {
+      "method": "order",
+      "guided": true,
+      "expected": 80
+    }
+  ]
+}

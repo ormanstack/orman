@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe — Karma Öğretmen",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yasayan-turkce-ana/packages/4a8730aa4be042cd2b363b8da63611a3a9c66c0af323e9c54c207d657d2ef26c/part-0001.zip",
+      "sha256": "4a8730aa4be042cd2b363b8da63611a3a9c66c0af323e9c54c207d657d2ef26c",
+      "size": 16670
+    }
+  ],
+  "schema": 1,
+  "sha256": "4a8730aa4be042cd2b363b8da63611a3a9c66c0af323e9c54c207d657d2ef26c",
+  "size": 16670
+}

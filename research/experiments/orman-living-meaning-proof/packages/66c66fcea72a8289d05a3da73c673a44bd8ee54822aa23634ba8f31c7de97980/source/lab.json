@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "living-meaning-proof-1",
+  "label": "Yaşayan Türkçe · Anlamın Kanıtı",
+  "entrypoint": "run.py",
+  "report": "orman-living-meaning-proof.json",
+  "steps": 400,
+  "total": 240
+}

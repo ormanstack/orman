@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Ahraz — Sayıyı Gören",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-canli-soz-ana/packages/493c9de5aefa9074b2139f1794370fa2e662f3eec5c51da66fdbf33815746257/part-0001.zip",
+      "sha256": "493c9de5aefa9074b2139f1794370fa2e662f3eec5c51da66fdbf33815746257",
+      "size": 17840
+    }
+  ],
+  "schema": 1,
+  "sha256": "493c9de5aefa9074b2139f1794370fa2e662f3eec5c51da66fdbf33815746257",
+  "size": 17840
+}

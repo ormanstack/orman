@@ -1,0 +1,13 @@
+{
+  "title": "Anlamın Boyutları",
+  "question": "Kaynak ve soru temsillerini ayrı öğrenmek ve karşıt soruları aynı mini-batch içinde karşılaştırmak kapsam seçimini düzeltir mi?",
+  "hypothesis": "Position-free local source window × learned predicate pooling, paired margin objective.",
+  "controls": [
+    "Q contextual scope control",
+    "L factorized local source scope",
+    "QC Q + pair loss",
+    "LC L + pair loss"
+  ],
+  "primary": "Exact ordered source selection, scope micro F1 and conditional oracle reading by arity, four-question joint accuracy.",
+  "limitations": "1–2 target training, 48 words, group scope only, explicit labels are synthetic source text; not general natural parsing; reused human tests diagnostic. Matched examples not active compute."
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "yasayan-turkce-ana",
+  "label": "Yaşayan Türkçe — Karma Öğretmen",
+  "report": "orman-yasayan-turkce-ana.json",
+  "steps": 600,
+  "total": 16
+}

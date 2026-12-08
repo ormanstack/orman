@@ -1,0 +1,33 @@
+{
+  "title": "Anlam Köprüsü · İlk Geçiş",
+  "question": "Kavramsal rol ve olumsuzluk eğitimi kontrollü Türkçeye aktarılabiliyor mu?",
+  "experiment": "3 seed, 5 kol, ayrılmış kişi çiftleri, yeni isim/fiil ve birleşim sınavları. Collect kullanılmaz.",
+  "next": "Smoke denetimi ve dilbilimci incelemesi; sonra bağımsız kör panel.",
+  "runners": [
+    {
+      "method": "scratch",
+      "expected": 3,
+      "guided": false
+    },
+    {
+      "method": "concept_first",
+      "expected": 3,
+      "guided": false
+    },
+    {
+      "method": "shuffled_first",
+      "expected": 3,
+      "guided": false
+    },
+    {
+      "method": "mixed",
+      "expected": 3,
+      "guided": false
+    },
+    {
+      "method": "text_budget_matched",
+      "expected": 3,
+      "guided": false
+    }
+  ]
+}

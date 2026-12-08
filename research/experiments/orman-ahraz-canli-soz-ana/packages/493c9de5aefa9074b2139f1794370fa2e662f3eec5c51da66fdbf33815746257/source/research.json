@@ -1,0 +1,23 @@
+{
+  "title": "Ahraz — Sayıyı Gören",
+  "question": "Gerçek sonuç bilgisinin ek seçimine katkısı ve anlatım çeşitliliğinin işlem öğrenmeye katkısı farklı başlangıçlarda sürüyor mu?",
+  "experiment": "Üç yöntem, dört tohum, eşit 1000 adım ve batch 32. Sonucu görmeyen kontrol gerçek rakamlar yerine aynı uzunlukta sıfırlar alır. Yeni finalde bilinen ve görülmemiş anlatımlar ayrı ölçülür.",
+  "next": "Serbest çağrı, ek tanısı ve yeni anlatım hatalarını incele; ardından OCR ve sohbeti koruyarak ortak metin akışına geç.",
+  "runners": [
+    {
+      "method": "Temel / Sonucu Gören",
+      "guided": false,
+      "expected": 4
+    },
+    {
+      "method": "Çeşitli / Sonucu Gören",
+      "guided": false,
+      "expected": 4
+    },
+    {
+      "method": "Çeşitli / Sonucu Görmeyen",
+      "guided": false,
+      "expected": 4
+    }
+  ]
+}

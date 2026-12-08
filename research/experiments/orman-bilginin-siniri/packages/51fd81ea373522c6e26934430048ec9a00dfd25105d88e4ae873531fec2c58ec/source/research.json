@@ -1,0 +1,60 @@
+{
+  "title": "Bilginin Sınırı",
+  "question": "Öğrenilebilir bir kural ile rastgele cevabı ayırabilir mi?",
+  "experiment": "64 tohum, altı dünya, beş yöntem. Aynı gözlem bütçesinde tekrar sırasını ve geniş kural ailesini karşılaştırıyoruz.",
+  "next": "Güvenli cevapların hata oranını ve bilinmeyen kural teşhisini karşılaştır.",
+  "runners": [
+    {
+      "method": "clean",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "noisy",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "outside",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "stable-random",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "fresh-random",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "exceptions",
+      "guided": true,
+      "expected": 64
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "accuracy",
+    "metrics": [
+      {
+        "id": "accuracy",
+        "label": "Yeni örnek doğruluğu"
+      },
+      {
+        "id": "selective",
+        "label": "Seçilen cevap doğruluğu"
+      },
+      {
+        "id": "coverage",
+        "label": "Cevap kapsamı"
+      },
+      {
+        "id": "type",
+        "label": "Bilgi türü teşhisi"
+      }
+    ]
+  }
+}

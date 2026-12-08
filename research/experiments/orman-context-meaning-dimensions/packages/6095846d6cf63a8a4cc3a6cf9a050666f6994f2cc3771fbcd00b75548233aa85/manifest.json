@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Boyutları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-dimensions/packages/6095846d6cf63a8a4cc3a6cf9a050666f6994f2cc3771fbcd00b75548233aa85/part-0001.zip",
+      "sha256": "6095846d6cf63a8a4cc3a6cf9a050666f6994f2cc3771fbcd00b75548233aa85",
+      "size": 218274
+    }
+  ],
+  "schema": 1,
+  "sha256": "6095846d6cf63a8a4cc3a6cf9a050666f6994f2cc3771fbcd00b75548233aa85",
+  "size": 218274
+}

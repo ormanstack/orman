@@ -1,0 +1,1 @@
+{"api": 1, "id": "selection-scale-1", "label": "Seçimin Ölçeği · Smoke", "entrypoint": "scale_run.py", "report": "orman-selection-scale.json", "steps": 480, "total": 12}

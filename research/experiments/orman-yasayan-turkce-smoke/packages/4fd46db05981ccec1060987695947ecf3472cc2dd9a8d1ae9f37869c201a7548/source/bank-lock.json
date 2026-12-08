@@ -1,0 +1,110 @@
+{
+  "train_A": {
+    "rows": 2400,
+    "kinds": {
+      "calc": 1440,
+      "ocr": 480,
+      "chat": 360,
+      "clarify": 120
+    },
+    "source_tokens": 23520,
+    "supervised_tokens": 27762,
+    "sha256": "04812e35c1de62952261ae82a4f531e9e4b5466da163f4954c4cad1f386ae906"
+  },
+  "train_B": {
+    "rows": 2400,
+    "kinds": {
+      "calc": 1440,
+      "ocr": 480,
+      "chat": 360,
+      "clarify": 120
+    },
+    "source_tokens": 25140,
+    "supervised_tokens": 27762,
+    "sha256": "97271d8abfc52aa06c553e335e5bb5176f3daf7576fc8fa07e075c819629f364"
+  },
+  "train_C": {
+    "rows": 2400,
+    "kinds": {
+      "calc": 1440,
+      "ocr": 480,
+      "chat": 360,
+      "clarify": 120
+    },
+    "source_tokens": 41520,
+    "supervised_tokens": 27762,
+    "sha256": "32b92d6c41b81107bc87bfd4d5bdd5e91a3a578c1e7c0a806e9b2f17863bc4f3"
+  },
+  "dev_A": {
+    "rows": 120,
+    "kinds": {
+      "calc": 72,
+      "ocr": 24,
+      "chat": 18,
+      "clarify": 6
+    },
+    "source_tokens": 1176,
+    "supervised_tokens": 1398,
+    "sha256": "7db2b10f443631612a897aeca94b3f6125a9dd50377b8414f5527f8b6cadffca"
+  },
+  "dev_B": {
+    "rows": 120,
+    "kinds": {
+      "calc": 72,
+      "ocr": 24,
+      "chat": 18,
+      "clarify": 6
+    },
+    "source_tokens": 1257,
+    "supervised_tokens": 1398,
+    "sha256": "ff00cdacd4f770e6eb5713e73d8349f42591a71a8ffa1f231e795650d6d41250"
+  },
+  "dev_C": {
+    "rows": 120,
+    "kinds": {
+      "calc": 72,
+      "ocr": 24,
+      "chat": 18,
+      "clarify": 6
+    },
+    "source_tokens": 2076,
+    "supervised_tokens": 1398,
+    "sha256": "117eb20c15d87739079497737ed0457ff2884e9a85b4f4ba61afa678e08204e9"
+  },
+  "final_A": {
+    "rows": 240,
+    "kinds": {
+      "calc": 144,
+      "ocr": 48,
+      "chat": 36,
+      "clarify": 12
+    },
+    "source_tokens": 2460,
+    "supervised_tokens": 2796,
+    "sha256": "8c209ef3aebcdb66171e9258ce17f9abd603df986516dd3c5777924d422dba45"
+  },
+  "final_B": {
+    "rows": 240,
+    "kinds": {
+      "calc": 144,
+      "ocr": 48,
+      "chat": 36,
+      "clarify": 12
+    },
+    "source_tokens": 2538,
+    "supervised_tokens": 2796,
+    "sha256": "34eb23e6f473cad3b488642ea2d489d6c3794b8a109dfd2d901c44b2fbc0b7f7"
+  },
+  "final_C": {
+    "rows": 240,
+    "kinds": {
+      "calc": 144,
+      "ocr": 48,
+      "chat": 36,
+      "clarify": 12
+    },
+    "source_tokens": 4224,
+    "supervised_tokens": 2796,
+    "sha256": "0a397509518cd419a1abcbf7011d71484fc15943d871ddf2cd374a989ac256cc"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Türkçeye Köprü — Bağlamın Sınavı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkceye-kopru/packages/5d588069c6ac408fffd3fa479668e42cb20cc1fe1def4b68da364fa5033acf46/part-0001.zip",
+      "sha256": "5d588069c6ac408fffd3fa479668e42cb20cc1fe1def4b68da364fa5033acf46",
+      "size": 9671
+    }
+  ],
+  "schema": 1,
+  "sha256": "5d588069c6ac408fffd3fa479668e42cb20cc1fe1def4b68da364fa5033acf46",
+  "size": 9671
+}

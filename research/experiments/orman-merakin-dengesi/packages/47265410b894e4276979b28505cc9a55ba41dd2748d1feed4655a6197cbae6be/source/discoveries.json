@@ -1,0 +1,58 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Kural ve İstisna",
+    "source": "orman-kural-ve-istisna.json.zip",
+    "sha256": "37ea966ed8a015b9da051b260fd74b58dd53852dc9e48a6781068ecf821bdc3f",
+    "report_sha256": "82cec2a2a8c5f6af525ccfd7bd42fbe1febd4d24bf2e5ae54c68020dcc6f82e1",
+    "research_kind": "derinleştirme",
+    "limitation": "64 eşleştirilmiş tohum × 7 yapay dünya; 32 ayrık eğitim ve 32 test anahtarı; 128 ücretli gözlem. Hazır AND/XOR kural bankası, verilen bağlam biti, ayrık gürültü/istisna oranı ızgaraları. Dar closed kontrolü farklı kural bankası ve sabit gürültü kullanır; bağlamlı model daha çok hesaplama gerektirir. Seçim eşiği 0,9; kalibrasyon garantisi yok. Sıfır kapsamda seçili hata tanımsız. 8.960 kayıt, önceki Lab doğrulayıcısıyla kayıtlı olasılıklar, tahminler, cevaplar, ayrımlar ve metrikler üzerinden yeniden kontrol edildi; posteriorlar bağımsız yeniden hesaplanmadı. Doğal Türkçe kanıtı değil.",
+    "id": "kural-ve-istisna-conditional",
+    "research_area": "transfer",
+    "title": "Geniş kural bankası koşullu yapıyı kurtardı",
+    "summary": "Derece üç kural dünyasında daha geniş bankalar dar kontrolü geçti.",
+    "evidence": "Conditional-rule closed 1724/2048 doğru, expanded-null 2026/2048, global-exceptions 2031/2048, context-exceptions 2024/2048. Bağlamlı model 1977/2048 seçili ve hepsi doğru. Doğru kural geniş bankada zaten mevcut."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kural ve İstisna",
+    "source": "orman-kural-ve-istisna.json.zip",
+    "sha256": "37ea966ed8a015b9da051b260fd74b58dd53852dc9e48a6781068ecf821bdc3f",
+    "report_sha256": "82cec2a2a8c5f6af525ccfd7bd42fbe1febd4d24bf2e5ae54c68020dcc6f82e1",
+    "research_kind": "derinleştirme",
+    "limitation": "64 eşleştirilmiş tohum × 7 yapay dünya; 32 ayrık eğitim ve 32 test anahtarı; 128 ücretli gözlem. Hazır AND/XOR kural bankası, verilen bağlam biti, ayrık gürültü/istisna oranı ızgaraları. Dar closed kontrolü farklı kural bankası ve sabit gürültü kullanır; bağlamlı model daha çok hesaplama gerektirir. Seçim eşiği 0,9; kalibrasyon garantisi yok. Sıfır kapsamda seçili hata tanımsız. 8.960 kayıt, önceki Lab doğrulayıcısıyla kayıtlı olasılıklar, tahminler, cevaplar, ayrımlar ve metrikler üzerinden yeniden kontrol edildi; posteriorlar bağımsız yeniden hesaplanmadı. Doğal Türkçe kanıtı değil.",
+    "id": "kural-ve-istisna-random",
+    "research_area": "uncertainty",
+    "title": "Rastgele dünyalarda yüksek güvenli cevaplar engellendi",
+    "summary": "Rastgelelik alternatifleri hem sabit hem taze rastgele dünyada yüksek güvenli cevapları durdurdu.",
+    "evidence": "Stable-random closed 1810/2048 seçili, 938 doğru; fresh-random 1635/2048 seçili, 841 doğru. Context-exceptions her iki dünyada 0/2048 seçili. Brier sırasıyla .4584→.2527 ve .4511→.2502."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kural ve İstisna",
+    "source": "orman-kural-ve-istisna.json.zip",
+    "sha256": "37ea966ed8a015b9da051b260fd74b58dd53852dc9e48a6781068ecf821bdc3f",
+    "report_sha256": "82cec2a2a8c5f6af525ccfd7bd42fbe1febd4d24bf2e5ae54c68020dcc6f82e1",
+    "research_kind": "derinleştirme",
+    "limitation": "64 eşleştirilmiş tohum × 7 yapay dünya; 32 ayrık eğitim ve 32 test anahtarı; 128 ücretli gözlem. Hazır AND/XOR kural bankası, verilen bağlam biti, ayrık gürültü/istisna oranı ızgaraları. Dar closed kontrolü farklı kural bankası ve sabit gürültü kullanır; bağlamlı model daha çok hesaplama gerektirir. Seçim eşiği 0,9; kalibrasyon garantisi yok. Sıfır kapsamda seçili hata tanımsız. 8.960 kayıt, önceki Lab doğrulayıcısıyla kayıtlı olasılıklar, tahminler, cevaplar, ayrımlar ve metrikler üzerinden yeniden kontrol edildi; posteriorlar bağımsız yeniden hesaplanmadı. Doğal Türkçe kanıtı değil.",
+    "id": "kural-ve-istisna-context",
+    "research_area": "learning",
+    "title": "Bağlama bağlı istisna modeli sınırlı fayda sağladı",
+    "summary": "Aynı geniş banka ve gözlemlerle bağlamlı model, bağlama bağlı istisna dünyasında global istisna modelinden daha iyi sonuç verdi.",
+    "evidence": "Context-exceptions dünyasında global-exceptions 1339/2048 gerçek çıktı doğru, 1547/2048 temel kural doğru, 26/32 seçili doğru, Brier .2238; context-exceptions 1410/2048 gerçek çıktı, 1653/2048 temel kural, 334/360 seçili doğru, Brier .1973. Fixed-exceptions dünyasında global 1445/2048, context 1410/2048 gerçek çıktı doğru. Farklar betimleyici; görülmemiş bağımsız istisnalar kesin olarak öngörülemez."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kural ve İstisna",
+    "source": "orman-kural-ve-istisna.json.zip",
+    "sha256": "37ea966ed8a015b9da051b260fd74b58dd53852dc9e48a6781068ecf821bdc3f",
+    "report_sha256": "82cec2a2a8c5f6af525ccfd7bd42fbe1febd4d24bf2e5ae54c68020dcc6f82e1",
+    "research_kind": "derinleştirme",
+    "limitation": "64 eşleştirilmiş tohum × 7 yapay dünya; 32 ayrık eğitim ve 32 test anahtarı; 128 ücretli gözlem. Hazır AND/XOR kural bankası, verilen bağlam biti, ayrık gürültü/istisna oranı ızgaraları. Dar closed kontrolü farklı kural bankası ve sabit gürültü kullanır; bağlamlı model daha çok hesaplama gerektirir. Seçim eşiği 0,9; kalibrasyon garantisi yok. Sıfır kapsamda seçili hata tanımsız. 8.960 kayıt, önceki Lab doğrulayıcısıyla kayıtlı olasılıklar, tahminler, cevaplar, ayrımlar ve metrikler üzerinden yeniden kontrol edildi; posteriorlar bağımsız yeniden hesaplanmadı. Doğal Türkçe kanıtı değil.",
+    "id": "kural-ve-istisna-coverage",
+    "research_area": "verification",
+    "title": "İstisna duyarlı model gürültülü kuralda kapsam kaybetti",
+    "summary": "Temkinli model doğru cevap verme oranını koruyamadı; kapsam ile risk ayrı ölçülmeli.",
+    "evidence": "Noisy closed 2004/2048 doğru, 1952/1952 seçili doğru; context-exceptions 1936/2048 doğru, 856/856 seçili doğru. Kapsam %95,31→%41,80, seçili hata iki yöntemde %0. Fixed-exceptions context-exceptions 90/125 seçili doğru (%72), bağlama bağlı istisna dünyasında 334/360 (%92,78)."
+  }
+]

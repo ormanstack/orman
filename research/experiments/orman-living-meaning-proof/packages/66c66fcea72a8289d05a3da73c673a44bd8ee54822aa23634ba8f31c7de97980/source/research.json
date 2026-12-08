@@ -1,0 +1,28 @@
+{
+  "title": "Anlamın Kanıtı",
+  "question": "Kip ve sıra dengelendiğinde model açık neden/zaman bağını ve öncül konumunu öğreniyor mu?",
+  "experiment": "24 eğitim, 8 geliştirme, 24 ayrı denetim olay grubu; 5 eğitim ifade ailesi, 1 geliştirme ve 2 yeni denetim ailesi; 4 birleşik etiket, 10 seed, 5 yeniden eğitim null/kol/seed.",
+  "next": "Bilinen ifade, yeni ifade, gerçek null ve basit referansları ayrı yorumla. Bağımsız uzman paneli ve köprü deneyinden önce genelleme iddiası yok.",
+  "runners": [
+    {
+      "method": "Doğrusal Düz",
+      "expected": 10
+    },
+    {
+      "method": "Doğrusal Sıralı",
+      "expected": 10
+    },
+    {
+      "method": "MLP Düz",
+      "expected": 10
+    },
+    {
+      "method": "MLP Sıralı",
+      "expected": 10
+    },
+    {
+      "method": "Yeniden Eğitim Null",
+      "expected": 200
+    }
+  ]
+}

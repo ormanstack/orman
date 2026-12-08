@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Metne İlk Adım",
+  "parts": [
+    {
+      "path": "research/experiments/orman-text-mini/packages/5458d1e6ca93965fe074cc9ceefc82f163089db88027be0061c3813c8466c439/part-0001.zip",
+      "sha256": "5458d1e6ca93965fe074cc9ceefc82f163089db88027be0061c3813c8466c439",
+      "size": 79516
+    }
+  ],
+  "schema": 1,
+  "sha256": "5458d1e6ca93965fe074cc9ceefc82f163089db88027be0061c3813c8466c439",
+  "size": 79516
+}

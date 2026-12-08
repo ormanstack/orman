@@ -1,0 +1,1 @@
+{"api": 1, "id": "yakin-uzak-smoke", "label": "Yakın Bak, Uzak Bak Çalıştayı — Kısa Kontrol", "entrypoint": "run.py", "report": "orman-yakin-bak-uzak-bak-smoke.json", "steps": 10, "total": 3}

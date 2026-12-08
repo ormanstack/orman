@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "turkceye-kopru-1",
+  "label": "Türkçeye Köprü — Bağlamın Sınavı",
+  "report": "orman-turkceye-kopru.json",
+  "steps": 9,
+  "total": 64
+}

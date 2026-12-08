@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Sınırları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-boundaries/packages/4871e0ee072e899a8fb8c81602372a450605f81d6883e7e1fc7dfb0fe45b62dc/part-0001.zip",
+      "sha256": "4871e0ee072e899a8fb8c81602372a450605f81d6883e7e1fc7dfb0fe45b62dc",
+      "size": 310144
+    }
+  ],
+  "schema": 1,
+  "sha256": "4871e0ee072e899a8fb8c81602372a450605f81d6883e7e1fc7dfb0fe45b62dc",
+  "size": 310144
+}
