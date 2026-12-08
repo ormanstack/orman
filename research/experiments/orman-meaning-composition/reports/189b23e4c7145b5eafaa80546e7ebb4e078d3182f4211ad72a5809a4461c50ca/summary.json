@@ -1,0 +1,49 @@
+{
+  "config": {
+    "arms": {
+      "bridge": "İskele",
+      "contrast": "Karşıtsal Öğrenme",
+      "pooled": "Tek Bakış",
+      "step": "Adım Adım",
+      "word": "Sözcük Sözcük"
+    },
+    "bank_seed": 2026120719,
+    "batch": 8,
+    "dev_groups": {
+      "five": 24,
+      "four": 24,
+      "natural": 24,
+      "new_names": 24,
+      "pair_axis": 24,
+      "pair_new": 24,
+      "pair_seen": 24,
+      "single": 24,
+      "triple": 24
+    },
+    "held_groups": {
+      "five": 48,
+      "four": 48,
+      "natural": 48,
+      "new_names": 48,
+      "pair_axis": 48,
+      "pair_new": 48,
+      "pair_seen": 48,
+      "single": 48,
+      "triple": 48
+    },
+    "limitations": "Fresh matched model tensors; new architecture, not a direct reproduction of Grow night. Only 1/2 conditions in training, held parity pairs and color/status axis pair excluded as query combinations, not source co-occurrence. All arms share token/anchor auxiliary labels during training only. Step arms have extra intermediate supervision, fixed max five iterations (not autonomous halt). Bridge uses explicit scaffold first half then same compact/explicit bank. Text source is synthetic with shuffled properties but regular clauses; natural group is handcrafted template transfer, not human Collect. All source words candidates, surface copied from predicted positions, no separate span reader. Fixed threshold 0; no oracle axes, counts, anchors or subquestions at inference. All outputs scored exact position set, matching error labels overlap. Six objects per world; five conditions held only. No learned OR/NOT. No model selection on held.",
+    "planned_examples": 144000,
+    "planned_runs": 15,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 1200,
+    "train_rows_per_arm": 720
+  },
+  "display_name": "Anlamın Bileşimi · Smoke",
+  "run_count": 15,
+  "state": "complete",
+  "version": "meaning-composition-1"
+}

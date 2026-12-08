@@ -1,0 +1,12 @@
+{
+  "config": {
+    "batch": 32,
+    "pretrain_steps": 200,
+    "seed": 42,
+    "target_steps": 120
+  },
+  "display_name": "Kim Kırdı? — Bilgi Köprüsü",
+  "run_count": 3,
+  "state": "complete",
+  "version": "kim-kirdi-01-smoke"
+}

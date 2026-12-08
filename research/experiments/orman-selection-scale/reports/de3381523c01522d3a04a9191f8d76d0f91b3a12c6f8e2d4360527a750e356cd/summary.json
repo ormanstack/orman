@@ -1,0 +1,72 @@
+{
+  "config": {
+    "arms": {
+      "A": [
+        false,
+        false
+      ],
+      "B": [
+        true,
+        false
+      ],
+      "C": [
+        false,
+        true
+      ],
+      "D": [
+        true,
+        true
+      ]
+    },
+    "batch": 8,
+    "development_rows": 72,
+    "held_groups": {
+      "both_small_0": 20,
+      "both_small_1": 20,
+      "both_small_2": 20,
+      "both_ten_0": 20,
+      "both_ten_1": 20,
+      "both_ten_2": 20,
+      "both_ten_5": 20,
+      "both_ten_9": 20,
+      "known_small_0": 20,
+      "known_small_1": 20,
+      "known_small_2": 20,
+      "known_ten_0": 20,
+      "known_ten_1": 20,
+      "known_ten_2": 20,
+      "known_ten_5": 20,
+      "known_ten_9": 20,
+      "new_colors_small_0": 20,
+      "new_colors_small_1": 20,
+      "new_colors_small_2": 20,
+      "new_colors_ten_0": 20,
+      "new_colors_ten_1": 20,
+      "new_colors_ten_2": 20,
+      "new_colors_ten_5": 20,
+      "new_colors_ten_9": 20,
+      "new_names_small_0": 20,
+      "new_names_small_1": 20,
+      "new_names_small_2": 20,
+      "new_names_ten_0": 20,
+      "new_names_ten_1": 20,
+      "new_names_ten_2": 20,
+      "new_names_ten_5": 20,
+      "new_names_ten_9": 20
+    },
+    "limitations": "Fresh weights; forward window + hard negatives + no loop retained from I. No learned boundaries or pretraining. Source facts are fixed 4-word clauses; ten-object inputs use previously untrained absolute positions and longer sequences. Cardinality and context length are separately compared at fixed ten objects, but both differ from training for 5/9. Learned threshold is a scalar reparameterization, not independent matching architecture; posthoc calibration uses only small development cases including zero, so calibrated zero results are not zero-shot. All nonpadding tokens are eligible in actual decoder; gold anchors/count only used in evaluation. Live observations are development results, never held-out final tests. New name/color split is lexical, not new syntax. Zero targets mean no matching stated color, not reasoning about unknown properties.",
+    "planned_examples": 46080,
+    "planned_runs": 12,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 480,
+    "train_rows": 384
+  },
+  "display_name": "Seçimin Ölçeği",
+  "run_count": 12,
+  "state": "complete",
+  "version": "selection-scale-1"
+}

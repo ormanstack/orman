@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-meaning-transfer.json",
+  "kind": "report",
+  "name": "orman-meaning-transfer.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-transfer/reports/d7c3e333d60a9e61a30415a7638327dd60bdc675950b4a1b86babe6fccd94ad0/part-0001.gz",
+      "sha256": "3ae226f6d491dc2dfab01e826c4186af856e8b620e928f523e67b91fa74ebd0e",
+      "size": 107417
+    }
+  ],
+  "schema": 1,
+  "sha256": "d7c3e333d60a9e61a30415a7638327dd60bdc675950b4a1b86babe6fccd94ad0",
+  "size": 3040694
+}

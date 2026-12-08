@@ -1,0 +1,27 @@
+{
+  "config": {
+    "arms": {
+      "F": "Ön eğitim · donmuş atom",
+      "P": "Ön eğitim · normal",
+      "R": "Ön eğitim · atomik tekrar"
+    },
+    "batch": 8,
+    "limitation": "Repeated 32-case diagnostic and prior synthetic tests; unequal compute, matched natural exposures; not natural generation",
+    "natural_steps": 1200,
+    "planned_runs": 9,
+    "pre_steps": 480,
+    "pretraining": "All arms: same stages 2,4,5, 480 steps each with 50% replay. F freezes atom during natural training; R adds one atomic batch after every two natural batches.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 3240,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Anlamın Atomları — Öğrenileni Koru",
+  "run_count": 9,
+  "state": "complete",
+  "version": "atom-retention-1"
+}

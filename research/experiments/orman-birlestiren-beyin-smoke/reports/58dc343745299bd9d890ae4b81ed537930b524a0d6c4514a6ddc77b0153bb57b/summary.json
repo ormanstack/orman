@@ -1,0 +1,16 @@
+{
+  "config": {
+    "actual_optimizer_steps": 780,
+    "controls_batch": 8,
+    "paired_batch": 16,
+    "pretrain_steps": 300,
+    "seed": 42,
+    "single_commands_per_step": 32,
+    "target_steps": 240,
+    "total_component_presentations": 28800
+  },
+  "display_name": "Birleştiren Beyin — İki İş Bir Arada",
+  "run_count": 2,
+  "state": "complete",
+  "version": "birlestiren-beyin-smoke"
+}

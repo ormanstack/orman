@@ -1,0 +1,16 @@
+{
+  "config": {
+    "checkpoints": [
+      0,
+      10
+    ],
+    "seeds": [
+      42
+    ],
+    "steps": 10
+  },
+  "display_name": "Kimin Nesi? — Bağ Avcısı II",
+  "run_count": 3,
+  "state": "complete",
+  "version": "kimin-nesi-02"
+}

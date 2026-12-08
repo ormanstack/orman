@@ -1,0 +1,40 @@
+{
+  "config": {
+    "arms": [
+      "Doğrudan seçim",
+      "Soruya özel dikkat",
+      "Dört bellek yuvası",
+      "Tur bazlı kapılı bellek"
+    ],
+    "aux_weight": 0.0,
+    "batch": 8,
+    "checkpoints": [
+      240,
+      1200,
+      2400
+    ],
+    "decoder": "contextual span access retained",
+    "diagnostics": [
+      "oracle answer count (evaluation only)",
+      "zero memory read (C/D, evaluation only)"
+    ],
+    "max_turns": 8,
+    "memory_slots": 4,
+    "memory_write_input": "local word embeddings; no future turn mixing",
+    "planned_runs": 20,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "steps": 2400,
+    "task": "ordered source-span selection; no natural answer decoder, no tool execution",
+    "width": 48
+  },
+  "display_name": "Bağlamın Anatomisi II — Canlı Bağlar / Ana Araştırma",
+  "run_count": 20,
+  "state": "complete",
+  "version": "context-live-links-main-1"
+}

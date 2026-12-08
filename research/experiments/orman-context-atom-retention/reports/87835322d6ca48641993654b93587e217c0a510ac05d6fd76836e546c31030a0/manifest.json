@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-atom-retention.json",
+  "kind": "report",
+  "name": "orman-context-atom-retention.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-atom-retention/reports/87835322d6ca48641993654b93587e217c0a510ac05d6fd76836e546c31030a0/part-0001.gz",
+      "sha256": "12fee0643c6a7d91df517a10816589cff25246950b7b1120a866824a169c12ca",
+      "size": 38207
+    }
+  ],
+  "schema": 1,
+  "sha256": "87835322d6ca48641993654b93587e217c0a510ac05d6fd76836e546c31030a0",
+  "size": 746258
+}

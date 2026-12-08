@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kim-kirdi-smoke.json",
+  "kind": "report",
+  "name": "orman-kim-kirdi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kim-kirdi-smoke/reports/05924eb39d560c93ae31d21b441c6d8563829a4d0b2692f99cbde8eb92d0e362/part-0001.gz",
+      "sha256": "30864130ad6311ec9a1847f823489fd283f97dd777993f0346ce8b91df81ecae",
+      "size": 4104
+    }
+  ],
+  "schema": 1,
+  "sha256": "05924eb39d560c93ae31d21b441c6d8563829a4d0b2692f99cbde8eb92d0e362",
+  "size": 94198
+}

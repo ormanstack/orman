@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-syntax-focus.json",
+  "kind": "report",
+  "name": "orman-context-syntax-focus.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-syntax-focus/reports/196d20deea3e637036bbddc74da60dc3845706bed74007ce7d4815c25ab0614c/part-0001.gz",
+      "sha256": "5a4d28568538a2a7bc5f7ca669d30c348b81bf6044357b5907eaf3852d3316fa",
+      "size": 578588
+    }
+  ],
+  "schema": 1,
+  "sha256": "196d20deea3e637036bbddc74da60dc3845706bed74007ce7d4815c25ab0614c",
+  "size": 21078626
+}

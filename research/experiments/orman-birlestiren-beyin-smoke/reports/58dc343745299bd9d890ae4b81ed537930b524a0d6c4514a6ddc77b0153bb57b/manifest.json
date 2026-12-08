@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-birlestiren-beyin-smoke.json",
+  "kind": "report",
+  "name": "orman-birlestiren-beyin-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-birlestiren-beyin-smoke/reports/58dc343745299bd9d890ae4b81ed537930b524a0d6c4514a6ddc77b0153bb57b/part-0001.gz",
+      "sha256": "592606b6d8529db1ff4c8f04bcab31f588e45276d76996f71cc12d1fc1f90d00",
+      "size": 10810
+    }
+  ],
+  "schema": 1,
+  "sha256": "58dc343745299bd9d890ae4b81ed537930b524a0d6c4514a6ddc77b0153bb57b",
+  "size": 80007
+}

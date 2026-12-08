@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-meaning-composition.json",
+  "kind": "report",
+  "name": "orman-meaning-composition.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-meaning-composition/reports/189b23e4c7145b5eafaa80546e7ebb4e078d3182f4211ad72a5809a4461c50ca/part-0001.gz",
+      "sha256": "1afc62da18601e1e4e695feacde77953dee8bc17ad9ba673a9f1ff8005ee7c69",
+      "size": 6405291
+    }
+  ],
+  "schema": 1,
+  "sha256": "189b23e4c7145b5eafaa80546e7ebb4e078d3182f4211ad72a5809a4461c50ca",
+  "size": 36520594
+}

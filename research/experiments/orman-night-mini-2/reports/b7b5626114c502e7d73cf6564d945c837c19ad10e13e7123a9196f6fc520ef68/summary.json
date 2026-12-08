@@ -1,0 +1,85 @@
+{
+  "config": {
+    "adapt_steps": 2000,
+    "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "arms": {
+      "balanced_sampling": {
+        "balanced": true
+      },
+      "combined": {
+        "balanced": true,
+        "drop": 0.25,
+        "smooth": 0.1,
+        "wd": 0.0001
+      },
+      "decay_strong": {
+        "wd": 0.001
+      },
+      "decay_weak": {
+        "wd": 0.0001
+      },
+      "dropout_15": {
+        "drop": 0.15
+      },
+      "dropout_35": {
+        "drop": 0.35
+      },
+      "label_smoothing": {
+        "smooth": 0.1
+      },
+      "raw_char": null,
+      "raw_hybrid": null,
+      "reference": {}
+    },
+    "based_on": [
+      "night-mini-audit",
+      "night-mini-transfer",
+      "night-mini-duration",
+      "night-mini-relations",
+      "night-mini-refusal",
+      "ten-memory",
+      "integrated-memory"
+    ],
+    "checkpoints": [
+      0,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8000,
+      16000,
+      24000,
+      32000
+    ],
+    "domain": "massive-tr",
+    "hidden": 512,
+    "limitations": "MASSIVE-tr reused with new seeds, not independent corpus verification; target categories held out from weight learning, proxy categories used for selection, seeds overlap. Only labeled single-intent utterances, not general understanding/chat. Fixed 512-unit encoder; inference fusion adds raw features and is not a standalone learned representation. Comparison at matched 32000 pretraining updates, different training objectives and operations; raw controls train zero. Best proxy checkpoint selected from fixed checkpoints, final checkpoint retained as control. Refusal thresholds fit on target dev known only. Real weight adaptation on two prespecified arms, replay has extra old examples per update at matched new-example exposure; no claims of perfect knowledge validation. No application data, model export, or tool execution.",
+    "research_kind": "derinleştirme",
+    "seeds": [
+      18001,
+      18002,
+      18003,
+      18004,
+      18005,
+      18006,
+      18007,
+      18008,
+      18009,
+      18010,
+      18011,
+      18012
+    ],
+    "steps": 32000
+  },
+  "display_name": "Gece Vardiyası II · Öğrenmenin Sınırları",
+  "run_count": 120,
+  "state": "complete",
+  "version": "night-mini-2"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-meaning-essence.json",
+  "kind": "report",
+  "name": "orman-living-meaning-essence.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-essence/reports/97653c73bdd2777e3dc3736f4e6cc74b343b1bbf4f14bfcf40be7ba435e8ed56/part-0001.gz",
+      "sha256": "89c1111f90152039803e6852e41b4b671be775ee860c7b13dbca78ac57ec7d4e",
+      "size": 43475
+    }
+  ],
+  "schema": 1,
+  "sha256": "97653c73bdd2777e3dc3736f4e6cc74b343b1bbf4f14bfcf40be7ba435e8ed56",
+  "size": 903426
+}

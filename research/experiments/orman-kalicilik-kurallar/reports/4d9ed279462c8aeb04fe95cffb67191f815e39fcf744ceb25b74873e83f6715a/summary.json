@@ -1,0 +1,74 @@
+{
+  "config": {
+    "dimensions": [
+      64,
+      128,
+      256
+    ],
+    "limitations": [
+      "Synthetic bipolar rules; no Turkish or neural weight learning.",
+      "Family-specific methods are inductive-bias controls; selected uses only an inner split of noisy support.",
+      "No test tuning or adaptive model promotion; new seeds in this package are exploratory confirmation of fixed hypotheses, not independently collected natural data.",
+      "Memory payload excludes runtime metadata; full slots and FIFO budgets differ intentionally; pooled fits have extra support access and do not receive rule IDs.",
+      "Consolidation serializes and reloads rule parameters without support in the inference function; no deployment or durable model saved. Episodic purge intentionally abstains.",
+      "Bit flips are not human label mistakes. Exact output is intentionally strict; bit accuracy and candidate accuracy secondary."
+    ],
+    "methods": [
+      "nearest",
+      "sign",
+      "shift",
+      "permutation",
+      "selected"
+    ],
+    "noise": [
+      0.0,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "primary": "exact full output; hard candidate strict win secondary",
+    "query_count": 128,
+    "rule_count": 4,
+    "seeds": [
+      31001,
+      31002,
+      31003,
+      31004,
+      31005,
+      31006,
+      31007,
+      31008,
+      31009,
+      31010,
+      31011,
+      31012,
+      31013,
+      31014,
+      31015,
+      31016,
+      31017,
+      31018,
+      31019,
+      31020
+    ],
+    "support_counts": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "worlds": [
+      "sign",
+      "shift",
+      "permutation"
+    ]
+  },
+  "elapsed_seconds": 203.0288860410219,
+  "experiment": "Öğrenmenin Kalıcılığı — Kuralların Vardiyası",
+  "run_count": 240,
+  "state": "complete",
+  "version": "kalicilik-kurallar-1"
+}

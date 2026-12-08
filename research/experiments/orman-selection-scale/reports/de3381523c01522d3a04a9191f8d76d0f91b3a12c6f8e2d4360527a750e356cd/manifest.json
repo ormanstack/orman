@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-selection-scale.json",
+  "kind": "report",
+  "name": "orman-selection-scale.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-selection-scale/reports/de3381523c01522d3a04a9191f8d76d0f91b3a12c6f8e2d4360527a750e356cd/part-0001.gz",
+      "sha256": "2303d85cd6b157e9a95fbc439bf69a8ea118120c60baa0df41f2a1a9479e6712",
+      "size": 778796
+    }
+  ],
+  "schema": 1,
+  "sha256": "de3381523c01522d3a04a9191f8d76d0f91b3a12c6f8e2d4360527a750e356cd",
+  "size": 10146621
+}

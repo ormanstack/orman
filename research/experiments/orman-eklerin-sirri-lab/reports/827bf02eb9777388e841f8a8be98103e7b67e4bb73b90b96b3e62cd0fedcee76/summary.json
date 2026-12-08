@@ -1,0 +1,24 @@
+{
+  "config": {
+    "checkpoints": [
+      0,
+      100,
+      250,
+      500,
+      1000,
+      2000,
+      4000
+    ],
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "steps": 4000
+  },
+  "display_name": "Eklerin Sırrı — Yerini Unut",
+  "run_count": 32,
+  "state": "complete",
+  "version": "eklerin-sirri-01"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kalicilik-kurallar.json",
+  "kind": "report",
+  "name": "orman-kalicilik-kurallar.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kalicilik-kurallar/reports/4d9ed279462c8aeb04fe95cffb67191f815e39fcf744ceb25b74873e83f6715a/part-0001.gz",
+      "sha256": "0dd5a05771c8d81e6eb27e125add2d2f8369cff31c1777b4fc03f7c52d298244",
+      "size": 1923180
+    }
+  ],
+  "schema": 1,
+  "sha256": "4d9ed279462c8aeb04fe95cffb67191f815e39fcf744ceb25b74873e83f6715a",
+  "size": 32758347
+}

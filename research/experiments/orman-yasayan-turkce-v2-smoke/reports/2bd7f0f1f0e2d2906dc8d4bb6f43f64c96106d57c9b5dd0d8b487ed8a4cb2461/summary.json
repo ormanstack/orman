@@ -1,0 +1,14 @@
+{
+  "config": {
+    "batch": 24,
+    "output_tokens": 48,
+    "runs": 4,
+    "seed": 42,
+    "source_words": 40,
+    "steps": 600
+  },
+  "display_name": "Yaşayan Türkçe — Dört Öğretmen",
+  "run_count": 4,
+  "state": "complete",
+  "version": "yasayan-turkce-v2-smoke"
+}

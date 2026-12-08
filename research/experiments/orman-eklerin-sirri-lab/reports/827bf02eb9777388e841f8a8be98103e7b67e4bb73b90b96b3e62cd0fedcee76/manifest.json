@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-eklerin-sirri-lab.json",
+  "kind": "report",
+  "name": "orman-eklerin-sirri-lab.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-eklerin-sirri-lab/reports/827bf02eb9777388e841f8a8be98103e7b67e4bb73b90b96b3e62cd0fedcee76/part-0001.gz",
+      "sha256": "83a271895757cded5166226e45d99d92793e2fea3f323b628333bda056fe7322",
+      "size": 89910
+    }
+  ],
+  "schema": 1,
+  "sha256": "827bf02eb9777388e841f8a8be98103e7b67e4bb73b90b96b3e62cd0fedcee76",
+  "size": 1891736
+}

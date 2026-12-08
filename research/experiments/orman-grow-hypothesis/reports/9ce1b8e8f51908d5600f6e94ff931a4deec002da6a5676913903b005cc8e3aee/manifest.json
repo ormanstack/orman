@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-hypothesis.json",
+  "kind": "report",
+  "name": "orman-grow-hypothesis.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-hypothesis/reports/9ce1b8e8f51908d5600f6e94ff931a4deec002da6a5676913903b005cc8e3aee/part-0001.gz",
+      "sha256": "90d9d36113b77ef5855da53cec90461a678b3620c24677d8b1f81bc577f28c54",
+      "size": 103894
+    }
+  ],
+  "schema": 1,
+  "sha256": "9ce1b8e8f51908d5600f6e94ff931a4deec002da6a5676913903b005cc8e3aee",
+  "size": 1245532
+}

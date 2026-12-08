@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-canli-soz-smoke.json",
+  "kind": "report",
+  "name": "orman-ahraz-canli-soz-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-canli-soz-smoke/reports/a85d448db05a93e601a51a3889568f4be3f702af33faaa1209a9cd3d61e1bafa/part-0001.gz",
+      "sha256": "3c4e5b385b3987a3a49ab3ddee9a9a758b7baf4c54de150f3867a1140ecc044a",
+      "size": 5039
+    }
+  ],
+  "schema": 1,
+  "sha256": "a85d448db05a93e601a51a3889568f4be3f702af33faaa1209a9cd3d61e1bafa",
+  "size": 33165
+}

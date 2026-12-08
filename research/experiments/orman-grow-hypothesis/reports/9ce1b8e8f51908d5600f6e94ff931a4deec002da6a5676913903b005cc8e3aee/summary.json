@@ -1,0 +1,107 @@
+{
+  "config": {
+    "actions": [
+      "Dengeli ders",
+      "Yoğun tekrar",
+      "Hedefli tekrar"
+    ],
+    "arms": {
+      "hypothesis": "Hipotez Defteri",
+      "progress": "İlerleme Odaklı",
+      "random": "Rastgele Deneme",
+      "weak": "Eksik Odaklı"
+    },
+    "base_steps_per_seed": 200,
+    "batch": 64,
+    "limitations": "Sentetik NumPy MLP, görev türü hazır. Hipotez alanları ve müdahale seçenekleri tasarlanmış; model serbest hipotez üretmiyor, nedenler nedensel teşhis değil. Ortak hedef seçimi ilerleme odaklı ve hipotez defteri kollarında aynı politika, fakat farklı öğrenme geçmişleri farklı hedeflere yol açabilir. Rastgele kol müdahaleyi de rastgele seçer. Kaynak denetimi yalnızca rastgele etiketli sentetik kaynağın bilinen metadata bilgisini kullanır; gerçek metin doğrulaması değildir. Gate taze örneklerde yaklaşık eşli eşik, çoklu karşılaştırma düzeltmesi yok. Audit yalnızca finalde; 5 seed. Eşit örnek sayısı, eşit süre değil. Eski iki beceri korunur, diğerleri için koruma yalnızca mevcut kabul koşullarıyla sınırlı. Disk üzerinde kalıcı commit yok.",
+    "planned_runs": 20,
+    "rounds": 40,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "split_ids": {
+      "audit": 4,
+      "base_train": 10,
+      "development": 2,
+      "gate": 3,
+      "train": 11
+    },
+    "steps": 800,
+    "steps_per_round": 20,
+    "tasks": [
+      "Eski A",
+      "Eski B",
+      "Yeni Doğrusal",
+      "Yeni Çarpım",
+      "Yeni Karma",
+      "Rastgele Etiket",
+      "Gizli Bilgi"
+    ]
+  },
+  "display_name": "Hipotez Operasyonu · Grow Smoke",
+  "run_count": 20,
+  "state": "complete",
+  "summary": {
+    "hypothesis": {
+      "accepted": 30,
+      "action_counts": [
+        76,
+        58,
+        66
+      ],
+      "learnable_mean": 0.7792968749999999,
+      "old_mean": 0.984375,
+      "prediction_mae": 0.079751620474,
+      "source_rejections": 40,
+      "unobservable_visits": 57,
+      "zero_prediction_mae": 0.0417578125
+    },
+    "progress": {
+      "accepted": 29,
+      "action_counts": [
+        200,
+        0,
+        0
+      ],
+      "learnable_mean": 0.7868489583333333,
+      "old_mean": 0.9857421875,
+      "prediction_mae": 0.06534125979632674,
+      "source_rejections": 28,
+      "unobservable_visits": 45,
+      "zero_prediction_mae": 0.046611328125
+    },
+    "random": {
+      "accepted": 26,
+      "action_counts": [
+        66,
+        63,
+        71
+      ],
+      "learnable_mean": 0.7669270833333333,
+      "old_mean": 0.9869140625,
+      "prediction_mae": 0.063555074125,
+      "source_rejections": 23,
+      "unobservable_visits": 50,
+      "zero_prediction_mae": 0.035205078125
+    },
+    "weak": {
+      "accepted": 8,
+      "action_counts": [
+        200,
+        0,
+        0
+      ],
+      "learnable_mean": 0.6412760416666667,
+      "old_mean": 0.9888671875,
+      "prediction_mae": 0.026882418956287103,
+      "source_rejections": 40,
+      "unobservable_visits": 104,
+      "zero_prediction_mae": 0.037626953125
+    }
+  },
+  "version": "grow-hypothesis-1"
+}

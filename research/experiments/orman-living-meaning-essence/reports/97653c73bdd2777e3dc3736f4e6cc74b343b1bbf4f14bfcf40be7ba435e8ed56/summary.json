@@ -1,0 +1,578 @@
+{
+  "config": {
+    "arms": {
+      "contrast": "Karşıtlı Anlam Bağı",
+      "plain": "Klasik Öğrenme",
+      "positive": "Anlam Bağı"
+    },
+    "batch": 24,
+    "budgets": [
+      8,
+      24,
+      48
+    ],
+    "limitations": "Üç açık ilişki (neden, zaman sırası, koşul), elle yazılmış kontrollü cümleler. Aynı olay çifti her etikette görülür; koşul kipleri ve ilişki bağlaçları yüzeysel ipucu olabilir. Hedef ilişki açıkça ifade edilen bağdır; örtük nedenler veya gerçek dünya doğruluğu ölçülmez. Bazı cümleler gündelikten daha yazılıdır. Uzak panel yeni şablonlar ve bazı yeni bağlaçlar içerir, bütün sözcükler yeni değildir. Eşit veri, aynı gradyan adımı, aynı sıra ve başlangıç; ek kayıp hesap maliyeti farklıdır. Collect yok. Bağ kaybı etiketli çiftler kullanır; kendiliğinden ilişki keşfi değildir.",
+    "planned_runs": 144,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71,
+      89,
+      101,
+      113
+    ],
+    "steps": 1500,
+    "widths": [
+      64,
+      128
+    ]
+  },
+  "display_name": "Yaşayan Türkçe · Anlamın Özü",
+  "run_count": 144,
+  "state": "complete",
+  "summary": {
+    "24/128/contrast": {
+      "far": {
+        "Koşul": 0.984375,
+        "Neden": 0.4765625,
+        "Tümü": 0.5286458333333334,
+        "Zaman sırası": 0.125,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "known_new_form": {
+        "Koşul": 0.984375,
+        "Neden": 1.0,
+        "Tümü": 0.9930555555555556,
+        "Zaman sırası": 0.9947916666666666,
+        "İki anlatım da doğru": 0.9861111111111112
+      },
+      "new_scene": {
+        "Koşul": 0.99609375,
+        "Neden": 1.0,
+        "Tümü": 0.9986979166666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9973958333333334
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.9765625,
+        "Neden": 0.9765625,
+        "Tümü": 0.9817708333333334,
+        "Zaman sırası": 0.9921875,
+        "İki anlatım da doğru": 0.96875
+      }
+    },
+    "24/128/plain": {
+      "far": {
+        "Koşul": 0.984375,
+        "Neden": 0.4921875,
+        "Tümü": 0.53125,
+        "Zaman sırası": 0.1171875,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "known_new_form": {
+        "Koşul": 0.984375,
+        "Neden": 1.0,
+        "Tümü": 0.9913194444444444,
+        "Zaman sırası": 0.9895833333333334,
+        "İki anlatım da doğru": 0.9861111111111112
+      },
+      "new_scene": {
+        "Koşul": 0.99609375,
+        "Neden": 1.0,
+        "Tümü": 0.9986979166666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9973958333333334
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.96875,
+        "Neden": 0.9765625,
+        "Tümü": 0.9791666666666666,
+        "Zaman sırası": 0.9921875,
+        "İki anlatım da doğru": 0.9635416666666666
+      }
+    },
+    "24/128/positive": {
+      "far": {
+        "Koşul": 0.984375,
+        "Neden": 0.5390625,
+        "Tümü": 0.5494791666666666,
+        "Zaman sırası": 0.125,
+        "İki anlatım da doğru": 0.5208333333333334
+      },
+      "known_new_form": {
+        "Koşul": 0.9791666666666666,
+        "Neden": 1.0,
+        "Tümü": 0.9878472222222222,
+        "Zaman sırası": 0.984375,
+        "İki anlatım da doğru": 0.9826388888888888
+      },
+      "new_scene": {
+        "Koşul": 0.99609375,
+        "Neden": 1.0,
+        "Tümü": 0.9986979166666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9973958333333334
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.9609375,
+        "Neden": 0.9765625,
+        "Tümü": 0.9765625,
+        "Zaman sırası": 0.9921875,
+        "İki anlatım da doğru": 0.9583333333333334
+      }
+    },
+    "24/64/contrast": {
+      "far": {
+        "Koşul": 0.9765625,
+        "Neden": 0.5234375,
+        "Tümü": 0.5390625,
+        "Zaman sırası": 0.1171875,
+        "İki anlatım da doğru": 0.5104166666666666
+      },
+      "known_new_form": {
+        "Koşul": 0.9895833333333334,
+        "Neden": 1.0,
+        "Tümü": 0.9930555555555556,
+        "Zaman sırası": 0.9895833333333334,
+        "İki anlatım da doğru": 0.9895833333333334
+      },
+      "new_scene": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.9765625,
+        "Neden": 0.984375,
+        "Tümü": 0.9869791666666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9739583333333334
+      }
+    },
+    "24/64/plain": {
+      "far": {
+        "Koşul": 0.9765625,
+        "Neden": 0.5,
+        "Tümü": 0.5286458333333334,
+        "Zaman sırası": 0.109375,
+        "İki anlatım da doğru": 0.5
+      },
+      "known_new_form": {
+        "Koşul": 0.9895833333333334,
+        "Neden": 1.0,
+        "Tümü": 0.9930555555555556,
+        "Zaman sırası": 0.9895833333333334,
+        "İki anlatım da doğru": 0.9895833333333334
+      },
+      "new_scene": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.9765625,
+        "Neden": 1.0,
+        "Tümü": 0.9921875,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.984375
+      }
+    },
+    "24/64/positive": {
+      "far": {
+        "Koşul": 0.9765625,
+        "Neden": 0.53125,
+        "Tümü": 0.5416666666666666,
+        "Zaman sırası": 0.1171875,
+        "İki anlatım da doğru": 0.515625
+      },
+      "known_new_form": {
+        "Koşul": 0.9895833333333334,
+        "Neden": 1.0,
+        "Tümü": 0.9930555555555556,
+        "Zaman sırası": 0.9895833333333334,
+        "İki anlatım da doğru": 0.9895833333333334
+      },
+      "new_scene": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.9765625,
+        "Neden": 0.9921875,
+        "Tümü": 0.9895833333333334,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9791666666666666
+      }
+    },
+    "48/128/contrast": {
+      "far": {
+        "Koşul": 1.0,
+        "Neden": 0.4296875,
+        "Tümü": 0.5182291666666666,
+        "Zaman sırası": 0.125,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "known_new_form": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Koşul": 1.0,
+        "Neden": 0.9921875,
+        "Tümü": 0.9973958333333334,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9947916666666666
+      }
+    },
+    "48/128/plain": {
+      "far": {
+        "Koşul": 1.0,
+        "Neden": 0.46875,
+        "Tümü": 0.5286458333333334,
+        "Zaman sırası": 0.1171875,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "known_new_form": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Koşul": 1.0,
+        "Neden": 0.9921875,
+        "Tümü": 0.9973958333333334,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9947916666666666
+      }
+    },
+    "48/128/positive": {
+      "far": {
+        "Koşul": 1.0,
+        "Neden": 0.5078125,
+        "Tümü": 0.5442708333333334,
+        "Zaman sırası": 0.125,
+        "İki anlatım da doğru": 0.515625
+      },
+      "known_new_form": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Koşul": 1.0,
+        "Neden": 0.984375,
+        "Tümü": 0.9947916666666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9947916666666666
+      }
+    },
+    "48/64/contrast": {
+      "far": {
+        "Koşul": 1.0,
+        "Neden": 0.4609375,
+        "Tümü": 0.5260416666666666,
+        "Zaman sırası": 0.1171875,
+        "İki anlatım da doğru": 0.5
+      },
+      "known_new_form": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Koşul": 1.0,
+        "Neden": 0.984375,
+        "Tümü": 0.9947916666666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9895833333333334
+      }
+    },
+    "48/64/plain": {
+      "far": {
+        "Koşul": 1.0,
+        "Neden": 0.4453125,
+        "Tümü": 0.5208333333333334,
+        "Zaman sırası": 0.1171875,
+        "İki anlatım da doğru": 0.4947916666666667
+      },
+      "known_new_form": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      }
+    },
+    "48/64/positive": {
+      "far": {
+        "Koşul": 1.0,
+        "Neden": 0.4765625,
+        "Tümü": 0.53125,
+        "Zaman sırası": 0.1171875,
+        "İki anlatım da doğru": 0.5
+      },
+      "known_new_form": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene": {
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Koşul": 1.0,
+        "Neden": 0.9765625,
+        "Tümü": 0.9921875,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9895833333333334
+      }
+    },
+    "8/128/contrast": {
+      "far": {
+        "Koşul": 0.859375,
+        "Neden": 0.546875,
+        "Tümü": 0.515625,
+        "Zaman sırası": 0.140625,
+        "İki anlatım da doğru": 0.4895833333333333
+      },
+      "known_new_form": {
+        "Koşul": 0.9427083333333334,
+        "Neden": 0.9739583333333334,
+        "Tümü": 0.9618055555555556,
+        "Zaman sırası": 0.96875,
+        "İki anlatım da doğru": 0.9305555555555556
+      },
+      "new_scene": {
+        "Koşul": 0.9296875,
+        "Neden": 0.98046875,
+        "Tümü": 0.9700520833333334,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9505208333333334
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.8984375,
+        "Neden": 0.9140625,
+        "Tümü": 0.9322916666666666,
+        "Zaman sırası": 0.984375,
+        "İki anlatım da doğru": 0.890625
+      }
+    },
+    "8/128/plain": {
+      "far": {
+        "Koşul": 0.875,
+        "Neden": 0.546875,
+        "Tümü": 0.5182291666666666,
+        "Zaman sırası": 0.1328125,
+        "İki anlatım da doğru": 0.4947916666666667
+      },
+      "known_new_form": {
+        "Koşul": 0.9375,
+        "Neden": 0.96875,
+        "Tümü": 0.9600694444444444,
+        "Zaman sırası": 0.9739583333333334,
+        "İki anlatım da doğru": 0.9340277777777778
+      },
+      "new_scene": {
+        "Koşul": 0.9453125,
+        "Neden": 0.98046875,
+        "Tümü": 0.9752604166666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9583333333333334
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.90625,
+        "Neden": 0.96875,
+        "Tümü": 0.9479166666666666,
+        "Zaman sırası": 0.96875,
+        "İki anlatım da doğru": 0.9114583333333334
+      }
+    },
+    "8/128/positive": {
+      "far": {
+        "Koşul": 0.8515625,
+        "Neden": 0.5625,
+        "Tümü": 0.5182291666666666,
+        "Zaman sırası": 0.140625,
+        "İki anlatım da doğru": 0.484375
+      },
+      "known_new_form": {
+        "Koşul": 0.9375,
+        "Neden": 0.9791666666666666,
+        "Tümü": 0.9600694444444444,
+        "Zaman sırası": 0.9635416666666666,
+        "İki anlatım da doğru": 0.9340277777777778
+      },
+      "new_scene": {
+        "Koşul": 0.9296875,
+        "Neden": 0.984375,
+        "Tümü": 0.9713541666666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9505208333333334
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.8828125,
+        "Neden": 0.9375,
+        "Tümü": 0.9322916666666666,
+        "Zaman sırası": 0.9765625,
+        "İki anlatım da doğru": 0.8854166666666666
+      }
+    },
+    "8/64/contrast": {
+      "far": {
+        "Koşul": 0.9296875,
+        "Neden": 0.5390625,
+        "Tümü": 0.53125,
+        "Zaman sırası": 0.125,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "known_new_form": {
+        "Koşul": 0.953125,
+        "Neden": 0.9895833333333334,
+        "Tümü": 0.96875,
+        "Zaman sırası": 0.9635416666666666,
+        "İki anlatım da doğru": 0.9409722222222222
+      },
+      "new_scene": {
+        "Koşul": 0.953125,
+        "Neden": 0.98828125,
+        "Tümü": 0.9791666666666666,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9635416666666666
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.9296875,
+        "Neden": 0.9375,
+        "Tümü": 0.9453125,
+        "Zaman sırası": 0.96875,
+        "İki anlatım da doğru": 0.9114583333333334
+      }
+    },
+    "8/64/plain": {
+      "far": {
+        "Koşul": 0.9453125,
+        "Neden": 0.53125,
+        "Tümü": 0.5286458333333334,
+        "Zaman sırası": 0.109375,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "known_new_form": {
+        "Koşul": 0.9479166666666666,
+        "Neden": 0.9895833333333334,
+        "Tümü": 0.96875,
+        "Zaman sırası": 0.96875,
+        "İki anlatım da doğru": 0.9409722222222222
+      },
+      "new_scene": {
+        "Koşul": 0.9609375,
+        "Neden": 0.984375,
+        "Tümü": 0.98046875,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9661458333333334
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.9296875,
+        "Neden": 0.9375,
+        "Tümü": 0.9453125,
+        "Zaman sırası": 0.96875,
+        "İki anlatım da doğru": 0.9114583333333334
+      }
+    },
+    "8/64/positive": {
+      "far": {
+        "Koşul": 0.9296875,
+        "Neden": 0.5546875,
+        "Tümü": 0.5364583333333334,
+        "Zaman sırası": 0.125,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "known_new_form": {
+        "Koşul": 0.953125,
+        "Neden": 0.9895833333333334,
+        "Tümü": 0.96875,
+        "Zaman sırası": 0.9635416666666666,
+        "İki anlatım da doğru": 0.9409722222222222
+      },
+      "new_scene": {
+        "Koşul": 0.953125,
+        "Neden": 0.98828125,
+        "Tümü": 0.9791666666666666,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9635416666666666
+      },
+      "new_scene_new_form": {
+        "Koşul": 0.9296875,
+        "Neden": 0.921875,
+        "Tümü": 0.9401041666666666,
+        "Zaman sırası": 0.96875,
+        "İki anlatım da doğru": 0.90625
+      }
+    }
+  },
+  "version": "living-meaning-essence-1"
+}

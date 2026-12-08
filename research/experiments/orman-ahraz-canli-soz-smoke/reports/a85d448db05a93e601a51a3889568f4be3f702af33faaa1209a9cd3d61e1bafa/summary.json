@@ -1,0 +1,15 @@
+{
+  "config": {
+    "batch": 32,
+    "examples_seen": 25600,
+    "initial_hash": "6e4354e031392c053446a7ff8adad475ad5eb59e4976e8694a9613e4154e7b8d",
+    "max_output_tokens": 48,
+    "output_vocabulary": 45,
+    "seed": 42,
+    "steps": 800
+  },
+  "display_name": "Ahraz — Canlı Söz",
+  "run_count": 1,
+  "state": "complete",
+  "version": "ahraz-canli-soz-smoke"
+}
