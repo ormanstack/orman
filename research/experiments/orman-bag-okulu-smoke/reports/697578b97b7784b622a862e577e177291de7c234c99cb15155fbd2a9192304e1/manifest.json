@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-bag-okulu-smoke.json",
+  "kind": "report",
+  "name": "orman-bag-okulu-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bag-okulu-smoke/reports/697578b97b7784b622a862e577e177291de7c234c99cb15155fbd2a9192304e1/part-0001.gz",
+      "sha256": "1d22334491bfd2e112f4fb02013d00535beedbf24a5138cac401f932a8167b27",
+      "size": 5861
+    }
+  ],
+  "schema": 1,
+  "sha256": "697578b97b7784b622a862e577e177291de7c234c99cb15155fbd2a9192304e1",
+  "size": 89512
+}

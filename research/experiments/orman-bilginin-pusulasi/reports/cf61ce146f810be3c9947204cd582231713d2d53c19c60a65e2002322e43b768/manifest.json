@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-bilginin-pusulasi.json",
+  "kind": "report",
+  "name": "orman-bilginin-pusulasi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-pusulasi/reports/cf61ce146f810be3c9947204cd582231713d2d53c19c60a65e2002322e43b768/part-0001.gz",
+      "sha256": "b272405e0d8ae33930d72883b7ee9618839db97dfbfb1df184b41ffcdd8ae3b7",
+      "size": 57625
+    }
+  ],
+  "schema": 1,
+  "sha256": "cf61ce146f810be3c9947204cd582231713d2d53c19c60a65e2002322e43b768",
+  "size": 560316
+}

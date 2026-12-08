@@ -1,0 +1,19 @@
+{
+  "config": {
+    "checkpoints": [
+      0,
+      30,
+      60,
+      90,
+      120
+    ],
+    "seeds": [
+      42
+    ],
+    "steps": 120
+  },
+  "display_name": "Bağ Okulu — Kısa Kontrol",
+  "run_count": 4,
+  "state": "complete",
+  "version": "bag-okulu-01"
+}

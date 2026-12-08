@@ -1,0 +1,31 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-decision-anatomy.json",
+  "kind": "report",
+  "name": "orman-context-meaning-decision-anatomy.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-decision-anatomy/reports/4b7283650b035bba4fe75cd22c05d25a9ca4f1e9a3e6506dc90af89770d60dc4/part-0001.bin",
+      "sha256": "c24aea4f65b7c89ea32388d4b690cf86f33f0902f413cf18abd7e1f0e7a3923a",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-decision-anatomy/reports/4b7283650b035bba4fe75cd22c05d25a9ca4f1e9a3e6506dc90af89770d60dc4/part-0002.bin",
+      "sha256": "809de4c1a1a1a33e43f6f64d5aec99463e8a91f64a365ba161a512fb5415afb1",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-decision-anatomy/reports/4b7283650b035bba4fe75cd22c05d25a9ca4f1e9a3e6506dc90af89770d60dc4/part-0003.bin",
+      "sha256": "a379c2b86c3c49477047aa7d1cc0bb43201d28e10bc97a6b1e9cc51d0fef2eac",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-context-meaning-decision-anatomy/reports/4b7283650b035bba4fe75cd22c05d25a9ca4f1e9a3e6506dc90af89770d60dc4/part-0004.bin",
+      "sha256": "d33159f72a214bc186ede8110342183daf4fe9d0a186e8491fe1394cb7dfd203",
+      "size": 7577025
+    }
+  ],
+  "schema": 1,
+  "sha256": "4b7283650b035bba4fe75cd22c05d25a9ca4f1e9a3e6506dc90af89770d60dc4",
+  "size": 231797890
+}

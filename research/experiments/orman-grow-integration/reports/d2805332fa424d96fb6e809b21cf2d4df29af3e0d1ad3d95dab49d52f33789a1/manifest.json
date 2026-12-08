@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-integration.json",
+  "kind": "report",
+  "name": "orman-grow-integration.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-integration/reports/d2805332fa424d96fb6e809b21cf2d4df29af3e0d1ad3d95dab49d52f33789a1/part-0001.gz",
+      "sha256": "231bbe5686ca0cd22d17b98dee8fd9bebada7b53963131d88c3d0feed3b0db15",
+      "size": 857381
+    }
+  ],
+  "schema": 1,
+  "sha256": "d2805332fa424d96fb6e809b21cf2d4df29af3e0d1ad3d95dab49d52f33789a1",
+  "size": 13810393
+}

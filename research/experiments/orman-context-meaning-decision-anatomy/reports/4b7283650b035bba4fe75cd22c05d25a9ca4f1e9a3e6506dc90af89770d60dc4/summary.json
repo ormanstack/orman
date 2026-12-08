@@ -1,0 +1,77 @@
+{
+  "config": {
+    "arms": {
+      "E": [
+        "L",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ],
+      "N": [
+        "L",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ],
+      "NT": [
+        "L",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ],
+      "T": [
+        "L",
+        true,
+        2,
+        "base",
+        "interleaved"
+      ]
+    },
+    "auxiliary_weight": 0.2,
+    "bank_seed": 2026120803,
+    "batch": 8,
+    "contrast_arity": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "eval_arity": [
+      1,
+      2,
+      3,
+      5,
+      9,
+      10
+    ],
+    "interventions": {
+      "E": "baseline+aux",
+      "N": "normalized source/query",
+      "NT": "both",
+      "T": "adaptive threshold"
+    },
+    "limitation": "48 words; 1–2 training targets, paired synthetic batches; controlled all/only/exclude, mixed explicit/implicit source; gold focus oracle only; no null or updates in new bank. Reused human exams diagnostic. Equal semantic example counts, active compute differs. All arms use left alignment and auxiliary reconstruction; normalized source/query features and a learned context/question threshold are factorial interventions. The threshold is learned from training, no oracle counts. Auxiliary head unused at inference; gold focus only post hoc. Threshold sweeps on exam are diagnostic only.",
+    "natural_steps": 2700,
+    "planned_examples": 527040,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "replay_updates": 1350,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5490,
+    "train_arity": [
+      1,
+      2
+    ]
+  },
+  "display_name": "Kararın Anatomisi",
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-decision-anatomy-1"
+}

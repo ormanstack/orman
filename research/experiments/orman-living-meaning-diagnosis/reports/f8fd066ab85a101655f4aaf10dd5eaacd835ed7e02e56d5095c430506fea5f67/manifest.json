@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-meaning-diagnosis.json",
+  "kind": "report",
+  "name": "orman-living-meaning-diagnosis.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-diagnosis/reports/f8fd066ab85a101655f4aaf10dd5eaacd835ed7e02e56d5095c430506fea5f67/part-0001.gz",
+      "sha256": "db6bb415c5abd367e86b325e2ab4aaa1415589eddab3dcca72def0441c15665f",
+      "size": 74052
+    }
+  ],
+  "schema": 1,
+  "sha256": "f8fd066ab85a101655f4aaf10dd5eaacd835ed7e02e56d5095c430506fea5f67",
+  "size": 784139
+}
