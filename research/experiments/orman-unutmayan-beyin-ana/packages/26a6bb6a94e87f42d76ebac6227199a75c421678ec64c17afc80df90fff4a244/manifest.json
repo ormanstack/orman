@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Unutmayan Beyin — Hatırlayan Ahraz",
+  "parts": [
+    {
+      "path": "research/experiments/orman-unutmayan-beyin-ana/packages/26a6bb6a94e87f42d76ebac6227199a75c421678ec64c17afc80df90fff4a244/part-0001.zip",
+      "sha256": "26a6bb6a94e87f42d76ebac6227199a75c421678ec64c17afc80df90fff4a244",
+      "size": 14232
+    }
+  ],
+  "schema": 1,
+  "sha256": "26a6bb6a94e87f42d76ebac6227199a75c421678ec64c17afc80df90fff4a244",
+  "size": 14232
+}

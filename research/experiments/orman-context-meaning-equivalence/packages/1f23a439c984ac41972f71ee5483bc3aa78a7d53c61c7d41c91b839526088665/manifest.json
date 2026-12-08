@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Eşleri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-equivalence/packages/1f23a439c984ac41972f71ee5483bc3aa78a7d53c61c7d41c91b839526088665/part-0001.zip",
+      "sha256": "1f23a439c984ac41972f71ee5483bc3aa78a7d53c61c7d41c91b839526088665",
+      "size": 79452
+    }
+  ],
+  "schema": 1,
+  "sha256": "1f23a439c984ac41972f71ee5483bc3aa78a7d53c61c7d41c91b839526088665",
+  "size": 79452
+}

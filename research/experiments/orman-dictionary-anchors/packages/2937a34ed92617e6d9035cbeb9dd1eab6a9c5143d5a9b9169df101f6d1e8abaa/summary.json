@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "dictionary-anchors-smoke-1",
+  "label": "Bilginin Çekirdeği",
+  "report": "orman-dictionary-anchors.json",
+  "steps": 8,
+  "total": 96
+}

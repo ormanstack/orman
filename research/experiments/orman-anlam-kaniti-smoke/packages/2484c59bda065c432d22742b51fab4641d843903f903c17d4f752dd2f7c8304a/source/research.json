@@ -1,0 +1,55 @@
+{
+  "title": "Anlamın Kanıtı · Smoke",
+  "question": "Bir sınav, yüzey benzerliğini gerçek ilişkileri ayırmaktan ayırabiliyor mu?",
+  "experiment": "Dört küçük Türkçe dünyasında karşıt çiftleri, ham ve konumlu karakter temsillerini, kelime torbasını, rastgele karar ve hazır kural kontrolünü karşılaştırıyoruz. İki karşıt örnek de doğruysa çift başarılı. Yeni kökler ve varlıklar geliştirme için saklı.",
+  "next": "Sınavları sonuçlara göre denetle; bağımsız finali daha sonra dondur ve öğrenme algoritmalarını karşılaştır.",
+  "live": {
+    "api": 1,
+    "primary": "plural",
+    "metrics": [
+      {
+        "id": "role",
+        "label": "Kim yaptı? · çift"
+      },
+      {
+        "id": "time",
+        "label": "Olay sırası · çift"
+      },
+      {
+        "id": "scope",
+        "label": "Olumsuzluk · çift"
+      },
+      {
+        "id": "plural",
+        "label": "Yeni kök · çift"
+      }
+    ]
+  },
+  "runners": [
+    {
+      "method": "Rastgele karar",
+      "guided": false,
+      "expected": 6
+    },
+    {
+      "method": "Kelime torbası",
+      "guided": false,
+      "expected": 6
+    },
+    {
+      "method": "Ham karakter",
+      "guided": false,
+      "expected": 6
+    },
+    {
+      "method": "Konumlu karakter",
+      "guided": false,
+      "expected": 6
+    },
+    {
+      "method": "Hazır kural kontrolü",
+      "guided": true,
+      "expected": 6
+    }
+  ]
+}

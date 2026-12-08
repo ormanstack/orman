@@ -1,0 +1,34 @@
+{
+  "train": {
+    "rows": 6912,
+    "pairs": 3456,
+    "axes": {
+      "train": 6912
+    },
+    "hash": "c42d3742b961e18f5173f747bdc64591a6f9c0325711a6e1635b4aed049edd5f"
+  },
+  "dev": {
+    "rows": 6048,
+    "pairs": 3024,
+    "axes": {
+      "cell": 1728,
+      "order": 864,
+      "joint": 864,
+      "root": 1728,
+      "root_order": 864
+    },
+    "hash": "69c7dbd9b4c25f5dd35e3f5dbc69ed3169b25a9ad4c669c4de369ace5319ba51"
+  },
+  "test": {
+    "rows": 6048,
+    "pairs": 3024,
+    "axes": {
+      "cell": 1728,
+      "order": 864,
+      "joint": 864,
+      "root": 1728,
+      "root_order": 864
+    },
+    "hash": "aa62a4c1bc3b7d9ae44779d95fc298c358adf1e1f2cd0ad5742462b068c2d3a8"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anahtarların Dansı — Sembol Köprüsü / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anahtarlarin-dansi-smoke/packages/2bfaf1e13230f2716a1226814afb555e61a7b3b5aa3b6179c4e6d06383f1f0de/part-0001.zip",
+      "sha256": "2bfaf1e13230f2716a1226814afb555e61a7b3b5aa3b6179c4e6d06383f1f0de",
+      "size": 8198
+    }
+  ],
+  "schema": 1,
+  "sha256": "2bfaf1e13230f2716a1226814afb555e61a7b3b5aa3b6179c4e6d06383f1f0de",
+  "size": 8198
+}

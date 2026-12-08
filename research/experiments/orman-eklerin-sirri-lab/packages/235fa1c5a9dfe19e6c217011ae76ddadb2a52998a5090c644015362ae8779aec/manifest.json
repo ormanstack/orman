@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Eklerin Sırrı — Yerini Unut",
+  "parts": [
+    {
+      "path": "research/experiments/orman-eklerin-sirri-lab/packages/235fa1c5a9dfe19e6c217011ae76ddadb2a52998a5090c644015362ae8779aec/part-0001.zip",
+      "sha256": "235fa1c5a9dfe19e6c217011ae76ddadb2a52998a5090c644015362ae8779aec",
+      "size": 12181
+    }
+  ],
+  "schema": 1,
+  "sha256": "235fa1c5a9dfe19e6c217011ae76ddadb2a52998a5090c644015362ae8779aec",
+  "size": 12181
+}

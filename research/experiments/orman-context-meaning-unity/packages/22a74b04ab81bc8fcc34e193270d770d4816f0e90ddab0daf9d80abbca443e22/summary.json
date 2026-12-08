@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "meaning-unity",
+  "label": "Anlamın Katmanları",
+  "report": "orman-context-meaning-unity.json",
+  "steps": 6840,
+  "total": 18
+}

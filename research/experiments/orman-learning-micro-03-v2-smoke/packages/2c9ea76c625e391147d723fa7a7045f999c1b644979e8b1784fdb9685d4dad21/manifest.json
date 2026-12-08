@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Micro 03 v2 · GPU Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-learning-micro-03-v2-smoke/packages/2c9ea76c625e391147d723fa7a7045f999c1b644979e8b1784fdb9685d4dad21/part-0001.zip",
+      "sha256": "2c9ea76c625e391147d723fa7a7045f999c1b644979e8b1784fdb9685d4dad21",
+      "size": 14815
+    }
+  ],
+  "schema": 1,
+  "sha256": "2c9ea76c625e391147d723fa7a7045f999c1b644979e8b1784fdb9685d4dad21",
+  "size": 14815
+}

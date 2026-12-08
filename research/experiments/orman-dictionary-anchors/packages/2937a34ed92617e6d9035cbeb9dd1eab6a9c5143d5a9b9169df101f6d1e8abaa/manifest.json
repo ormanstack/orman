@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bilginin Çekirdeği",
+  "parts": [
+    {
+      "path": "research/experiments/orman-dictionary-anchors/packages/2937a34ed92617e6d9035cbeb9dd1eab6a9c5143d5a9b9169df101f6d1e8abaa/part-0001.zip",
+      "sha256": "2937a34ed92617e6d9035cbeb9dd1eab6a9c5143d5a9b9169df101f6d1e8abaa",
+      "size": 139018
+    }
+  ],
+  "schema": 1,
+  "sha256": "2937a34ed92617e6d9035cbeb9dd1eab6a9c5143d5a9b9169df101f6d1e8abaa",
+  "size": 139018
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Bilginin Çekirdeği",
+  "question": "Az sayıda güvenilir kategori örneği etiketsiz gözlemlerle genişletilebilir mi?",
+  "experiment": "2 veri kümesi, 3 seed, 4 bütçe, 4 yöntem; 96 koşu.",
+  "next": "Mac sonucu; sözlük yaklaşımının daha doğal deneyimlere taşınması. Collect/Brain kapalı.",
+  "runners": [
+    {
+      "method": "nearest",
+      "expected": 24,
+      "guided": false
+    },
+    {
+      "method": "centroid",
+      "expected": 24,
+      "guided": false
+    },
+    {
+      "method": "propagation",
+      "expected": 24,
+      "guided": false
+    },
+    {
+      "method": "shuffled_propagation",
+      "expected": 24,
+      "guided": false
+    }
+  ]
+}

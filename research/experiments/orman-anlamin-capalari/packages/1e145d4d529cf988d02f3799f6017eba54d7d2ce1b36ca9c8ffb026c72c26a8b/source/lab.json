@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "anlamin-capalari-1",
+  "label": "Anlamın Çapaları",
+  "entrypoint": "run.py",
+  "report": "orman-anlamin-capalari.json",
+  "steps": 4,
+  "total": 64
+}

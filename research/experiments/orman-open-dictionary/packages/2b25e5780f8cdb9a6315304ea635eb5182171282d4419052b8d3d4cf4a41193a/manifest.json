@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bilinmeyenin Kapısı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-open-dictionary/packages/2b25e5780f8cdb9a6315304ea635eb5182171282d4419052b8d3d4cf4a41193a/part-0001.zip",
+      "sha256": "2b25e5780f8cdb9a6315304ea635eb5182171282d4419052b8d3d4cf4a41193a",
+      "size": 140817
+    }
+  ],
+  "schema": 1,
+  "sha256": "2b25e5780f8cdb9a6315304ea635eb5182171282d4419052b8d3d4cf4a41193a",
+  "size": 140817
+}

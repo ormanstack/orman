@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Ahraz — İlk Söz (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-ilk-soz-smoke/packages/28156ed5bad0539801497d84174e372d273b3cd1a0bcf58b6a1887ac2e1913e1/part-0001.zip",
+      "sha256": "28156ed5bad0539801497d84174e372d273b3cd1a0bcf58b6a1887ac2e1913e1",
+      "size": 21428
+    }
+  ],
+  "schema": 1,
+  "sha256": "28156ed5bad0539801497d84174e372d273b3cd1a0bcf58b6a1887ac2e1913e1",
+  "size": 21428
+}

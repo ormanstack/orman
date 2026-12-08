@@ -1,0 +1,35 @@
+{
+  "title": "Anlamın Çapaları",
+  "question": "Tek bir anlamı değiştirip diğerlerini sabit tutmak yeni anlatımları öğrenmeyi kolaylaştırıyor mu?",
+  "experiment": "32 eşleştirilmiş başlangıç × iki banka yönü × dört yöntem × beş etiket bütçesi × beş sınav türü.",
+  "next": "Görülmemiş anlatımlara aktarımı, öğrenilen banka başarısından ayrı değerlendir.",
+  "runners": [
+    {
+      "method": "Karşıt örnekler",
+      "guided": true,
+      "expected": 64
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "unseen",
+    "metrics": [
+      {
+        "id": "target",
+        "label": "Öğretilen anlatım"
+      },
+      {
+        "id": "unseen",
+        "label": "Öğretilmemiş anlatım"
+      },
+      {
+        "id": "mixed",
+        "label": "Karışık anlatım"
+      },
+      {
+        "id": "known",
+        "label": "Eski anlatım"
+      }
+    ]
+  }
+}

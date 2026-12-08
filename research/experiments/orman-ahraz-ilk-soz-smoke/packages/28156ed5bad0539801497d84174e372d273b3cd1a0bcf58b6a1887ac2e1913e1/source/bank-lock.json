@@ -1,0 +1,67 @@
+{
+  "single_train": {
+    "rows": 4411,
+    "kinds": {
+      "single": 4411
+    },
+    "sha256": "7b4d5dcb727e53a0cc8d36ff7a83dae91ba2b87f3f170e1bf1065473b7f25e30"
+  },
+  "pair_train": {
+    "rows": 640,
+    "kinds": {
+      "MM": 160,
+      "OM": 160,
+      "OO": 160,
+      "MO": 160
+    },
+    "sha256": "e1fe2a03588c38c04a2a34462bfbebb6bcacc5f908355570dec1ad78b6986a61"
+  },
+  "single_dev": {
+    "rows": 1053,
+    "kinds": {
+      "single": 1053
+    },
+    "sha256": "1911a7b42de44b38fbbcdbdbfe12825da94301adc08fbfb6f4d9dadc1082a366"
+  },
+  "pair_dev": {
+    "rows": 256,
+    "kinds": {
+      "OO": 64,
+      "OM": 64,
+      "MO": 64,
+      "MM": 64
+    },
+    "sha256": "6fba1f9d88603c55c25e801be3e1b3a654c16244abc03815172ca01e29e91f78"
+  },
+  "single_final": {
+    "rows": 741,
+    "kinds": {
+      "single": 741
+    },
+    "sha256": "55b467635ac35d46a9e2e9c87398f686c37d29ca42be0a252b7cd54690fddde5"
+  },
+  "pair_final": {
+    "rows": 384,
+    "kinds": {
+      "MO": 96,
+      "OO": 96,
+      "OM": 96,
+      "MM": 96
+    },
+    "sha256": "5fce485c0ef4157f0dcc2f3fbfc0867bfb93790a949566d71467d552d93e845c"
+  },
+  "chat_train": {
+    "rows": 24,
+    "kinds": {
+      "chat": 24
+    },
+    "sha256": "ff854d13354fb32fae25d7b8c44e68904605737912b5a8ee3e32d1c334b423af"
+  },
+  "chat_dev": {
+    "rows": 8,
+    "kinds": {
+      "chat": 8
+    },
+    "sha256": "9ce1cbf252e160eea7eaea1f2916c09c6e7e63cead082ac9ba949c370b6dca54"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Micro 03 · Öğrenme süresi teşhisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-learning-micro-03-dose-diagnostic/packages/2c918dc30e418a2e6fd2acbe075db64c493c3672180e928b11ca6f08cf005191/part-0001.zip",
+      "sha256": "2c918dc30e418a2e6fd2acbe075db64c493c3672180e928b11ca6f08cf005191",
+      "size": 13792
+    }
+  ],
+  "schema": 1,
+  "sha256": "2c918dc30e418a2e6fd2acbe075db64c493c3672180e928b11ca6f08cf005191",
+  "size": 13792
+}

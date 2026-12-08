@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "eklerin-sirri-lab",
+  "label": "Eklerin Sırrı — Yerini Unut",
+  "entrypoint": "run.py",
+  "report": "orman-eklerin-sirri-lab.json",
+  "steps": 4000,
+  "total": 32
+}

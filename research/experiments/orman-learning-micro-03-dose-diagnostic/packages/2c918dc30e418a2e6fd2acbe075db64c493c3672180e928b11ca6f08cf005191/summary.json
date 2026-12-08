@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "learning-micro03-dose-diagnostic",
+  "label": "Micro 03 · Öğrenme süresi teşhisi",
+  "report": "orman-learning-micro-03-dose-diagnostic.json",
+  "steps": 2400,
+  "total": 8
+}

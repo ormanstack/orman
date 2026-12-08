@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "bag-okulu-smoke",
+  "label": "Bağ Okulu — Kısa Kontrol",
+  "report": "orman-bag-okulu-smoke.json",
+  "steps": 120,
+  "total": 4
+}

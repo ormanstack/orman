@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "anlam-kaniti-smoke-1",
+  "label": "Anlamın Kanıtı · Smoke",
+  "report": "orman-anlam-kaniti-smoke.json",
+  "steps": 4,
+  "total": 30
+}

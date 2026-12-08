@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Yeni Anlatımı Öğren",
+    "source": "orman-yeni-anlatim.json.zip",
+    "sha256": "a073374d23a4982b63634d27176e4fe471acea65f72376dd23d1f2d2a50a2338",
+    "report_sha256": "1d8b7db2cf7c4c591d1b874243da9bafd9d08cda1bfde49e0e8c3cfc46c82431",
+    "research_kind": "derinleştirme",
+    "limitation": "64 tohum; tek yazarın üç kontrollü ifade bankası; dört önceden tanımlı alan; 64 kaynak cümle etiketi ve en fazla 16 ek tam cümle etiketi. Kaynak bankada bütün anlamsal durumlar mevcut, ek eğitim ve test durumları ayrık. Yeni bankanın aynı parçaları ek eğitim ve testte kullanılabilir. Üçüncü banka eğitim dışında, ancak sözcük örtüşmesi mümkün. Noktaya göre parçalama, kelime tokenları ve çapraz parça n-gramlarının kaldırılması birlikte değiştiği için tek başına bölütleme etkisi ölçülmedi. 5760 ölçüm tahminlerden yeniden hesaplandı. Tohum bazında eşleştirilmiş 10000 bootstrap, yüzdelik %95 GA; çoklu karşılaştırma düzeltmesi yok. Bağımsız doğal dil korpusu ve dilbilimci doğrulaması yok.",
+    "id": "yeni-anlatim-target-adaptation",
+    "research_area": "learning",
+    "title": "Az etiketle aynı yeni ifade bankasında güçlü uyum",
+    "summary": "Yeni bankadan geribildirim eski bankadan aynı sayıda etiketten daha faydalı oldu.",
+    "evidence": "Önceden belirlenen 8 etiketli clause-novel vs clause-known: 1114/2048 (%54,395) vs 489/2048 (%23,877); +30,518 puan [%95 GA +27,002;+34,033]. 16 etiket: 1952/2048 (%95,313) vs 488/2048 (%23,828); +71,484 puan [%95 GA +69,189;+73,730]."
+  },
+  {
+    "status": "measured",
+    "experiment": "Yeni Anlatımı Öğren",
+    "source": "orman-yeni-anlatim.json.zip",
+    "sha256": "a073374d23a4982b63634d27176e4fe471acea65f72376dd23d1f2d2a50a2338",
+    "report_sha256": "1d8b7db2cf7c4c591d1b874243da9bafd9d08cda1bfde49e0e8c3cfc46c82431",
+    "research_kind": "derinleştirme",
+    "limitation": "64 tohum; tek yazarın üç kontrollü ifade bankası; dört önceden tanımlı alan; 64 kaynak cümle etiketi ve en fazla 16 ek tam cümle etiketi. Kaynak bankada bütün anlamsal durumlar mevcut, ek eğitim ve test durumları ayrık. Yeni bankanın aynı parçaları ek eğitim ve testte kullanılabilir. Üçüncü banka eğitim dışında, ancak sözcük örtüşmesi mümkün. Noktaya göre parçalama, kelime tokenları ve çapraz parça n-gramlarının kaldırılması birlikte değiştiği için tek başına bölütleme etkisi ölçülmedi. 5760 ölçüm tahminlerden yeniden hesaplandı. Tohum bazında eşleştirilmiş 10000 bootstrap, yüzdelik %95 GA; çoklu karşılaştırma düzeltmesi yok. Bağımsız doğal dil korpusu ve dilbilimci doğrulaması yok.",
+    "id": "yeni-anlatim-unseen-transfer",
+    "research_area": "transfer",
+    "title": "Yeni ifade bankasına uyum üçüncü bankaya taşınmadı",
+    "summary": "Öğretilmemiş ifadelerde güçlü aktarım gösterilemedi.",
+    "evidence": "Clause-novel üçüncü bankada 0 etikette 473/2048 (%23,096), 16 etikette 480/2048 (%23,438). 16 etiketli clause-known 474/2048 (%23,145); eşleştirilmiş fark +0,293 puan [%95 GA -1,904;+2,490]. 8 etikette fark -2,100 puan [%95 GA -4,199;-0,048]; ikincil ölçüm."
+  },
+  {
+    "status": "measured",
+    "experiment": "Yeni Anlatımı Öğren",
+    "source": "orman-yeni-anlatim.json.zip",
+    "sha256": "a073374d23a4982b63634d27176e4fe471acea65f72376dd23d1f2d2a50a2338",
+    "report_sha256": "1d8b7db2cf7c4c591d1b874243da9bafd9d08cda1bfde49e0e8c3cfc46c82431",
+    "research_kind": "derinleştirme",
+    "limitation": "64 tohum; tek yazarın üç kontrollü ifade bankası; dört önceden tanımlı alan; 64 kaynak cümle etiketi ve en fazla 16 ek tam cümle etiketi. Kaynak bankada bütün anlamsal durumlar mevcut, ek eğitim ve test durumları ayrık. Yeni bankanın aynı parçaları ek eğitim ve testte kullanılabilir. Üçüncü banka eğitim dışında, ancak sözcük örtüşmesi mümkün. Noktaya göre parçalama, kelime tokenları ve çapraz parça n-gramlarının kaldırılması birlikte değiştiği için tek başına bölütleme etkisi ölçülmedi. 5760 ölçüm tahminlerden yeniden hesaplandı. Tohum bazında eşleştirilmiş 10000 bootstrap, yüzdelik %95 GA; çoklu karşılaştırma düzeltmesi yok. Bağımsız doğal dil korpusu ve dilbilimci doğrulaması yok.",
+    "id": "yeni-anlatim-known-retention",
+    "research_area": "retention",
+    "title": "Bilinen bankada gözlenen tavan başarı korundu",
+    "summary": "Test edilen ridge yöntemlerinde ek eğitimle bilinen bankanın doğruluğu düşmedi.",
+    "evidence": "6 yöntem × 5 bütçe × 64 seed × 32 bilinen test cümlesinde her koşul %100 (61440/61440 toplam tahmin; tekrarlı ölçümler bağımsız değildir). 16 yeni etikette clause-novel ile whole-novel yeni banka farkı +1,416 puan [%95 GA +0,488;+2,393]; fark temsil paketine aittir, tek başına cümle parçalamaya değil."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Kelimenin İzinde",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-living-turkish-boundary/packages/2816dd823a672a4c084178931c5d531279c7bb9cbfa6fefe7b9c141da1b5f844/part-0001.zip",
+      "sha256": "2816dd823a672a4c084178931c5d531279c7bb9cbfa6fefe7b9c141da1b5f844",
+      "size": 126465
+    }
+  ],
+  "schema": 1,
+  "sha256": "2816dd823a672a4c084178931c5d531279c7bb9cbfa6fefe7b9c141da1b5f844",
+  "size": 126465
+}

@@ -1,0 +1,1 @@
+{"api": 1, "id": "learning-micro03-v2-smoke", "label": "Micro 03 v2 · GPU Smoke", "entrypoint": "run.py", "report": "orman-learning-micro-03-v2-smoke.json", "steps": 10, "total": 5}

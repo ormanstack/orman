@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "gece-vardiyasi-01-lab",
+  "label": "Gece Vardiyası I — Türkçenin Şifresi",
+  "entrypoint": "run.py",
+  "report": "orman-gece-vardiyasi-01-lab.json",
+  "steps": 8000,
+  "total": 64
+}

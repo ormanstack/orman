@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Kanıtı · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlam-kaniti-smoke/packages/2484c59bda065c432d22742b51fab4641d843903f903c17d4f752dd2f7c8304a/part-0001.zip",
+      "sha256": "2484c59bda065c432d22742b51fab4641d843903f903c17d4f752dd2f7c8304a",
+      "size": 6697
+    }
+  ],
+  "schema": 1,
+  "sha256": "2484c59bda065c432d22742b51fab4641d843903f903c17d4f752dd2f7c8304a",
+  "size": 6697
+}

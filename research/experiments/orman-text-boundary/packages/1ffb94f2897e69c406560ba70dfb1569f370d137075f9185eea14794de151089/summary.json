@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "text-boundary-1",
+  "label": "Bilginin Sınırı",
+  "report": "orman-text-boundary.json",
+  "steps": 100,
+  "total": 60
+}

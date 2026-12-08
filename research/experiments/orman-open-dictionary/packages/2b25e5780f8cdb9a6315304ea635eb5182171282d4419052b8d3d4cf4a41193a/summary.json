@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "open-dictionary-smoke-1",
+  "label": "Bilinmeyenin Kapısı",
+  "report": "orman-open-dictionary.json",
+  "steps": 32,
+  "total": 40
+}

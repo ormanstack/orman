@@ -1,0 +1,1 @@
+{"smoke": true, "steps": 10, "eval_every": 5, "seeds": [42]}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Çapaları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-capalari/packages/1e145d4d529cf988d02f3799f6017eba54d7d2ce1b36ca9c8ffb026c72c26a8b/part-0001.zip",
+      "sha256": "1e145d4d529cf988d02f3799f6017eba54d7d2ce1b36ca9c8ffb026c72c26a8b",
+      "size": 8129
+    }
+  ],
+  "schema": 1,
+  "sha256": "1e145d4d529cf988d02f3799f6017eba54d7d2ce1b36ca9c8ffb026c72c26a8b",
+  "size": 8129
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bağ Okulu — Kısa Kontrol",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bag-okulu-smoke/packages/254ba495cf4494bec1bb4d6a03cc2ad82ed152954de9a7df8038fffba43a2979/part-0001.zip",
+      "sha256": "254ba495cf4494bec1bb4d6a03cc2ad82ed152954de9a7df8038fffba43a2979",
+      "size": 11711
+    }
+  ],
+  "schema": 1,
+  "sha256": "254ba495cf4494bec1bb4d6a03cc2ad82ed152954de9a7df8038fffba43a2979",
+  "size": 11711
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Gece Vardiyası I — Türkçenin Şifresi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-01-lab/packages/2b1f393faec1d7a00b38e9042fb18c52edd486ab22f078332e2025f5eb5cb7f9/part-0001.zip",
+      "sha256": "2b1f393faec1d7a00b38e9042fb18c52edd486ab22f078332e2025f5eb5cb7f9",
+      "size": 13286
+    }
+  ],
+  "schema": 1,
+  "sha256": "2b1f393faec1d7a00b38e9042fb18c52edd486ab22f078332e2025f5eb5cb7f9",
+  "size": 13286
+}

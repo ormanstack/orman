@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "anahtarlarin-dansi-smoke",
+  "label": "Anahtarların Dansı — Sembol Köprüsü / Smoke",
+  "report": "orman-anahtarlarin-dansi-smoke.json",
+  "steps": 560,
+  "total": 3
+}

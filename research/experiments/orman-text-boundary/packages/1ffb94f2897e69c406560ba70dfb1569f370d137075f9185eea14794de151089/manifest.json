@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bilginin Sınırı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-text-boundary/packages/1ffb94f2897e69c406560ba70dfb1569f370d137075f9185eea14794de151089/part-0001.zip",
+      "sha256": "1ffb94f2897e69c406560ba70dfb1569f370d137075f9185eea14794de151089",
+      "size": 83824
+    }
+  ],
+  "schema": 1,
+  "sha256": "1ffb94f2897e69c406560ba70dfb1569f370d137075f9185eea14794de151089",
+  "size": 83824
+}

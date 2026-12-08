@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "unutmayan-beyin-ana",
+  "label": "Unutmayan Beyin — Hatırlayan Ahraz",
+  "report": "orman-unutmayan-beyin-ana.json",
+  "steps": 1000,
+  "total": 20
+}

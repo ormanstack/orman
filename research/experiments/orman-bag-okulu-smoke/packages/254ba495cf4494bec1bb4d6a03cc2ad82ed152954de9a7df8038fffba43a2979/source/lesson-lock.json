@@ -1,0 +1,22 @@
+[
+  {
+    "rows": 192,
+    "groups": 96,
+    "sha256": "cabd0f1aa46517978104179fd5fd8da66f6bf1a3f41e893818865174bb9f10ac"
+  },
+  {
+    "rows": 192,
+    "groups": 96,
+    "sha256": "48adcf215ad27fe86571b7e155f6fcc7b073cf191b39e40949b9028f512d8824"
+  },
+  {
+    "rows": 1080,
+    "groups": 360,
+    "sha256": "1a16fcfc8e105719476e710408ebc7e14ea65aa358875f9cdd9301b64e25c7c0"
+  },
+  {
+    "rows": 2880,
+    "groups": 960,
+    "sha256": "5b88e253a8cde7bd22bf2ca106e19a561c4246e8e6f94e0299bdfda0bf078f2f"
+  }
+]

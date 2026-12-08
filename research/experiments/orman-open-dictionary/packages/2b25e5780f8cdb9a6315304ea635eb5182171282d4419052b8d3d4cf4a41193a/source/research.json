@@ -1,0 +1,28 @@
+{
+  "title": "Bilinmeyenin Kapısı",
+  "question": "Orman bilmediği kategoriyi fark edip az sayıda soruyla öğrenebilir mi?",
+  "experiment": "2 alan, 5 seed, 4 soru politikası; 40 koşu. 0/4/8/16/32 sorgu kontrol noktası.",
+  "next": "Mac raporu; açık küme tespiti ve sorgu verimliliğinin denetimi.",
+  "runners": [
+    {
+      "method": "random",
+      "expected": 10,
+      "guided": false
+    },
+    {
+      "method": "novelty",
+      "expected": 10,
+      "guided": false
+    },
+    {
+      "method": "margin",
+      "expected": 10,
+      "guided": false
+    },
+    {
+      "method": "mixed",
+      "expected": 10,
+      "guided": false
+    }
+  ]
+}

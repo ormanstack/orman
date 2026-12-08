@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Katmanları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-unity/packages/22a74b04ab81bc8fcc34e193270d770d4816f0e90ddab0daf9d80abbca443e22/part-0001.zip",
+      "sha256": "22a74b04ab81bc8fcc34e193270d770d4816f0e90ddab0daf9d80abbca443e22",
+      "size": 89328
+    }
+  ],
+  "schema": 1,
+  "sha256": "22a74b04ab81bc8fcc34e193270d770d4816f0e90ddab0daf9d80abbca443e22",
+  "size": 89328
+}
