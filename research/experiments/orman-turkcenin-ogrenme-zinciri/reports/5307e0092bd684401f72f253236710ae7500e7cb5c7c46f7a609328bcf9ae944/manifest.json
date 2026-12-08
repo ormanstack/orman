@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-turkcenin-ogrenme-zinciri.json",
+  "kind": "report",
+  "name": "orman-turkcenin-ogrenme-zinciri.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkcenin-ogrenme-zinciri/reports/5307e0092bd684401f72f253236710ae7500e7cb5c7c46f7a609328bcf9ae944/part-0001.gz",
+      "sha256": "1959d7743115afbf079d47844821301d0c8ce4801e2ce383db5d2c79ea063f7f",
+      "size": 7615834
+    }
+  ],
+  "schema": 1,
+  "sha256": "5307e0092bd684401f72f253236710ae7500e7cb5c7c46f7a609328bcf9ae944",
+  "size": 169704296
+}

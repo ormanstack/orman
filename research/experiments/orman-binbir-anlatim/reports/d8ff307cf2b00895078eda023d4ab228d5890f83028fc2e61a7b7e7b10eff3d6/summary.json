@@ -1,0 +1,16 @@
+{
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "smoke": false,
+    "steps": 1200
+  },
+  "display_name": "Binbir Anlatım Operasyonu",
+  "run_count": 16,
+  "state": "complete",
+  "version": "learning-micro-03-diversity"
+}

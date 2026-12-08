@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-meaning-difference.json",
+  "kind": "report",
+  "name": "orman-living-meaning-difference.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-difference/reports/a3e4c28e745101d8535cf3b24dd3f7e73f104d26bef2e2263d4030f94e5e6fa0/part-0001.gz",
+      "sha256": "b97959f13e6221a115c04a52667643e04936d6af8b51d5dbc30948e06ab23e6f",
+      "size": 73831
+    }
+  ],
+  "schema": 1,
+  "sha256": "a3e4c28e745101d8535cf3b24dd3f7e73f104d26bef2e2263d4030f94e5e6fa0",
+  "size": 1509506
+}

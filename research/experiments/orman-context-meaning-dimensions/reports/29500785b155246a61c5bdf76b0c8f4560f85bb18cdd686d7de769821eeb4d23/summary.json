@@ -1,0 +1,24 @@
+{
+  "config": {
+    "batch": 8,
+    "blocks": 1,
+    "independent": "Each block starts new models; no learned weights or result-dependent decisions pass between blocks. Same seed/pretraining within each comparison.",
+    "limitation": "Controlled group scope; explicit/implicit relation text; 2×2 factorial, same paired batches; 1–2 targets in training, 1–10 tests; reused natural exams diagnostic. Equal examples, not active compute.",
+    "natural_steps": 2700,
+    "planned_examples": 423360,
+    "planned_runs": 12,
+    "pre_steps_per_stage": 480,
+    "replay_steps": 1350,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 5490
+  },
+  "display_name": "Anlamın Boyutları",
+  "elapsed_seconds": 1360.986741959001,
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-dimensions-1"
+}

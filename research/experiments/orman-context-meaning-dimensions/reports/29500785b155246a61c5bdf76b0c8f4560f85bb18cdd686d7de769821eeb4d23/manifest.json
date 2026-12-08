@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-dimensions.json",
+  "kind": "report",
+  "name": "orman-context-meaning-dimensions.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-dimensions/reports/29500785b155246a61c5bdf76b0c8f4560f85bb18cdd686d7de769821eeb4d23/part-0001.gz",
+      "sha256": "0adf120804c78413d3278d7b43c1a7b72a018b820852c870591de52c40b79915",
+      "size": 278147
+    }
+  ],
+  "schema": 1,
+  "sha256": "29500785b155246a61c5bdf76b0c8f4560f85bb18cdd686d7de769821eeb4d23",
+  "size": 2397289
+}

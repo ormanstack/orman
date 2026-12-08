@@ -1,0 +1,66 @@
+{
+  "config": {
+    "base_hypotheses": 290,
+    "budgets": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "candidate_budget": 16,
+    "expanded_hypotheses": 1250,
+    "families": [
+      "xor2",
+      "and2",
+      "and3",
+      "and4"
+    ],
+    "limitations": [
+      "Boolean feature schema and rule grammar supplied; constructed query is not free-form language or invented predicate.",
+      "and4 deliberately outside both hypothesis libraries.",
+      "Known independent witness error rate; expansion trigger fixed but uncalibrated.",
+      "Equal oracle queries and candidate scoring count, not equal compute or memory; construction may duplicate candidates.",
+      "Disjoint even-parity query / odd-parity test inputs. All test labels evaluator-only; same process, not security isolation.",
+      "Fresh synthetic seeds, exploratory protocol; no final tuning."
+    ],
+    "policies": [
+      "random",
+      "pool_eig",
+      "construct_eig",
+      "pool_expand",
+      "construct_expand",
+      "construct_full"
+    ],
+    "rates": [
+      0.01,
+      0.1
+    ],
+    "seeds": [
+      36001,
+      36002,
+      36003,
+      36004,
+      36005,
+      36006,
+      36007,
+      36008,
+      36009,
+      36010,
+      36011,
+      36012,
+      36013,
+      36014,
+      36015,
+      36016,
+      36017,
+      36018,
+      36019,
+      36020
+    ]
+  },
+  "elapsed_seconds": 22.643527375010308,
+  "experiment": "Kendi Sorusunu Kur — Rakip Kurallar",
+  "run_count": 160,
+  "state": "complete",
+  "version": "kendi-sorusunu-kur-1"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-epistemik-butunlesme.json",
+  "kind": "report",
+  "name": "orman-epistemik-butunlesme.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-epistemik-butunlesme/reports/2fd97dd33d50fef3c714b05b8ec892bc28db7345d67dc50c566984fb51a003d8/part-0001.gz",
+      "sha256": "1494296c43cc448bd8dffcbd9b0ceb71bfc11a2903f1f437663bea557939a2f8",
+      "size": 6532170
+    }
+  ],
+  "schema": 1,
+  "sha256": "2fd97dd33d50fef3c714b05b8ec892bc28db7345d67dc50c566984fb51a003d8",
+  "size": 21449383
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-selection-anatomy.json",
+  "kind": "report",
+  "name": "orman-context-selection-anatomy.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-selection-anatomy/reports/ba3373ad217819e078f45b887bb60fb282f08f53e3dd8529cd79177e737d2ea6/part-0001.gz",
+      "sha256": "64560a93da76d1df616fe9c959683820a750d837e356533f2c2dcf4f3d482718",
+      "size": 203477
+    }
+  ],
+  "schema": 1,
+  "sha256": "ba3373ad217819e078f45b887bb60fb282f08f53e3dd8529cd79177e737d2ea6",
+  "size": 4024839
+}

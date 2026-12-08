@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-turkcenin-kesif-zinciri.json",
+  "kind": "report",
+  "name": "orman-turkcenin-kesif-zinciri.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkcenin-kesif-zinciri/reports/bff0ef61f3cd7879573878fb01562d5cedb5144644ef445bc33c50aa9201530b/part-0001.gz",
+      "sha256": "a4df0fd7a482d016ab36719ebcb793f82f395ce122f5952fd2697b8e26800049",
+      "size": 3664561
+    }
+  ],
+  "schema": 1,
+  "sha256": "bff0ef61f3cd7879573878fb01562d5cedb5144644ef445bc33c50aa9201530b",
+  "size": 71632276
+}

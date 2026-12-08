@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-recall.json",
+  "kind": "report",
+  "name": "orman-grow-recall.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-recall/reports/76211189cea5fd5c6462c78768c10635309420aa9a8a347e5e99ae2ff9778535/part-0001.gz",
+      "sha256": "708c2986ed6d1a3e833b024617ad1e70709d351d508ac963a567f692b6eac62e",
+      "size": 33374
+    }
+  ],
+  "schema": 1,
+  "sha256": "76211189cea5fd5c6462c78768c10635309420aa9a8a347e5e99ae2ff9778535",
+  "size": 1077537
+}

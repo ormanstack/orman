@@ -1,0 +1,129 @@
+{
+  "config": {
+    "arms": [
+      [
+        "fresh",
+        "random",
+        "fixed"
+      ],
+      [
+        "fresh",
+        "random",
+        "infer"
+      ],
+      [
+        "fresh",
+        "active",
+        "fixed"
+      ],
+      [
+        "fresh",
+        "active",
+        "infer"
+      ],
+      [
+        "forced",
+        "random",
+        "fixed"
+      ],
+      [
+        "forced",
+        "random",
+        "infer"
+      ],
+      [
+        "forced",
+        "active",
+        "fixed"
+      ],
+      [
+        "forced",
+        "active",
+        "infer"
+      ],
+      [
+        "mixture",
+        "random",
+        "fixed"
+      ],
+      [
+        "mixture",
+        "random",
+        "infer"
+      ],
+      [
+        "mixture",
+        "active",
+        "fixed"
+      ],
+      [
+        "mixture",
+        "active",
+        "infer"
+      ]
+    ],
+    "budget": 32,
+    "checkpoints": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "limitations": [
+      "Known two-feature Boolean grammar; exact task boundaries; source tasks same pair, target either same or disjoint. No natural language, no open rule discovery.",
+      "Two conditionally independent sources with stable per-input errors; no repeat source-input queries, no copying. Inference knows discrete rate grid but not source rates. Fixed comparator assumes .20 for both.",
+      "Active acquisition knows candidate grammar and selects from a fixed pool; random has same 32 labels, not compute. Source history acquired with pair-information policy for all arms, including fresh as matched experimental setup; fresh ignores it.",
+      "Mixture uses fixed 50/50 prior, posterior mixture mass is not calibrated probability of real-world task relatedness. Thresholds .7/.9 descriptive, not calibrated guarantees.",
+      "Old separate storage is frozen by construction; overwrite control reweights old conditional table distribution by new pair posterior, not a neural continual-learning baseline. Old data stored in evaluator; target predictor gets only old pair prior.",
+      "Even parity train, odd parity evaluation; same synthetic family, new seeds. No final tuning."
+    ],
+    "primary": "paired 8-label accuracy: mixture vs forced on unrelated worlds, mixture vs fresh on shared; active vs random and infer vs fixed factorial contrasts, separately by world type",
+    "regimes": [
+      "mixed",
+      "hard"
+    ],
+    "relatedness": [
+      "shared",
+      "unrelated"
+    ],
+    "seeds": [
+      41001,
+      41002,
+      41003,
+      41004,
+      41005,
+      41006,
+      41007,
+      41008,
+      41009,
+      41010,
+      41011,
+      41012,
+      41013,
+      41014,
+      41015,
+      41016,
+      41017,
+      41018,
+      41019,
+      41020,
+      41021,
+      41022,
+      41023,
+      41024,
+      41025,
+      41026,
+      41027,
+      41028,
+      41029,
+      41030,
+      41031,
+      41032
+    ]
+  },
+  "elapsed_seconds": 38.16848845902132,
+  "experiment": "Bütünleşme — Bilginin Yolculuğu",
+  "run_count": 128,
+  "state": "complete",
+  "version": "epistemik-butunlesme-1"
+}

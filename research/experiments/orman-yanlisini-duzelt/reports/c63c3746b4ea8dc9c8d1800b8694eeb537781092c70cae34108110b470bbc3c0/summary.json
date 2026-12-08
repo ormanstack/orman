@@ -1,0 +1,133 @@
+{
+  "config": {
+    "blocks": 6,
+    "checkpoints": [
+      2,
+      4,
+      6
+    ],
+    "limitations": [
+      "Synthetic Boolean rules; fixed candidate rule and structural families, known independent random error rate.",
+      "Source zero designated reference by task; source one may systematically differ. Source identity and time/context observed; true rules and switch time withheld except known_structure comparator.",
+      "All policies see identical evidence stream; frozen/recent discard evidence by design; computation and memory not matched.",
+      "Odd-parity test inputs disjoint from even-parity observations; evaluator in same process, not security isolation.",
+      "Exploratory fresh seeds; no natural language or open-ended rule discovery. Historical accuracy evaluated using true past state, not current rule retroactively."
+    ],
+    "observations_per_block": 16,
+    "policies": [
+      "frozen",
+      "recent",
+      "stable",
+      "context",
+      "time",
+      "source",
+      "adaptive",
+      "known_structure"
+    ],
+    "rates": [
+      0.05,
+      0.2
+    ],
+    "rules": 24,
+    "seeds": [
+      37001,
+      37002,
+      37003,
+      37004,
+      37005,
+      37006,
+      37007,
+      37008,
+      37009,
+      37010,
+      37011,
+      37012,
+      37013,
+      37014,
+      37015,
+      37016,
+      37017,
+      37018,
+      37019,
+      37020,
+      37021,
+      37022,
+      37023,
+      37024
+    ],
+    "structures": [
+      [
+        "stable",
+        -1,
+        -1
+      ],
+      [
+        "context",
+        -1,
+        -1
+      ],
+      [
+        "source",
+        -1,
+        -1
+      ],
+      [
+        "time",
+        2,
+        -1
+      ],
+      [
+        "time",
+        3,
+        -1
+      ],
+      [
+        "time",
+        4,
+        -1
+      ],
+      [
+        "local",
+        2,
+        0
+      ],
+      [
+        "local",
+        2,
+        1
+      ],
+      [
+        "local",
+        3,
+        0
+      ],
+      [
+        "local",
+        3,
+        1
+      ],
+      [
+        "local",
+        4,
+        0
+      ],
+      [
+        "local",
+        4,
+        1
+      ]
+    ],
+    "worlds": [
+      "stable",
+      "context",
+      "time",
+      "local",
+      "source"
+    ]
+  },
+  "elapsed_seconds": 26.581614000024274,
+  "experiment": "Yanlışını Düzelt — Bilgi Ne Zaman Değişir?",
+  "run_count": 240,
+  "state": "complete",
+  "version": "yanlisini-duzelt-1"
+}

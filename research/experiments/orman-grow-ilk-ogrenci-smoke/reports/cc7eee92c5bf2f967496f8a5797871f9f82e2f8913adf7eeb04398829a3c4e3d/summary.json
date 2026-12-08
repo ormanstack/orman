@@ -1,0 +1,11 @@
+{
+  "config": {
+    "batch": 8,
+    "seed": 42,
+    "steps": 240
+  },
+  "display_name": "Grow — İlk Öğrenci",
+  "run_count": 1,
+  "state": "complete",
+  "version": "grow-ilk-ogrenci-smoke"
+}

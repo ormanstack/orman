@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-yanlisini-duzelt.json",
+  "kind": "report",
+  "name": "orman-yanlisini-duzelt.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yanlisini-duzelt/reports/c63c3746b4ea8dc9c8d1800b8694eeb537781092c70cae34108110b470bbc3c0/part-0001.gz",
+      "sha256": "b9198cfb29535126de59281e2fa291f0dc80ed561e98743c16aafc27bb73a264",
+      "size": 587823
+    }
+  ],
+  "schema": 1,
+  "sha256": "c63c3746b4ea8dc9c8d1800b8694eeb537781092c70cae34108110b470bbc3c0",
+  "size": 15799532
+}

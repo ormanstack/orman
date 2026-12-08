@@ -1,0 +1,124 @@
+{
+  "config": {
+    "bank_sizes": {
+      "audit": 24,
+      "context": 96,
+      "cross": 192,
+      "cross_audit": 48,
+      "dev": 48,
+      "new0_audit": 48,
+      "new0_dev": 96,
+      "new0_train": 144,
+      "new1_audit": 48,
+      "new1_dev": 96,
+      "new1_train": 144,
+      "new2_audit": 48,
+      "new2_dev": 96,
+      "new2_train": 144,
+      "novel": 24,
+      "old": 96,
+      "relation": 192,
+      "syn": 24
+    },
+    "batch": 32,
+    "families": [
+      "Miktar",
+      "Işık",
+      "Liste",
+      "Süreç"
+    ],
+    "limitations": "Elle yazılmış kontrollü Türkçe komutlar, sabit karakter/kelime özellikleri ve NumPy MLP. Doğal Collect değil; üretken dil modeli değil; görev kimliği (yön/karşılaştırma/olumsuzluk/zaman/kişi) hazır verilir, bağımsız niyet ayrıştırması ölçülmez. İlişkisel tekrar ek eş anlamlı sözcükleri görür; bağlamsal tekrar ek kalıpları görür, çapraz tekrar ayrı görev türünü görür. Bu çeşitlilik müdahalenin parçasıdır, salt tekrar formatı etkisi değildir. Eş anlamlar yalnızca tanımlı nesne bağlamlarında geçerlidir. Tekrarsız aynı toplam adımda daha çok yeni örnek görür. Audit kelime ve kalıp ayrımı yapılır; küçük testler ve altı seed, anlamlılık kanıtı değil. Aktif tekrar sadece geliştirme setindeki aile düşüşünü görür. Bütün kollar yeni eğitimde aynı örnek akışının ilk 24 örneğini paylaşır. Kalıcı Grow commit, insan verisi ve uydurma kökler kapsam dışı.",
+    "methods": {
+      "adaptive": "Akıllı Tekrar",
+      "classic": "Klasik Tekrar",
+      "context": "Bağlamsal Tekrar",
+      "cross": "Çapraz Tekrar",
+      "none": "Tekrarsız",
+      "relation": "İlişkisel Tekrar"
+    },
+    "new_tasks": [
+      "Olumlu/olumsuz",
+      "Geçmiş/gelecek",
+      "Ben/sen"
+    ],
+    "phase_steps": 80,
+    "planned_runs": 36,
+    "pretrain_steps": 180,
+    "replay_per_step": 8,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71,
+      89
+    ],
+    "steps": 420
+  },
+  "display_name": "Hatırlama Operasyonu · Grow Smoke",
+  "run_count": 36,
+  "state": "complete",
+  "summary": {
+    "adaptive": {
+      "new_examples": 34560,
+      "new_mean": 0.9143518518518517,
+      "old_anchor": 0.8194444444444445,
+      "old_before": 1.0,
+      "replay_examples": 11520,
+      "runs": 6,
+      "synonym_seen_in_relation": 0.5,
+      "unseen_word": 0.5
+    },
+    "classic": {
+      "new_examples": 34560,
+      "new_mean": 0.9201388888888888,
+      "old_anchor": 0.8194444444444443,
+      "old_before": 1.0,
+      "replay_examples": 11520,
+      "runs": 6,
+      "synonym_seen_in_relation": 0.5,
+      "unseen_word": 0.5
+    },
+    "context": {
+      "new_examples": 34560,
+      "new_mean": 0.9120370370370371,
+      "old_anchor": 0.9166666666666666,
+      "old_before": 1.0,
+      "replay_examples": 11520,
+      "runs": 6,
+      "synonym_seen_in_relation": 0.5,
+      "unseen_word": 0.5
+    },
+    "cross": {
+      "new_examples": 34560,
+      "new_mean": 0.9201388888888888,
+      "old_anchor": 0.6875,
+      "old_before": 1.0,
+      "replay_examples": 11520,
+      "runs": 6,
+      "synonym_seen_in_relation": 0.5,
+      "unseen_word": 0.5
+    },
+    "none": {
+      "new_examples": 46080,
+      "new_mean": 0.9351851851851852,
+      "old_anchor": 0.4861111111111111,
+      "old_before": 1.0,
+      "replay_examples": 0,
+      "runs": 6,
+      "synonym_seen_in_relation": 0.46527777777777773,
+      "unseen_word": 0.5347222222222222
+    },
+    "relation": {
+      "new_examples": 34560,
+      "new_mean": 0.9016203703703703,
+      "old_anchor": 0.8194444444444445,
+      "old_before": 1.0,
+      "replay_examples": 11520,
+      "runs": 6,
+      "synonym_seen_in_relation": 0.923611111111111,
+      "unseen_word": 0.5
+    }
+  },
+  "version": "grow-recall-1"
+}

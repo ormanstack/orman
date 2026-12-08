@@ -1,0 +1,1047 @@
+{
+  "config": {
+    "arms": {
+      "matched": "Eşli Fark",
+      "ordered": "Sıralı Bakış",
+      "plain": "Düz Bakış",
+      "shuffled": "Karışık Fark"
+    },
+    "batch": 24,
+    "budgets": [
+      8,
+      24,
+      48
+    ],
+    "limitations": "Üç açık ilişki; kontrollü cümleler, hazır etiketler. Düz ve sıralı temsil aynı boyutlu hash kullanır; sıralı temsil ek konum ve sözcük çifti özellikleri içerir. Eşli ve karışık fark aynı marj kaybını kullanır, yalnız olay eşleşmesi değişir. Aynı veri, sıra ve başlangıç; ek özellik/kayıp hesap maliyeti eşit değildir. Uzak bağlaçlar kısmen görülmemiştir, doğal konuşma veya kendiliğinden ilişki keşfi ölçülmez. Olay sırası/gerçek neden yönü değil, ifade edilen ilişki sınıfı ölçülür. Collect yok.",
+    "planned_runs": 192,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71,
+      89,
+      101,
+      113
+    ],
+    "steps": 1500,
+    "widths": [
+      64,
+      128
+    ]
+  },
+  "display_name": "Yaşayan Türkçe · Anlamın Farkı",
+  "run_count": 192,
+  "state": "complete",
+  "summary": {
+    "24/128/matched": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8515625,
+        "Neden": 0.5,
+        "Tümü": 0.4765625,
+        "Zaman sırası": 0.078125,
+        "İki anlatım da doğru": 0.4375
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.875,
+        "Koşul": 0.9791666666666666,
+        "Neden": 1.0,
+        "Tümü": 0.9739583333333334,
+        "Zaman sırası": 0.9427083333333334,
+        "İki anlatım da doğru": 0.9513888888888888
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8515625,
+        "Neden": 0.78125,
+        "Tümü": 0.7109375,
+        "Zaman sırası": 0.5,
+        "İki anlatım da doğru": 0.4791666666666667
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9453125,
+        "Koşul": 0.96875,
+        "Neden": 1.0,
+        "Tümü": 0.9895833333333334,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9817708333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.625,
+        "Koşul": 0.921875,
+        "Neden": 1.0,
+        "Tümü": 0.9244791666666666,
+        "Zaman sırası": 0.8515625,
+        "İki anlatım da doğru": 0.859375
+      }
+    },
+    "24/128/ordered": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8515625,
+        "Neden": 0.4921875,
+        "Tümü": 0.4739583333333333,
+        "Zaman sırası": 0.078125,
+        "İki anlatım da doğru": 0.4375
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.8645833333333334,
+        "Koşul": 0.9791666666666666,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9722222222222222,
+        "Zaman sırası": 0.9427083333333334,
+        "İki anlatım da doğru": 0.9479166666666666
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8515625,
+        "Neden": 0.78125,
+        "Tümü": 0.7109375,
+        "Zaman sırası": 0.5,
+        "İki anlatım da doğru": 0.4791666666666667
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9453125,
+        "Koşul": 0.96875,
+        "Neden": 1.0,
+        "Tümü": 0.9895833333333334,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9817708333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.625,
+        "Koşul": 0.921875,
+        "Neden": 1.0,
+        "Tümü": 0.9244791666666666,
+        "Zaman sırası": 0.8515625,
+        "İki anlatım da doğru": 0.859375
+      }
+    },
+    "24/128/plain": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.921875,
+        "Neden": 0.5234375,
+        "Tümü": 0.5130208333333334,
+        "Zaman sırası": 0.09375,
+        "İki anlatım da doğru": 0.4791666666666667
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.9479166666666666,
+        "Koşul": 0.984375,
+        "Neden": 1.0,
+        "Tümü": 0.984375,
+        "Zaman sırası": 0.96875,
+        "İki anlatım da doğru": 0.9756944444444444
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9609375,
+        "Neden": 0.890625,
+        "Tümü": 0.7760416666666666,
+        "Zaman sırası": 0.4765625,
+        "İki anlatım da doğru": 0.59375
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9765625,
+        "Koşul": 0.9921875,
+        "Neden": 1.0,
+        "Tümü": 0.99609375,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9921875
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.78125,
+        "Koşul": 0.9609375,
+        "Neden": 1.0,
+        "Tümü": 0.9505208333333334,
+        "Zaman sırası": 0.890625,
+        "İki anlatım da doğru": 0.90625
+      }
+    },
+    "24/128/shuffled": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8515625,
+        "Neden": 0.5,
+        "Tümü": 0.4765625,
+        "Zaman sırası": 0.078125,
+        "İki anlatım da doğru": 0.4375
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.8645833333333334,
+        "Koşul": 0.9791666666666666,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9722222222222222,
+        "Zaman sırası": 0.9427083333333334,
+        "İki anlatım da doğru": 0.9479166666666666
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8515625,
+        "Neden": 0.78125,
+        "Tümü": 0.7109375,
+        "Zaman sırası": 0.5,
+        "İki anlatım da doğru": 0.4791666666666667
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9453125,
+        "Koşul": 0.96875,
+        "Neden": 1.0,
+        "Tümü": 0.9895833333333334,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9817708333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.625,
+        "Koşul": 0.921875,
+        "Neden": 1.0,
+        "Tümü": 0.9244791666666666,
+        "Zaman sırası": 0.8515625,
+        "İki anlatım da doğru": 0.859375
+      }
+    },
+    "24/64/matched": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8671875,
+        "Neden": 0.4609375,
+        "Tümü": 0.4609375,
+        "Zaman sırası": 0.0546875,
+        "İki anlatım da doğru": 0.4114583333333333
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.90625,
+        "Koşul": 0.984375,
+        "Neden": 1.0,
+        "Tümü": 0.9774305555555556,
+        "Zaman sırası": 0.9479166666666666,
+        "İki anlatım da doğru": 0.9618055555555556
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.90625,
+        "Neden": 0.8125,
+        "Tümü": 0.7369791666666666,
+        "Zaman sırası": 0.4921875,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9453125,
+        "Koşul": 0.98046875,
+        "Neden": 1.0,
+        "Tümü": 0.9908854166666666,
+        "Zaman sırası": 0.9921875,
+        "İki anlatım da doğru": 0.9817708333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.6875,
+        "Koşul": 0.9453125,
+        "Neden": 1.0,
+        "Tümü": 0.9322916666666666,
+        "Zaman sırası": 0.8515625,
+        "İki anlatım da doğru": 0.8854166666666666
+      }
+    },
+    "24/64/ordered": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8671875,
+        "Neden": 0.4609375,
+        "Tümü": 0.4609375,
+        "Zaman sırası": 0.0546875,
+        "İki anlatım da doğru": 0.4114583333333333
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.90625,
+        "Koşul": 0.984375,
+        "Neden": 1.0,
+        "Tümü": 0.9774305555555556,
+        "Zaman sırası": 0.9479166666666666,
+        "İki anlatım da doğru": 0.9618055555555556
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9140625,
+        "Neden": 0.8125,
+        "Tümü": 0.7395833333333334,
+        "Zaman sırası": 0.4921875,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9453125,
+        "Koşul": 0.98046875,
+        "Neden": 1.0,
+        "Tümü": 0.9908854166666666,
+        "Zaman sırası": 0.9921875,
+        "İki anlatım da doğru": 0.9817708333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.6875,
+        "Koşul": 0.9453125,
+        "Neden": 1.0,
+        "Tümü": 0.9322916666666666,
+        "Zaman sırası": 0.8515625,
+        "İki anlatım da doğru": 0.8854166666666666
+      }
+    },
+    "24/64/plain": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9140625,
+        "Neden": 0.5078125,
+        "Tümü": 0.5078125,
+        "Zaman sırası": 0.1015625,
+        "İki anlatım da doğru": 0.4635416666666667
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.9583333333333334,
+        "Koşul": 0.9895833333333334,
+        "Neden": 1.0,
+        "Tümü": 0.9878472222222222,
+        "Zaman sırası": 0.9739583333333334,
+        "İki anlatım da doğru": 0.9791666666666666
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9609375,
+        "Neden": 0.8515625,
+        "Tümü": 0.7578125,
+        "Zaman sırası": 0.4609375,
+        "İki anlatım da doğru": 0.5729166666666666
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.953125,
+        "Koşul": 0.98828125,
+        "Neden": 1.0,
+        "Tümü": 0.9921875,
+        "Zaman sırası": 0.98828125,
+        "İki anlatım da doğru": 0.984375
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.796875,
+        "Koşul": 0.96875,
+        "Neden": 1.0,
+        "Tümü": 0.953125,
+        "Zaman sırası": 0.890625,
+        "İki anlatım da doğru": 0.921875
+      }
+    },
+    "24/64/shuffled": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8671875,
+        "Neden": 0.4609375,
+        "Tümü": 0.4609375,
+        "Zaman sırası": 0.0546875,
+        "İki anlatım da doğru": 0.4114583333333333
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.90625,
+        "Koşul": 0.984375,
+        "Neden": 1.0,
+        "Tümü": 0.9774305555555556,
+        "Zaman sırası": 0.9479166666666666,
+        "İki anlatım da doğru": 0.9618055555555556
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9140625,
+        "Neden": 0.8125,
+        "Tümü": 0.7395833333333334,
+        "Zaman sırası": 0.4921875,
+        "İki anlatım da doğru": 0.5052083333333334
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9453125,
+        "Koşul": 0.98046875,
+        "Neden": 1.0,
+        "Tümü": 0.9908854166666666,
+        "Zaman sırası": 0.9921875,
+        "İki anlatım da doğru": 0.9817708333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.703125,
+        "Koşul": 0.9453125,
+        "Neden": 1.0,
+        "Tümü": 0.9348958333333334,
+        "Zaman sırası": 0.859375,
+        "İki anlatım da doğru": 0.890625
+      }
+    },
+    "48/128/matched": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9453125,
+        "Neden": 0.453125,
+        "Tümü": 0.484375,
+        "Zaman sırası": 0.0546875,
+        "İki anlatım da doğru": 0.453125
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.9583333333333334,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9930555555555556,
+        "Zaman sırası": 0.9791666666666666,
+        "İki anlatım da doğru": 0.9861111111111112
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.984375,
+        "Neden": 0.7578125,
+        "Tümü": 0.7473958333333334,
+        "Zaman sırası": 0.5,
+        "İki anlatım da doğru": 0.5104166666666666
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9921875,
+        "Koşul": 0.99609375,
+        "Neden": 1.0,
+        "Tümü": 0.9986979166666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9973958333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.734375,
+        "Koşul": 0.9921875,
+        "Neden": 1.0,
+        "Tümü": 0.9557291666666666,
+        "Zaman sırası": 0.875,
+        "İki anlatım da doğru": 0.9114583333333334
+      }
+    },
+    "48/128/ordered": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9453125,
+        "Neden": 0.453125,
+        "Tümü": 0.484375,
+        "Zaman sırası": 0.0546875,
+        "İki anlatım da doğru": 0.453125
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.9583333333333334,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9930555555555556,
+        "Zaman sırası": 0.9791666666666666,
+        "İki anlatım da doğru": 0.9861111111111112
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9921875,
+        "Neden": 0.7578125,
+        "Tümü": 0.75,
+        "Zaman sırası": 0.5,
+        "İki anlatım da doğru": 0.515625
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9921875,
+        "Koşul": 0.99609375,
+        "Neden": 1.0,
+        "Tümü": 0.9986979166666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9973958333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.734375,
+        "Koşul": 0.9921875,
+        "Neden": 1.0,
+        "Tümü": 0.9557291666666666,
+        "Zaman sırası": 0.875,
+        "İki anlatım da doğru": 0.9114583333333334
+      }
+    },
+    "48/128/plain": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.984375,
+        "Neden": 0.4921875,
+        "Tümü": 0.5208333333333334,
+        "Zaman sırası": 0.0859375,
+        "İki anlatım da doğru": 0.4895833333333333
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 1.0,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 1.0,
+        "Neden": 0.875,
+        "Tümü": 0.7916666666666666,
+        "Zaman sırası": 0.5,
+        "İki anlatım da doğru": 0.6041666666666666
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 1.0,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.828125,
+        "Koşul": 0.9921875,
+        "Neden": 1.0,
+        "Tümü": 0.9713541666666666,
+        "Zaman sırası": 0.921875,
+        "İki anlatım da doğru": 0.9427083333333334
+      }
+    },
+    "48/128/shuffled": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9453125,
+        "Neden": 0.453125,
+        "Tümü": 0.484375,
+        "Zaman sırası": 0.0546875,
+        "İki anlatım da doğru": 0.453125
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.9583333333333334,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9930555555555556,
+        "Zaman sırası": 0.9791666666666666,
+        "İki anlatım da doğru": 0.9861111111111112
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.984375,
+        "Neden": 0.7578125,
+        "Tümü": 0.7473958333333334,
+        "Zaman sırası": 0.5,
+        "İki anlatım da doğru": 0.5104166666666666
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9921875,
+        "Koşul": 0.99609375,
+        "Neden": 1.0,
+        "Tümü": 0.9986979166666666,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 0.9973958333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.734375,
+        "Koşul": 0.9921875,
+        "Neden": 1.0,
+        "Tümü": 0.9557291666666666,
+        "Zaman sırası": 0.875,
+        "İki anlatım da doğru": 0.9114583333333334
+      }
+    },
+    "48/64/matched": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9296875,
+        "Neden": 0.4140625,
+        "Tümü": 0.4791666666666667,
+        "Zaman sırası": 0.09375,
+        "İki anlatım da doğru": 0.421875
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.9583333333333334,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9930555555555556,
+        "Zaman sırası": 0.9791666666666666,
+        "İki anlatım da doğru": 0.9861111111111112
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9921875,
+        "Neden": 0.7578125,
+        "Tümü": 0.7473958333333334,
+        "Zaman sırası": 0.4921875,
+        "İki anlatım da doğru": 0.5260416666666666
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9921875,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9986979166666666,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9973958333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.75,
+        "Koşul": 0.9921875,
+        "Neden": 1.0,
+        "Tümü": 0.9557291666666666,
+        "Zaman sırası": 0.875,
+        "İki anlatım da doğru": 0.9166666666666666
+      }
+    },
+    "48/64/ordered": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9296875,
+        "Neden": 0.4296875,
+        "Tümü": 0.484375,
+        "Zaman sırası": 0.09375,
+        "İki anlatım da doğru": 0.4270833333333333
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.9583333333333334,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9930555555555556,
+        "Zaman sırası": 0.9791666666666666,
+        "İki anlatım da doğru": 0.9861111111111112
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9921875,
+        "Neden": 0.7578125,
+        "Tümü": 0.7473958333333334,
+        "Zaman sırası": 0.4921875,
+        "İki anlatım da doğru": 0.5260416666666666
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9921875,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9986979166666666,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9973958333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.75,
+        "Koşul": 0.9921875,
+        "Neden": 1.0,
+        "Tümü": 0.9557291666666666,
+        "Zaman sırası": 0.875,
+        "İki anlatım da doğru": 0.9166666666666666
+      }
+    },
+    "48/64/plain": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.96875,
+        "Neden": 0.453125,
+        "Tümü": 0.5026041666666666,
+        "Zaman sırası": 0.0859375,
+        "İki anlatım da doğru": 0.453125
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 1.0,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 1.0,
+        "Zaman sırası": 1.0,
+        "İki anlatım da doğru": 1.0
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 1.0,
+        "Neden": 0.8515625,
+        "Tümü": 0.7760416666666666,
+        "Zaman sırası": 0.4765625,
+        "İki anlatım da doğru": 0.5833333333333334
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.984375,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9973958333333334,
+        "Zaman sırası": 0.9921875,
+        "İki anlatım da doğru": 0.9947916666666666
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.828125,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.96875,
+        "Zaman sırası": 0.90625,
+        "İki anlatım da doğru": 0.9427083333333334
+      }
+    },
+    "48/64/shuffled": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9375,
+        "Neden": 0.421875,
+        "Tümü": 0.484375,
+        "Zaman sırası": 0.09375,
+        "İki anlatım da doğru": 0.4322916666666667
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.96875,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9947916666666666,
+        "Zaman sırası": 0.984375,
+        "İki anlatım da doğru": 0.9895833333333334
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9921875,
+        "Neden": 0.7578125,
+        "Tümü": 0.7473958333333334,
+        "Zaman sırası": 0.4921875,
+        "İki anlatım da doğru": 0.5260416666666666
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.9921875,
+        "Koşul": 1.0,
+        "Neden": 1.0,
+        "Tümü": 0.9986979166666666,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9973958333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.75,
+        "Koşul": 0.9921875,
+        "Neden": 1.0,
+        "Tümü": 0.9557291666666666,
+        "Zaman sırası": 0.875,
+        "İki anlatım da doğru": 0.9166666666666666
+      }
+    },
+    "8/128/matched": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.7578125,
+        "Neden": 0.4921875,
+        "Tümü": 0.4557291666666667,
+        "Zaman sırası": 0.1171875,
+        "İki anlatım da doğru": 0.40625
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.7395833333333334,
+        "Koşul": 0.9114583333333334,
+        "Neden": 0.984375,
+        "Tümü": 0.9236111111111112,
+        "Zaman sırası": 0.875,
+        "İki anlatım da doğru": 0.8854166666666666
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.765625,
+        "Neden": 0.7109375,
+        "Tümü": 0.6614583333333334,
+        "Zaman sırası": 0.5078125,
+        "İki anlatım da doğru": 0.453125
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.78125,
+        "Koşul": 0.8828125,
+        "Neden": 0.9765625,
+        "Tümü": 0.9518229166666666,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9244791666666666
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.5625,
+        "Koşul": 0.828125,
+        "Neden": 0.96875,
+        "Tümü": 0.8828125,
+        "Zaman sırası": 0.8515625,
+        "İki anlatım da doğru": 0.828125
+      }
+    },
+    "8/128/ordered": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.7578125,
+        "Neden": 0.4921875,
+        "Tümü": 0.453125,
+        "Zaman sırası": 0.109375,
+        "İki anlatım da doğru": 0.4010416666666667
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.75,
+        "Koşul": 0.9114583333333334,
+        "Neden": 0.984375,
+        "Tümü": 0.9253472222222222,
+        "Zaman sırası": 0.8802083333333334,
+        "İki anlatım da doğru": 0.8888888888888888
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.765625,
+        "Neden": 0.7109375,
+        "Tümü": 0.6614583333333334,
+        "Zaman sırası": 0.5078125,
+        "İki anlatım da doğru": 0.453125
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.78125,
+        "Koşul": 0.87890625,
+        "Neden": 0.9765625,
+        "Tümü": 0.9505208333333334,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9244791666666666
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.5625,
+        "Koşul": 0.828125,
+        "Neden": 0.96875,
+        "Tümü": 0.8854166666666666,
+        "Zaman sırası": 0.859375,
+        "İki anlatım da doğru": 0.828125
+      }
+    },
+    "8/128/plain": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.734375,
+        "Neden": 0.5546875,
+        "Tümü": 0.4713541666666667,
+        "Zaman sırası": 0.125,
+        "İki anlatım da doğru": 0.4270833333333333
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.8333333333333334,
+        "Koşul": 0.9427083333333334,
+        "Neden": 0.9791666666666666,
+        "Tümü": 0.9409722222222222,
+        "Zaman sırası": 0.9010416666666666,
+        "İki anlatım da doğru": 0.9166666666666666
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8203125,
+        "Neden": 0.8046875,
+        "Tümü": 0.6953125,
+        "Zaman sırası": 0.4609375,
+        "İki anlatım da doğru": 0.515625
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.796875,
+        "Koşul": 0.890625,
+        "Neden": 0.9765625,
+        "Tümü": 0.9544270833333334,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9270833333333334
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.59375,
+        "Koşul": 0.859375,
+        "Neden": 0.96875,
+        "Tümü": 0.8984375,
+        "Zaman sırası": 0.8671875,
+        "İki anlatım da doğru": 0.8229166666666666
+      }
+    },
+    "8/128/shuffled": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.7578125,
+        "Neden": 0.4921875,
+        "Tümü": 0.453125,
+        "Zaman sırası": 0.109375,
+        "İki anlatım da doğru": 0.4010416666666667
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.7395833333333334,
+        "Koşul": 0.9114583333333334,
+        "Neden": 0.984375,
+        "Tümü": 0.9236111111111112,
+        "Zaman sırası": 0.875,
+        "İki anlatım da doğru": 0.8854166666666666
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.765625,
+        "Neden": 0.7109375,
+        "Tümü": 0.6614583333333334,
+        "Zaman sırası": 0.5078125,
+        "İki anlatım da doğru": 0.453125
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.78125,
+        "Koşul": 0.87890625,
+        "Neden": 0.9765625,
+        "Tümü": 0.9505208333333334,
+        "Zaman sırası": 0.99609375,
+        "İki anlatım da doğru": 0.9244791666666666
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.5625,
+        "Koşul": 0.828125,
+        "Neden": 0.96875,
+        "Tümü": 0.8854166666666666,
+        "Zaman sırası": 0.859375,
+        "İki anlatım da doğru": 0.828125
+      }
+    },
+    "8/64/matched": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8203125,
+        "Neden": 0.453125,
+        "Tümü": 0.453125,
+        "Zaman sırası": 0.0859375,
+        "İki anlatım da doğru": 0.3854166666666667
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.7604166666666666,
+        "Koşul": 0.9270833333333334,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9409722222222222,
+        "Zaman sırası": 0.9010416666666666,
+        "İki anlatım da doğru": 0.8888888888888888
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.828125,
+        "Neden": 0.7578125,
+        "Tümü": 0.6848958333333334,
+        "Zaman sırası": 0.46875,
+        "İki anlatım da doğru": 0.4635416666666667
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.8359375,
+        "Koşul": 0.9375,
+        "Neden": 0.98046875,
+        "Tümü": 0.9674479166666666,
+        "Zaman sırası": 0.984375,
+        "İki anlatım da doğru": 0.9453125
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.609375,
+        "Koşul": 0.8359375,
+        "Neden": 0.9765625,
+        "Tümü": 0.8802083333333334,
+        "Zaman sırası": 0.828125,
+        "İki anlatım da doğru": 0.828125
+      }
+    },
+    "8/64/ordered": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8203125,
+        "Neden": 0.453125,
+        "Tümü": 0.453125,
+        "Zaman sırası": 0.0859375,
+        "İki anlatım da doğru": 0.3854166666666667
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.7604166666666666,
+        "Koşul": 0.9166666666666666,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9375,
+        "Zaman sırası": 0.9010416666666666,
+        "İki anlatım da doğru": 0.8888888888888888
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.828125,
+        "Neden": 0.7578125,
+        "Tümü": 0.6848958333333334,
+        "Zaman sırası": 0.46875,
+        "İki anlatım da doğru": 0.4635416666666667
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.8359375,
+        "Koşul": 0.9375,
+        "Neden": 0.98046875,
+        "Tümü": 0.9674479166666666,
+        "Zaman sırası": 0.984375,
+        "İki anlatım da doğru": 0.9453125
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.609375,
+        "Koşul": 0.8359375,
+        "Neden": 0.9765625,
+        "Tümü": 0.8802083333333334,
+        "Zaman sırası": 0.828125,
+        "İki anlatım da doğru": 0.828125
+      }
+    },
+    "8/64/plain": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.828125,
+        "Neden": 0.515625,
+        "Tümü": 0.4765625,
+        "Zaman sırası": 0.0859375,
+        "İki anlatım da doğru": 0.4479166666666667
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.8125,
+        "Koşul": 0.9427083333333334,
+        "Neden": 0.9895833333333334,
+        "Tümü": 0.9409722222222222,
+        "Zaman sırası": 0.890625,
+        "İki anlatım da doğru": 0.9097222222222222
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.9375,
+        "Neden": 0.8046875,
+        "Tümü": 0.7291666666666666,
+        "Zaman sırası": 0.4453125,
+        "İki anlatım da doğru": 0.546875
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.7890625,
+        "Koşul": 0.9296875,
+        "Neden": 0.9765625,
+        "Tümü": 0.9622395833333334,
+        "Zaman sırası": 0.98046875,
+        "İki anlatım da doğru": 0.9296875
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.65625,
+        "Koşul": 0.90625,
+        "Neden": 0.96875,
+        "Tümü": 0.90625,
+        "Zaman sırası": 0.84375,
+        "İki anlatım da doğru": 0.8541666666666666
+      }
+    },
+    "8/64/shuffled": {
+      "far": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.8203125,
+        "Neden": 0.453125,
+        "Tümü": 0.453125,
+        "Zaman sırası": 0.0859375,
+        "İki anlatım da doğru": 0.3854166666666667
+      },
+      "known_new_form": {
+        "Altı eşli cümle de doğru": 0.7604166666666666,
+        "Koşul": 0.9166666666666666,
+        "Neden": 0.9947916666666666,
+        "Tümü": 0.9375,
+        "Zaman sırası": 0.9010416666666666,
+        "İki anlatım da doğru": 0.8888888888888888
+      },
+      "minimal": {
+        "Altı eşli cümle de doğru": 0.0,
+        "Koşul": 0.828125,
+        "Neden": 0.7578125,
+        "Tümü": 0.6848958333333334,
+        "Zaman sırası": 0.46875,
+        "İki anlatım da doğru": 0.4635416666666667
+      },
+      "new_scene": {
+        "Altı eşli cümle de doğru": 0.8359375,
+        "Koşul": 0.9375,
+        "Neden": 0.98046875,
+        "Tümü": 0.9674479166666666,
+        "Zaman sırası": 0.984375,
+        "İki anlatım da doğru": 0.9453125
+      },
+      "new_scene_new_form": {
+        "Altı eşli cümle de doğru": 0.609375,
+        "Koşul": 0.8359375,
+        "Neden": 0.9765625,
+        "Tümü": 0.8802083333333334,
+        "Zaman sırası": 0.828125,
+        "İki anlatım da doğru": 0.828125
+      }
+    }
+  },
+  "version": "living-meaning-difference-1"
+}

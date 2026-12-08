@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-meaning-bridge.json",
+  "kind": "report",
+  "name": "orman-context-meaning-bridge.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-bridge/reports/e79e25a45eb9baa91eb58b04ba262960a29b6956d72550f424c030d5bf7b6442/part-0001.gz",
+      "sha256": "c5c15d5d49b2f091dcf1388f59123149c03f8aa4de682f80f94bcae4258d1e9b",
+      "size": 86537
+    }
+  ],
+  "schema": 1,
+  "sha256": "e79e25a45eb9baa91eb58b04ba262960a29b6956d72550f424c030d5bf7b6442",
+  "size": 1934016
+}

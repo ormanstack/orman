@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-selection-foundation-20261206-202937-f9f412f4.json",
+  "kind": "report",
+  "name": "orman-selection-foundation-20261206-202937-f9f412f4.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-selection-foundation-20261206-202937-f9f412f4/reports/585579ed1d4eec57f2f80fc9852ec2f11dbfb9ff98df943666981cd82a8c9795/part-0001.gz",
+      "sha256": "9f2af51217b94b2cf5c05db097dba7f2cd8b8f78d3bf678b2088219a96aaa6cb",
+      "size": 171886
+    }
+  ],
+  "schema": 1,
+  "sha256": "585579ed1d4eec57f2f80fc9852ec2f11dbfb9ff98df943666981cd82a8c9795",
+  "size": 2430801
+}

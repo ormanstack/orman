@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-context-flex.json",
+  "kind": "report",
+  "name": "orman-living-context-flex.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-context-flex/reports/9488b4922bab7914682e1e96169caa1de9155061073bd5ff4890fa95e6e2b152/part-0001.gz",
+      "sha256": "7c5cfefab9c817138a47e8ad7ff57cdc4c1a8d2b03f88d3cd6de7cbc81de9cbe",
+      "size": 122138
+    }
+  ],
+  "schema": 1,
+  "sha256": "9488b4922bab7914682e1e96169caa1de9155061073bd5ff4890fa95e6e2b152",
+  "size": 3387941
+}

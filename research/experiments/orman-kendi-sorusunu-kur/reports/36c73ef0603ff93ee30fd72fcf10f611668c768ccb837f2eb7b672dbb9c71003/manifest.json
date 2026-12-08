@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kendi-sorusunu-kur.json",
+  "kind": "report",
+  "name": "orman-kendi-sorusunu-kur.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kendi-sorusunu-kur/reports/36c73ef0603ff93ee30fd72fcf10f611668c768ccb837f2eb7b672dbb9c71003/part-0001.gz",
+      "sha256": "21d18af94d2fadd9f091066a16391854b93f82288f85748c2eb34746c4877eb0",
+      "size": 715989
+    }
+  ],
+  "schema": 1,
+  "sha256": "36c73ef0603ff93ee30fd72fcf10f611668c768ccb837f2eb7b672dbb9c71003",
+  "size": 6914230
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-binbir-anlatim.json",
+  "kind": "report",
+  "name": "orman-binbir-anlatim.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-binbir-anlatim/reports/d8ff307cf2b00895078eda023d4ab228d5890f83028fc2e61a7b7e7b10eff3d6/part-0001.gz",
+      "sha256": "0a85dd9f92523805ca12247a11e80dd803f02cfeae119f8d93aab7c281076023",
+      "size": 355520
+    }
+  ],
+  "schema": 1,
+  "sha256": "d8ff307cf2b00895078eda023d4ab228d5890f83028fc2e61a7b7e7b10eff3d6",
+  "size": 5051606
+}

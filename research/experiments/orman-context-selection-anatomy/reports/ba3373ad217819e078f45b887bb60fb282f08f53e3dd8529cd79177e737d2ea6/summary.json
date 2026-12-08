@@ -1,0 +1,28 @@
+{
+  "config": {
+    "arms": {
+      "A": "Odak + geri besleme",
+      "M": "Kontrol · paralel",
+      "Q": "Soru odağı",
+      "R": "Seçim geri besleme"
+    },
+    "batch": 8,
+    "limitation": "Reused bridge 60 and old 32 diagnostics; neither independent confirmation; no lexical separation. Ordered value-core selection only. Oracle count is evaluation only. Equal examples, not equal FLOPs; R/A extra parameters.",
+    "natural_steps": 720,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "pretraining": "Shared exact atomic snapshot and common head weights per seed; identical mixed bridge schedule and replay for all four arms. R/A add feedback parameters.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 2520,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Seçimin Anatomisi",
+  "run_count": 12,
+  "state": "complete",
+  "version": "selection-anatomy-1"
+}

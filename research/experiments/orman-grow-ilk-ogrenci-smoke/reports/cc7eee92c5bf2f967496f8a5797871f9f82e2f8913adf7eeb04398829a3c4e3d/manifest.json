@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-ilk-ogrenci-smoke.json",
+  "kind": "report",
+  "name": "orman-grow-ilk-ogrenci-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-ilk-ogrenci-smoke/reports/cc7eee92c5bf2f967496f8a5797871f9f82e2f8913adf7eeb04398829a3c4e3d/part-0001.gz",
+      "sha256": "d148c4aec951f91f95735f96a46beb771020ce8c39d7c17ba56c3398dcc7a05b",
+      "size": 7026
+    }
+  ],
+  "schema": 1,
+  "sha256": "cc7eee92c5bf2f967496f8a5797871f9f82e2f8913adf7eeb04398829a3c4e3d",
+  "size": 52086
+}

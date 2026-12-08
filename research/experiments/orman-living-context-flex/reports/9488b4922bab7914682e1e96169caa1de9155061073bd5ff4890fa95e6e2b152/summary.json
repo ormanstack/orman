@@ -1,0 +1,341 @@
+{
+  "config": {
+    "groups": 64,
+    "limitations": "Sentetik XOR benzeri ilişki; bağlam, belirteç ve yön kimlikleri hazır girdiler. Gerçek Türkçe, kaynak güveni, Grow gate veya üretim commit testi değil. Birlikte kolu tüm dersleri baştan görür; üst referans, canlı öğrenme değil. Dengeli hatırlatma toplam gösterimi eşitler fakat yeni gösterimi azaltır; ek hatırlatma yeni gösterimi eşitler fakat toplam hesap artar. Hazır etkileşim elle verilen çift özelliğidir; öğrenilen etkileşim mimarisinde çarpım yapısı tasarım yanlılığıdır. Parametreler yaklaşık eşit yalnız düz MLP/öğrenilen etkileşim; FLOP eşitliği yok. Görülmemiş çiftler bilinen bağlam ve belirteçlerin yeni birleşimidir; yeni sözcük/bağlam değil. Etiket kuralı deney üreticisinde hazır; dış kör sınav yok. Seedler sentetik görev ailesi içi tekrardır, bağımsız dil kanıtı değil.",
+    "phases": 4,
+    "planned_runs": 320,
+    "seeds": [
+      901,
+      902,
+      903,
+      904,
+      905,
+      906,
+      907,
+      908,
+      909,
+      910,
+      911,
+      912,
+      913,
+      914,
+      915,
+      916,
+      917,
+      918,
+      919,
+      920
+    ],
+    "steps_per_phase": 300
+  },
+  "display_name": "Anlamın Esnekliği",
+  "run_count": 320,
+  "state": "complete",
+  "summary": {
+    "interaction-extra": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 1.0,
+        "joint": 1.0,
+        "relation": 1.0
+      },
+      "mean_examples": 67200.0,
+      "mean_retention": 4.340277777777716e-05,
+      "n": 20,
+      "params": 1156,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 1.0,
+        "joint": 1.0,
+        "relation": 1.0
+      },
+      "worst_retention": 0.0
+    },
+    "interaction-joint": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.997265625,
+        "joint": 0.999267578125,
+        "relation": 0.999267578125
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": 0.16564670138888887,
+      "n": 20,
+      "params": 1156,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 1.0,
+        "joint": 1.0,
+        "relation": 1.0
+      },
+      "worst_retention": 0.0
+    },
+    "interaction-replay": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 1.0,
+        "joint": 1.0,
+        "relation": 1.0
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": 0.00026041666666666666,
+      "n": 20,
+      "params": 1156,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 1.0,
+        "joint": 1.0,
+        "relation": 1.0
+      },
+      "worst_retention": 0.0
+    },
+    "interaction-seq": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.68046875,
+        "joint": 0.737890625,
+        "relation": 0.737890625
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": -0.249609375,
+      "n": 20,
+      "params": 1156,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.646484375,
+        "joint": 0.81279296875,
+        "relation": 0.81279296875
+      },
+      "worst_retention": -1.0
+    },
+    "linear-extra": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.0,
+        "joint": 0.0013671875,
+        "relation": 0.0013671875
+      },
+      "mean_examples": 67200.0,
+      "mean_retention": -0.0408637152777778,
+      "n": 20,
+      "params": 84,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.0,
+        "joint": 0.6661783854166667,
+        "relation": 0.6661783854166667
+      },
+      "worst_retention": -0.33333333333333337
+    },
+    "linear-joint": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.0,
+        "joint": 0.00234375,
+        "relation": 0.00234375
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": 0.008962673611111102,
+      "n": 20,
+      "params": 84,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.0,
+        "joint": 0.6657552083333333,
+        "relation": 0.6657552083333333
+      },
+      "worst_retention": -0.006510416666666741
+    },
+    "linear-replay": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.0,
+        "joint": 0.006787109375,
+        "relation": 0.006787109375
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": -0.050173611111111134,
+      "n": 20,
+      "params": 84,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.0,
+        "joint": 0.6642252604166667,
+        "relation": 0.6642252604166667
+      },
+      "worst_retention": -0.33463541666666663
+    },
+    "linear-seq": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.325,
+        "joint": 0.325,
+        "relation": 0.325
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": -0.5888671875000001,
+      "n": 20,
+      "params": 84,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.325,
+        "joint": 0.558349609375,
+        "relation": 0.558349609375
+      },
+      "worst_retention": -1.0
+    },
+    "mlp-extra": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.7794921875,
+        "joint": 0.868115234375,
+        "relation": 0.868115234375
+      },
+      "mean_examples": 67200.0,
+      "mean_retention": 0.014670138888888887,
+      "n": 20,
+      "params": 1204,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.835546875,
+        "joint": 0.964208984375,
+        "relation": 0.964208984375
+      },
+      "worst_retention": -0.3984375
+    },
+    "mlp-joint": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.0943359375,
+        "joint": 0.306298828125,
+        "relation": 0.306298828125
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": 0.11603732638888885,
+      "n": 20,
+      "params": 1204,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.14296875,
+        "joint": 0.781689453125,
+        "relation": 0.781689453125
+      },
+      "worst_retention": -0.015625
+    },
+    "mlp-replay": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.719921875,
+        "joint": 0.849755859375,
+        "relation": 0.849755859375
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": 0.015125868055555552,
+      "n": 20,
+      "params": 1204,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.783203125,
+        "joint": 0.9548828125,
+        "relation": 0.9548828125
+      },
+      "worst_retention": -0.47135416666666663
+    },
+    "mlp-seq": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.325,
+        "joint": 0.325,
+        "relation": 0.325
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": -0.5888888888888889,
+      "n": 20,
+      "params": 1204,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.325,
+        "joint": 0.5583333333333333,
+        "relation": 0.5583333333333333
+      },
+      "worst_retention": -1.0
+    },
+    "pair-extra": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.0,
+        "joint": 0.025048828125,
+        "relation": 0.025048828125
+      },
+      "mean_examples": 67200.0,
+      "mean_retention": 0.0,
+      "n": 20,
+      "params": 212,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 1.0,
+        "joint": 1.0,
+        "relation": 1.0
+      },
+      "worst_retention": 0.0
+    },
+    "pair-joint": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.0,
+        "joint": 0.0248046875,
+        "relation": 0.0248046875
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": 0.014474826388888888,
+      "n": 20,
+      "params": 212,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 1.0,
+        "joint": 1.0,
+        "relation": 1.0
+      },
+      "worst_retention": 0.0
+    },
+    "pair-replay": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.0,
+        "joint": 0.031201171875,
+        "relation": 0.031201171875
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": 0.0,
+      "n": 20,
+      "params": 212,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 1.0,
+        "joint": 1.0,
+        "relation": 1.0
+      },
+      "worst_retention": 0.0
+    },
+    "pair-seq": {
+      "heldout": {
+        "direction": 1.0,
+        "group_all": 0.016796875,
+        "joint": 0.17666015625,
+        "relation": 0.17666015625
+      },
+      "mean_examples": 38400.0,
+      "mean_retention": -0.12803819444444445,
+      "n": 20,
+      "params": 212,
+      "seen": {
+        "direction": 1.0,
+        "group_all": 0.674609375,
+        "joint": 0.9039713541666666,
+        "relation": 0.9039713541666666
+      },
+      "worst_retention": -0.33333333333333337
+    }
+  },
+  "version": "living-context-flex-1"
+}

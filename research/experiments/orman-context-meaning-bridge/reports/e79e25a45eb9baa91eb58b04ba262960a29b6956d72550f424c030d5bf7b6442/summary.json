@@ -1,0 +1,27 @@
+{
+  "config": {
+    "arms": {
+      "G": "Köprü · aşamalı",
+      "M": "Köprü · karışık",
+      "O": "Eski doğal dersler"
+    },
+    "batch": 8,
+    "limitation": "New human-authored 60-case heldout; not lexically disjoint; ordered value-core selection only; 3 ambiguous train rows held; no bridge stale labels; old 32-case diagnostic repeated.",
+    "natural_steps": 720,
+    "planned_runs": 9,
+    "pre_steps": 480,
+    "pretraining": "Shared exact pretrained snapshot per seed, stages 2,4,5. All three arms replay every two natural steps. Mixed and staged use identical sampled examples; old-only equal update control.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 2520,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Anlam Köprüsü",
+  "run_count": 9,
+  "state": "complete",
+  "version": "meaning-bridge-1"
+}
