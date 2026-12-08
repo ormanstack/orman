@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "yeni-anlatim-1",
+  "label": "Yeni Anlatımı Öğren",
+  "entrypoint": "run.py",
+  "report": "orman-yeni-anlatim.json",
+  "steps": 6,
+  "total": 64
+}

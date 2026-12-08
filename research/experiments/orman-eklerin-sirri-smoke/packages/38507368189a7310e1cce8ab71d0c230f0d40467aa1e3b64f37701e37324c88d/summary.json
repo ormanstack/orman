@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "eklerin-sirri-smoke",
+  "label": "Eklerin Sırrı — Yerini Unut · Kısa kontrol",
+  "report": "orman-eklerin-sirri-smoke.json",
+  "steps": 10,
+  "total": 8
+}

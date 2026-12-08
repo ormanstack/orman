@@ -1,0 +1,40 @@
+{
+  "title": "Bilgileri Birleştirme Çalıştayı · Smoke",
+  "question": "Model ayrı ayrı öğrendiği renk, konum ve durum bilgisini birlikte kullanabilir mi?",
+  "experiment": "Aynı 576 dünya ve aynı eğitim bütçesiyle tekil ders ile tekil+ikili karışık dersleri karşılaştır. Eğitimde görülmeyen konum+durum ve üçlü sorularını ölç. Hazır alt soruların tahmin kesişimi sadece rehberli teşhis.",
+  "next": "Tekil ve birleşik sorularda seçim, kaynak okuma ve yeni kelimelere aktarımı karşılaştır; dilbilimci görüşüyle ana testi tasarla.",
+  "runners": [
+    {
+      "method": "Tekil Ders",
+      "guided": false,
+      "expected": 3
+    },
+    {
+      "method": "Karışık Ders",
+      "guided": false,
+      "expected": 3
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "triple",
+    "metrics": [
+      {
+        "id": "single",
+        "label": "Tek koşul"
+      },
+      {
+        "id": "pair_seen",
+        "label": "Bilinen iki koşul"
+      },
+      {
+        "id": "pair_new",
+        "label": "Yeni iki koşul"
+      },
+      {
+        "id": "triple",
+        "label": "Üç koşul"
+      }
+    ]
+  }
+}

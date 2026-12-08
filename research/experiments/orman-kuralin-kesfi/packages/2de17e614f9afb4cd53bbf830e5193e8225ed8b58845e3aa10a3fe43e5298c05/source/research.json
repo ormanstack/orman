@@ -1,0 +1,35 @@
+{
+  "title": "Kuralın Keşfi",
+  "question": "Bildiği kurallar yetersizse küçük işlemleri birleştirerek yeni kuralı bulabilir mi?",
+  "experiment": "64 tohum, 10 senaryo, 2 temiz bilgi bütçesi, 5 yöntem; yeni tekli ve ikili etkileşimleri kısıtlı arama ile keşfetme, tam arama kontrolü.",
+  "next": "Arama başarısını, yanlış güveni ve dışarıda kalan kuralları ayır; sonraki kontrollü dil deneyine taşı.",
+  "runners": [
+    {
+      "method": "Kural oluşturma ve arama",
+      "guided": true,
+      "expected": 1280
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "beam",
+    "metrics": [
+      {
+        "id": "beam",
+        "label": "Hedefli kural arama"
+      },
+      {
+        "id": "fixed",
+        "label": "Hazır kural listesi"
+      },
+      {
+        "id": "exhaustive",
+        "label": "Tüm birleşimler"
+      },
+      {
+        "id": "falseaccept",
+        "label": "Yüksek güvenli yanlış"
+      }
+    ]
+  }
+}

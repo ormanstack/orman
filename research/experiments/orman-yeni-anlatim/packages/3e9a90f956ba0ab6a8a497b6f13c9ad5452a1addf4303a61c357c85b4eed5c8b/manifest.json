@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yeni Anlatımı Öğren",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yeni-anlatim/packages/3e9a90f956ba0ab6a8a497b6f13c9ad5452a1addf4303a61c357c85b4eed5c8b/part-0001.zip",
+      "sha256": "3e9a90f956ba0ab6a8a497b6f13c9ad5452a1addf4303a61c357c85b4eed5c8b",
+      "size": 7008
+    }
+  ],
+  "schema": 1,
+  "sha256": "3e9a90f956ba0ab6a8a497b6f13c9ad5452a1addf4303a61c357c85b4eed5c8b",
+  "size": 7008
+}

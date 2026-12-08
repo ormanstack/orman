@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Eklerin Sırrı — Yerini Unut · Kısa kontrol",
+  "parts": [
+    {
+      "path": "research/experiments/orman-eklerin-sirri-smoke/packages/38507368189a7310e1cce8ab71d0c230f0d40467aa1e3b64f37701e37324c88d/part-0001.zip",
+      "sha256": "38507368189a7310e1cce8ab71d0c230f0d40467aa1e3b64f37701e37324c88d",
+      "size": 12176
+    }
+  ],
+  "schema": 1,
+  "sha256": "38507368189a7310e1cce8ab71d0c230f0d40467aa1e3b64f37701e37324c88d",
+  "size": 12176
+}

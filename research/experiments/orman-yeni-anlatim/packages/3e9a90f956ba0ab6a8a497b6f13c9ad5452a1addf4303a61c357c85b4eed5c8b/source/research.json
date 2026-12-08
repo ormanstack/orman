@@ -1,0 +1,35 @@
+{
+  "title": "Yeni Anlatımı Öğren",
+  "question": "Orman yeni anlatımları az örnekle öğrenip başka cümlelere taşıyabilir mi?",
+  "experiment": "64 dünya × 6 yöntem × 5 ölçüm. 0–16 yeni etiket, üç ayrı anlatım bankası.",
+  "next": "Yeni bankada kazanım ve görülmemiş üçüncü bankaya aktarımı ayır.",
+  "runners": [
+    {
+      "method": "Anlatım aktarımı",
+      "guided": true,
+      "expected": 64
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "novel",
+    "metrics": [
+      {
+        "id": "known",
+        "label": "Bilinen anlatım"
+      },
+      {
+        "id": "novel",
+        "label": "Öğrenilen yeni anlatım"
+      },
+      {
+        "id": "unseen",
+        "label": "Hiç görülmemiş anlatım"
+      },
+      {
+        "id": "before",
+        "label": "Öğrenmeden önce"
+      }
+    ]
+  }
+}

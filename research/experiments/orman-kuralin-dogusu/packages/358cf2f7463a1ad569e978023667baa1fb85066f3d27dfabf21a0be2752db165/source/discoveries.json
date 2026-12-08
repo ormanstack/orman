@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Ayırt Edici Deney",
+    "source": "orman-ayirt-edici-deney.json.zip",
+    "sha256": "bea40fcbe9fe70bef14f6836d869396ddbcb35ce7cd4a3a43e5c8d899373ab82",
+    "report_sha256": "d575c52aee4ca52dd45933ed4b8924d7136963c52b9fdf7b41a331eb0a6ba932",
+    "research_kind": "derinleştirme",
+    "id": "ayirt-edici-extended-family",
+    "research_area": "learning",
+    "title": "Geniş hipotez uzayı aile dışındaki işlemleri öğrenmeyi sağladı",
+    "summary": "Hazır aileye kapanan öğrenici dış kuralı tam olarak üretemedi; karışım önselli geniş tablo araması bu sınırı büyük ölçüde aştı.",
+    "evidence": "İki outside koşulu, bütçe 24: mix-eig 753/768 (%98,05), family-active 512/768 (%66,67). Eşleştirilmiş tohum-kümeli bootstrap 10.000, yüzde puan fark +31,38; %95 GA [30,21;32,42], düzeltmesiz. Tam eşleme sınavı gözlenmiş hücreleri de içerir.",
+    "limitation": "64 bağımsız tohum × dört ilişkili koşul. Dört durum, altı kelime, altı hazır aile kuralı ve 256 tam tablo adayı verilmiştir. Rol/durum indisleri açık, kompozisyon sırası hazır. Gürültü uniform replacement ve aday oranlar verilmiş. Eşit gözlem maliyeti, farklı sorgu sayısı ve işlem maliyeti. Doğal Türkçe veya kendiliğinden kural icadı kanıtı değil. 8.960 kontrol noktasında tahmin, gözlem, maliyet ve metrikler kaynak paket validate fonksiyonuyla tekrar hesaplandı."
+  },
+  {
+    "status": "measured",
+    "experiment": "Ayırt Edici Deney",
+    "source": "orman-ayirt-edici-deney.json.zip",
+    "sha256": "bea40fcbe9fe70bef14f6836d869396ddbcb35ce7cd4a3a43e5c8d899373ab82",
+    "report_sha256": "d575c52aee4ca52dd45933ed4b8924d7136963c52b9fdf7b41a331eb0a6ba932",
+    "research_kind": "derinleştirme",
+    "id": "ayirt-edici-access-limit",
+    "research_area": "uncertainty",
+    "title": "Ayırt edici duruma erişim, gizli istisnaları öğrenmede belirleyici",
+    "summary": "İlk üç durum aynı sonucu verdiğinde dördüncü durumu sorgulama imkanı olmayan öğrenici yeni istisnayı çözemez.",
+    "evidence": "Outside-hidden bütçe 16: mix-eig dördüncü durum 362/384 (%94,27), mix-eig-limited 256/384 (%66,67). Tohum-kümeli bootstrap 10.000, fark +27,60 puan, %95 GA [25,26;29,69]. Bütçe 24 kısıtlı kolda güven ≥0,9 olan 1536 tahminin 1408’i doğru (%91,67); erişimli kolda 1510/1511 (%99,93).",
+    "limitation": "64 bağımsız tohum × dört ilişkili koşul. Dört durum, altı kelime, altı hazır aile kuralı ve 256 tam tablo adayı verilmiştir. Rol/durum indisleri açık, kompozisyon sırası hazır. Gürültü uniform replacement ve aday oranlar verilmiş. Eşit gözlem maliyeti, farklı sorgu sayısı ve işlem maliyeti. Doğal Türkçe veya kendiliğinden kural icadı kanıtı değil. 8.960 kontrol noktasında tahmin, gözlem, maliyet ve metrikler kaynak paket validate fonksiyonuyla tekrar hesaplandı. Kısıtlı kolda 3. indeks hiç sorgulanamaz; güven seçimi farklı kapsama sahiptir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Ayırt Edici Deney",
+    "source": "orman-ayirt-edici-deney.json.zip",
+    "sha256": "bea40fcbe9fe70bef14f6836d869396ddbcb35ce7cd4a3a43e5c8d899373ab82",
+    "report_sha256": "d575c52aee4ca52dd45933ed4b8924d7136963c52b9fdf7b41a331eb0a6ba932",
+    "research_kind": "derinleştirme",
+    "id": "ayirt-edici-eig-cost",
+    "research_area": "curiosity",
+    "title": "Eşit maliyette kural bilgisine yönelik aktif sorgu erken öğrenmeyi hızlandırdı",
+    "summary": "Tahmin entropisinin ötesinde kural hakkında bilgi kazancını gözeten seçim, rastgele sorguya göre erken bütçede daha başarılı.",
+    "evidence": "Dört koşul bütçe 8: mix-eig 1303/1536 (%84,83), mix-passive 1162/1536 (%75,65); +9,18 puan, 10.000 eşleştirilmiş tohum-kümeli bootstrap %95 GA [7,10;11,20]. Entropi kontrolü 1273/1536 (%82,88). Entropiye üstünlük için ayrı birincil test yok.",
+    "limitation": "64 bağımsız tohum × dört ilişkili koşul. Dört durum, altı kelime, altı hazır aile kuralı ve 256 tam tablo adayı verilmiştir. Rol/durum indisleri açık, kompozisyon sırası hazır. Gürültü uniform replacement ve aday oranlar verilmiş. Eşit gözlem maliyeti, farklı sorgu sayısı ve işlem maliyeti. Doğal Türkçe veya kendiliğinden kural icadı kanıtı değil. 8.960 kontrol noktasında tahmin, gözlem, maliyet ve metrikler kaynak paket validate fonksiyonuyla tekrar hesaplandı. Karşılıklı bilgi, belirtilmiş gürültü modelinde eşleme hakkındaki bilgiyi hedefler. Sonuç aynı üreticinin dört koşuluna aittir."
+  }
+]

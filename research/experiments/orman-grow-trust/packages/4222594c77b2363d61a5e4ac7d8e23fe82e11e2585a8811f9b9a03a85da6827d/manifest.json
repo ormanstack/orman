@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Güven Operasyonu · Grow Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-trust/packages/4222594c77b2363d61a5e4ac7d8e23fe82e11e2585a8811f9b9a03a85da6827d/part-0001.zip",
+      "sha256": "4222594c77b2363d61a5e4ac7d8e23fe82e11e2585a8811f9b9a03a85da6827d",
+      "size": 39206
+    }
+  ],
+  "schema": 1,
+  "sha256": "4222594c77b2363d61a5e4ac7d8e23fe82e11e2585a8811f9b9a03a85da6827d",
+  "size": 39206
+}

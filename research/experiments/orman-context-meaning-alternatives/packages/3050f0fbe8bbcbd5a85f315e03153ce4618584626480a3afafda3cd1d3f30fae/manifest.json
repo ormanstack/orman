@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anlamın Alternatifleri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-alternatives/packages/3050f0fbe8bbcbd5a85f315e03153ce4618584626480a3afafda3cd1d3f30fae/part-0001.zip",
+      "sha256": "3050f0fbe8bbcbd5a85f315e03153ce4618584626480a3afafda3cd1d3f30fae",
+      "size": 280652
+    }
+  ],
+  "schema": 1,
+  "sha256": "3050f0fbe8bbcbd5a85f315e03153ce4618584626480a3afafda3cd1d3f30fae",
+  "size": 280652
+}

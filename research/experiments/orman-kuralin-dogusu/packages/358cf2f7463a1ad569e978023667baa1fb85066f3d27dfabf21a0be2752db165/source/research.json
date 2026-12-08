@@ -1,0 +1,55 @@
+{
+  "title": "Kuralın Doğuşu",
+  "question": "Bildiği kurallar yetmediğinde yeni bir kural oluşturabilir mi?",
+  "experiment": "64 tohum × beş dünya; altı yöntem, eşit sorgu bütçesi ve ayrı test kombinasyonları.",
+  "next": "Kural genişlemesinin yararını ve gereksiz büyümeyi ayır.",
+  "runners": [
+    {
+      "method": "linear",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "quadratic",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "cubic",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "cubic-noisy",
+      "guided": true,
+      "expected": 64
+    },
+    {
+      "method": "hidden-random",
+      "guided": true,
+      "expected": 64
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "generalization",
+    "metrics": [
+      {
+        "id": "generalization",
+        "label": "Yeni kombinasyon"
+      },
+      {
+        "id": "exact",
+        "label": "Eksiksiz sınav"
+      },
+      {
+        "id": "confidence",
+        "label": "Güvenli tahmin"
+      },
+      {
+        "id": "expansion",
+        "label": "Kural genişlemesi"
+      }
+    ]
+  }
+}

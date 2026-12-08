@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "kuralin-kesfi-1",
+  "label": "Kuralın Keşfi",
+  "entrypoint": "run.py",
+  "report": "orman-kuralin-kesfi.json",
+  "steps": 2,
+  "total": 1280
+}

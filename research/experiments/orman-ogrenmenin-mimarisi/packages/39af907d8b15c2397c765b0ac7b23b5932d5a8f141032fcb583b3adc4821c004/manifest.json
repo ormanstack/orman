@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Geniş Vardiya · Öğrenmenin Mimarisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-mimarisi/packages/39af907d8b15c2397c765b0ac7b23b5932d5a8f141032fcb583b3adc4821c004/part-0001.zip",
+      "sha256": "39af907d8b15c2397c765b0ac7b23b5932d5a8f141032fcb583b3adc4821c004",
+      "size": 17397
+    }
+  ],
+  "schema": 1,
+  "sha256": "39af907d8b15c2397c765b0ac7b23b5932d5a8f141032fcb583b3adc4821c004",
+  "size": 17397
+}

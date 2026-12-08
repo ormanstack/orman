@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Yaşayan Türkçe · Öğrenmenin Basamakları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-learning-ladder/packages/34bdbc7ce5eb2b34858145e38dbef0d179cfb7f93e4165046f46c9e904dd1dc9/part-0001.zip",
+      "sha256": "34bdbc7ce5eb2b34858145e38dbef0d179cfb7f93e4165046f46c9e904dd1dc9",
+      "size": 61537
+    }
+  ],
+  "schema": 1,
+  "sha256": "34bdbc7ce5eb2b34858145e38dbef0d179cfb7f93e4165046f46c9e904dd1dc9",
+  "size": 61537
+}

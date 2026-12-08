@@ -1,0 +1,6 @@
+{
+  "title": "Gece Vardiyası I — Türkçenin Şifresi · Kısa Kontrol",
+  "question": "Türkçe ekler kim, kimi, kime ilişkisini öğretebilir mi? Yeni kelimelerde ve sözcük dizilimlerinde de işe yarıyor mu?",
+  "experiment": "Harf, BPE, ek sınırı ve hazır ek bilgisi; karışık/kademeli ders ve iki farklı karar başlığı karşılaştırılıyor. Aynı sayıda ders, ayrı yeni kök ve dizilim sınavları. Ek sınırı ve hazır bilgi kolları özel teşhis kontrolüdür.",
+  "next": "Kısa kontrol başarılıysa tam araştırmayı başlat."
+}

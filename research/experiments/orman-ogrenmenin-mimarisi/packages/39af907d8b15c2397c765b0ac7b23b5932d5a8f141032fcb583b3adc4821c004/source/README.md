@@ -1,0 +1,18 @@
+# Geniş Vardiya · Öğrenmenin Mimarisi
+
+Orman 0.9.37 / Lab API 1. Python + NumPy; internet, MLX, yeni bağımlılık, Brain veya Collect erişimi yok. Çalışma süresi sınırı yok. Tam eğitim/deney Mac üzerinde çalışır. Bu paket yeni bir dil modeli değildir.
+
+## Araştırma planı
+
+- **Anlam ve aktarım (512 dünya)**: 128 tohum × dört hata senaryosu. Altı yapay sözcüğün nesne/eylem rolünü ve üç durumlu cihazların dönüşümünü öğren. Dört kontrol: bağımsız çiftler, dar banka, geniş banka, aktif geniş banka. 48 destek, 44 ayrı audit gözlemi; hiç görülmemiş çiftler ve iki/üç komut birleşimleri. Ardından aynı öğrenicinin posteriorundan yeni bağlama dört farklı aktarım politikası; 32 aynı yeni gözlem; eski bağlamı kopya üzerinde koru. İlişkili/ilgisiz eşleme senaryoların içinde çaprazlanır. Aday fonksiyon tablosu ve geçersiz yanıt işareti hazırdır; rol etiketi hazır değildir. Bağlam etiketi hazırdır. Final etiketleri öğreniciye verilmez. Audit maliyeti destekten ayrı, aynı bütçe. 
+- **Kaynağın güveni (384 dünya)**: 96 tohum × dört senaryo. Altı politika; biri gerçek kaynak güvenini bilen ayrı oracle referansı. 16 gerçek etiketi bilinen kalibrasyon girdisi × 3 kaynak (48 kaynak gözlemi); 48 yeni sorgu. Birbirinden kopyalanan hata, çoğunlukla yanlış kaynak ve kalibrasyon sonrası güven değişimi. Eşit maliyetle final doğru, Brier ve yanlış güven. Hipotez bankası hazır; kopyalanma adayı olan iki kaynak önceden belirtilir.
+- **Hızlı öğrenme (864 dünya)**: 24 tohum × 3 temsil boyutu × 3 benzerlik düzeyi × 2 gürültü × 2 görev ilişkisi. Delta, ham Hebb toplamı, ridge, en yakın örnek; paylaşılan/ayrı hafıza. 32+32 destek; görülmemiş ikili atom birleşimleri. Sıfırdan metaeğitim yok, sabit girdi temsili. İşaret doğruluğu ve normalleştirilmiş karesel hata birlikte, örnek silme, saklama maliyeti. Ayrı bellek daha büyük ve görev kimliği hazır; sonuçlar aynı bellek bütçesi iddiası değildir.
+
+Aileler arasında puanlar toplanmaz. Her koşunun yönteme özgü checkpoint sayısı farklı; raporun config ve runs alanı asıl kaynaktır. Tam kapsam: 512×(4×5+4×5)=20.480 anlam/aktarım checkpoint; 384×6×5=11.520 kaynak checkpoint; 864×6×10=51.840 hızlı öğrenme checkpoint; toplam 83.840 checkpoint (ek eski bağlam tekrar ölçümü hariç). Her checkpoint birden çok metrik içerir.
+
+## Rapor / denetim
+Her koşuda tam ham ölçümler bellekte validate edilir, ara checkpoint sayısal özetler saklanır; son checkpoint tahminleri ve güvenleri korunur. Hızlı öğrenme sürekli tahminleri kayıpsız little-endian float64 zlib+base64 ile kodlanır: `np.frombuffer(zlib.decompress(base64.b64decode(record['data'])), dtype='<f8').reshape(record['shape'])`. Tohum, senaryo, sorgu geçmişi, final etiketleri, ham ölçüm digest'i ve kaynak paketi tekrar üretmeye yeter (farklı NumPy/BLAS sürümlerinde bit-düzeyinde eşitlik garanti değildir). Nihai rapor sıkıştırılmadan önce büyük olabilir; düzenli atomik kayıt yapılır. Canlı metrikler yalnız tamamlanan koşulara aittir; "Yeni sınav" ve "Eski bilgi" ilgili aileye özgü, karşılaştırmalı birleşik puan değildir. Uygulanmayan metrikler boş kalır. Yüksek güvenli yanlışlar paydası seçili cevaplar; sıfır seçili ise gösterilmez. 
+
+Sonuç analizi: aile bazında eşleştirilmiş seed blokları; senaryo bazında fark ve güven aralığı; final performans, önce/sonra tutma ve risk/kapsam, kaynak maliyeti, bellek ve süre. Belirli bir modeli kazanmış ilan etmek için önceden sabit bir yüzde eşiği yok. Gerçek Türkçe veri, farklı görev aileleri ve mimari eşit maliyet karşılaştırmaları sonraki aşama.
+
+`python -B run.py --self-test` 11 küçük dünya ile teknik kontrol. Orman Import → Start tam planı çalıştırır. `discoveries.json` önceki tamamlanan Merakın Zamanı raporundan üç ölçülmüş bulgu taşır; yeni çalışmadan önceden sonuç içermez.

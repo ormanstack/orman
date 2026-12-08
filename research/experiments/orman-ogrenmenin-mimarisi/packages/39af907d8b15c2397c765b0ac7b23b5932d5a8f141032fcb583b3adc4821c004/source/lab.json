@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "ogrenmenin-mimarisi-1",
+  "label": "Geniş Vardiya · Öğrenmenin Mimarisi",
+  "entrypoint": "run.py",
+  "report": "orman-ogrenmenin-mimarisi.json",
+  "steps": 6,
+  "total": 1760
+}

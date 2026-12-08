@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "gece-vardiyasi-01-smoke",
+  "label": "Gece Vardiyası I — Türkçenin Şifresi · Kısa Kontrol",
+  "report": "orman-gece-vardiyasi-01-smoke.json",
+  "steps": 10,
+  "total": 16
+}

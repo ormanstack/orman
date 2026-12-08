@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "combine_workshop_run.py",
+  "id": "combine-workshop-1",
+  "label": "Bilgileri Birleştirme Çalıştayı · Smoke",
+  "report": "orman-combine-workshop.json",
+  "steps": 1000,
+  "total": 6
+}

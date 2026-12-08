@@ -1,0 +1,48 @@
+{
+  "title": "Eklerin Sırrı — Yerini Unut · Kısa kontrol",
+  "question": "Yeni kelimelerde eklerin görevini anlamak için kelimenin cümledeki yerini unutmak işe yarar mı?",
+  "experiment": "Harf ve BPE ile dört dikkat/konum biçimi karşılaştırılıyor. Aynı dersler, yeni kökler ve yeni dizilimler. Kelime sınırı biliniyor, ek anlamı hazır verilmiyor.",
+  "next": "Yeni köklere aktarımı ve güçlü basit kontrolü karşılaştır; yerel öğrenmenin sınırlarını belirle.",
+  "runners": [
+    {
+      "method": "Harf / Cümle / Genel konum",
+      "guided": false,
+      "expected": 1
+    },
+    {
+      "method": "Harf / Cümle / Kelime içi konum",
+      "guided": false,
+      "expected": 1
+    },
+    {
+      "method": "Harf / Kelime / Genel konum",
+      "guided": false,
+      "expected": 1
+    },
+    {
+      "method": "Harf / Kelime / Kelime içi konum",
+      "guided": false,
+      "expected": 1
+    },
+    {
+      "method": "BPE / Cümle / Genel konum",
+      "guided": false,
+      "expected": 1
+    },
+    {
+      "method": "BPE / Cümle / Kelime içi konum",
+      "guided": false,
+      "expected": 1
+    },
+    {
+      "method": "BPE / Kelime / Genel konum",
+      "guided": false,
+      "expected": 1
+    },
+    {
+      "method": "BPE / Kelime / Kelime içi konum",
+      "guided": false,
+      "expected": 1
+    }
+  ]
+}

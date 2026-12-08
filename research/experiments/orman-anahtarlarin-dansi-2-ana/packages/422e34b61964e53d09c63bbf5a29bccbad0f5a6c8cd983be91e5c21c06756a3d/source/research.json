@@ -1,0 +1,33 @@
+{
+  "title": "Anahtarların Dansı II — İkinci Şans / Kapanış",
+  "question": "Eski kuralı öğrenen çekirdek, değişen kuralı daha iyi öğreniyor mu ve önceki beceriyi koruyabiliyor mu?",
+  "experiment": "Beş koşul, dört başlangıç. 1500 adım kaynak eğitimi, 400 adım yeni görev. Tek kullanım ön eğitiminin birebir kopyaları donuk ve serbest olarak yarışır. Bağımsız yeni final ve eski kuralın yanlış olduğu alt küme ayrı ölçülür.",
+  "next": "Eşlenmiş başlangıç farklarını ve eski görev korumasını değerlendir. Sembolik araştırmayı kapatıp Türkçe araç seçimi ve argüman bağlamaya geç.",
+  "runners": [
+    {
+      "method": "Sıfırdan / Serbest",
+      "guided": false,
+      "expected": 4
+    },
+    {
+      "method": "Sıfırdan / Donuk",
+      "guided": false,
+      "expected": 4
+    },
+    {
+      "method": "Tek kullanım / Donuk",
+      "guided": false,
+      "expected": 4
+    },
+    {
+      "method": "Tek kullanım / Serbest",
+      "guided": false,
+      "expected": 4
+    },
+    {
+      "method": "Çift kullanım / Donuk",
+      "guided": false,
+      "expected": 4
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "unutmayan-beyin-smoke",
+  "label": "Unutmayan Beyin — İkinci Alet",
+  "report": "orman-unutmayan-beyin-smoke.json",
+  "steps": 1000,
+  "total": 4
+}

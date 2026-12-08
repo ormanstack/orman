@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kuralın Doğuşu",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kuralin-dogusu/packages/358cf2f7463a1ad569e978023667baa1fb85066f3d27dfabf21a0be2752db165/part-0001.zip",
+      "sha256": "358cf2f7463a1ad569e978023667baa1fb85066f3d27dfabf21a0be2752db165",
+      "size": 8335
+    }
+  ],
+  "schema": 1,
+  "sha256": "358cf2f7463a1ad569e978023667baa1fb85066f3d27dfabf21a0be2752db165",
+  "size": 8335
+}

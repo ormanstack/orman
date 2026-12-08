@@ -1,0 +1,333 @@
+{
+  "title": "Öğrenmenin Basamakları",
+  "question": "Optimizasyon, rol bağlama, istisna, unutma, önceki bilgi ve kabul ayrı ayrı ne kadar başarılı?",
+  "experiment": "Yedi bağımsız blok; genel MLP, öğrenilebilir dikkat, farklı optimizasyon ve eğitim bütçeleri. 200 bağımsız sentetik kabul dünyası.",
+  "next": "Blokları ayrı yorumla. Başarı veya başarısızlık başka bloklara otomatik model aktarımı yapmaz. Gerçek Türkçe ve kaynak güveni kanıtı değil.",
+  "runners": [
+    {
+      "method": "01 Optimizasyon · xor · oracle / 32 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · xor · oracle / 32 / sgd / full / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · xor · oracle / 32 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · xor · oracle / 32 / adam / full / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · xor · oracle / 128 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · xor · oracle / 128 / sgd / full / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · xor · oracle / 128 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · xor · oracle / 128 / adam / full / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · gate · oracle / 32 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · gate · oracle / 32 / sgd / full / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · gate · oracle / 32 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · gate · oracle / 32 / adam / full / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · gate · oracle / 128 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · gate · oracle / 128 / sgd / full / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · gate · oracle / 128 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "01 Optimizasyon · gate · oracle / 128 / adam / full / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · xor · oracle / 64 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · xor · oracle / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · xor · learned / 64 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · xor · learned / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · xor · bag / 64 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · xor · bag / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · gate · oracle / 64 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · gate · oracle / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · gate · learned / 64 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · gate · learned / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · gate · bag / 64 / sgd / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "02 Rol bağlama · gate · bag / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "03 İstisna · xor · oracle / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "03 İstisna · xor · oracle / 64 / adam / held / 8 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "03 İstisna · xor · learned / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "03 İstisna · xor · learned / 64 / adam / held / 8 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "03 İstisna · gate · oracle / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "03 İstisna · gate · oracle / 64 / adam / held / 8 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "03 İstisna · gate · learned / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "03 İstisna · gate · learned / 64 / adam / held / 8 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · xor · oracle / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · xor · oracle / 64 / adam / held / 0 / seq",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · xor · oracle / 64 / adam / held / 0 / replay",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · xor · oracle / 64 / adam / held / 0 / extra",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · xor · learned / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · xor · learned / 64 / adam / held / 0 / seq",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · xor · learned / 64 / adam / held / 0 / replay",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · xor · learned / 64 / adam / held / 0 / extra",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · gate · oracle / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · gate · oracle / 64 / adam / held / 0 / seq",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · gate · oracle / 64 / adam / held / 0 / replay",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · gate · oracle / 64 / adam / held / 0 / extra",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · gate · learned / 64 / adam / held / 0 / joint",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · gate · learned / 64 / adam / held / 0 / seq",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · gate · learned / 64 / adam / held / 0 / replay",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "04 Süreklilik · gate · learned / 64 / adam / held / 0 / extra",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "05 Uzun optimizasyon · xor · oracle / 64 / adam / held / 0 / joint",
+      "expected": 4,
+      "guided": false
+    },
+    {
+      "method": "05 Uzun optimizasyon · xor · learned / 64 / adam / held / 0 / joint",
+      "expected": 4,
+      "guided": false
+    },
+    {
+      "method": "05 Uzun optimizasyon · gate · oracle / 64 / adam / held / 0 / joint",
+      "expected": 4,
+      "guided": false
+    },
+    {
+      "method": "05 Uzun optimizasyon · gate · learned / 64 / adam / held / 0 / joint",
+      "expected": 4,
+      "guided": false
+    },
+    {
+      "method": "06 Önceki bilginin katkısı · xor · oracle / 64 / adam / trained",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "06 Önceki bilginin katkısı · xor · oracle / 64 / adam / shuffled",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "06 Önceki bilginin katkısı · xor · oracle / 64 / adam / random",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "06 Önceki bilginin katkısı · xor · oracle / 64 / adam / full",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "06 Önceki bilginin katkısı · gate · oracle / 64 / adam / trained",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "06 Önceki bilginin katkısı · gate · oracle / 64 / adam / shuffled",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "06 Önceki bilginin katkısı · gate · oracle / 64 / adam / random",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "06 Önceki bilginin katkısı · gate · oracle / 64 / adam / full",
+      "expected": 12,
+      "guided": false
+    },
+    {
+      "method": "07 Kabul kalibrasyonu",
+      "expected": 200,
+      "guided": false
+    }
+  ]
+}

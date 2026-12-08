@@ -1,0 +1,13 @@
+{
+  "title": "Anlamın Alternatifleri",
+  "question": "Uyarma ve bastırmayı ayırmak ve küçük dünyalarda dışlama eğitimi genellemeyi iyileştirir mi?",
+  "hypothesis": "Bağımsız iki kanal ve daha az ilgisiz aday, ayrı veya ortak yarar sağlayabilir.",
+  "controls": [
+    "A: tek kanal, mevcut dünya",
+    "D: çift kanal, mevcut dünya",
+    "S: tek kanal, küçük dünya",
+    "DS: çift kanal, küçük dünya"
+  ],
+  "primary": "exclude 1/2/3/5/9, compact_exclude, minimal_focus, fresh, new_words, oracle and F1",
+  "limitations": "3 seeds, equal presentation budget; small arm removes distractors from half of synthetic training worlds, not a pure cardinality change. No explicit channel supervision. Natural exams reused. No property exclusion or null inference."
+}

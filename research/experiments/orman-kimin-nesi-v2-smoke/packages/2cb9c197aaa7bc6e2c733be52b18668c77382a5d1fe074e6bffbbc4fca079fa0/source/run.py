@@ -1,0 +1,103 @@
+import argparse,collections,hashlib,json,os,tempfile,time
+from pathlib import Path
+import numpy as np
+from bank import build,validate,AXES,LABELS
+HERE=Path(__file__).parent
+ARMS={'global':'Uzak Göz','hybrid':'Çift Göz','pointer':'Bağ Avcısı'}
+ALPHABET=" abcçdefgğhıijklmnoöprsştuüvyz.,?!âîûqwx'"; VOC={c:i+2 for i,c in enumerate(ALPHABET)}; CONTEXT=128
+
+def encode(rows):
+ x=np.zeros((len(rows),CONTEXT),np.int32);word=x.copy();pos=x.copy();target=x.copy();candidates=np.zeros((len(rows),2,CONTEXT),np.int32);y=np.array([r['label'] for r in rows],np.int32)
+ for i,r in enumerate(rows):
+  wi=0;pi=0
+  assert len(r['text'])<=CONTEXT
+  for j,c in enumerate(r['text']):
+   assert c in VOC,c
+   if c==' ':wi+=1;pi=0;continue
+   # Spaces remain masked. Target punctuation is not in target, and is isolated from its word.
+   if c in '.,?!':word[i,j]=wi+40;pos[i,j]=0
+   else:word[i,j]=wi;pos[i,j]=pi;pi+=1
+   x[i,j]=VOC[c];target[i,j]=int(r['start']<=j<r['end'])
+  for k,(p,c) in enumerate(zip(r['candidate_starts'],r['candidates'])):candidates[i,k,p:p+len(c)]=1
+ return x,word,pos,target,candidates,y
+
+def score(rows,pred):
+ buckets=collections.defaultdict(list)
+ for i,r in enumerate(rows):
+  for k in ('all','axis:'+r['axis'],'family:'+r['family']):buckets[k].append(i)
+ gs={}
+ for k,ids in buckets.items():
+  g=collections.defaultdict(list)
+  for i in ids:g[rows[i]['group']].append(i)
+  ok=lambda i:int(pred[i])==rows[i]['label'];gs[k]={'exact':sum(ok(i) for i in ids),'total':len(ids),'pair_correct':sum(all(ok(i) for i in v) for v in g.values()),'pair_total':len(g)}
+ axes=[gs['axis:'+a] for a in AXES if 'axis:'+a in gs];macro=float(np.mean([g['pair_correct']/g['pair_total'] for g in axes])) if axes else None
+ return {'groups':gs,'macro_pair_accuracy':macro,'label_accuracy':{LABELS[k]:{'correct':sum(int(pred[i])==k for i,r in enumerate(rows) if r['label']==k),'total':sum(r['label']==k for r in rows)} for k in range(len(LABELS))}}
+
+def baseline(train,rows):
+ # Nearest candidate, and train-only multinomial char ngram classifier.
+ def feats(s):return collections.Counter(s[i:i+n] for n in (1,2,3,4) for i in range(len(s)-n+1))
+ vocab=set();counts=[collections.Counter() for _ in LABELS];prior=np.zeros(len(LABELS))
+ for r in train:
+  f=feats(r['text']);vocab.update(f);counts[r['label']].update(f);prior[r['label']]+=1
+ totals=[sum(c.values())+len(vocab) for c in counts];pred=[];near=[]
+ for r in rows:
+  f=feats(r['text']);pred.append(max(range(len(LABELS)),key=lambda k:np.log(prior[k])+sum(n*np.log((counts[k][w]+1)/totals[k]) for w,n in f.items() if w in vocab)));near.append(min(range(2),key=lambda k:abs(r['start']-r['candidate_starts'][k])))
+ # Train-only positional features; no word identity or grammatical tags.
+ def posfeat(r):
+  p=r['start']; a,b=r['candidate_starts']; words=r['text'].split(); pre=r['text'][:p].split(); between=r['text'][a:b].split(); after=r['text'][b:p].split() if p>b else []
+  return [str(len(pre)),str(len(words)),str(p>b),str(len(between)),str(len(after)),str(pre[-1].endswith(',')),str(',' in r['text']),str(r['text'][:p].count(',')),str(r['text'][a:b].count(',')),str(r['text'][b:p].count(',') if p>b else 0)]
+ def learn(feat):
+  cc=[collections.Counter() for _ in LABELS]; vv=set();tot=[0]*len(LABELS)
+  for r in train:
+   f=[(i,v) for i,v in enumerate(feat(r))];cc[r['label']].update(f);vv.update(f);tot[r['label']]+=1
+  return [max(range(len(LABELS)),key=lambda k:sum(np.log((cc[k][(i,v)]+1)/(tot[k]+len(vv))) for i,v in enumerate(feat(r)))) for r in rows]
+ old=[next((k for k,c in enumerate(r['candidates']) if r['text'][:r['start']].split()[-1].rstrip(',')==c),0) for r in rows]
+ # A simple surface closure heuristic, not a gold parser: genitive immediately followed by a location-form word.
+ def closure(r):
+  open_=[]
+  for k,(p,c) in enumerate(zip(r['candidate_starts'],r['candidates'])):
+   tail=r['text'][p+len(c):].lstrip(', ').split(); nxt=tail[0].rstrip(',') if tail else ''
+   if not nxt.endswith(('ında','inde','unda','ünde','ındaki','indeki','undaki','ündeki','ının','inin','unun','ünün','ına','ine','una','üne')) or nxt==r['target']:open_.append(k)
+  return open_[0] if len(open_)==1 else 2
+ return {'sentence_ngram':score(rows,pred),'nearest':score(rows,near),'old_shortcut':score(rows,old),'position_only':score(rows,learn(posfeat)),'surface_closure':score(rows,[closure(r) for r in rows])}
+def emit(k,**v):print(k+' '+json.dumps(v,ensure_ascii=False),flush=True)
+def save(path,obj):
+ path=Path(path);path.parent.mkdir(parents=True,exist_ok=True);fd,tmp=tempfile.mkstemp(dir=path.parent)
+ try:
+  with os.fdopen(fd,'w') as f:json.dump(obj,f,ensure_ascii=False,allow_nan=False,separators=(',',':'))
+  os.replace(tmp,path)
+ finally:
+  if os.path.exists(tmp):os.unlink(tmp)
+
+def main():
+ p=argparse.ArgumentParser();p.add_argument('model',nargs='?',default='fresh');p.add_argument('--steps',type=int,required=True);p.add_argument('--output',required=True);a=p.parse_args();cfg=json.loads((HERE/'config.json').read_text());assert a.steps==cfg['steps'];b=build();meta=validate(b);assert meta==json.loads((HERE/'bank-lock.json').read_text());enc={k:encode(v) for k,v in b.items()};batch=32
+ import mlx.core as mx
+ import mlx.nn as nn
+ import mlx.optimizers as opt
+ from model import Model,signature
+ mx.set_default_device(mx.gpu)
+ def evaluate(m,split,mode):
+  pred=[]
+  for i in range(0,len(b[split]),64):
+   x,w,p,t,c,y=map(mx.array,[z[i:i+64] for z in enc[split]]);v=mx.argmax(m(x,w,p,t,c,mode),axis=-1);mx.eval(v);pred.extend(np.asarray(v).tolist())
+  s=score(b[split],pred);s['predictions']=pred;return s
+ start=time.monotonic();total=len(cfg['seeds'])*len(ARMS);report={'state':'running','version':'kimin-nesi-02','display_name':'Kimin Nesi? — Bağ Avcısı II','config':cfg,'bank_validation':meta,'device':str(mx.default_device()),'batch_size':batch,'labels':LABELS,'primary':'Equal axis macro, all members of each counterfactual group correct (3). pair fields are compatibility aliases for groups.','language_review':'Direct overt grammatical possessor, or absent. Target and two candidate spans supplied equally. Revised templates pending independent language audit. Not semantic owner/coreference. Both heads instantiated; fixed active 4739 vs shared active 4753 parameters including learned null.','baseline_dev':baseline(b['train'],b['dev']),'runs':[]};save(a.output,report);finals=[]
+ for seed in cfg['seeds']:
+  rng=np.random.default_rng(seed);order=np.concatenate([rng.permutation(len(b['train'])) for _ in range((a.steps*batch+len(b['train'])-1)//len(b['train']))])[:a.steps*batch].reshape(a.steps,batch);oh=hashlib.sha256(order.astype('<i4').tobytes()).hexdigest();initial=None
+  for mode in ARMS:
+   arm=ARMS[mode];emit('LAB_RUN',index=len(report['runs'])+1,total=total,arm=arm,seed=seed);emit('LAB_ELI5',text=arm+' hedef nesneyi doğru tamlayana bağlamayı öğreniyor.');mx.random.seed(seed);m=Model(max(VOC.values())+1,CONTEXT);n,h=signature(m);assert initial in (None,h);initial=h;optimizer=opt.AdamW(learning_rate=.001,weight_decay=.01)
+   def loss(m,x,w,p,t,c,y):return nn.losses.cross_entropy(m(x,w,p,t,c,mode),y,reduction='mean')
+   grad=nn.value_and_grad(m,loss);hist=[]
+   def check(step):
+    dev=evaluate(m,'dev',mode);train=evaluate(m,'train',mode);hist.append({'step':step,'macro_pair_accuracy':dev['macro_pair_accuracy'],'groups':dev['groups'],'train_groups':train['groups']});g=dev['groups']['all'];emit('LAB_PROGRESS',step=step,steps=a.steps,transfer_correct=g['pair_correct'],transfer_total=g['pair_total']);return dev,train
+   dev,tr=check(0)
+   for step,ids in enumerate(order,1):
+    v,g=grad(m,*map(mx.array,[z[ids] for z in enc['train']]));optimizer.update(m,g);mx.eval(m.parameters(),optimizer.state,v)
+    if not np.isfinite(float(v)):raise FloatingPointError('nonfinite loss')
+    if step in cfg['checkpoints']:dev,tr=check(step)
+    elif step%50==0:emit('LAB_PROGRESS',step=step,steps=a.steps,loss=float(v))
+   finals.append(evaluate(m,'test',mode));report['runs'].append({'arm':arm,'mode':mode,'seed':seed,'parameters':n,'initial_hash':h,'order_hash':oh,'examples_seen':a.steps*batch,'history':hist,'tests':{'validation':dev,'training':tr}});save(a.output,report)
+   del m,optimizer,grad
+ for r,f in zip(report['runs'],finals):r['final']=f
+ report['baseline_final']=baseline(b['train'],b['test']);report['aggregate']={arm:{'final_macro':float(np.mean([r['final']['macro_pair_accuracy'] for r in report['runs'] if r['arm']==arm])),'final_seed_scores':[r['final']['macro_pair_accuracy'] for r in report['runs'] if r['arm']==arm]} for arm in ARMS.values()};report.update(state='complete',seconds=time.monotonic()-start);save(a.output,report)
+if __name__=='__main__':main()

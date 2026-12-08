@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "grow-trust-1",
+  "label": "Güven Operasyonu · Grow Smoke",
+  "entrypoint": "trust_run.py",
+  "report": "orman-grow-trust.json",
+  "steps": 120,
+  "total": 25
+}

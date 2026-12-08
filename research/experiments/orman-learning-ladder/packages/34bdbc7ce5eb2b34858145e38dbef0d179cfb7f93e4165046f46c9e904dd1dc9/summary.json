@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "learning-ladder-1",
+  "label": "Yaşayan Türkçe · Öğrenmenin Basamakları",
+  "report": "orman-learning-ladder.json",
+  "steps": 14400,
+  "total": 936
+}

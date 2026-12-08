@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "kuralin-dogusu-1",
+  "label": "Kuralın Doğuşu",
+  "report": "orman-kuralin-dogusu.json",
+  "steps": 6,
+  "total": 320
+}

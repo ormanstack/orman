@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Türkçeye Köprü — Bağlamın Sınavı",
+    "source": "orman-turkceye-kopru.json.zip",
+    "sha256": "3c558bfd580d2071423da6b59c4ca8dd244163d4461c4c14714a2bdf05ba2b18",
+    "report_sha256": "76e04edea066d2020bf710593489ac57f39986947841a1c0e3ff364e3788bff6",
+    "research_kind": "derinleştirme",
+    "limitation": "64 yapay dünya (32 eşleştirilmiş seed × iki ilişki türü); dört önceden tanımlı bağlam alanı, 64 açık etiketli yardımcı cümle, 16 temiz hedef etiketi. Tek yazarın şablonları, yeni anlatım bankası eğitim dışında; eşit hedef bütçesi fakat ham kontrol yardımcı etiketleri almıyor. Sabit 50/50 prior, kalibre edilmemiş ridge skorları ve bağımsız alan varsayımı. 2304 checkpoint tahmin ve güven sayıları tekrar hesaplandı. GA için 10000 eşleştirilmiş seed bootstrap; çoklu karşılaştırma düzeltmesi yok.",
+    "id": "turkceye-kopru-grounding",
+    "research_area": "learning",
+    "title": "Yeni anlatımlarda dört alanın birlikte çıkarımı düştü",
+    "summary": "Bilinen ifade bankasında tam alan çıkarımı başarılı; yeni ifade bankasında ciddi düşüş.",
+    "evidence": "Bilinen bankada 2048/2048 (%100), yeni bankada 420/2048 (%20,508) dört alanın tamamı doğru. Bit düzeyi bilinen 8192/8192, yeni 5326/8192 (%65,015). Aynı anlamsal durumlar iki bankada sınandı."
+  },
+  {
+    "status": "measured",
+    "experiment": "Türkçeye Köprü — Bağlamın Sınavı",
+    "source": "orman-turkceye-kopru.json.zip",
+    "sha256": "3c558bfd580d2071423da6b59c4ca8dd244163d4461c4c14714a2bdf05ba2b18",
+    "report_sha256": "76e04edea066d2020bf710593489ac57f39986947841a1c0e3ff364e3788bff6",
+    "research_kind": "derinleştirme",
+    "limitation": "64 yapay dünya (32 eşleştirilmiş seed × iki ilişki türü); dört önceden tanımlı bağlam alanı, 64 açık etiketli yardımcı cümle, 16 temiz hedef etiketi. Tek yazarın şablonları, yeni anlatım bankası eğitim dışında; eşit hedef bütçesi fakat ham kontrol yardımcı etiketleri almıyor. Sabit 50/50 prior, kalibre edilmemiş ridge skorları ve bağımsız alan varsayımı. 2304 checkpoint tahmin ve güven sayıları tekrar hesaplandı. GA için 10000 eşleştirilmiş seed bootstrap; çoklu karşılaştırma düzeltmesi yok.",
+    "id": "turkceye-kopru-transfer",
+    "research_area": "transfer",
+    "title": "Aktarım faydası anlatım bankasına ve ilişkinliğe bağlı",
+    "summary": "Sekiz hedef sorgusunda karışım ve sıfırdan öğrenme arasındaki eşleştirilmiş fark yeni anlatımlarda küçüldü.",
+    "evidence": "shared: known_correct +5.566 puan [%95 GA +0.195;+13.477], novel_correct +0.586 puan [%95 GA -0.293;+1.660]; unrelated: known_correct -5.566 puan [%95 GA -13.477;-0.195], novel_correct -1.367 puan [%95 GA -2.539;-0.293]. 16 sorguda ilişkili learned-mixture-active bilinen %100, yeni %71,387; oracle-mixture-active her iki bankada %100. İlişkisiz oracle-mixture-active her iki bankada %81,25, fresh-active %90,625; oracle gerçek bağlamı alır, üst sınır garanti değildir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Türkçeye Köprü — Bağlamın Sınavı",
+    "source": "orman-turkceye-kopru.json.zip",
+    "sha256": "3c558bfd580d2071423da6b59c4ca8dd244163d4461c4c14714a2bdf05ba2b18",
+    "report_sha256": "76e04edea066d2020bf710593489ac57f39986947841a1c0e3ff364e3788bff6",
+    "research_kind": "derinleştirme",
+    "limitation": "64 yapay dünya (32 eşleştirilmiş seed × iki ilişki türü); dört önceden tanımlı bağlam alanı, 64 açık etiketli yardımcı cümle, 16 temiz hedef etiketi. Tek yazarın şablonları, yeni anlatım bankası eğitim dışında; eşit hedef bütçesi fakat ham kontrol yardımcı etiketleri almıyor. Sabit 50/50 prior, kalibre edilmemiş ridge skorları ve bağımsız alan varsayımı. 2304 checkpoint tahmin ve güven sayıları tekrar hesaplandı. GA için 10000 eşleştirilmiş seed bootstrap; çoklu karşılaştırma düzeltmesi yok.",
+    "id": "turkceye-kopru-negative-transfer",
+    "research_area": "integration",
+    "title": "İlişkisiz bilgiyi zorunlu kullanmak bilinen ifadelerde bile zarar verdi",
+    "summary": "Dil çıkarımı iyi olsa bile ilgisiz prior zarar verebilir; sabit karışım zararı azaltır fakat tamamen çözmez.",
+    "evidence": "İlişkisiz 16 sorguda learned-forced-active bilinen %20,410, novel %54,004; mixture-active bilinen %81,25, novel %70,898; fresh-active bilinen %84,961, novel %71,289. Karışım−fresh bilinen -3.711 puan [%95 GA -10.547;+0.000]."
+  }
+]

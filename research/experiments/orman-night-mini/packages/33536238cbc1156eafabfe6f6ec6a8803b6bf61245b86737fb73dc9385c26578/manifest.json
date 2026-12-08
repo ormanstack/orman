@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Gece Vardiyası · İlk Mini Öğrenici",
+  "parts": [
+    {
+      "path": "research/experiments/orman-night-mini/packages/33536238cbc1156eafabfe6f6ec6a8803b6bf61245b86737fb73dc9385c26578/part-0001.zip",
+      "sha256": "33536238cbc1156eafabfe6f6ec6a8803b6bf61245b86737fb73dc9385c26578",
+      "size": 88488
+    }
+  ],
+  "schema": 1,
+  "sha256": "33536238cbc1156eafabfe6f6ec6a8803b6bf61245b86737fb73dc9385c26578",
+  "size": 88488
+}

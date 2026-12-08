@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kimin Nesi? — Bağ Avcısı II (Kısa Kontrol)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kimin-nesi-v2-smoke/packages/2cb9c197aaa7bc6e2c733be52b18668c77382a5d1fe074e6bffbbc4fca079fa0/part-0001.zip",
+      "sha256": "2cb9c197aaa7bc6e2c733be52b18668c77382a5d1fe074e6bffbbc4fca079fa0",
+      "size": 8908
+    }
+  ],
+  "schema": 1,
+  "sha256": "2cb9c197aaa7bc6e2c733be52b18668c77382a5d1fe074e6bffbbc4fca079fa0",
+  "size": 8908
+}

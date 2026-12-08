@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Kuralın Keşfi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kuralin-kesfi/packages/2de17e614f9afb4cd53bbf830e5193e8225ed8b58845e3aa10a3fe43e5298c05/part-0001.zip",
+      "sha256": "2de17e614f9afb4cd53bbf830e5193e8225ed8b58845e3aa10a3fe43e5298c05",
+      "size": 8650
+    }
+  ],
+  "schema": 1,
+  "sha256": "2de17e614f9afb4cd53bbf830e5193e8225ed8b58845e3aa10a3fe43e5298c05",
+  "size": 8650
+}

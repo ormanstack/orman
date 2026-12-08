@@ -1,0 +1,46 @@
+{
+  "title": "Güven Operasyonu · Grow Smoke",
+  "question": "Doğru öğrenmeyi kabul edip zararlı veya faydasız öğrenmeyi geri alabilir miyiz?",
+  "experiment": "Beş ders türü, beş başlangıç; geçici model, bağımsız kabul sınavı, sonradan ayrı denetim.",
+  "next": "Yanlış kabul ve yanlış ret oranlarını incele; sonra merak ve öğrenme ilerlemesine geç.",
+  "runners": [
+    {
+      "method": "Doğru Ders",
+      "expected": 5
+    },
+    {
+      "method": "Eski Ders",
+      "expected": 5
+    },
+    {
+      "method": "Boş İşlem",
+      "expected": 5
+    },
+    {
+      "method": "Rastgele Etiket",
+      "expected": 5
+    },
+    {
+      "method": "Bozucu Ders",
+      "expected": 5
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "target",
+    "metrics": [
+      {
+        "id": "target",
+        "label": "Yeni ders"
+      },
+      {
+        "id": "old_a",
+        "label": "Eski ders A"
+      },
+      {
+        "id": "old_b",
+        "label": "Eski ders B"
+      }
+    ]
+  }
+}

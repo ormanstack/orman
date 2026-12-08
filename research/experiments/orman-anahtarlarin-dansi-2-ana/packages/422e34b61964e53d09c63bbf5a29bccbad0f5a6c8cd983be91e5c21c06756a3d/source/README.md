@@ -1,0 +1,7 @@
+# Anahtarların Dansı II — İkinci Şans / Ana araştırma
+
+Smoke sonrası kapanış deneyi. Aynı 50.306 parametreli mimari, beş koşul, dört eşlenmiş başlangıç (42,137,271,509). Kaynak eğitimi 1500, hedef eğitimi 400 adım; batch 32. Tek kullanım kaynak eğitimi bir kez yapılır, ağırlıkların bağımsız kopyası serbest ve donuk koşullara aktarılır. İki kaynak eğitimi ve beş hedef eğitimi / seed: toplam 20.000 gerçek optimizer adımı, 640.000 gösterim. Dashboard ortak 1900 adımlık yuva kullanır; kopya ve sıfırdan koşullar ön eğitim yuvasını atlar, ETA yaklaşık.
+
+Smoke bankası aynen korunur. 5184 yeni kaynak/hedef final olayı eklenir; hedef final 864 normal + 864 uzun olay; sırasıyla 395 ve 391 olayda eski kural yanlış cevap verir. Birincil ölçüm normal finalde bu alt kümenin tekil doğruluğu, eşlenmiş seed farkları. Tam üçlü başarısı, eski kuralla uyumlu alt küme, uzun dizi, eğitim/geliştirme eğrileri ikincil. Yeni finalde aynı üretici ve kurallar kullanılır; farklı olay dizileri, başka mimari ya da dünya değil. Final sonuçları hiçbir eğitim kararında kullanılmaz. Kaynak yeterliliği betimseldir, düşük skorlar dışlanmaz. Kaynak koruması orijinal giriş/çıkış katmanları geri takılarak ölçülür; otomatik görev seçimi kanıtı değildir. Aday/ hedef konumları model girdisinde verilir. Simülatör yalnız etiket ve değerlendirme üretir.
+
+Veri, kod derleme, puanlama, ZIP ve API 1 Import kontrolü yerelde yapılmıştır. MLX/GPU çalıştırılmamıştır. Orman 0.9.11 ile uyumlu manifest.

@@ -1,0 +1,8 @@
+# Hatanın Anatomisi
+Core 0.9.19+ · Labs → Import → Start. No Core changes.
+
+Öğrenci yeni kelimeyle karşılaştığında doğru bilgiyi sıralamada bulabiliyor mu, yoksa sadece karar eşiği mi bozuluyor? Doğru hedef verilince hangi kaynak ifadesini yanlış okuyor? Yeni kelimelerin vektör uzunlukları nasıl değişiyor?
+
+2 ayrı blok, 9 koşu: Anlamın Boyutları L (3 seed), Anlamın Karşıtları L/A (3 seed each). Exactly previous training code, data seeds and schedules; original weights were not archived. Compare previous initialization, schedule, pretrained and final hashes; any differences reported, not assumed identical. 360720 training example presentations, plus diagnostic inference. Expected ~25–35 minutes (estimate, diagnostic serialization can add time). No threshold is fitted or adopted from test data. No training architecture change. Previous ordinary scores retained. Independent block files and aggregate report saved after each run. On Mac, MLX required.
+
+All candidate focus logits, single-target top-1 ranking, signed positive–negative margins, fixed threshold sweeps (-2,-1,-.5,0,.5,1,2), correct focus oracle reader rankings/logits/source spans and error category, per-word local/contextual/match projection pre-normalization norms. Fresh vs novel words vs novel syntax vs both; explicit relation text and selective scopes. Selected single target splits plus exclusion arities 5 and 9. No human oracle labels assumed. The diagnostic uses gold only after inference. Exact surface equality at different spans is not treated as correct. Norms are descriptive; no causal claim. Reproduction may differ by device or library. Existing 101 findings + 4 measured ELI5 findings.

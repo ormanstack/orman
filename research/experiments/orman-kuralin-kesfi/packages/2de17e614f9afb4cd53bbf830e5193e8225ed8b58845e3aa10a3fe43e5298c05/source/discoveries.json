@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Kanıtın Uyumu",
+    "source": "orman-kanitin-uyumu.json.zip",
+    "sha256": "01f04e25be69ee60a6bf6b77f6e5181320a2d30069cc4ae06c4755746a9d5715",
+    "report_sha256": "0e8eb2b8917b470fa52b5aec7ffc905da30c237a4451ae222476fa80b888563a",
+    "research_kind": "derinleştirme",
+    "id": "uyum-null-yanlis-guven",
+    "research_area": "uncertainty",
+    "title": "Rastgele etiket alternatifi yüksek güvenli yanlışları azalttı",
+    "summary": "Modelin yapılandırılmış kuralı reddetme alternatifi, rastgele veri veya temsil dışı kurallar karşısında yanlış güveni azalttı.",
+    "evidence": "2.592 dünya, 96 eşli tohum × 9 senaryo × 3 anchor; 41.472 checkpointte tahmin, kapsama, seçici doğru ve Brier tekrar hesaplandı. 4 anchor/32 destek finalinde tüm 88 ayrık final girdisi üzerinden expanded → expanded-null yüksek güvenli yanlış: random-truth %12,62→%0 (fark −12,618 puan, eşli 10.000 seed bootstrap %95 GA [−16,241;−9,304]); random-sources %3,57→%1,23 (−2,344 [−3,883;−1,065]); quadratic-outside %8,52→%1,63 (−6,889 [−8,985;−4,877]); two-interactions %9,60→%1,96 (−7,635 [−10,618;−5,043]).",
+    "limitation": "Null önseli ve rastgele latent etiket modeli hazır verildi; posterior yüksekliği gerçek öğrenilemezliği kanıtlamaz. Temiz anchorlar oracle; kapalı aile, kısmi kopya temsil dışı. Tüm tohumlar bağımsız birimdir, dünyalar değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kanıtın Uyumu",
+    "source": "orman-kanitin-uyumu.json.zip",
+    "sha256": "01f04e25be69ee60a6bf6b77f6e5181320a2d30069cc4ae06c4755746a9d5715",
+    "report_sha256": "0e8eb2b8917b470fa52b5aec7ffc905da30c237a4451ae222476fa80b888563a",
+    "research_kind": "derinleştirme",
+    "id": "uyum-hazir-genisleme",
+    "research_area": "learning",
+    "title": "Hazır etkileşim ailesi öğrenilebilir yeni kuralda işe yaradı",
+    "summary": "Üç ikili etkileşim ailesi eklenince o ailedeki gerçek kuralın bulunması kolaylaştı.",
+    "evidence": "4 anchor/32 destek quadratic-known: closed-null %60,77→expanded-null %98,96 zorunlu doğruluk; +38,187 puan [35,855;40,483] eşli 10.000 seed bootstrap. Kapsama %7,29→%88,61. Quadratic-outside expanded-null doğruluk %63,54, two-interactions %60,71. Null eklemek aynı bankada zorunlu tahmin kararını değiştirmez (0,5 karışım).",
+    "limitation": "Yeni işlem ailesi araştırmacı tarafından verildi, bağımsız keşif değil. Hesaplama ve önseller farklı. Doğal Türkçe yok."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kanıtın Uyumu",
+    "source": "orman-kanitin-uyumu.json.zip",
+    "sha256": "01f04e25be69ee60a6bf6b77f6e5181320a2d30069cc4ae06c4755746a9d5715",
+    "report_sha256": "0e8eb2b8917b470fa52b5aec7ffc905da30c237a4451ae222476fa80b888563a",
+    "research_kind": "derinleştirme",
+    "id": "uyum-kismi-kopya-cekingenlik",
+    "research_area": "verification",
+    "title": "Temsil dışı kaynak bağımlılığı doğru kuralı gereksiz reddettirebiliyor",
+    "summary": "Kısmi kopya gerçek yapıyı açıklayamadığında model rastgele alternatife yöneliyor.",
+    "evidence": "4 anchor/32 destek partial-copy expanded → expanded-null zorunlu doğruluk her ikisinde %99,04; kapsama %95,89→%58,33; null posterior ortalaması %32,71; Brier 0,0084→0,0685. 8 anchor kapsama %99,49→%75,00; doğruluk %99,18. Noisy 4 anchor %99,59→%99,59, kapsama %96,71→%93,81. Clean tüm kollar %100 doğruluk ve kapsama.",
+    "limitation": "Kısmi kopya olasılığı .65, model yalnız bağımsız veya tam kopya grafiklerini içeriyor. Nedensel açıklama olarak kaynak modeli eksikliği makul fakat kısmi kopya modeli eklenerek ablation henüz yapılmadı."
+  }
+]

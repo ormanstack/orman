@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Hatanın Anatomisi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-meaning-error-anatomy/packages/33e18f5e8e5c5e2c5c1ab413f113c62368f567132f6ddf6f890d2f119eb0241b/part-0001.zip",
+      "sha256": "33e18f5e8e5c5e2c5c1ab413f113c62368f567132f6ddf6f890d2f119eb0241b",
+      "size": 248987
+    }
+  ],
+  "schema": 1,
+  "sha256": "33e18f5e8e5c5e2c5c1ab413f113c62368f567132f6ddf6f890d2f119eb0241b",
+  "size": 248987
+}

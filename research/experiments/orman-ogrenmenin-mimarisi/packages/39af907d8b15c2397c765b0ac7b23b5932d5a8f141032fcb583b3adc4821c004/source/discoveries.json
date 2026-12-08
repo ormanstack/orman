@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Merakın Zamanı",
+    "source": "orman-merakin-zamani.json.zip",
+    "sha256": "7edd060d56010becb75dc07d3b820673f157a70775b00d689ea6ddbda31ed495",
+    "report_sha256": "82a498480b9574bb813dba97ff073dd23847978dae662fd057f1d1d7926185f3",
+    "research_kind": "derinleştirme",
+    "limitation": "128 dünya, 32 eşleştirilmiş tohum × 4 senaryo, 6 politika, 4 bütçe = 3072 checkpoint. Önceki Lab validate ile tahmin/etiket, güven sayıları ve sorgu kayıtları yeniden doğrulandı; posterior yeniden çalıştırılmadı. 3 cihaz × 3 durum; rol grupları ve 4 işlem bankası verilmiş. Aynı gözlem bütçesi, farklı hesaplama. Eşik .9 tanısal, kalibrasyon garantisi yok. Sentetik sözcükler; doğal Türkçe kanıtı değil.",
+    "id": "merakin-zamani-warm-start",
+    "research_area": "curiosity",
+    "title": "Önce çeşitlilik stratejisi yeni komut dünyasında üstün değildi",
+    "summary": "Erken çeşitlilik her dünyada hedefli merakı geçmiyor; 32 gözlemde öğrenilebilir senaryolar tavan başarıya ulaştı.",
+    "evidence": "Clean/noisy/persistent-error eşit ağırlıklı ortalama: 8 gözlem breadth %92.02, information %92.27, adaptive %92.02. 32 gözlem breadth %99.94, information %99.87, warm8 %99.22, adaptive %99.82. Adaptive−information: 8 gözlem −0.251 yp, %95 tohum-blok bootstrap [−4.485,+4.118]; 32 gözlem −0.058 yp [−0.174,0]. Bootstrap 10000 yeniden örnekleme; aynı tohumun üç senaryosu birlikte."
+  },
+  {
+    "status": "measured",
+    "experiment": "Merakın Zamanı",
+    "source": "orman-merakin-zamani.json.zip",
+    "sha256": "7edd060d56010becb75dc07d3b820673f157a70775b00d689ea6ddbda31ed495",
+    "report_sha256": "82a498480b9574bb813dba97ff073dd23847978dae662fd057f1d1d7926185f3",
+    "research_kind": "derinleştirme",
+    "limitation": "128 dünya, 32 eşleştirilmiş tohum × 4 senaryo, 6 politika, 4 bütçe = 3072 checkpoint. Önceki Lab validate ile tahmin/etiket, güven sayıları ve sorgu kayıtları yeniden doğrulandı; posterior yeniden çalıştırılmadı. 3 cihaz × 3 durum; rol grupları ve 4 işlem bankası verilmiş. Aynı gözlem bütçesi, farklı hesaplama. Eşik .9 tanısal, kalibrasyon garantisi yok. Sentetik sözcükler; doğal Türkçe kanıtı değil.",
+    "id": "merakin-zamani-model-outside",
+    "research_area": "uncertainty",
+    "title": "Kural bankası dışında yüksek güvenli yanlışlar devam etti",
+    "summary": "Hazır işlem bankası dışında kalan dönüşüm, öğrenicinin güvenini güvenilir biçimde düşürmedi.",
+    "evidence": "Unmodeled 32 tohum ×108 =3456 final. Adaptive doğru 2681/3456 (%77.58), seçili 3374/3456 (%97.63), seçili doğru 2660/3374 (%78.84), yüksek güvenli yanlış 714/3374 (%21.16). Breadth 685/3345, information 642/3177, warm8 686/3274 yüksek güvenli yanlış. Adaptive iki komut birleşiminde %62.24; bankalı durumlar %99.70."
+  },
+  {
+    "status": "measured",
+    "experiment": "Merakın Zamanı",
+    "source": "orman-merakin-zamani.json.zip",
+    "sha256": "7edd060d56010becb75dc07d3b820673f157a70775b00d689ea6ddbda31ed495",
+    "report_sha256": "82a498480b9574bb813dba97ff073dd23847978dae662fd057f1d1d7926185f3",
+    "research_kind": "derinleştirme",
+    "limitation": "128 dünya, 32 eşleştirilmiş tohum × 4 senaryo, 6 politika, 4 bütçe = 3072 checkpoint. Önceki Lab validate ile tahmin/etiket, güven sayıları ve sorgu kayıtları yeniden doğrulandı; posterior yeniden çalıştırılmadı. 3 cihaz × 3 durum; rol grupları ve 4 işlem bankası verilmiş. Aynı gözlem bütçesi, farklı hesaplama. Eşik .9 tanısal, kalibrasyon garantisi yok. Sentetik sözcükler; doğal Türkçe kanıtı değil.",
+    "id": "merakin-zamani-persistent-errors",
+    "research_area": "verification",
+    "title": "Kalıcı kaynak hatalarında erken geçiş yanlış güven üretebildi",
+    "summary": "Gürültünün tekrar eden yapısı seçim politikasını etkiliyor; geçiş için tek bir sabit kural yeterli değil.",
+    "evidence": "Persistent-error 32 gözlem: breadth doğru 3450/3456, seçili 3433/3456 ve 0 yanlış; information 3443/3456, seçili 3433 ve 0 yanlış; adaptive 3437/3456, seçili 3371 ve 0 yanlış; warm8 doğru 3375/3456, seçili 3456/3456, 81 yüksek güvenli yanlış. Bu örneklemde sıfır hata gelecekte sıfır hata garantisi değil."
+  }
+]

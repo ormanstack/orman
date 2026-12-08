@@ -1,0 +1,45 @@
+{
+  "title": "Geniş Vardiya · Öğrenmenin Mimarisi",
+  "question": "Orman, rolleri ve kuralları gözlemden öğrenip yeni bağlama taşıyabilir mi; kaynak yanıldığında ve hızlı hafıza değiştiğinde ne olur?",
+  "experiment": "Üç araştırma ailesi: anlam ve aktarım (512 dünya, zincirli), kaynak güveni (384 dünya), hızlı ağırlıklar (864 dünya). Aynı dünyada eşleştirilmiş kontroller. Her aile ayrı ölçülür.",
+  "next": "Yeni birleşim, kaynak güveni, kalıcılık ve yanlış güven sonuçlarını ayrı değerlendir; mini öğreniciye yalnız kanıtı olan mekanizmaları taşı.",
+  "runners": [
+    {
+      "method": "Anlam ve aktarım",
+      "guided": true,
+      "expected": 512
+    },
+    {
+      "method": "Kaynağın güveni",
+      "guided": true,
+      "expected": 384
+    },
+    {
+      "method": "Hızlı öğrenme",
+      "guided": true,
+      "expected": 864
+    }
+  ],
+  "live": {
+    "api": 1,
+    "primary": "new",
+    "metrics": [
+      {
+        "id": "new",
+        "label": "Yeni sınav (aileye özgü)"
+      },
+      {
+        "id": "composition",
+        "label": "Komut birleşimi"
+      },
+      {
+        "id": "retention",
+        "label": "Eski bilgi"
+      },
+      {
+        "id": "falseaccept",
+        "label": "Yüksek güvenli yanlışlar"
+      }
+    ]
+  }
+}

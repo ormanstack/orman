@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bilgileri Birleştirme Çalıştayı · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-combine-workshop/packages/3d8c36cc11fafe25734a8ab48a20fdcbff7ea8fa919727b8a94d0249bd229a17/part-0001.zip",
+      "sha256": "3d8c36cc11fafe25734a8ab48a20fdcbff7ea8fa919727b8a94d0249bd229a17",
+      "size": 353310
+    }
+  ],
+  "schema": 1,
+  "sha256": "3d8c36cc11fafe25734a8ab48a20fdcbff7ea8fa919727b8a94d0249bd229a17",
+  "size": 353310
+}

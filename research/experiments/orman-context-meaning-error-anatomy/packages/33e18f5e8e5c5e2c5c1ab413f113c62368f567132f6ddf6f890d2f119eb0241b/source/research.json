@@ -1,0 +1,11 @@
+{
+  "title": "Hatanın Anatomisi",
+  "question": "Yeni kelimelerde seçim mi, eşik mi, okuma mı bozuluyor?",
+  "hypothesis": "Ham skorlar ve doğru hedefle okuma hataları nedenleri ayırmaya yardımcı olabilir.",
+  "controls": [
+    "Boyutlar L exact replay",
+    "Karşıtlar L/A exact replay"
+  ],
+  "primary": "Single-target top-1, bad-count top-1, margins, oracle span rank, local/context/projected norms, reproduction hashes.",
+  "limitations": "No original weights in report; re-trains same seed and protocol, hashes may differ. Threshold sweeps diagnostic only; no test tuning. No causal claim from norms."
+}

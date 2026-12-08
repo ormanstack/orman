@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Anahtarların Dansı II — İkinci Şans / Ana",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anahtarlarin-dansi-2-ana/packages/422e34b61964e53d09c63bbf5a29bccbad0f5a6c8cd983be91e5c21c06756a3d/part-0001.zip",
+      "sha256": "422e34b61964e53d09c63bbf5a29bccbad0f5a6c8cd983be91e5c21c06756a3d",
+      "size": 9805
+    }
+  ],
+  "schema": 1,
+  "sha256": "422e34b61964e53d09c63bbf5a29bccbad0f5a6c8cd983be91e5c21c06756a3d",
+  "size": 9805
+}

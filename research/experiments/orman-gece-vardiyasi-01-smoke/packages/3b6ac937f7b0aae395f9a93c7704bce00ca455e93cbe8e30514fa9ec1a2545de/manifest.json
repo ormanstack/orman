@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Gece Vardiyası I — Türkçenin Şifresi · Kısa Kontrol",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-01-smoke/packages/3b6ac937f7b0aae395f9a93c7704bce00ca455e93cbe8e30514fa9ec1a2545de/part-0001.zip",
+      "sha256": "3b6ac937f7b0aae395f9a93c7704bce00ca455e93cbe8e30514fa9ec1a2545de",
+      "size": 13261
+    }
+  ],
+  "schema": 1,
+  "sha256": "3b6ac937f7b0aae395f9a93c7704bce00ca455e93cbe8e30514fa9ec1a2545de",
+  "size": 13261
+}

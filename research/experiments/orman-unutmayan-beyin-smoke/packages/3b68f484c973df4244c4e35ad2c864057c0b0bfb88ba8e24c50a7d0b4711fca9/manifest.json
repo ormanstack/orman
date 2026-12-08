@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Unutmayan Beyin — İkinci Alet",
+  "parts": [
+    {
+      "path": "research/experiments/orman-unutmayan-beyin-smoke/packages/3b68f484c973df4244c4e35ad2c864057c0b0bfb88ba8e24c50a7d0b4711fca9/part-0001.zip",
+      "sha256": "3b68f484c973df4244c4e35ad2c864057c0b0bfb88ba8e24c50a7d0b4711fca9",
+      "size": 13743
+    }
+  ],
+  "schema": 1,
+  "sha256": "3b68f484c973df4244c4e35ad2c864057c0b0bfb88ba8e24c50a7d0b4711fca9",
+  "size": 13743
+}

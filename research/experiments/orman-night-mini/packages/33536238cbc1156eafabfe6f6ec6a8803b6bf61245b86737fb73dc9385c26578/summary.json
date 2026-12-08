@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "night-mini-1",
+  "label": "Gece Vardiyası · İlk Mini Öğrenici",
+  "report": "orman-night-mini.json",
+  "steps": 16000,
+  "total": 120
+}
