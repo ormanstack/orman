@@ -1,0 +1,58 @@
+{
+  "config": {
+    "arms": [
+      "raw_char",
+      "raw_hybrid",
+      "random_256",
+      "supervised_128",
+      "supervised_256",
+      "supervised_512",
+      "pair_128",
+      "pair_256",
+      "pair_512",
+      "shuffled_256"
+    ],
+    "based_on": [
+      "text-mini-proto",
+      "text-mini-unknown",
+      "text-boundary-reject",
+      "text-boundary-cost",
+      "five-learning-transfer",
+      "ten-query",
+      "ten-correction",
+      "ten-memory",
+      "integrated-verify"
+    ],
+    "domains": [
+      "massive-tr",
+      "clinc-en"
+    ],
+    "limitations": "MASSIVE Turkish reused; CLINC150 independent corpus in English, not an independent Turkish test or direct cross-language weight transfer. Both are single-intent command datasets, not spontaneous chat or general understanding. Fixed hashed inputs, exact dedup only; lexical similarity diagnostic not paraphrase leakage proof. Base and target categories separated per seed; seeds overlap across folds. Labeled base pretraining costs more than raw and random controls; target labels matched. Balanced target seed anchors and oracle query feedback are simulated. No external LLM, no Collect/Dictionary/Brain, no tools executed. No model promotion. Raw and random arms do not train. Equal steps for neural arms but different computation and objective. Open-set threshold fit on known dev; test only evaluation. Explicit CLINC OOS is not used for training. Longer training not guaranteed beneficial.",
+    "research_kind": "yeni ve derinleştirme",
+    "seeds": [
+      17001,
+      17002,
+      17003,
+      17004,
+      17005,
+      17006
+    ],
+    "steps": 16000,
+    "studies": {
+      "1": "Temsilin temeli: ham karakter, karma, rastgele ve öğrenilmiş temsil",
+      "10": "Maliyet ve güven: parametre, süre, risk-kapsama; kapasite kıyası",
+      "2": "Az örnekle yeni kategori: 2/4/8/16 çapa",
+      "3": "Öğrenme eğrisi: 1000/4000/8000/16000 adım, yalnız dev",
+      "4": "Yeni ilişkiler: saklı kategorilerde aynı/farklı çift AUROC",
+      "5": "Yüzey benzerliğinden uzaklaşma: düşük sözcük/karakter benzerliği alt grubu",
+      "6": "Bilmediğini bilme: ayrı bilinmeyenler ve CLINC gerçek OOS",
+      "7": "Merak: rastgele ve düşük margin ile aynı sorgu bütçesi",
+      "8": "Doğrulama: yapay hatalı etiketlerden rastgele/şüpheli seçimle düzeltme",
+      "9": "Unutmama: yeni kategoriler eklenirken eski çapaları tutma veya silme"
+    }
+  },
+  "display_name": "Gece Vardiyası · İlk Mini Öğrenici",
+  "run_count": 120,
+  "state": "complete",
+  "version": "night-mini-1"
+}

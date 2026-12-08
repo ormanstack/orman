@@ -1,0 +1,46 @@
+{
+  "config": {
+    "arms": {
+      "balanced": "Dengeli Merak",
+      "equal": "Eşit",
+      "progress": "Meraklı",
+      "random": "Rastgele",
+      "weak": "Eksik Odaklı"
+    },
+    "base_steps_per_seed": 200,
+    "batch": 64,
+    "eval_per_task": 512,
+    "limitations": "CPU NumPy synthetic binary tasks with explicit task IDs; noise and hidden-label tasks statistically unlearnable from visible inputs, but individual finite samples may improve by chance. Every arm uses same replay, gate and update budget. Balanced policy additionally revisits old tasks. Progress uses fixed dev candidate accuracy gain EMA, not actual accepted gain or learned diagnosis. Gate is fresh per round and shared across arms, approximate paired bound without multiplicity correction; only old tasks protected, audit once after all choices. No provenance gate, no natural language, no autonomous lesson generation, no permanent model update.",
+    "planned_runs": 25,
+    "rounds": 40,
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "split_ids": {
+      "audit": 4,
+      "base_train": 10,
+      "development": 2,
+      "gate": 3,
+      "train": 11
+    },
+    "steps": 800,
+    "steps_per_round": 20,
+    "tasks": [
+      "Eski A",
+      "Eski B",
+      "Yeni Doğrusal",
+      "Yeni Çarpım",
+      "Yeni Karma",
+      "Rastgele Etiket",
+      "Gizli Bilgi"
+    ]
+  },
+  "display_name": "Merak Operasyonu · Grow Smoke",
+  "run_count": 25,
+  "state": "complete",
+  "version": "grow-curiosity-1"
+}

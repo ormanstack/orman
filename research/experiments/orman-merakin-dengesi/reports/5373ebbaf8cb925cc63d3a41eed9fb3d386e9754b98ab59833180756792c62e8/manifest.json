@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-merakin-dengesi.json",
+  "kind": "report",
+  "name": "orman-merakin-dengesi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-dengesi/reports/5373ebbaf8cb925cc63d3a41eed9fb3d386e9754b98ab59833180756792c62e8/part-0001.gz",
+      "sha256": "6df55bc42b9aed7f2b2cf250cf78d277d00fb2f8cf1c75098d58587ccb28e3c0",
+      "size": 1503686
+    }
+  ],
+  "schema": 1,
+  "sha256": "5373ebbaf8cb925cc63d3a41eed9fb3d386e9754b98ab59833180756792c62e8",
+  "size": 4402700
+}

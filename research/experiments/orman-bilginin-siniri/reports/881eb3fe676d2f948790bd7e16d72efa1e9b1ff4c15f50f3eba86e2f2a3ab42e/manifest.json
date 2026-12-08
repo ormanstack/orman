@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-bilginin-siniri.json",
+  "kind": "report",
+  "name": "orman-bilginin-siniri.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-siniri/reports/881eb3fe676d2f948790bd7e16d72efa1e9b1ff4c15f50f3eba86e2f2a3ab42e/part-0001.gz",
+      "sha256": "bcc682476af9180c88a5ac6f77abd4a6daed74baf8d64c85884bfd166ed2b25f",
+      "size": 3059882
+    }
+  ],
+  "schema": 1,
+  "sha256": "881eb3fe676d2f948790bd7e16d72efa1e9b1ff4c15f50f3eba86e2f2a3ab42e",
+  "size": 10394663
+}

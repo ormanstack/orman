@@ -1,0 +1,30 @@
+{
+  "config": {
+    "arms": {
+      "B": "Kontrol · mevcut ders",
+      "V": "Soru çeşitliliği",
+      "VW": "Soru + sözcük çeşitliliği",
+      "W": "Sözcük çeşitliliği"
+    },
+    "batch": 8,
+    "extra_steps": 360,
+    "human_common_steps": 720,
+    "limitation": "Synthetic controlled bank, not human/Grow data. Novel words and syntax relative to synthetic training only. Reused human diagnostics not independent. Equal examples and target slots, not equal FLOPs. Diversity changes wording and token lengths, not target count. Fresh language contexts and templates held out from this synthetic bank; reused human diagnostics not independent.",
+    "natural_steps": 1080,
+    "planned_runs": 12,
+    "pre_steps": 480,
+    "pretraining": "Exact shared atomic snapshot and common head per seed; Identical PL architecture, shared atom/head initialization, 720 common human steps and 360 synthetic steps, matched abstract context/question indices and replay; 2x2 lexical/syntax diversity.",
+    "replay_every": 2,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 3060,
+    "task": "ordered source-span selection; no tool execution or natural answer generation"
+  },
+  "display_name": "Yaşayan Anlam",
+  "run_count": 12,
+  "state": "complete",
+  "version": "language-transfer-1"
+}

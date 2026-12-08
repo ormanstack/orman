@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-eklerin-sirri-smoke.json",
+  "kind": "report",
+  "name": "orman-eklerin-sirri-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-eklerin-sirri-smoke/reports/9183750f432acae239b6801b105945ec42597a3027077b3b6691e204b5d66cf5/part-0001.gz",
+      "sha256": "d1f445cb590db17a6861356776b8dad047c935fe8124dc45b1d03ffe21ced48f",
+      "size": 26275
+    }
+  ],
+  "schema": 1,
+  "sha256": "9183750f432acae239b6801b105945ec42597a3027077b3b6691e204b5d66cf5",
+  "size": 434737
+}

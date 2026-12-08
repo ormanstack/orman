@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-curiosity.json",
+  "kind": "report",
+  "name": "orman-grow-curiosity.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-curiosity/reports/52a219c29ce100c91b524c4f3338887479fd7179d5446be3e8b13c6579726003/part-0001.gz",
+      "sha256": "94cba90db49d85eb8c5d7974fe8bbd98e770421acc456692f01b1180dd791740",
+      "size": 111650
+    }
+  ],
+  "schema": 1,
+  "sha256": "52a219c29ce100c91b524c4f3338887479fd7179d5446be3e8b13c6579726003",
+  "size": 1350227
+}

@@ -1,0 +1,64 @@
+{
+  "config": {
+    "arms": {
+      "active": "Üç Ders",
+      "base": "İki Bilgi",
+      "extra": "Üç Bilgi",
+      "padding": "Uzun Metin"
+    },
+    "batch": 8,
+    "held_groups": {
+      "active": {
+        "color": 72,
+        "location": 72,
+        "new_colors": 72,
+        "new_names": 72,
+        "pair": 72,
+        "status": 72,
+        "triple": 72
+      },
+      "base": {
+        "color": 72,
+        "location": 72,
+        "new_colors": 72,
+        "new_names": 72,
+        "pair": 72
+      },
+      "extra": {
+        "color": 72,
+        "location": 72,
+        "new_colors": 72,
+        "new_names": 72,
+        "pair": 72,
+        "status": 72,
+        "triple": 72
+      },
+      "padding": {
+        "color": 72,
+        "location": 72,
+        "new_colors": 72,
+        "new_names": 72,
+        "pair": 72
+      }
+    },
+    "limitations": "Fresh hybrid weights, identical initialization, schedule and objective. Not an exact reproduction of the previous sequential chain. Same underlying worlds, queries and target cardinalities in first three arms; padding adds constant neutral words, not matched lexical entropy. Active replaces one third of color/location queries with status queries; fewer old exposures at equal budget. No pairs/triples trained. 1000/2000/3000 step dev trajectory, final held only. Fixed zero threshold is primary; dev-calibrated threshold and oracle count/ranking are diagnostics. Different number of held groups; aggregate only common groups. No real devices, unrestricted Turkish or autonomous decomposition.",
+    "planned_examples": 288000,
+    "planned_runs": 12,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "steps": 3000,
+    "train_rows": {
+      "active": 576,
+      "base": 576,
+      "extra": 576,
+      "padding": 576
+    }
+  },
+  "display_name": "Anlamın Dengesi Operasyonu · Smoke",
+  "run_count": 12,
+  "state": "complete",
+  "version": "meaning-balance-1"
+}

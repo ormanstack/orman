@@ -1,0 +1,64 @@
+{
+  "config": {
+    "arms": [
+      "Standart model",
+      "Araç tokenlarına ağırlık",
+      "Yardımcı araç / işlem hedefi",
+      "Dört bağımsız katman",
+      "İki katman, iki döngü",
+      "Öğrenilen üretim / kopya kapısı",
+      "Sayısal aday seçimi / kopya kapısı"
+    ],
+    "aux_operation_weight": 0.25,
+    "aux_route_weight": 0.25,
+    "batch": 8,
+    "call_token_weight": 2.0,
+    "jobs": [
+      [
+        "Kontrol",
+        "Standart model",
+        "baseline"
+      ],
+      [
+        "Anlam Haritası",
+        "Araç tokenlarına ağırlık",
+        "weighted"
+      ],
+      [
+        "Anlam Haritası",
+        "Yardımcı araç / işlem hedefi",
+        "auxiliary"
+      ],
+      [
+        "Döngüsel Beyin",
+        "Dört bağımsız katman",
+        "deep_distinct"
+      ],
+      [
+        "Döngüsel Beyin",
+        "İki katman, iki döngü",
+        "deep_shared"
+      ],
+      [
+        "Doğru Sayıyı Bul",
+        "Öğrenilen üretim / kopya kapısı",
+        "pointer_gate"
+      ],
+      [
+        "Doğru Sayıyı Bul",
+        "Sayısal aday seçimi / kopya kapısı",
+        "pointer_numeric"
+      ]
+    ],
+    "planned_runs": 7,
+    "seeds": [
+      42
+    ],
+    "steps": 60,
+    "width": 160
+  },
+  "display_name": "Grow — Yeni Mimari / Hızlı Smoke",
+  "run_count": 7,
+  "state": "complete",
+  "version": "grow-mimari-smoke"
+}

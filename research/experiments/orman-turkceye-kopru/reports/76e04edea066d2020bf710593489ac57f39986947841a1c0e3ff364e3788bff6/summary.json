@@ -1,0 +1,393 @@
+{
+  "config": {
+    "arms": [
+      [
+        "raw",
+        "fresh",
+        "random"
+      ],
+      [
+        "learned",
+        "fresh",
+        "random"
+      ],
+      [
+        "learned",
+        "forced",
+        "random"
+      ],
+      [
+        "learned",
+        "mixture",
+        "random"
+      ],
+      [
+        "learned",
+        "fresh",
+        "active"
+      ],
+      [
+        "learned",
+        "forced",
+        "active"
+      ],
+      [
+        "learned",
+        "mixture",
+        "active"
+      ],
+      [
+        "oracle",
+        "fresh",
+        "active"
+      ],
+      [
+        "oracle",
+        "mixture",
+        "active"
+      ]
+    ],
+    "budget": 16,
+    "checkpoints": [
+      2,
+      4,
+      8,
+      16
+    ],
+    "fields": [
+      "location",
+      "time",
+      "recipient",
+      "urgency"
+    ],
+    "known_phrases": [
+      [
+        [
+          "Evdeyim.",
+          "Şu an evde bulunuyorum.",
+          "Evimin içindeyim."
+        ],
+        [
+          "İş yerindeyim.",
+          "Şu an iş yerindeyim.",
+          "Ofiste çalışıyorum."
+        ]
+      ],
+      [
+        [
+          "Gündüz vakti.",
+          "Şu an gündüz.",
+          "Gün içinde yazıyorum."
+        ],
+        [
+          "Gece vakti.",
+          "Gece oldu.",
+          "Gece yazıyorum."
+        ]
+      ],
+      [
+        [
+          "Aileme ileteceğim.",
+          "Aileden birine gidecek.",
+          "Muhatap ailem."
+        ],
+        [
+          "İş arkadaşıma ileteceğim.",
+          "Bir meslektaşıma gidecek.",
+          "Muhatap iş arkadaşım."
+        ]
+      ],
+      [
+        [
+          "Acele değil.",
+          "Normal öncelikli.",
+          "Bekleyebilir."
+        ],
+        [
+          "Acil.",
+          "Önceliği yüksek.",
+          "Hemen iletilmeli."
+        ]
+      ]
+    ],
+    "limitations": [
+      "Controlled authored Turkish paraphrases, artificial hidden channel policy, not general language comprehension. Four fields and rule grammar fixed in advance; auxiliary 64 texts have explicit semantic labels. Raw baseline has no auxiliary labels; comparison is not equal total supervision. Oracle receives true fields and is diagnostic only.",
+      "Three abstract source tasks with 8 clean labels each; source feature pair shared or disjoint with target; prior selection is forced/fixed 50:50, not learned routing.",
+      "Even parity acquisition and odd parity test. Known lexical bank shares phrases but not exact target text with auxiliary pool; novel bank never used in training. Test both banks on same states. Repeated surface realizations are not independent semantic cases; bootstrap by seed, not sentence.",
+      "Clean target labels; no verifier learning or open-ended question synthesis in this phase. Active chooses fixed pool; equal target queries not compute. Approximate ridge field scores treated as independent; confidence not calibrated.",
+      "All final seeds predeclared; no outcome-based tuning. Hash collisions possible. Multiple synthetic worlds share a single author/template bank; independent linguistic validation remains necessary."
+    ],
+    "novel_phrases": [
+      [
+        [
+          "Kendi evimin içindeyim.",
+          "Ev ortamındayım."
+        ],
+        [
+          "Şirkette bulunuyorum.",
+          "Çalıştığım kurumdayım."
+        ]
+      ],
+      [
+        [
+          "Henüz hava aydınlık.",
+          "Gün ortasındayız."
+        ],
+        [
+          "Hava karardı.",
+          "Gecenin ilerleyen saatleri."
+        ]
+      ],
+      [
+        [
+          "Alıcısı bir yakınım.",
+          "Ev halkından birine yollayacağım."
+        ],
+        [
+          "Alıcısı ekipten biri.",
+          "Bir çalışma arkadaşıma yollayacağım."
+        ]
+      ],
+      [
+        [
+          "Zaman baskısı yok.",
+          "Sonra da olur."
+        ],
+        [
+          "Vakit kaybetmemeliyiz.",
+          "Gecikmemesi gerekiyor."
+        ]
+      ]
+    ],
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "primary": "Paired 8-query learned mixture vs fresh, by relatedness and lexical split; oracle vs learned mixture active identifies grounding gap; raw baseline descriptive.",
+    "relatedness": [
+      "shared",
+      "unrelated"
+    ],
+    "seeds": [
+      52001,
+      52002,
+      52003,
+      52004,
+      52005,
+      52006,
+      52007,
+      52008,
+      52009,
+      52010,
+      52011,
+      52012,
+      52013,
+      52014,
+      52015,
+      52016,
+      52017,
+      52018,
+      52019,
+      52020,
+      52021,
+      52022,
+      52023,
+      52024,
+      52025,
+      52026,
+      52027,
+      52028,
+      52029,
+      52030,
+      52031,
+      52032
+    ],
+    "state_order": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "tables": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        0
+      ]
+    ]
+  },
+  "elapsed_seconds": 5.215888459002599,
+  "experiment": "Türkçeye Köprü — Bağlamın Sınavı",
+  "run_count": 64,
+  "state": "complete",
+  "version": "turkceye-kopru-1"
+}

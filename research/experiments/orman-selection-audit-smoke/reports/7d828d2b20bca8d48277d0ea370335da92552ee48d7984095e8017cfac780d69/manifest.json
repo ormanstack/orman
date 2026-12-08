@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-selection-audit-smoke.json",
+  "kind": "report",
+  "name": "orman-selection-audit-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-selection-audit-smoke/reports/7d828d2b20bca8d48277d0ea370335da92552ee48d7984095e8017cfac780d69/part-0001.gz",
+      "sha256": "82b478915c9e7871b0a1e95d4a8f438c9958e10265df83a4d76c64c5a15a996a",
+      "size": 541586
+    }
+  ],
+  "schema": 1,
+  "sha256": "7d828d2b20bca8d48277d0ea370335da92552ee48d7984095e8017cfac780d69",
+  "size": 16203440
+}

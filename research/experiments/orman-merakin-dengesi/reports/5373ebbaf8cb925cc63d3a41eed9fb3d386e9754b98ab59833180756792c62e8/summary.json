@@ -1,0 +1,70 @@
+{
+  "config": {
+    "arms": [
+      "random",
+      "breadth",
+      "repeat",
+      "information",
+      "transfer"
+    ],
+    "checkpoints": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "limitations": [
+      "Synthetic six-bit worlds, supplied AND/XOR bank and context bit. Same latent label model for all arms; rate grid is approximate and context rates not inferred from language. 32 support keys, 32 disjoint final keys, up to four observations per key; 64 paid observations per policy. No test key or test label used for question scoring.",
+      "Information maximizes mutual information with finite hypothesis index (including noise/exception rate); transfer maximizes expected reduction of Brier risk on OTHER support keys, with 0.05 times information gain as fixed tie/diagnostic term. This is proxy utility, not oracle test utility. Fresh outcomes independent. Stable unseen exceptions not exactly predictable. All policy scores are computed without future responses.",
+      "Compare risk and coverage at fixed confidence .9, Brier, accuracy, query diversity and repeat count at fixed budgets; no guarantee of calibrated selective risk. Compare paired seeds, report uncertainty. Transfer and information use more computation than static schedules; same observation budget, not wall-time or memory matched. No Turkish or deployed Brain claims."
+    ],
+    "scenarios": [
+      "clean",
+      "noisy",
+      "fixed-exceptions",
+      "context-exceptions",
+      "conditional-rule",
+      "stable-random",
+      "fresh-random"
+    ],
+    "seeds": [
+      63001,
+      63002,
+      63003,
+      63004,
+      63005,
+      63006,
+      63007,
+      63008,
+      63009,
+      63010,
+      63011,
+      63012,
+      63013,
+      63014,
+      63015,
+      63016,
+      63017,
+      63018,
+      63019,
+      63020,
+      63021,
+      63022,
+      63023,
+      63024,
+      63025,
+      63026,
+      63027,
+      63028,
+      63029,
+      63030,
+      63031,
+      63032
+    ]
+  },
+  "elapsed_seconds": 302.6993111249758,
+  "experiment": "Merakın Dengesi",
+  "run_count": 224,
+  "state": "complete",
+  "version": "merakin-dengesi-1"
+}

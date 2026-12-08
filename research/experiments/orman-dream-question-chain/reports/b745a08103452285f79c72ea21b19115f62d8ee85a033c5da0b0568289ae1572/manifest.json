@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-dream-question-chain.json",
+  "kind": "report",
+  "name": "orman-dream-question-chain.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-dream-question-chain/reports/b745a08103452285f79c72ea21b19115f62d8ee85a033c5da0b0568289ae1572/part-0001.gz",
+      "sha256": "f4d183999a7afba0f7af36cdc7258757787a03699d2418ece541425da8f88ce4",
+      "size": 19722
+    }
+  ],
+  "schema": 1,
+  "sha256": "b745a08103452285f79c72ea21b19115f62d8ee85a033c5da0b0568289ae1572",
+  "size": 786057
+}

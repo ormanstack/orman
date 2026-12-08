@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-living-meaning-robustness.json",
+  "kind": "report",
+  "name": "orman-living-meaning-robustness.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-living-meaning-robustness/reports/3f37cbb575cabc5502bc49773654299a10f49ecfec0fff421de6301e2550c17e/part-0001.gz",
+      "sha256": "ad91163d94c8cf54831819e27e59a832356b7cd984801e78d1bf9bb0537e5846",
+      "size": 359328
+    }
+  ],
+  "schema": 1,
+  "sha256": "3f37cbb575cabc5502bc49773654299a10f49ecfec0fff421de6301e2550c17e",
+  "size": 6806579
+}

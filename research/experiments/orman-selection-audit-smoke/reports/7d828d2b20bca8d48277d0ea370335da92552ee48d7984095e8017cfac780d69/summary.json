@@ -1,0 +1,49 @@
+{
+  "config": {
+    "arms": {
+      "A": [
+        false,
+        false
+      ],
+      "B": [
+        true,
+        false
+      ],
+      "C": [
+        false,
+        true
+      ],
+      "D": [
+        true,
+        true
+      ]
+    },
+    "bank_seed": 2026120618,
+    "batch": 8,
+    "eval_arity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "limitations": "Smoke only, one paired seed, 600 task updates, 480 atom updates per stage. A/B boundary D questions, C/D half prior World D pairs. B/D forward local window offsets 0..4 instead of -2..2; this trades earlier context for following context, not a pure width intervention. Fixed inference without gold targets. Development never used for tuning. Old world replay also changes target cardinality. Not a continuation of saved weights. No causal conclusion until full multi-seed test.",
+    "natural_steps": 600,
+    "planned_examples": 74880,
+    "planned_runs": 4,
+    "pre_steps": 480,
+    "seeds": [
+      42
+    ],
+    "steps": 2340,
+    "train_arity": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "display_name": "Seçim Operasyonu · Smoke",
+  "run_count": 4,
+  "state": "complete",
+  "version": "selection-audit-smoke-1"
+}

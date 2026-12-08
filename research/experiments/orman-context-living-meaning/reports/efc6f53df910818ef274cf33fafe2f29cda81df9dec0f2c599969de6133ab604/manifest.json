@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-context-living-meaning.json",
+  "kind": "report",
+  "name": "orman-context-living-meaning.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-context-living-meaning/reports/efc6f53df910818ef274cf33fafe2f29cda81df9dec0f2c599969de6133ab604/part-0001.gz",
+      "sha256": "148d35b5768462006a37d6b9596fb2b0493f63c871e056a532e8b1f7f81d7e7d",
+      "size": 576053
+    }
+  ],
+  "schema": 1,
+  "sha256": "efc6f53df910818ef274cf33fafe2f29cda81df9dec0f2c599969de6133ab604",
+  "size": 21025704
+}

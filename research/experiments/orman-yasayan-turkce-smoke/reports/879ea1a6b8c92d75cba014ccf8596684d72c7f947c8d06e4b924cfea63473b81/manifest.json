@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-yasayan-turkce-smoke.json",
+  "kind": "report",
+  "name": "orman-yasayan-turkce-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yasayan-turkce-smoke/reports/879ea1a6b8c92d75cba014ccf8596684d72c7f947c8d06e4b924cfea63473b81/part-0001.gz",
+      "sha256": "2603775ed76b08ebcd00be065d96024a14ed1653c01de5917dab46f905e96448",
+      "size": 33197
+    }
+  ],
+  "schema": 1,
+  "sha256": "879ea1a6b8c92d75cba014ccf8596684d72c7f947c8d06e4b924cfea63473b81",
+  "size": 423415
+}

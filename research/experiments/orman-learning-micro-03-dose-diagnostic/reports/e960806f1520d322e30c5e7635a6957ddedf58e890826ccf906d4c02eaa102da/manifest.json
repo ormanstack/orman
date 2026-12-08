@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-learning-micro-03-dose-diagnostic.json",
+  "kind": "report",
+  "name": "orman-learning-micro-03-dose-diagnostic.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-learning-micro-03-dose-diagnostic/reports/e960806f1520d322e30c5e7635a6957ddedf58e890826ccf906d4c02eaa102da/part-0001.gz",
+      "sha256": "935f175b82f283a76c80921441801a66a531e3090a3926dc07894f160c08a1b0",
+      "size": 223373
+    }
+  ],
+  "schema": 1,
+  "sha256": "e960806f1520d322e30c5e7635a6957ddedf58e890826ccf906d4c02eaa102da",
+  "size": 3226060
+}

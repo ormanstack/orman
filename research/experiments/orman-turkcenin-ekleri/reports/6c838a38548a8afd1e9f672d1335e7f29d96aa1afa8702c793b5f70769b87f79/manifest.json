@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-turkcenin-ekleri.json",
+  "kind": "report",
+  "name": "orman-turkcenin-ekleri.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkcenin-ekleri/reports/6c838a38548a8afd1e9f672d1335e7f29d96aa1afa8702c793b5f70769b87f79/part-0001.gz",
+      "sha256": "836e48d83a8e189f2f89e0e06a3938ce6d5bba211c35d2567ba3da389022630f",
+      "size": 5016259
+    }
+  ],
+  "schema": 1,
+  "sha256": "6c838a38548a8afd1e9f672d1335e7f29d96aa1afa8702c793b5f70769b87f79",
+  "size": 40747249
+}

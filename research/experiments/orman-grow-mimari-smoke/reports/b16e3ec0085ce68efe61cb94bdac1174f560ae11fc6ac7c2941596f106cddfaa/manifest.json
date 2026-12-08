@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-grow-mimari-smoke.json",
+  "kind": "report",
+  "name": "orman-grow-mimari-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-grow-mimari-smoke/reports/b16e3ec0085ce68efe61cb94bdac1174f560ae11fc6ac7c2941596f106cddfaa/part-0001.gz",
+      "sha256": "cd3df88f7256efb506f0998fd5678981456a616f5cbf5ecea5584cacab76e8e5",
+      "size": 8373
+    }
+  ],
+  "schema": 1,
+  "sha256": "b16e3ec0085ce68efe61cb94bdac1174f560ae11fc6ac7c2941596f106cddfaa",
+  "size": 212266
+}

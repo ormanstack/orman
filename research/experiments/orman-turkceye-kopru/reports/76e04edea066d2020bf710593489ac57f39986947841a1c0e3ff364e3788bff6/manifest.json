@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-turkceye-kopru.json",
+  "kind": "report",
+  "name": "orman-turkceye-kopru.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-turkceye-kopru/reports/76e04edea066d2020bf710593489ac57f39986947841a1c0e3ff364e3788bff6/part-0001.gz",
+      "sha256": "0a0a3b7c507a67e6342a34a64f1873fcb439c95983a0286e7122c288cbf761a3",
+      "size": 1453216
+    }
+  ],
+  "schema": 1,
+  "sha256": "76e04edea066d2020bf710593489ac57f39986947841a1c0e3ff364e3788bff6",
+  "size": 5136134
+}

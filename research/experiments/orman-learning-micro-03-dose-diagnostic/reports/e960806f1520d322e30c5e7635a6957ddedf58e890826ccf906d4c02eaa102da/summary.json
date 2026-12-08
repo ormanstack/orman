@@ -1,0 +1,15 @@
+{
+  "config": {
+    "seeds": [
+      42,
+      43,
+      44,
+      45
+    ],
+    "smoke": false,
+    "steps": 2400
+  },
+  "run_count": 8,
+  "state": "complete",
+  "version": "learning-micro-03-dose-diagnostic"
+}
