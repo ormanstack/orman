@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-anlamdan-cagriya",
+  "label": "Orman — Anlamdan Çağrıya",
+  "report": "orman-anlamdan-cagriya.json",
+  "steps": 215040,
+  "total": 8
+}

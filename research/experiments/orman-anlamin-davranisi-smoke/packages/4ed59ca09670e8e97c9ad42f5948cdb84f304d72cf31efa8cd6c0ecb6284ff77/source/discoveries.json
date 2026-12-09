@@ -1,0 +1,34 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Anlamın Akrabalığı",
+    "source": "orman-anlamin-akrabaligi.json(1).zip",
+    "sha256": "6b7db7eca20a5d8a54717cc8dcfe5d81c8f153842a6590800b5edd9680fe7cdf",
+    "report_sha256": "f919544fa536770bf4046b97c7fec340da89e1f5363a56d0a9fa4aee6e8d926b",
+    "research_area": "learning",
+    "research_kind": "doğrulama",
+    "id": "akrabalik-filtre-zor-20261209",
+    "title": "Yanıltıcı karşıtları ayıklamak zor dünyada kısmi kazanım sağladı",
+    "summary": "Zor bağlam ve onarımda filtreli yerel yöntem doğruluğu %0’dan %7,35’e çıkardı, yanlış çağrıyı %17,88’den %5,03’e indirdi; kapsama %12,38.",
+    "evidence": "4096 eşli dünya; güncelleme sonrası fark +7,3456 puan, eşzamanlı Bernstein aralığı [+5,9021,+8,7890]; yanlış çağrı azaltımı +12,8494 puan, aralık [+11,2129,+14,4859]. 32768 tohum ve 89 karşılaştırma yeniden hesaplandı. Payda bilinen sınıftaki sınav girdileri.",
+    "limitation": "Filtre ve asgari bağlam eşiği birlikte değişti. Gürültü yalnız ilk karşıt tarafta. Hazır temiz çapalar, kontrollü yapay sözcükler. Yanıt verilenlerde hata %40,66; güvenli Try aktarımı değil.",
+    "eli5_summary": "Bazı yanıltıcı örnekleri eleyince daha az hata yaptı ama çoğu soruya hâlâ cevap veremiyor.",
+    "eli5_next": "Başlangıç durumu ve yan etkileri ile ayırt edici kanıtı öğren."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Akrabalığı",
+    "source": "orman-anlamin-akrabaligi.json(1).zip",
+    "sha256": "6b7db7eca20a5d8a54717cc8dcfe5d81c8f153842a6590800b5edd9680fe7cdf",
+    "report_sha256": "f919544fa536770bf4046b97c7fec340da89e1f5363a56d0a9fa4aee6e8d926b",
+    "research_area": "learning",
+    "research_kind": "doğrulama",
+    "id": "akrabalik-filtre-onarim-20261209",
+    "title": "Filtreli yerel onarım gürültülü değişimde havuzlamayı geçti",
+    "summary": "Değişim ve gürültü koşulunda filtreli yerel onarım %53,67, filtreli tüm geçmiş %45,90. Fakat eski yerel yöntem %52,67; yeni yöntem ona karşı pratik üstünlük göstermedi.",
+    "evidence": "4096 eşli dünya; filtreli yerel eksi filtreli havuz +7,7698 puan, eşzamanlı aralık [+6,3797,+9,1599]. Eski yerel yönteme fark +1,0010 puan, aralık [-0,2071,+2,2090].",
+    "limitation": "Hazır karşıt örnekler ve temiz çapalar; onarım gürültüyü, istisnayı, anlam değişimini ayrı teşhis etmiyor. Gerçek Türkçe ve izin güvenliği sınanmadı.",
+    "eli5_summary": "Eski bilgiyi tamamen karıştırmak yerine yerel düzeltme bazı dünyalarda yararlı; gerçek öğrenme sorunu çözülmedi.",
+    "eli5_next": "Aynı öğrenilmiş belleğe eşit gözlemle Dream ve değişim sınaması ekle."
+  }
+]

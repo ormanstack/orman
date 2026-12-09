@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamdan-cagriya.json",
+  "kind": "report",
+  "name": "orman-anlamdan-cagriya.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamdan-cagriya/report_zips/9532fd396e186231ef0a28d9eea4cb6cfc20bd603c56d791ac55b049946fc5f8/part-0001.zip",
+      "sha256": "9532fd396e186231ef0a28d9eea4cb6cfc20bd603c56d791ac55b049946fc5f8",
+      "size": 3347748
+    }
+  ],
+  "schema": 1,
+  "sha256": "aac9b27577cbbeadeeb881da997feaf8f6cf02fdebf432f0e13b734bec5f04b9",
+  "size": 54202646
+}

@@ -1,0 +1,100 @@
+{
+  "config": {
+    "arms": [
+      "context_repair",
+      "global",
+      "frozen",
+      "fresh",
+      "pooled",
+      "no_lineage",
+      "shuffled",
+      "exact",
+      "filtered_repair",
+      "filtered_pooled"
+    ],
+    "comparison_family": 89,
+    "deadline_seconds": null,
+    "inference": "Two-sided simultaneous empirical Bernstein bounds for independent generator draws; practical margin .03; error reductions separate from accuracy; no claim of real Turkish or real device safety.",
+    "limits": "Synthetic single-token substitution with supplied clean anchors and contrast curriculum. Generator corrupts first side only; filtered arms exploit observed second-side variation. New arms combine filtering and a two-context threshold; cannot attribute differences to filtering alone. No real tools or user data.",
+    "platform": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+    "prior_report_sha256": "9532fd396e186231ef0a28d9eea4cb6cfc20bd603c56d791ac55b049946fc5f8",
+    "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 17.0.0 (clang-1700.6.4.2)]",
+    "regimes": [
+      [
+        "Temiz bağlam",
+        0,
+        0,
+        false,
+        6,
+        false
+      ],
+      [
+        "Eksik örnek",
+        0,
+        0,
+        false,
+        3,
+        false
+      ],
+      [
+        "Hatalı öğretim",
+        0.12,
+        0,
+        false,
+        6,
+        false
+      ],
+      [
+        "Yanlış tekrar",
+        0,
+        3,
+        false,
+        6,
+        false
+      ],
+      [
+        "Anlam değişimi",
+        0,
+        0,
+        true,
+        6,
+        false
+      ],
+      [
+        "Değişim ve gürültü",
+        0.12,
+        3,
+        true,
+        6,
+        false
+      ],
+      [
+        "Yanıltıcı eşdeğerlik",
+        0,
+        0,
+        false,
+        6,
+        true
+      ],
+      [
+        "Zor bağlam ve onarım",
+        0.12,
+        3,
+        true,
+        3,
+        true
+      ]
+    ],
+    "smoke": false,
+    "smoke_report_sha256": "abc7c12a70b2f047d4fe3063612a822bc76159120e59da4ea47123165f82ab04",
+    "source_hashes": {
+      "run.py": "d997d3210caf7bdfe5934bcf7fb1a074393b71636835bf2f1e983fe9dfd69b27"
+    },
+    "worlds_per_regime": 4096
+  },
+  "display_name": "Orman — Anlamın Akrabalığı",
+  "elapsed_seconds": 898.9608440839802,
+  "run_count": 8,
+  "state": "complete",
+  "version": "orman-anlamin-akrabaligi"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Davranışı (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-davranisi-smoke/packages/4ed59ca09670e8e97c9ad42f5948cdb84f304d72cf31efa8cd6c0ecb6284ff77/part-0001.zip",
+      "sha256": "4ed59ca09670e8e97c9ad42f5948cdb84f304d72cf31efa8cd6c0ecb6284ff77",
+      "size": 7964
+    }
+  ],
+  "schema": 1,
+  "sha256": "4ed59ca09670e8e97c9ad42f5948cdb84f304d72cf31efa8cd6c0ecb6284ff77",
+  "size": 7964
+}

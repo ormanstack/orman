@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamdan Çağrıya",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamdan-cagriya/packages/a2f1dbb4f5a2f33ab26288067be936b64c8b8754679ce201d113c77013bda769/part-0001.zip",
+      "sha256": "a2f1dbb4f5a2f33ab26288067be936b64c8b8754679ce201d113c77013bda769",
+      "size": 10466
+    }
+  ],
+  "schema": 1,
+  "sha256": "a2f1dbb4f5a2f33ab26288067be936b64c8b8754679ce201d113c77013bda769",
+  "size": 10466
+}

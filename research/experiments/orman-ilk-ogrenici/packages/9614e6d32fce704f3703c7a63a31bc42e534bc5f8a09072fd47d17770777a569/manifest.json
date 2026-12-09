@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — İlk Öğrenicinin Sağlaması",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ilk-ogrenici/packages/9614e6d32fce704f3703c7a63a31bc42e534bc5f8a09072fd47d17770777a569/part-0001.zip",
+      "sha256": "9614e6d32fce704f3703c7a63a31bc42e534bc5f8a09072fd47d17770777a569",
+      "size": 10669
+    }
+  ],
+  "schema": 1,
+  "sha256": "9614e6d32fce704f3703c7a63a31bc42e534bc5f8a09072fd47d17770777a569",
+  "size": 10669
+}

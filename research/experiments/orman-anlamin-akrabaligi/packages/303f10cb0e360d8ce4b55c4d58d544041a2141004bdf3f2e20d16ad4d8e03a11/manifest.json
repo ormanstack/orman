@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Akrabalığı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-akrabaligi/packages/303f10cb0e360d8ce4b55c4d58d544041a2141004bdf3f2e20d16ad4d8e03a11/part-0001.zip",
+      "sha256": "303f10cb0e360d8ce4b55c4d58d544041a2141004bdf3f2e20d16ad4d8e03a11",
+      "size": 10314
+    }
+  ],
+  "schema": 1,
+  "sha256": "303f10cb0e360d8ce4b55c4d58d544041a2141004bdf3f2e20d16ad4d8e03a11",
+  "size": 10314
+}

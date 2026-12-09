@@ -1,0 +1,28 @@
+{
+  "config": {
+    "arms": [
+      "post_only",
+      "markov",
+      "global_bank",
+      "context_bank",
+      "random_dream",
+      "disagreement_dream",
+      "pooled_repair",
+      "recent_repair",
+      "local_repair"
+    ],
+    "deadline_seconds": null,
+    "limits": "Finite supplied transition operators, exact observed signature grouping (not learned latent clusters), simulated answers, fixed noise and repair heuristic. Only transition predictions, not inferred human intent. No real Turkish, tool execution or promotion. Smoke descriptive.",
+    "prior_report_sha256": "6b7db7eca20a5d8a54717cc8dcfe5d81c8f153842a6590800b5edd9680fe7cdf",
+    "smoke": true,
+    "source_hashes": {
+      "run.py": "6bda05cab30caaa809659559a4051f31f3a1655cf30aa6d580bff0ca6b5ea982"
+    },
+    "worlds_per_regime": 16
+  },
+  "display_name": "Orman — Anlamın Davranışı (Smoke)",
+  "elapsed_seconds": 4.293208833027165,
+  "run_count": 8,
+  "state": "complete",
+  "version": "orman-anlamin-davranisi-smoke"
+}

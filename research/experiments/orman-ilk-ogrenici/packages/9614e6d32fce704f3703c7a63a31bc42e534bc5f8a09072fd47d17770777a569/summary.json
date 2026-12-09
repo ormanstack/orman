@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-ilk-ogrenici",
+  "label": "Orman — İlk Öğrenicinin Sağlaması",
+  "report": "orman-ilk-ogrenici.json",
+  "steps": 473600,
+  "total": 8
+}

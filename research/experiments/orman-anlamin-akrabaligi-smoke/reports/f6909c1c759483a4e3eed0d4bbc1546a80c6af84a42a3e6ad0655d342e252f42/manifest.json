@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-akrabaligi-smoke.json",
+  "kind": "report",
+  "name": "orman-anlamin-akrabaligi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-akrabaligi-smoke/report_zips/abc7c12a70b2f047d4fe3063612a822bc76159120e59da4ea47123165f82ab04/part-0001.zip",
+      "sha256": "abc7c12a70b2f047d4fe3063612a822bc76159120e59da4ea47123165f82ab04",
+      "size": 23498
+    }
+  ],
+  "schema": 1,
+  "sha256": "f6909c1c759483a4e3eed0d4bbc1546a80c6af84a42a3e6ad0655d342e252f42",
+  "size": 312928
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Orman — Anlamdan Çağrıya",
+  "question": "Ham örneklerden kelime rollerini ve çağrı kalıplarını öğrenip yeni sözcüklere aktarabilir miyiz?",
+  "experiment": "8 koşul; 64 çapraz deney hücresi; her hücrede 64 dünya; 8 yöntem. Kaynak kalıp artefaktı hedefe taşınır, yeni hedef örnekleri sınırlıdır. Ayrı hedef sözcükleri, iki fiil birleşimi eğitimde tutulmaz. Son iki koşulda yapısal belirteçler değiştirilir.",
+  "next": "Güvenilir mekanizmaları çevrimdışı Try prototipine taşımadan önce doğal Türkçe kör sınavı ve ayrı izin denetimi."
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Akrabalığı (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-akrabaligi-smoke/packages/a293beabbe81afec20f44b4af4bc42e10fe50ef66d542446dcc1ae058382e054/part-0001.zip",
+      "sha256": "a293beabbe81afec20f44b4af4bc42e10fe50ef66d542446dcc1ae058382e054",
+      "size": 8590
+    }
+  ],
+  "schema": 1,
+  "sha256": "a293beabbe81afec20f44b4af4bc42e10fe50ef66d542446dcc1ae058382e054",
+  "size": 8590
+}

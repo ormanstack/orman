@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ilk-ogrenici-koken-ve-zaman-20261209",
+    "status": "measured",
+    "title": "Sınırlı öğretimde kaynak kökeni ve güncellik",
+    "experiment": "İlk Öğrenicinin Sağlaması",
+    "summary": "Sekiz simülasyon koşulunda bütünleşik sözlük öğrenicisi aynı gözlem akışını alan çoğunluk ve tekil bileşenlerden arındırılmış yöntemleri ortalamada geçti; temiz koşulda çoğunluk daha iyi.",
+    "evidence": "8192 bağımsız tohumlu dünya; 8 koşul x 1024. Bütünleşik ortalama %83,68; çoğunluğa fark +25,07 puan (altı eşli karşılaştırma için eşzamanlı bootstrap GA +24,71 ila +25,41 puan), köken filtresiz kola +17,63 puan, güncelliksiz kola +7,55 puan. Ham sayaçlardan skorlar ve altı eşli fark yeniden hesaplandı; kaynak hashleri önceki ZIP ile aynı.",
+    "limitation": "Simüle edilmiş kimlik ve fiil eşlemesi; dilbilgisi, araç envanteri ve kaynak kimliği hazır, tekrar eden yanlış veri aynı kimliği taşır. Gerçek Türkçe genellemesi veya izin kontrolü kanıtı değildir. Temiz ve sabit dünyada çoğunluk %99,09, bütünleşik %97,22; zor birleşik dünyada bütünleşik %68,99.",
+    "source": "orman-ilk-ogrenici.json.zip",
+    "sha256": "11e76c04be6a15b65b28f15265f6989a722587d0a3283b44cf17562575d4aebf",
+    "report_sha256": "66a54270b1dbe74b2515e51106b89563019ed67921158533f36ab1dfca19014d",
+    "research_area": "integration",
+    "research_kind": "doğrulama",
+    "eli5_summary": "Aynı yanlış bilgiyi tekrar tekrar yeni kanıt saymamak ve yeni gözlemlere yer vermek bu küçük dünyalarda fayda sağladı.",
+    "eli5_next": "Hazır dil kalıplarını kaldırarak yeni komut örnekleriyle sınamak."
+  }
+]

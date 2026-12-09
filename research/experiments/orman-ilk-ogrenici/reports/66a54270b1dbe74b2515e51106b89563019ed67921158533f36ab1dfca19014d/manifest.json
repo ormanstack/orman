@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-ilk-ogrenici.json",
+  "kind": "report",
+  "name": "orman-ilk-ogrenici.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ilk-ogrenici/report_zips/11e76c04be6a15b65b28f15265f6989a722587d0a3283b44cf17562575d4aebf/part-0001.zip",
+      "sha256": "11e76c04be6a15b65b28f15265f6989a722587d0a3283b44cf17562575d4aebf",
+      "size": 2914781
+    }
+  ],
+  "schema": 1,
+  "sha256": "66a54270b1dbe74b2515e51106b89563019ed67921158533f36ab1dfca19014d",
+  "size": 29084083
+}

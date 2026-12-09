@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-anlamin-akrabaligi.json.zip",
+  "kind": "report_zip",
+  "name": "orman-anlamin-akrabaligi.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-akrabaligi/report_zips/6b7db7eca20a5d8a54717cc8dcfe5d81c8f153842a6590800b5edd9680fe7cdf/part-0001.zip",
+      "sha256": "6b7db7eca20a5d8a54717cc8dcfe5d81c8f153842a6590800b5edd9680fe7cdf",
+      "size": 3277826
+    }
+  ],
+  "schema": 1,
+  "sha256": "6b7db7eca20a5d8a54717cc8dcfe5d81c8f153842a6590800b5edd9680fe7cdf",
+  "size": 3277826
+}

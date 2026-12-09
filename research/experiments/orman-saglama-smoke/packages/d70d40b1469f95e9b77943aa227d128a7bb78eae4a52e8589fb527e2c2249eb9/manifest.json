@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman'ın Sağlaması — Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-saglama-smoke/packages/d70d40b1469f95e9b77943aa227d128a7bb78eae4a52e8589fb527e2c2249eb9/part-0001.zip",
+      "sha256": "d70d40b1469f95e9b77943aa227d128a7bb78eae4a52e8589fb527e2c2249eb9",
+      "size": 2218548
+    }
+  ],
+  "schema": 1,
+  "sha256": "d70d40b1469f95e9b77943aa227d128a7bb78eae4a52e8589fb527e2c2249eb9",
+  "size": 2218548
+}

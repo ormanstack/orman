@@ -1,0 +1,95 @@
+{
+  "config": {
+    "arms": [
+      "context_repair",
+      "global",
+      "frozen",
+      "fresh",
+      "pooled",
+      "no_lineage",
+      "shuffled",
+      "exact"
+    ],
+    "deadline_seconds": null,
+    "limits": "Paired demonstration curriculum, clean anchor examples in evaluation context shared by all arms. Learner performs single token substitution, not arbitrary natural language or independent tool synthesis. Context tokens intentionally present. Same output in a single example is not semantic equivalence. Synthetic randomized worlds. No inference claims from smoke; no physical actions.",
+    "platform": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+    "prior_report_sha256": "9532fd396e186231ef0a28d9eea4cb6cfc20bd603c56d791ac55b049946fc5f8",
+    "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 17.0.0 (clang-1700.6.4.2)]",
+    "regimes": [
+      [
+        "Temiz bağlam",
+        0,
+        0,
+        false,
+        6,
+        false
+      ],
+      [
+        "Eksik örnek",
+        0,
+        0,
+        false,
+        3,
+        false
+      ],
+      [
+        "Hatalı öğretim",
+        0.12,
+        0,
+        false,
+        6,
+        false
+      ],
+      [
+        "Yanlış tekrar",
+        0,
+        3,
+        false,
+        6,
+        false
+      ],
+      [
+        "Anlam değişimi",
+        0,
+        0,
+        true,
+        6,
+        false
+      ],
+      [
+        "Değişim ve gürültü",
+        0.12,
+        3,
+        true,
+        6,
+        false
+      ],
+      [
+        "Yanıltıcı eşdeğerlik",
+        0,
+        0,
+        false,
+        6,
+        true
+      ],
+      [
+        "Zor bağlam ve onarım",
+        0.12,
+        3,
+        true,
+        3,
+        true
+      ]
+    ],
+    "smoke": true,
+    "source_hashes": {
+      "run.py": "509794a7a262899e6620667e10be765db3433ca31ae29027a3c90dd9b02d638f"
+    },
+    "worlds_per_regime": 16
+  },
+  "display_name": "Orman — Anlamın Akrabalığı (Smoke)",
+  "elapsed_seconds": 2.5412627499899827,
+  "run_count": 8,
+  "state": "complete",
+  "version": "orman-anlamin-akrabaligi-smoke"
+}

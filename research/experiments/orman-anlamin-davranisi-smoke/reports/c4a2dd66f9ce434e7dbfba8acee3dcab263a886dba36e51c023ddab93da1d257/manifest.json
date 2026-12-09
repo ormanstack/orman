@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-davranisi-smoke.json",
+  "kind": "report",
+  "name": "orman-anlamin-davranisi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-davranisi-smoke/report_zips/aa994b2a53551633f90ca2ba717003019906791d3404c02499169b90cfa9b427/part-0001.zip",
+      "sha256": "aa994b2a53551633f90ca2ba717003019906791d3404c02499169b90cfa9b427",
+      "size": 42833
+    }
+  ],
+  "schema": 1,
+  "sha256": "c4a2dd66f9ce434e7dbfba8acee3dcab263a886dba36e51c023ddab93da1d257",
+  "size": 340895
+}
