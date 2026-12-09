@@ -1,0 +1,754 @@
+{
+  "config": {
+    "budget": 384,
+    "dev_only": false,
+    "sizes": [
+      4,
+      8,
+      16,
+      24
+    ],
+    "source_sha256": {
+      "discoveries.json": "ceeb0fdc74ee4490a71bd9c0fac8979ea55e8b8eebcc2937956429164730457e",
+      "lab.json": "da95ff97de1a21483b5c36747380f621fce1319cbd72ebfe26b06d9d3a777c05",
+      "research.json": "a1d5949aa59dc1dcf2adb7291b64ef5b0ca09b5df05b337474daac732b79c1c1",
+      "run.py": "aef3d1a8f6b157b0bc0c92ded9908eb712713189d34866f25a224fb8ed58e4e5"
+    },
+    "worlds": 1024
+  },
+  "display_name": "Orman — Anlamın Mirası / Ana Lab",
+  "elapsed_seconds": 188.68451900000218,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "noise": {
+      "balanced_raw": [
+        {
+          "accuracy": 0.71258544921875,
+          "branch_rate": 0.0654296875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7436.78125
+        },
+        {
+          "accuracy": 0.761474609375,
+          "branch_rate": 0.08203125,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14545.34375
+        },
+        {
+          "accuracy": 0.83721923828125,
+          "branch_rate": 0.0703125,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28615.421875
+        },
+        {
+          "accuracy": 0.8748779296875,
+          "branch_rate": 0.052734375,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42742.21875
+        }
+      ],
+      "cold": [
+        {
+          "accuracy": 0.72125244140625,
+          "branch_rate": 0.0,
+          "examples": 4,
+          "mean_candidates": 382.119140625,
+          "mean_node_rows": 7515.1171875
+        },
+        {
+          "accuracy": 0.76177978515625,
+          "branch_rate": 0.0,
+          "examples": 8,
+          "mean_candidates": 383.8916015625,
+          "mean_node_rows": 14720.4609375
+        },
+        {
+          "accuracy": 0.83575439453125,
+          "branch_rate": 0.0,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28857.03125
+        },
+        {
+          "accuracy": 0.875244140625,
+          "branch_rate": 0.0,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42919.90625
+        }
+      ],
+      "generic_gate": [
+        {
+          "accuracy": 0.71832275390625,
+          "branch_rate": 0.0537109375,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7302.3125
+        },
+        {
+          "accuracy": 0.76470947265625,
+          "branch_rate": 0.0546875,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14305.078125
+        },
+        {
+          "accuracy": 0.832763671875,
+          "branch_rate": 0.0439453125,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28392.828125
+        },
+        {
+          "accuracy": 0.87481689453125,
+          "branch_rate": 0.02734375,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42447.078125
+        }
+      ],
+      "learned_gate": [
+        {
+          "accuracy": 0.7119140625,
+          "branch_rate": 0.0419921875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7436.78125
+        },
+        {
+          "accuracy": 0.76129150390625,
+          "branch_rate": 0.0537109375,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14545.34375
+        },
+        {
+          "accuracy": 0.8350830078125,
+          "branch_rate": 0.04296875,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28615.421875
+        },
+        {
+          "accuracy": 0.875,
+          "branch_rate": 0.033203125,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42742.21875
+        }
+      ],
+      "shuffled_gate": [
+        {
+          "accuracy": 0.71270751953125,
+          "branch_rate": 0.04296875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7457.0
+        },
+        {
+          "accuracy": 0.76263427734375,
+          "branch_rate": 0.048828125,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14621.96875
+        },
+        {
+          "accuracy": 0.8343505859375,
+          "branch_rate": 0.0419921875,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28871.171875
+        },
+        {
+          "accuracy": 0.8763427734375,
+          "branch_rate": 0.0341796875,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43183.09375
+        }
+      ],
+      "strong_generic_gate": [
+        {
+          "accuracy": 0.7142333984375,
+          "branch_rate": 0.060546875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7760.359375
+        },
+        {
+          "accuracy": 0.762939453125,
+          "branch_rate": 0.0576171875,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 15179.859375
+        },
+        {
+          "accuracy": 0.83551025390625,
+          "branch_rate": 0.0615234375,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 29966.828125
+        },
+        {
+          "accuracy": 0.8768310546875,
+          "branch_rate": 0.0361328125,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 44754.3125
+        }
+      ]
+    },
+    "novel": {
+      "balanced_raw": [
+        {
+          "accuracy": 0.62396240234375,
+          "branch_rate": 0.07421875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7467.390625
+        },
+        {
+          "accuracy": 0.65216064453125,
+          "branch_rate": 0.13671875,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14587.21875
+        },
+        {
+          "accuracy": 0.67681884765625,
+          "branch_rate": 0.14453125,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28716.375
+        },
+        {
+          "accuracy": 0.6881103515625,
+          "branch_rate": 0.1923828125,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42816.234375
+        }
+      ],
+      "cold": [
+        {
+          "accuracy": 0.64276123046875,
+          "branch_rate": 0.0,
+          "examples": 4,
+          "mean_candidates": 382.5703125,
+          "mean_node_rows": 7513.5
+        },
+        {
+          "accuracy": 0.678955078125,
+          "branch_rate": 0.0,
+          "examples": 8,
+          "mean_candidates": 383.994140625,
+          "mean_node_rows": 14689.046875
+        },
+        {
+          "accuracy": 0.70721435546875,
+          "branch_rate": 0.0,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28742.40625
+        },
+        {
+          "accuracy": 0.72802734375,
+          "branch_rate": 0.0,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42727.875
+        }
+      ],
+      "generic_gate": [
+        {
+          "accuracy": 0.62689208984375,
+          "branch_rate": 0.0654296875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7456.953125
+        },
+        {
+          "accuracy": 0.6534423828125,
+          "branch_rate": 0.0771484375,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14708.59375
+        },
+        {
+          "accuracy": 0.67193603515625,
+          "branch_rate": 0.0654296875,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 29132.078125
+        },
+        {
+          "accuracy": 0.6881103515625,
+          "branch_rate": 0.0703125,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43495.46875
+        }
+      ],
+      "learned_gate": [
+        {
+          "accuracy": 0.62335205078125,
+          "branch_rate": 0.0458984375,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7467.390625
+        },
+        {
+          "accuracy": 0.65301513671875,
+          "branch_rate": 0.0810546875,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14587.21875
+        },
+        {
+          "accuracy": 0.6776123046875,
+          "branch_rate": 0.0810546875,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28716.375
+        },
+        {
+          "accuracy": 0.69024658203125,
+          "branch_rate": 0.099609375,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42816.234375
+        }
+      ],
+      "shuffled_gate": [
+        {
+          "accuracy": 0.6270751953125,
+          "branch_rate": 0.0625,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7549.796875
+        },
+        {
+          "accuracy": 0.656982421875,
+          "branch_rate": 0.0849609375,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14825.671875
+        },
+        {
+          "accuracy": 0.68023681640625,
+          "branch_rate": 0.087890625,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 29343.578125
+        },
+        {
+          "accuracy": 0.69805908203125,
+          "branch_rate": 0.12109375,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43885.25
+        }
+      ],
+      "strong_generic_gate": [
+        {
+          "accuracy": 0.63348388671875,
+          "branch_rate": 0.09375,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7803.140625
+        },
+        {
+          "accuracy": 0.663330078125,
+          "branch_rate": 0.1064453125,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 15358.25
+        },
+        {
+          "accuracy": 0.689453125,
+          "branch_rate": 0.12109375,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 30448.953125
+        },
+        {
+          "accuracy": 0.7003173828125,
+          "branch_rate": 0.1279296875,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 45561.484375
+        }
+      ]
+    },
+    "outside": {
+      "balanced_raw": [
+        {
+          "accuracy": 0.4615478515625,
+          "branch_rate": 0.095703125,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7520.578125
+        },
+        {
+          "accuracy": 0.448486328125,
+          "branch_rate": 0.095703125,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14664.46875
+        },
+        {
+          "accuracy": 0.4305419921875,
+          "branch_rate": 0.0986328125,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28900.359375
+        },
+        {
+          "accuracy": 0.4140625,
+          "branch_rate": 0.1015625,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43093.78125
+        }
+      ],
+      "cold": [
+        {
+          "accuracy": 0.44427490234375,
+          "branch_rate": 0.0,
+          "examples": 4,
+          "mean_candidates": 382.435546875,
+          "mean_node_rows": 7554.1640625
+        },
+        {
+          "accuracy": 0.430908203125,
+          "branch_rate": 0.0,
+          "examples": 8,
+          "mean_candidates": 383.8916015625,
+          "mean_node_rows": 14710.3671875
+        },
+        {
+          "accuracy": 0.4171142578125,
+          "branch_rate": 0.0,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28832.75
+        },
+        {
+          "accuracy": 0.3968505859375,
+          "branch_rate": 0.0,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42932.03125
+        }
+      ],
+      "generic_gate": [
+        {
+          "accuracy": 0.46112060546875,
+          "branch_rate": 0.0546875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7322.71875
+        },
+        {
+          "accuracy": 0.44732666015625,
+          "branch_rate": 0.0712890625,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14378.578125
+        },
+        {
+          "accuracy": 0.42950439453125,
+          "branch_rate": 0.078125,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28434.28125
+        },
+        {
+          "accuracy": 0.4171142578125,
+          "branch_rate": 0.0712890625,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42459.546875
+        }
+      ],
+      "learned_gate": [
+        {
+          "accuracy": 0.4615478515625,
+          "branch_rate": 0.0625,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7520.578125
+        },
+        {
+          "accuracy": 0.44854736328125,
+          "branch_rate": 0.0546875,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14664.46875
+        },
+        {
+          "accuracy": 0.429931640625,
+          "branch_rate": 0.0625,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28900.359375
+        },
+        {
+          "accuracy": 0.41552734375,
+          "branch_rate": 0.056640625,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43093.78125
+        }
+      ],
+      "shuffled_gate": [
+        {
+          "accuracy": 0.46173095703125,
+          "branch_rate": 0.05859375,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7482.71875
+        },
+        {
+          "accuracy": 0.4478759765625,
+          "branch_rate": 0.0673828125,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14624.65625
+        },
+        {
+          "accuracy": 0.4322509765625,
+          "branch_rate": 0.0732421875,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28902.40625
+        },
+        {
+          "accuracy": 0.416748046875,
+          "branch_rate": 0.064453125,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43110.4375
+        }
+      ],
+      "strong_generic_gate": [
+        {
+          "accuracy": 0.46099853515625,
+          "branch_rate": 0.0576171875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7826.03125
+        },
+        {
+          "accuracy": 0.44818115234375,
+          "branch_rate": 0.083984375,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 15287.90625
+        },
+        {
+          "accuracy": 0.4306640625,
+          "branch_rate": 0.07421875,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 30150.046875
+        },
+        {
+          "accuracy": 0.4151611328125,
+          "branch_rate": 0.072265625,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 45016.875
+        }
+      ]
+    },
+    "related": {
+      "balanced_raw": [
+        {
+          "accuracy": 0.63385009765625,
+          "branch_rate": 0.08203125,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7494.28125
+        },
+        {
+          "accuracy": 0.675048828125,
+          "branch_rate": 0.173828125,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14689.25
+        },
+        {
+          "accuracy": 0.71282958984375,
+          "branch_rate": 0.18359375,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28986.203125
+        },
+        {
+          "accuracy": 0.72412109375,
+          "branch_rate": 0.1689453125,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43272.234375
+        }
+      ],
+      "cold": [
+        {
+          "accuracy": 0.64874267578125,
+          "branch_rate": 0.0,
+          "examples": 4,
+          "mean_candidates": 382.5615234375,
+          "mean_node_rows": 7512.69140625
+        },
+        {
+          "accuracy": 0.6767578125,
+          "branch_rate": 0.0,
+          "examples": 8,
+          "mean_candidates": 383.9560546875,
+          "mean_node_rows": 14683.5703125
+        },
+        {
+          "accuracy": 0.7137451171875,
+          "branch_rate": 0.0,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28761.03125
+        },
+        {
+          "accuracy": 0.7340087890625,
+          "branch_rate": 0.0,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 42775.78125
+        }
+      ],
+      "generic_gate": [
+        {
+          "accuracy": 0.6280517578125,
+          "branch_rate": 0.037109375,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7414.21875
+        },
+        {
+          "accuracy": 0.64910888671875,
+          "branch_rate": 0.0703125,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14633.203125
+        },
+        {
+          "accuracy": 0.68487548828125,
+          "branch_rate": 0.0625,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28946.78125
+        },
+        {
+          "accuracy": 0.70269775390625,
+          "branch_rate": 0.0322265625,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43249.453125
+        }
+      ],
+      "learned_gate": [
+        {
+          "accuracy": 0.631591796875,
+          "branch_rate": 0.0498046875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7494.28125
+        },
+        {
+          "accuracy": 0.671142578125,
+          "branch_rate": 0.1123046875,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14689.25
+        },
+        {
+          "accuracy": 0.70947265625,
+          "branch_rate": 0.115234375,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 28986.203125
+        },
+        {
+          "accuracy": 0.71954345703125,
+          "branch_rate": 0.0986328125,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43272.234375
+        }
+      ],
+      "shuffled_gate": [
+        {
+          "accuracy": 0.62841796875,
+          "branch_rate": 0.0576171875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7566.8125
+        },
+        {
+          "accuracy": 0.6505126953125,
+          "branch_rate": 0.0859375,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 14859.296875
+        },
+        {
+          "accuracy": 0.68963623046875,
+          "branch_rate": 0.0810546875,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 29369.75
+        },
+        {
+          "accuracy": 0.7056884765625,
+          "branch_rate": 0.060546875,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 43898.8125
+        }
+      ],
+      "strong_generic_gate": [
+        {
+          "accuracy": 0.6307373046875,
+          "branch_rate": 0.060546875,
+          "examples": 4,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 7814.125
+        },
+        {
+          "accuracy": 0.65545654296875,
+          "branch_rate": 0.1044921875,
+          "examples": 8,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 15348.75
+        },
+        {
+          "accuracy": 0.6947021484375,
+          "branch_rate": 0.0859375,
+          "examples": 16,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 30362.203125
+        },
+        {
+          "accuracy": 0.71026611328125,
+          "branch_rate": 0.08203125,
+          "examples": 24,
+          "mean_candidates": 384.0,
+          "mean_node_rows": 45386.671875
+        }
+      ]
+    }
+  },
+  "version": "orman-anlamin-mirasi"
+}

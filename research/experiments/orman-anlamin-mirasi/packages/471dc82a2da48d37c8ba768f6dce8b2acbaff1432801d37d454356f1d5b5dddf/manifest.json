@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Mirası / Ana Lab",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-mirasi/packages/471dc82a2da48d37c8ba768f6dce8b2acbaff1432801d37d454356f1d5b5dddf/part-0001.zip",
+      "sha256": "471dc82a2da48d37c8ba768f6dce8b2acbaff1432801d37d454356f1d5b5dddf",
+      "size": 6971
+    }
+  ],
+  "schema": 1,
+  "sha256": "471dc82a2da48d37c8ba768f6dce8b2acbaff1432801d37d454356f1d5b5dddf",
+  "size": 6971
+}

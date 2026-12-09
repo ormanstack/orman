@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Anlamın Mirası / Smoke",
+    "source": "orman-anlamin-mirasi-smoke.json.zip",
+    "sha256": "b6d6d6795c084092ef95e1943af2bfe1909a625fbbe8d532556d2821caffd4e6",
+    "report_sha256": "8a7738da4491a8773e682b2a2d8a663bbe77d8c74035dcd6d4fc7068d5006c72",
+    "research_kind": "doğrulama",
+    "research_area": "transfer",
+    "id": "miras-smoke-aktarim-20261209",
+    "title": "Öğrenilmiş soyutlama ilişkili kavramlarda yararlı",
+    "summary": "53/64 zincirde kütüphane; ilişkili hedeflerde ortalama +4,25 puan, 24 keşif +16 doğrulama örneğinde %75,29 yerine %81,35.",
+    "evidence": "64 bağımsız zincir, 4.096 hedef yöntem-bütçe sınaması. Kaynak, kütüphane hash ve ham doğruluklar eşleşti.",
+    "limitation": "Keşif amaçlı; sınırlı Boolean gramer, tasarlanmış ortak motif, eşit CPU yok. Her bütçe yeniden fit."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Mirası / Smoke",
+    "source": "orman-anlamin-mirasi-smoke.json.zip",
+    "sha256": "b6d6d6795c084092ef95e1943af2bfe1909a625fbbe8d532556d2821caffd4e6",
+    "report_sha256": "8a7738da4491a8773e682b2a2d8a663bbe77d8c74035dcd6d4fc7068d5006c72",
+    "research_kind": "doğrulama",
+    "research_area": "transfer",
+    "id": "miras-smoke-negatif-20261209",
+    "title": "Farklı kavramlarda negatif aktarım",
+    "summary": "Farklı motiflerde öğrenilmiş kütüphane ortalama -3,69 puan; gürültü +0,07, gramer dışı -0,24.",
+    "evidence": "64 eşleştirilmiş zincir, 4 keşif bütçesi; bağımsız sınav kombinasyonları.",
+    "limitation": "Betimsel; önceki arama adayları tüm X üzerinde eşdeğerlik için değerlendiriyordu (sınav etiketleri kullanılmadı)."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-mirasi.json",
+  "kind": "report",
+  "name": "orman-anlamin-mirasi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-mirasi/report_zips/00389101e4d7018151f3f340ff8ccf56b2618ded52cef431625a78cd03735ebb/part-0001.zip",
+      "sha256": "00389101e4d7018151f3f340ff8ccf56b2618ded52cef431625a78cd03735ebb",
+      "size": 1393762
+    }
+  ],
+  "schema": 1,
+  "sha256": "65ec63392bb724cbde64b830c777e8c2163037c352dd79b3341f093e3ad3dd22",
+  "size": 19921441
+}
