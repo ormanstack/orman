@@ -1,0 +1,16 @@
+[
+  {
+    "id": "gecmis-smoke-aktarim-20261209",
+    "status": "measured",
+    "title": "Geçmiş kayıtların yeniden araştırılmasında kütüphane üstünlüğü gösterilemedi",
+    "experiment": "Geçmişin Aydınlanması / Smoke",
+    "summary": "İlişkili hedeflerde öğrenilmiş tekrar %69,14, kütüphanesiz tekrar %69,24; gürültülü hedeflerde ilk %83,50, öğrenilmiş tekrar %80,57.",
+    "evidence": "64 bağımsız zincir. Kaynak hashleri ve dünya skorlarından yeniden hesaplanan 20 özet doğruluk uyuşuyor. İlişkili öğrenilmiş eksi soğuk tekrar farkı -0,10 puan; raporun eşzamanlı yaklaşık aralığı [-2,41,+2,21] puan.",
+    "limitation": "Sabit Boolean grameri. Aynı 16 doğrulama örneği iki kez kullanıldı; ilk arama yarım aday bütçeli. CPU maliyetleri eşit değil. Bilgi darboğazı teşhisi henüz hipotez.",
+    "source": "orman-gecmisin-aydinlanmasi-smoke.json.zip",
+    "sha256": "d7246699da48511dcaeeb665687058152b43ff1ab324a087e2621ff315bb1b25",
+    "report_sha256": "bb7706d9f55c947c25e22f361d03524d830a00a1d33339405e5c7d2f4775372d",
+    "research_kind": "doğrulama",
+    "research_area": "transfer"
+  }
+]

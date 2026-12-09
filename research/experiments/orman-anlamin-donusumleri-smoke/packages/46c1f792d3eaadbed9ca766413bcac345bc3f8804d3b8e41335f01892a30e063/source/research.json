@@ -1,0 +1,6 @@
+{
+  "title": "Anlamın Dönüşümleri / Köprü Smoke",
+  "question": "Ham dizgilerden öğrenilmiş anlam dönüşümleri az örnekle yeni ve eski kavramların anlaşılmasını kolaylaştırıyor mu?",
+  "experiment": "128 bağımsız zincir; 5 rejim, 2 örnek bütçesi, 5 yöntem. Eski kayıtların ayrılmış kabul bölümü ve görülmemiş sınav durumları.",
+  "next": "Örnek verimi, olumsuz aktarım ve çekimserlik birlikte denetlenir."
+}

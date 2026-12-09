@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-anlamin-donusumleri-smoke.json.zip",
+  "kind": "report_zip",
+  "name": "orman-anlamin-donusumleri-smoke.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-donusumleri-smoke/report_zips/96d19dc87b7e1d3b63ecbbad0c656f982e3d1583fb059cc2905e3b4b4af34f6c/part-0001.zip",
+      "sha256": "96d19dc87b7e1d3b63ecbbad0c656f982e3d1583fb059cc2905e3b4b4af34f6c",
+      "size": 221906
+    }
+  ],
+  "schema": 1,
+  "sha256": "96d19dc87b7e1d3b63ecbbad0c656f982e3d1583fb059cc2905e3b4b4af34f6c",
+  "size": 221906
+}

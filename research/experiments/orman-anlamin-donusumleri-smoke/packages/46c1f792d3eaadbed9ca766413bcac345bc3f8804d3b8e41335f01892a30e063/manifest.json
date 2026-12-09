@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Dönüşümleri / Köprü Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-donusumleri-smoke/packages/46c1f792d3eaadbed9ca766413bcac345bc3f8804d3b8e41335f01892a30e063/part-0001.zip",
+      "sha256": "46c1f792d3eaadbed9ca766413bcac345bc3f8804d3b8e41335f01892a30e063",
+      "size": 7466
+    }
+  ],
+  "schema": 1,
+  "sha256": "46c1f792d3eaadbed9ca766413bcac345bc3f8804d3b8e41335f01892a30e063",
+  "size": 7466
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-anlamin-donusumleri-smoke",
+  "label": "Orman — Anlamın Dönüşümleri / Köprü Smoke",
+  "entrypoint": "run.py",
+  "report": "orman-anlamin-donusumleri-smoke.json",
+  "steps": 128,
+  "total": 2
+}
