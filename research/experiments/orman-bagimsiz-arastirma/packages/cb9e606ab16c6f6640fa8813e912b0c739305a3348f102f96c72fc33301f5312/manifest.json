@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Bağımsız Araştırma",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bagimsiz-arastirma/packages/cb9e606ab16c6f6640fa8813e912b0c739305a3348f102f96c72fc33301f5312/part-0001.zip",
+      "sha256": "cb9e606ab16c6f6640fa8813e912b0c739305a3348f102f96c72fc33301f5312",
+      "size": 28408
+    }
+  ],
+  "schema": 1,
+  "sha256": "cb9e606ab16c6f6640fa8813e912b0c739305a3348f102f96c72fc33301f5312",
+  "size": 28408
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Bağımsız Araştırma",
+  "question": "Gözlem, soru ve beklemenin yararı değiştiğinde Orman araştırma davranışını uyarlayabilir mi?",
+  "experiment": "7 anlam koşulu × 5 kanal koşulu. 2240 öğrenme, 840 yöntem seçimi, 8960 bağımsız sınav dünyası. Önceki smoke politikası dondurulmuş olarak aktarılır; yeni kanal modeli ayrı geliştirmede öğrenilir. 10 strateji kaydı, 22 aşama.",
+  "next": "Sabit ve uyarlanan rakiplere karşı yeni nesne doğruluğu, yanlış tahmin, kapsama, maliyet, soru sayısı ve kanal davranışını denetle. Bilginin Dayanıklılığı için güvenilir veri edinme ve karantina gereksinimini belirle."
+}

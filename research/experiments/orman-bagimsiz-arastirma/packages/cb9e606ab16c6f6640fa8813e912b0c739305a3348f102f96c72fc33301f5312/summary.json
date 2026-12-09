@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-bagimsiz-arastirma",
+  "label": "Orman — Bağımsız Araştırma",
+  "report": "orman-bagimsiz-arastirma.json",
+  "steps": 256,
+  "total": 22
+}

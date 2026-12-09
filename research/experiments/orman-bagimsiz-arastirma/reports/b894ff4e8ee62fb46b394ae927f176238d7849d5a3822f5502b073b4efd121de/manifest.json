@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-bagimsiz-arastirma.json",
+  "kind": "report",
+  "name": "orman-bagimsiz-arastirma.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bagimsiz-arastirma/report_zips/fe4e4f6e6f2f703effb19a34100291fedc859a50eee6117f310a1e2af05768ca/part-0001.zip",
+      "sha256": "fe4e4f6e6f2f703effb19a34100291fedc859a50eee6117f310a1e2af05768ca",
+      "size": 5038050
+    }
+  ],
+  "schema": 1,
+  "sha256": "b894ff4e8ee62fb46b394ae927f176238d7849d5a3822f5502b073b4efd121de",
+  "size": 50771115
+}

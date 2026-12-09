@@ -1,0 +1,42 @@
+{
+  "config": {
+    "budget": 8,
+    "dev_per_cell": 64,
+    "limits": "Simulated known operator family, supplied permissions and costs. Channel outcome probabilities hidden. Learning reward uses independent development worlds only; no real tools or people. Equal cost ceiling, not actual cost or CPU. Wait may yield no data; no-evidence never semantic label.",
+    "profiles": [
+      "Gözlem kolay",
+      "İnsan bilgisi değerli",
+      "Pasif veri akışı",
+      "Kısıtlı izin ve belirsiz cevap",
+      "Değişken kanal"
+    ],
+    "question_cap": 3,
+    "selection_per_cell": 24,
+    "semantic_regimes": [
+      "Gerçek bağlam",
+      "Kırılan korelasyon",
+      "Küresel anlam",
+      "Nesneye özgü anlam",
+      "Karıştırılmış özellikler",
+      "İki özellikli ilişki",
+      "Küresel kural ve istisnalar"
+    ],
+    "source_sha256": {
+      "baseline.py": "a48f3984ce327cebd7170b942185621ae9f754b30a56165d0b8a77707a003385",
+      "discoveries.json": "9f5d8e96ad5ea9d4928dfcb73a5bfd8a0e76933255f94436ddf5c4175ba2b6c7",
+      "lab.json": "b68cf48a77d5590eee0174c3b53d889135e60927441a47fd79266daea3b7e56e",
+      "merak.py": "7aea02348bfc635aa7114b22accfd7f8331ce07970ac75bc4c0fed886c3590ad",
+      "prior_artifact.json": "3725b2e92ef50e08cfe53c975a806299ff048b716659faf9ec8f81eb4386eb4f",
+      "research.json": "cd7506fe1df8b451488661a7161a2d86e90b9884d0da3a8bd7ebfa40b81f95c1",
+      "run.py": "ed208a58ecc1cb6a1c1c581001a7807da62e9f22c73c05e0dd2c4bab3eb3dd0b",
+      "smoke.py": "cb0d4afcd4b3dcf71729772b80cf3804a39469aeaaef5fbee227fd0d641f2a7c",
+      "smoke_artifact.json": "99b1968b4faf1d18390a9f8b39208890dd43efa49897708b1833f158c7c9d699"
+    },
+    "test_per_cell": 256
+  },
+  "display_name": "Orman — Bağımsız Araştırma",
+  "elapsed_seconds": 1938.1423943749978,
+  "run_count": 22,
+  "state": "complete",
+  "version": "orman-bagimsiz-arastirma"
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Bağımsız Araştırma / Smoke",
+    "source": "orman-bagimsiz-arastirma-smoke.json.zip",
+    "sha256": "1cbb7647dc67ef1042c62da977336dbb50a684c12154a8b3771b47e9a415496b",
+    "report_sha256": "e33c8c2a612d17df22927106e4de225f82b6acc942c642b8036815255d3b1dff",
+    "research_kind": "doğrulama",
+    "research_area": "curiosity",
+    "id": "arastirma-smoke-gozlem-20261209",
+    "title": "Gözlem ucuz ve erişilebilirken en güçlü sabit yöntem oldu",
+    "summary": "Tamamen yeni nesnelerde yalnız gözlem %61,95; soru %53,85; bekleme %54,61 doğru.",
+    "evidence": "112 geliştirme ve 112 ayrı sınav dünyası; 7 koşul. 256 yeni nesne sınav girdisi/dünya. Kaynak ve politika hashleri, ham skorlar ve 700 eğitim örneğinden katsayılar yeniden doğrulandı.",
+    "limitation": "Gözlem maliyeti 1, soru 2; soru üst sınırı 3, bütçe 8. Gözlem kanalı her denemede veri verir, bekleme de veri verir. Gerçek zaman veya insan maliyeti değil; betimsel smoke."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bağımsız Araştırma / Smoke",
+    "source": "orman-bagimsiz-arastirma-smoke.json.zip",
+    "sha256": "1cbb7647dc67ef1042c62da977336dbb50a684c12154a8b3771b47e9a415496b",
+    "report_sha256": "e33c8c2a612d17df22927106e4de225f82b6acc942c642b8036815255d3b1dff",
+    "research_kind": "doğrulama",
+    "research_area": "curiosity",
+    "id": "arastirma-smoke-politika-20261209",
+    "title": "Öğrenilmiş kanal seçimi sabit gözlemi aşamadı",
+    "summary": "Öğrenilmiş %61,96, sabit gözlem %61,95 doğru. 894 gözlem ve 1 soru; bekleme yok.",
+    "evidence": "112 eşli sınav dünyası. Yeni nesnelerde yanlış tahmin %4,62; rastgele ödül kontrolü %55,58 doğru. 700 ayrı geliştirme eyleminden ridge katsayıları yeniden hesaplandı.",
+    "limitation": "Kanal koşulları gözlemi avantajlı kılıyor. Üstünlük veya eşdeğerlik kanıtı değil. Gerçek soru üretimi, bellek yeniden inceleme ve öz-yanlışlama yok."
+  }
+]
