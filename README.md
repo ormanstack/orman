@@ -38,12 +38,12 @@ Collect, Pool, Brain, kişisel veriler, erişim anahtarları ve özel çalışma
 
 | Gösterge | Sayı |
 | --- | ---: |
-| Benzersiz Lab paket arşivi | 179 |
-| Benzersiz ham JSON rapor arşivi | 187 |
-| Benzersiz rapor ZIP arşivi | 12 |
+| Benzersiz Lab paket arşivi | 180 |
+| Benzersiz ham JSON rapor arşivi | 188 |
+| Benzersiz rapor ZIP arşivi | 13 |
 | Son Discoveries kaydındaki ölçülmüş bulgu | 545 |
 
-[Son yayınlanan Discoveries kaydı](research/discoveries/83a8b4198a3ae56e9d765d1e1f302d60da1b01e3c5e763232ace395c52c581b7/discoveries.json)
+[Son yayınlanan Discoveries kaydı](research/discoveries/c43dd3afc7cc0c9439c5a540e01e256474696101331ec434d2a2f0435cf13ffc/discoveries.json)
 
 Bu sayılar son offload sırasında doğrulanmış arşiv indeksinden hesaplanır. JSON ve ZIP aynı deneyin iki ayrı biçimi olabilir; tablo deney veya başarı sayısı değildir. Yereldeki aktif ve yayınlanmamış deneyler dahil edilmez. Ölçülmüş bulgular olumlu veya olumsuz sonuç içerebilir; hepsi başarılı hipotez değildir.
 
