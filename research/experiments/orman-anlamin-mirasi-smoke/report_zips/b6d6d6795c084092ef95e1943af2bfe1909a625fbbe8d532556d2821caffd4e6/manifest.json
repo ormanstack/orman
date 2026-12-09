@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-anlamin-mirasi-smoke.json.zip",
+  "kind": "report_zip",
+  "name": "orman-anlamin-mirasi-smoke.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-mirasi-smoke/report_zips/b6d6d6795c084092ef95e1943af2bfe1909a625fbbe8d532556d2821caffd4e6/part-0001.zip",
+      "sha256": "b6d6d6795c084092ef95e1943af2bfe1909a625fbbe8d532556d2821caffd4e6",
+      "size": 81245
+    }
+  ],
+  "schema": 1,
+  "sha256": "b6d6d6795c084092ef95e1943af2bfe1909a625fbbe8d532556d2821caffd4e6",
+  "size": 81245
+}

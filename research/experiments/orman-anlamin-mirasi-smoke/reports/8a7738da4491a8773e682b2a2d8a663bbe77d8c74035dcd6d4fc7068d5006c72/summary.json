@@ -1,0 +1,450 @@
+{
+  "config": {
+    "budget": 384,
+    "dev_only": false,
+    "sizes": [
+      4,
+      8,
+      16,
+      24
+    ],
+    "source_sha256": {
+      "discoveries.json": "6c35e1718f4187bdbe98601e0cba91438f441f94fbf428a7106c468e2b4186dd",
+      "lab.json": "f7bdd96d738881ce10629ce7a12f5968bdd8e62ce93d2730e96b8d236c1fd3cb",
+      "research.json": "77add75ca186d5dd2e014d1542b620ccad9df892205614065ca7adb089fbabcf",
+      "run.py": "1dee4cf1a2849a389936c240526f006b6831e1e2631ac1cb47251d86943eb5b8"
+    },
+    "worlds": 64
+  },
+  "display_name": "Orman — Anlamın Mirası / Smoke",
+  "elapsed_seconds": 11.689950249972753,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "noise": {
+      "cold": [
+        {
+          "accuracy": 0.7822265625,
+          "complex_rate": 0.390625,
+          "examples": 4,
+          "mean_work": 1175.4375
+        },
+        {
+          "accuracy": 0.763671875,
+          "complex_rate": 0.4375,
+          "examples": 8,
+          "mean_work": 2391.5
+        },
+        {
+          "accuracy": 0.849609375,
+          "complex_rate": 0.296875,
+          "examples": 16,
+          "mean_work": 4751.25
+        },
+        {
+          "accuracy": 0.8681640625,
+          "complex_rate": 0.21875,
+          "examples": 24,
+          "mean_work": 7146.75
+        }
+      ],
+      "generic": [
+        {
+          "accuracy": 0.767578125,
+          "complex_rate": 0.375,
+          "examples": 4,
+          "mean_work": 1205.125
+        },
+        {
+          "accuracy": 0.7783203125,
+          "complex_rate": 0.390625,
+          "examples": 8,
+          "mean_work": 2285.875
+        },
+        {
+          "accuracy": 0.849609375,
+          "complex_rate": 0.328125,
+          "examples": 16,
+          "mean_work": 4316.0
+        },
+        {
+          "accuracy": 0.880859375,
+          "complex_rate": 0.234375,
+          "examples": 24,
+          "mean_work": 6534.375
+        }
+      ],
+      "learned": [
+        {
+          "accuracy": 0.75,
+          "complex_rate": 0.421875,
+          "examples": 4,
+          "mean_work": 1315.4375
+        },
+        {
+          "accuracy": 0.7666015625,
+          "complex_rate": 0.421875,
+          "examples": 8,
+          "mean_work": 2426.5
+        },
+        {
+          "accuracy": 0.8642578125,
+          "complex_rate": 0.234375,
+          "examples": 16,
+          "mean_work": 4477.25
+        },
+        {
+          "accuracy": 0.8857421875,
+          "complex_rate": 0.1875,
+          "examples": 24,
+          "mean_work": 6885.0
+        }
+      ],
+      "shuffled": [
+        {
+          "accuracy": 0.7626953125,
+          "complex_rate": 0.390625,
+          "examples": 4,
+          "mean_work": 1297.9375
+        },
+        {
+          "accuracy": 0.7724609375,
+          "complex_rate": 0.40625,
+          "examples": 8,
+          "mean_work": 2400.125
+        },
+        {
+          "accuracy": 0.865234375,
+          "complex_rate": 0.296875,
+          "examples": 16,
+          "mean_work": 4569.75
+        },
+        {
+          "accuracy": 0.8671875,
+          "complex_rate": 0.21875,
+          "examples": 24,
+          "mean_work": 6770.625
+        }
+      ]
+    },
+    "novel": {
+      "cold": [
+        {
+          "accuracy": 0.6962890625,
+          "complex_rate": 0.8125,
+          "examples": 4,
+          "mean_work": 1210.6875
+        },
+        {
+          "accuracy": 0.748046875,
+          "complex_rate": 0.875,
+          "examples": 8,
+          "mean_work": 2410.375
+        },
+        {
+          "accuracy": 0.8125,
+          "complex_rate": 0.890625,
+          "examples": 16,
+          "mean_work": 4830.25
+        },
+        {
+          "accuracy": 0.82421875,
+          "complex_rate": 0.90625,
+          "examples": 24,
+          "mean_work": 7155.0
+        }
+      ],
+      "generic": [
+        {
+          "accuracy": 0.6767578125,
+          "complex_rate": 0.78125,
+          "examples": 4,
+          "mean_work": 1255.5625
+        },
+        {
+          "accuracy": 0.7236328125,
+          "complex_rate": 0.84375,
+          "examples": 8,
+          "mean_work": 2329.875
+        },
+        {
+          "accuracy": 0.7685546875,
+          "complex_rate": 0.796875,
+          "examples": 16,
+          "mean_work": 4456.75
+        },
+        {
+          "accuracy": 0.8095703125,
+          "complex_rate": 0.84375,
+          "examples": 24,
+          "mean_work": 6571.5
+        }
+      ],
+      "learned": [
+        {
+          "accuracy": 0.6611328125,
+          "complex_rate": 0.8125,
+          "examples": 4,
+          "mean_work": 1266.0625
+        },
+        {
+          "accuracy": 0.7177734375,
+          "complex_rate": 0.84375,
+          "examples": 8,
+          "mean_work": 2296.625
+        },
+        {
+          "accuracy": 0.763671875,
+          "complex_rate": 0.890625,
+          "examples": 16,
+          "mean_work": 4276.75
+        },
+        {
+          "accuracy": 0.791015625,
+          "complex_rate": 0.90625,
+          "examples": 24,
+          "mean_work": 6344.25
+        }
+      ],
+      "shuffled": [
+        {
+          "accuracy": 0.6611328125,
+          "complex_rate": 0.765625,
+          "examples": 4,
+          "mean_work": 1283.8125
+        },
+        {
+          "accuracy": 0.7060546875,
+          "complex_rate": 0.84375,
+          "examples": 8,
+          "mean_work": 2311.0
+        },
+        {
+          "accuracy": 0.7451171875,
+          "complex_rate": 0.859375,
+          "examples": 16,
+          "mean_work": 4415.5
+        },
+        {
+          "accuracy": 0.740234375,
+          "complex_rate": 0.828125,
+          "examples": 24,
+          "mean_work": 6292.125
+        }
+      ]
+    },
+    "outside": {
+      "cold": [
+        {
+          "accuracy": 0.4345703125,
+          "complex_rate": 0.5,
+          "examples": 4,
+          "mean_work": 1229.875
+        },
+        {
+          "accuracy": 0.421875,
+          "complex_rate": 0.5,
+          "examples": 8,
+          "mean_work": 2351.875
+        },
+        {
+          "accuracy": 0.3916015625,
+          "complex_rate": 0.421875,
+          "examples": 16,
+          "mean_work": 4759.75
+        },
+        {
+          "accuracy": 0.388671875,
+          "complex_rate": 0.359375,
+          "examples": 24,
+          "mean_work": 7068.75
+        }
+      ],
+      "generic": [
+        {
+          "accuracy": 0.4365234375,
+          "complex_rate": 0.453125,
+          "examples": 4,
+          "mean_work": 1248.375
+        },
+        {
+          "accuracy": 0.4326171875,
+          "complex_rate": 0.5,
+          "examples": 8,
+          "mean_work": 2390.0
+        },
+        {
+          "accuracy": 0.4052734375,
+          "complex_rate": 0.375,
+          "examples": 16,
+          "mean_work": 4431.75
+        },
+        {
+          "accuracy": 0.3837890625,
+          "complex_rate": 0.375,
+          "examples": 24,
+          "mean_work": 6516.75
+        }
+      ],
+      "learned": [
+        {
+          "accuracy": 0.42578125,
+          "complex_rate": 0.546875,
+          "examples": 4,
+          "mean_work": 1254.6875
+        },
+        {
+          "accuracy": 0.4208984375,
+          "complex_rate": 0.4375,
+          "examples": 8,
+          "mean_work": 2377.125
+        },
+        {
+          "accuracy": 0.3955078125,
+          "complex_rate": 0.40625,
+          "examples": 16,
+          "mean_work": 4489.5
+        },
+        {
+          "accuracy": 0.384765625,
+          "complex_rate": 0.328125,
+          "examples": 24,
+          "mean_work": 6625.125
+        }
+      ],
+      "shuffled": [
+        {
+          "accuracy": 0.4375,
+          "complex_rate": 0.53125,
+          "examples": 4,
+          "mean_work": 1308.1875
+        },
+        {
+          "accuracy": 0.42578125,
+          "complex_rate": 0.484375,
+          "examples": 8,
+          "mean_work": 2498.375
+        },
+        {
+          "accuracy": 0.3974609375,
+          "complex_rate": 0.375,
+          "examples": 16,
+          "mean_work": 4535.75
+        },
+        {
+          "accuracy": 0.37890625,
+          "complex_rate": 0.390625,
+          "examples": 24,
+          "mean_work": 6600.75
+        }
+      ]
+    },
+    "related": {
+      "cold": [
+        {
+          "accuracy": 0.623046875,
+          "complex_rate": 0.671875,
+          "examples": 4,
+          "mean_work": 1191.875
+        },
+        {
+          "accuracy": 0.703125,
+          "complex_rate": 0.6875,
+          "examples": 8,
+          "mean_work": 2364.625
+        },
+        {
+          "accuracy": 0.716796875,
+          "complex_rate": 0.625,
+          "examples": 16,
+          "mean_work": 4763.0
+        },
+        {
+          "accuracy": 0.7529296875,
+          "complex_rate": 0.671875,
+          "examples": 24,
+          "mean_work": 7183.125
+        }
+      ],
+      "generic": [
+        {
+          "accuracy": 0.626953125,
+          "complex_rate": 0.59375,
+          "examples": 4,
+          "mean_work": 1193.125
+        },
+        {
+          "accuracy": 0.681640625,
+          "complex_rate": 0.609375,
+          "examples": 8,
+          "mean_work": 2221.25
+        },
+        {
+          "accuracy": 0.7080078125,
+          "complex_rate": 0.578125,
+          "examples": 16,
+          "mean_work": 4046.0
+        },
+        {
+          "accuracy": 0.7236328125,
+          "complex_rate": 0.59375,
+          "examples": 24,
+          "mean_work": 5894.25
+        }
+      ],
+      "learned": [
+        {
+          "accuracy": 0.642578125,
+          "complex_rate": 0.703125,
+          "examples": 4,
+          "mean_work": 1300.625
+        },
+        {
+          "accuracy": 0.7099609375,
+          "complex_rate": 0.625,
+          "examples": 8,
+          "mean_work": 2282.125
+        },
+        {
+          "accuracy": 0.7998046875,
+          "complex_rate": 0.703125,
+          "examples": 16,
+          "mean_work": 4395.75
+        },
+        {
+          "accuracy": 0.8134765625,
+          "complex_rate": 0.671875,
+          "examples": 24,
+          "mean_work": 6480.0
+        }
+      ],
+      "shuffled": [
+        {
+          "accuracy": 0.630859375,
+          "complex_rate": 0.65625,
+          "examples": 4,
+          "mean_work": 1233.3125
+        },
+        {
+          "accuracy": 0.66015625,
+          "complex_rate": 0.609375,
+          "examples": 8,
+          "mean_work": 2282.625
+        },
+        {
+          "accuracy": 0.6962890625,
+          "complex_rate": 0.6875,
+          "examples": 16,
+          "mean_work": 4274.25
+        },
+        {
+          "accuracy": 0.7373046875,
+          "complex_rate": 0.625,
+          "examples": 24,
+          "mean_work": 6218.625
+        }
+      ]
+    }
+  },
+  "version": "orman-anlamin-mirasi-smoke"
+}

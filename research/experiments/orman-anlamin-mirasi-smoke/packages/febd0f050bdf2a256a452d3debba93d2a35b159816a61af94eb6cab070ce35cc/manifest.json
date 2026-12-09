@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Mirası / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-mirasi-smoke/packages/febd0f050bdf2a256a452d3debba93d2a35b159816a61af94eb6cab070ce35cc/part-0001.zip",
+      "sha256": "febd0f050bdf2a256a452d3debba93d2a35b159816a61af94eb6cab070ce35cc",
+      "size": 6586
+    }
+  ],
+  "schema": 1,
+  "sha256": "febd0f050bdf2a256a452d3debba93d2a35b159816a61af94eb6cab070ce35cc",
+  "size": 6586
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Temsil ve Onarım Geçidi",
+    "source": "orman-temsil-ve-onarim-gecidi.json.zip",
+    "sha256": "ae45687e53797fd710b6bd9d2c3cb64d2bf4322cec6b01209e8cf55f7268fb51",
+    "report_sha256": "1326a755fcb8dd13b82247817eab57c109e70ece58908be4a27614b36128e5b6",
+    "research_kind": "doğrulama",
+    "id": "temsil-gecidi-bilesim-20261209",
+    "research_area": "learning",
+    "title": "Görülmemiş birleşimlerde doğrulama kapılı temsil",
+    "summary": "Üç bileşik koşulda ortalama +18,88 puan; gürültüde gereksiz bileşim 9/16 yerine 0/16.",
+    "evidence": "112 dünya, koşul başına 16; 5 kaynak hash eşleşti. Ayrık keşif, doğrulama ve sınav kombinasyonları.",
+    "limitation": "Betimsel; 0/16 sıfır risk kanıtı değil. İç içe koşul kazanımı yalnız 0,78 puan. Sınırlı gramer, eşit CPU yok."
+  },
+  {
+    "status": "measured",
+    "experiment": "Temsil ve Onarım Geçidi",
+    "source": "orman-temsil-ve-onarim-gecidi.json.zip",
+    "sha256": "ae45687e53797fd710b6bd9d2c3cb64d2bf4322cec6b01209e8cf55f7268fb51",
+    "report_sha256": "1326a755fcb8dd13b82247817eab57c109e70ece58908be4a27614b36128e5b6",
+    "research_kind": "doğrulama",
+    "id": "onarim-gecidi-olay-20261209",
+    "research_area": "retention",
+    "title": "Olay tetiklemeli onarım maliyeti azalttı ancak hedefi geçmedi",
+    "summary": "İki hızlı yöntemle aynı sonuç, %40,66 daha az sayılan işlem; basit yönteme göre +%20,34 iş.",
+    "evidence": "16 bağımsız yaşam, 4.800 gece. İşlem toplamları 134853117 / 273489111 / 162286071.",
+    "limitation": "İşlem sayacı CPU süresi değil; maliyet hedefi +%10 karşılanmadı. Küçük örneklem."
+  }
+]
