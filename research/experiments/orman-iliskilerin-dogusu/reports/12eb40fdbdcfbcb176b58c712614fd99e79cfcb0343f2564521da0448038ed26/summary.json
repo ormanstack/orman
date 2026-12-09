@@ -1,0 +1,5851 @@
+{
+  "config": {
+    "arms": [
+      "global-composition",
+      "individual-composition",
+      "learned-composition",
+      "pair-table",
+      "hybrid",
+      "learned-library",
+      "shuffled-library",
+      "oracle-library"
+    ],
+    "limitations": [
+      "Fresh synthetic worlds; no natural text, names, or real-world semantics. State equality, entity identity, temporal boundaries and action IDs are provided.",
+      "Identity and one-action programs, composition, candidate enumeration and scoring are predefined. Which concrete programs are useful is learned, not the primitives themselves.",
+      "All targets and anchors are disjoint. Target pairs are never observed for fitting; all arms see the same anchor and target one-step observations and anchor pair traces, except the diagnostic oracle class labels. Baselines are intentionally different uses of those observations.",
+      "Prior Lab algorithm is reused on fresh seeds; this is not reuse of previously measured worlds or a test of natural-language transfer. Stage 2 consumes learned groups, transition banks and selected macros from stage 1.",
+      "Goal-only equivalence is diagnostic only. Full-state equality is not general synonymy or intent; path costs and transient changes are not modeled.",
+      "Pair predictions scored for all start states; target-local adaptation sees only early one-step probes. New objects may be outside learned groups.",
+      "Primary thresholds fixed before full execution: >=3 percentage points and unadjusted paired seed bootstrap lower bound >0; no multiplicity adjustment. Balanced accuracy for inverse/equivalence, ordinary accuracy for sequence. Non-equivalence uses false-positive subset on goal-only collisions."
+    ],
+    "primary": [
+      [
+        "sparse",
+        "sequence",
+        "learned-library",
+        "hybrid"
+      ],
+      [
+        "noise",
+        "sequence",
+        "learned-library",
+        "hybrid"
+      ],
+      [
+        "clean",
+        "sequence",
+        "learned-library",
+        "shuffled-library"
+      ],
+      [
+        "sparse",
+        "inverse",
+        "learned-library",
+        "hybrid"
+      ],
+      [
+        "side-effects",
+        "equivalence",
+        "learned-library",
+        "global-composition"
+      ],
+      [
+        "ambiguous",
+        "sequence",
+        "learned-library",
+        "individual-composition"
+      ]
+    ],
+    "scenarios": [
+      "clean",
+      "sparse",
+      "noise",
+      "ambiguous",
+      "side-effects",
+      "conditional",
+      "exceptions",
+      "novel"
+    ],
+    "seeds": [
+      140000,
+      140001,
+      140002,
+      140003,
+      140004,
+      140005,
+      140006,
+      140007,
+      140008,
+      140009,
+      140010,
+      140011,
+      140012,
+      140013,
+      140014,
+      140015,
+      140016,
+      140017,
+      140018,
+      140019,
+      140020,
+      140021,
+      140022,
+      140023,
+      140024,
+      140025,
+      140026,
+      140027,
+      140028,
+      140029,
+      140030,
+      140031,
+      140032,
+      140033,
+      140034,
+      140035,
+      140036,
+      140037,
+      140038,
+      140039,
+      140040,
+      140041,
+      140042,
+      140043,
+      140044,
+      140045,
+      140046,
+      140047,
+      140048,
+      140049,
+      140050,
+      140051,
+      140052,
+      140053,
+      140054,
+      140055,
+      140056,
+      140057,
+      140058,
+      140059,
+      140060,
+      140061,
+      140062,
+      140063,
+      140064,
+      140065,
+      140066,
+      140067,
+      140068,
+      140069,
+      140070,
+      140071,
+      140072,
+      140073,
+      140074,
+      140075,
+      140076,
+      140077,
+      140078,
+      140079,
+      140080,
+      140081,
+      140082,
+      140083,
+      140084,
+      140085,
+      140086,
+      140087,
+      140088,
+      140089,
+      140090,
+      140091,
+      140092,
+      140093,
+      140094,
+      140095,
+      140096,
+      140097,
+      140098,
+      140099,
+      140100,
+      140101,
+      140102,
+      140103,
+      140104,
+      140105,
+      140106,
+      140107,
+      140108,
+      140109,
+      140110,
+      140111,
+      140112,
+      140113,
+      140114,
+      140115,
+      140116,
+      140117,
+      140118,
+      140119,
+      140120,
+      140121,
+      140122,
+      140123,
+      140124,
+      140125,
+      140126,
+      140127
+    ],
+    "steps": 3
+  },
+  "display_name": "İlişkilerin Doğuşu Vardiyası",
+  "elapsed_seconds": 38.32153108296916,
+  "experiment": "İlişkilerin Doğuşu Vardiyası",
+  "run_count": 1024,
+  "state": "complete",
+  "summary": {
+    "aggregates": [
+      {
+        "arm": "global-composition",
+        "exact": 120373,
+        "group": "sequence",
+        "scenario": "clean",
+        "score": 0.5442211009837963,
+        "total": 221184
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "pair-table",
+        "exact": 217795,
+        "group": "sequence",
+        "scenario": "clean",
+        "score": 0.9846779152199074,
+        "total": 221184
+      },
+      {
+        "arm": "hybrid",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "learned-library",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 144360,
+        "group": "sequence",
+        "scenario": "clean",
+        "score": 0.6526692708333334,
+        "total": 221184
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 221032,
+        "group": "sequence",
+        "scenario": "clean",
+        "score": 0.9993127893518519,
+        "total": 221184
+      },
+      {
+        "arm": "global-composition",
+        "exact": 24576,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "clean",
+        "score": 0.6,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 768
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "clean",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "clean",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "pair-table",
+        "exact": 26994,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "clean",
+        "score": 0.91484375,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3186
+      },
+      {
+        "arm": "hybrid",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "clean",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "learned-library",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "clean",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 21400,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "clean",
+        "score": 0.5276209677419355,
+        "tn": 20684,
+        "total": 27648,
+        "tp": 716
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 27636,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "clean",
+        "score": 0.9997479838709677,
+        "tn": 23796,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "global-composition",
+        "exact": 19968,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "clean",
+        "score": 0.5,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 19968,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "clean",
+        "score": 0.5,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "clean",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "pair-table",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "clean",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "hybrid",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "clean",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "learned-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "clean",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "clean",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "clean",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "global-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "pair-table",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "hybrid",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "learned-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "clean",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "global-composition",
+        "exact": 116093,
+        "group": "sequence",
+        "scenario": "sparse",
+        "score": 0.5248706958912037,
+        "total": 221184
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 61207,
+        "group": "sequence",
+        "scenario": "sparse",
+        "score": 0.27672435619212965,
+        "total": 221184
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 211521,
+        "group": "sequence",
+        "scenario": "sparse",
+        "score": 0.9563123914930556,
+        "total": 221184
+      },
+      {
+        "arm": "pair-table",
+        "exact": 164788,
+        "group": "sequence",
+        "scenario": "sparse",
+        "score": 0.7450267650462963,
+        "total": 221184
+      },
+      {
+        "arm": "hybrid",
+        "exact": 217888,
+        "group": "sequence",
+        "scenario": "sparse",
+        "score": 0.9850983796296297,
+        "total": 221184
+      },
+      {
+        "arm": "learned-library",
+        "exact": 216177,
+        "group": "sequence",
+        "scenario": "sparse",
+        "score": 0.9773627387152778,
+        "total": 221184
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 143833,
+        "group": "sequence",
+        "scenario": "sparse",
+        "score": 0.6502866391782407,
+        "total": 221184
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 189249,
+        "group": "sequence",
+        "scenario": "sparse",
+        "score": 0.8556179470486112,
+        "total": 221184
+      },
+      {
+        "arm": "global-composition",
+        "exact": 24571,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "sparse",
+        "score": 0.5993489583333333,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 763
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "sparse",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "sparse",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "pair-table",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "sparse",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "hybrid",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "sparse",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-library",
+        "exact": 27162,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "sparse",
+        "score": 0.9879368279569893,
+        "tn": 23339,
+        "total": 27648,
+        "tp": 3823
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 21155,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "sparse",
+        "score": 0.5336147513440861,
+        "tn": 20337,
+        "total": 27648,
+        "tp": 818
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 25321,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "sparse",
+        "score": 0.9106140793010753,
+        "tn": 21852,
+        "total": 27648,
+        "tp": 3469
+      },
+      {
+        "arm": "global-composition",
+        "exact": 19968,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "sparse",
+        "score": 0.5,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 19968,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "sparse",
+        "score": 0.5,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 22544,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "sparse",
+        "score": 0.9192708333333333,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 2576
+      },
+      {
+        "arm": "pair-table",
+        "exact": 22544,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "sparse",
+        "score": 0.9192708333333333,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 2576
+      },
+      {
+        "arm": "hybrid",
+        "exact": 22544,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "sparse",
+        "score": 0.9192708333333333,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 2576
+      },
+      {
+        "arm": "learned-library",
+        "exact": 22544,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "sparse",
+        "score": 0.9192708333333333,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 2576
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 22544,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "sparse",
+        "score": 0.9192708333333333,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 2576
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 19968,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "sparse",
+        "score": 0.5,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "global-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "sparse",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "sparse",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "sparse",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "pair-table",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "sparse",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "hybrid",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "sparse",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "learned-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "sparse",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "sparse",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "sparse",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "global-composition",
+        "exact": 119848,
+        "group": "sequence",
+        "scenario": "noise",
+        "score": 0.5418475115740741,
+        "total": 221184
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 149283,
+        "group": "sequence",
+        "scenario": "noise",
+        "score": 0.6749267578125,
+        "total": 221184
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 206151,
+        "group": "sequence",
+        "scenario": "noise",
+        "score": 0.9320339626736112,
+        "total": 221184
+      },
+      {
+        "arm": "pair-table",
+        "exact": 179787,
+        "group": "sequence",
+        "scenario": "noise",
+        "score": 0.8128390842013888,
+        "total": 221184
+      },
+      {
+        "arm": "hybrid",
+        "exact": 209299,
+        "group": "sequence",
+        "scenario": "noise",
+        "score": 0.9462664568865741,
+        "total": 221184
+      },
+      {
+        "arm": "learned-library",
+        "exact": 209080,
+        "group": "sequence",
+        "scenario": "noise",
+        "score": 0.9452763310185185,
+        "total": 221184
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 204668,
+        "group": "sequence",
+        "scenario": "noise",
+        "score": 0.9253291377314815,
+        "total": 221184
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 210256,
+        "group": "sequence",
+        "scenario": "noise",
+        "score": 0.9505931712962963,
+        "total": 221184
+      },
+      {
+        "arm": "global-composition",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "noise",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "noise",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "noise",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "pair-table",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "noise",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "hybrid",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "noise",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-library",
+        "exact": 23972,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "noise",
+        "score": 0.5234290994623656,
+        "tn": 23789,
+        "total": 27648,
+        "tp": 183
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 23775,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "noise",
+        "score": 0.5066238239247312,
+        "tn": 23708,
+        "total": 27648,
+        "tp": 67
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 26916,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "noise",
+        "score": 0.9198672715053764,
+        "tn": 23669,
+        "total": 27648,
+        "tp": 3247
+      },
+      {
+        "arm": "global-composition",
+        "exact": 19968,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "noise",
+        "score": 0.5,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 19972,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "noise",
+        "score": 0.5006510416666666,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 4
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 19984,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "noise",
+        "score": 0.5026041666666666,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 16
+      },
+      {
+        "arm": "pair-table",
+        "exact": 19984,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "noise",
+        "score": 0.5026041666666666,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 16
+      },
+      {
+        "arm": "hybrid",
+        "exact": 19984,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "noise",
+        "score": 0.5026041666666666,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 16
+      },
+      {
+        "arm": "learned-library",
+        "exact": 19984,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "noise",
+        "score": 0.5026041666666666,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 16
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 19984,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "noise",
+        "score": 0.5026041666666666,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 16
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 20234,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "noise",
+        "score": 0.5432942708333334,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 266
+      },
+      {
+        "arm": "global-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "noise",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "noise",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "noise",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "pair-table",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "noise",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "hybrid",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "noise",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "learned-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "noise",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "noise",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "noise",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "global-composition",
+        "exact": 120373,
+        "group": "sequence",
+        "scenario": "ambiguous",
+        "score": 0.5442211009837963,
+        "total": 221184
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "pair-table",
+        "exact": 217795,
+        "group": "sequence",
+        "scenario": "ambiguous",
+        "score": 0.9846779152199074,
+        "total": 221184
+      },
+      {
+        "arm": "hybrid",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "learned-library",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 144360,
+        "group": "sequence",
+        "scenario": "ambiguous",
+        "score": 0.6526692708333334,
+        "total": 221184
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 221032,
+        "group": "sequence",
+        "scenario": "ambiguous",
+        "score": 0.9993127893518519,
+        "total": 221184
+      },
+      {
+        "arm": "global-composition",
+        "exact": 24576,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "ambiguous",
+        "score": 0.6,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 768
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "ambiguous",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "pair-table",
+        "exact": 26994,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "ambiguous",
+        "score": 0.91484375,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3186
+      },
+      {
+        "arm": "hybrid",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "learned-library",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 21400,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "ambiguous",
+        "score": 0.5276209677419355,
+        "tn": 20684,
+        "total": 27648,
+        "tp": 716
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 27636,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "ambiguous",
+        "score": 0.9997479838709677,
+        "tn": 23796,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "global-composition",
+        "exact": 19968,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "ambiguous",
+        "score": 0.5,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 19968,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "ambiguous",
+        "score": 0.5,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "pair-table",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "hybrid",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "learned-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 19968,
+        "positive": 3072,
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 3072
+      },
+      {
+        "arm": "global-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "pair-table",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "hybrid",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "learned-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 10166,
+        "group": "non-equivalence",
+        "scenario": "ambiguous",
+        "score": 1.0,
+        "total": 10166
+      },
+      {
+        "arm": "global-composition",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "pair-table",
+        "exact": 221070,
+        "group": "sequence",
+        "scenario": "side-effects",
+        "score": 0.9994845920138888,
+        "total": 221184
+      },
+      {
+        "arm": "hybrid",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "learned-library",
+        "exact": 221184,
+        "group": "sequence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 221184
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 132816,
+        "group": "sequence",
+        "scenario": "side-effects",
+        "score": 0.6004774305555556,
+        "total": 221184
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 221132,
+        "group": "sequence",
+        "scenario": "side-effects",
+        "score": 0.9997649016203703,
+        "total": 221184
+      },
+      {
+        "arm": "global-composition",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "side-effects",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "pair-table",
+        "exact": 27636,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "side-effects",
+        "score": 0.9984375,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3828
+      },
+      {
+        "arm": "hybrid",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "learned-library",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 21576,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "side-effects",
+        "score": 0.5409274193548387,
+        "tn": 20772,
+        "total": 27648,
+        "tp": 804
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 27646,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "side-effects",
+        "score": 0.999957997311828,
+        "tn": 23806,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "global-composition",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 21504,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "side-effects",
+        "score": 0.5,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "pair-table",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "hybrid",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "learned-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "side-effects",
+        "score": 1.0,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "global-composition",
+        "exact": 1536,
+        "group": "non-equivalence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 1536
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 1536,
+        "group": "non-equivalence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 1536
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 1536,
+        "group": "non-equivalence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 1536
+      },
+      {
+        "arm": "pair-table",
+        "exact": 1536,
+        "group": "non-equivalence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 1536
+      },
+      {
+        "arm": "hybrid",
+        "exact": 1536,
+        "group": "non-equivalence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 1536
+      },
+      {
+        "arm": "learned-library",
+        "exact": 1536,
+        "group": "non-equivalence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 1536
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 1536,
+        "group": "non-equivalence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 1536
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 1536,
+        "group": "non-equivalence",
+        "scenario": "side-effects",
+        "score": 1.0,
+        "total": 1536
+      },
+      {
+        "arm": "global-composition",
+        "exact": 125617,
+        "group": "sequence",
+        "scenario": "conditional",
+        "score": 0.5679298683449074,
+        "total": 221184
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 213857,
+        "group": "sequence",
+        "scenario": "conditional",
+        "score": 0.9668737340856481,
+        "total": 221184
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 221180,
+        "group": "sequence",
+        "scenario": "conditional",
+        "score": 0.9999819155092593,
+        "total": 221184
+      },
+      {
+        "arm": "pair-table",
+        "exact": 216308,
+        "group": "sequence",
+        "scenario": "conditional",
+        "score": 0.9779550057870371,
+        "total": 221184
+      },
+      {
+        "arm": "hybrid",
+        "exact": 221171,
+        "group": "sequence",
+        "scenario": "conditional",
+        "score": 0.9999412254050926,
+        "total": 221184
+      },
+      {
+        "arm": "learned-library",
+        "exact": 219144,
+        "group": "sequence",
+        "scenario": "conditional",
+        "score": 0.9907769097222222,
+        "total": 221184
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 148480,
+        "group": "sequence",
+        "scenario": "conditional",
+        "score": 0.6712962962962963,
+        "total": 221184
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 217852,
+        "group": "sequence",
+        "scenario": "conditional",
+        "score": 0.9849356192129629,
+        "total": 221184
+      },
+      {
+        "arm": "global-composition",
+        "exact": 25720,
+        "group": "inverse",
+        "negative": 24953,
+        "positive": 2695,
+        "scenario": "conditional",
+        "score": 0.6423005565862708,
+        "tn": 24953,
+        "total": 27648,
+        "tp": 767
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 24953,
+        "group": "inverse",
+        "negative": 24953,
+        "positive": 2695,
+        "scenario": "conditional",
+        "score": 0.5,
+        "tn": 24953,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 27399,
+        "group": "inverse",
+        "negative": 24953,
+        "positive": 2695,
+        "scenario": "conditional",
+        "score": 0.9538033395176253,
+        "tn": 24953,
+        "total": 27648,
+        "tp": 2446
+      },
+      {
+        "arm": "pair-table",
+        "exact": 26721,
+        "group": "inverse",
+        "negative": 24953,
+        "positive": 2695,
+        "scenario": "conditional",
+        "score": 0.8280148423005567,
+        "tn": 24953,
+        "total": 27648,
+        "tp": 1768
+      },
+      {
+        "arm": "hybrid",
+        "exact": 27383,
+        "group": "inverse",
+        "negative": 24953,
+        "positive": 2695,
+        "scenario": "conditional",
+        "score": 0.950834879406308,
+        "tn": 24953,
+        "total": 27648,
+        "tp": 2430
+      },
+      {
+        "arm": "learned-library",
+        "exact": 27637,
+        "group": "inverse",
+        "negative": 24953,
+        "positive": 2695,
+        "scenario": "conditional",
+        "score": 0.9997795856209675,
+        "tn": 24942,
+        "total": 27648,
+        "tp": 2695
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 23073,
+        "group": "inverse",
+        "negative": 24953,
+        "positive": 2695,
+        "scenario": "conditional",
+        "score": 0.530676997430494,
+        "tn": 22660,
+        "total": 27648,
+        "tp": 413
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 27403,
+        "group": "inverse",
+        "negative": 24953,
+        "positive": 2695,
+        "scenario": "conditional",
+        "score": 0.9950907706488198,
+        "tn": 24708,
+        "total": 27648,
+        "tp": 2695
+      },
+      {
+        "arm": "global-composition",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 23040,
+        "positive": 0,
+        "scenario": "conditional",
+        "score": null,
+        "tn": 23040,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 23040,
+        "positive": 0,
+        "scenario": "conditional",
+        "score": null,
+        "tn": 23040,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 23040,
+        "positive": 0,
+        "scenario": "conditional",
+        "score": null,
+        "tn": 23040,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "pair-table",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 23040,
+        "positive": 0,
+        "scenario": "conditional",
+        "score": null,
+        "tn": 23040,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "hybrid",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 23040,
+        "positive": 0,
+        "scenario": "conditional",
+        "score": null,
+        "tn": 23040,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "learned-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 23040,
+        "positive": 0,
+        "scenario": "conditional",
+        "score": null,
+        "tn": 23040,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 23040,
+        "positive": 0,
+        "scenario": "conditional",
+        "score": null,
+        "tn": 23040,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 23040,
+        "group": "equivalence",
+        "negative": 23040,
+        "positive": 0,
+        "scenario": "conditional",
+        "score": null,
+        "tn": 23040,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "global-composition",
+        "exact": 11730,
+        "group": "non-equivalence",
+        "scenario": "conditional",
+        "score": 1.0,
+        "total": 11730
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 11730,
+        "group": "non-equivalence",
+        "scenario": "conditional",
+        "score": 1.0,
+        "total": 11730
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 11730,
+        "group": "non-equivalence",
+        "scenario": "conditional",
+        "score": 1.0,
+        "total": 11730
+      },
+      {
+        "arm": "pair-table",
+        "exact": 11730,
+        "group": "non-equivalence",
+        "scenario": "conditional",
+        "score": 1.0,
+        "total": 11730
+      },
+      {
+        "arm": "hybrid",
+        "exact": 11730,
+        "group": "non-equivalence",
+        "scenario": "conditional",
+        "score": 1.0,
+        "total": 11730
+      },
+      {
+        "arm": "learned-library",
+        "exact": 11730,
+        "group": "non-equivalence",
+        "scenario": "conditional",
+        "score": 1.0,
+        "total": 11730
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 11730,
+        "group": "non-equivalence",
+        "scenario": "conditional",
+        "score": 1.0,
+        "total": 11730
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 11730,
+        "group": "non-equivalence",
+        "scenario": "conditional",
+        "score": 1.0,
+        "total": 11730
+      },
+      {
+        "arm": "global-composition",
+        "exact": 117390,
+        "group": "sequence",
+        "scenario": "exceptions",
+        "score": 0.5307345920138888,
+        "total": 221184
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 165915,
+        "group": "sequence",
+        "scenario": "exceptions",
+        "score": 0.7501220703125,
+        "total": 221184
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 170232,
+        "group": "sequence",
+        "scenario": "exceptions",
+        "score": 0.7696397569444444,
+        "total": 221184
+      },
+      {
+        "arm": "pair-table",
+        "exact": 167972,
+        "group": "sequence",
+        "scenario": "exceptions",
+        "score": 0.7594220196759259,
+        "total": 221184
+      },
+      {
+        "arm": "hybrid",
+        "exact": 170115,
+        "group": "sequence",
+        "scenario": "exceptions",
+        "score": 0.7691107855902778,
+        "total": 221184
+      },
+      {
+        "arm": "learned-library",
+        "exact": 169651,
+        "group": "sequence",
+        "scenario": "exceptions",
+        "score": 0.7670129846643519,
+        "total": 221184
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 117797,
+        "group": "sequence",
+        "scenario": "exceptions",
+        "score": 0.5325746889467593,
+        "total": 221184
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 173480,
+        "group": "sequence",
+        "scenario": "exceptions",
+        "score": 0.7843243634259259,
+        "total": 221184
+      },
+      {
+        "arm": "global-composition",
+        "exact": 24576,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "exceptions",
+        "score": 0.6,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 768
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 23808,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "exceptions",
+        "score": 0.5,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "exceptions",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "pair-table",
+        "exact": 26941,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "exceptions",
+        "score": 0.9079427083333333,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3133
+      },
+      {
+        "arm": "hybrid",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "exceptions",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "learned-library",
+        "exact": 27648,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "exceptions",
+        "score": 1.0,
+        "tn": 23808,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 21558,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "exceptions",
+        "score": 0.5251512096774194,
+        "tn": 20895,
+        "total": 27648,
+        "tp": 663
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 27636,
+        "group": "inverse",
+        "negative": 23808,
+        "positive": 3840,
+        "scenario": "exceptions",
+        "score": 0.9997479838709677,
+        "tn": 23796,
+        "total": 27648,
+        "tp": 3840
+      },
+      {
+        "arm": "global-composition",
+        "exact": 21504,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "exceptions",
+        "score": 0.5,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 21504,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "exceptions",
+        "score": 0.5,
+        "tn": 21504,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 21634,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "exceptions",
+        "score": 0.9673084077380952,
+        "tn": 20098,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "pair-table",
+        "exact": 21634,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "exceptions",
+        "score": 0.9673084077380952,
+        "tn": 20098,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "hybrid",
+        "exact": 21634,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "exceptions",
+        "score": 0.9673084077380952,
+        "tn": 20098,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "learned-library",
+        "exact": 21634,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "exceptions",
+        "score": 0.9673084077380952,
+        "tn": 20098,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 21634,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "exceptions",
+        "score": 0.9673084077380952,
+        "tn": 20098,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 21504,
+        "group": "equivalence",
+        "negative": 21504,
+        "positive": 1536,
+        "scenario": "exceptions",
+        "score": 0.9642857142857143,
+        "tn": 19968,
+        "total": 23040,
+        "tp": 1536
+      },
+      {
+        "arm": "global-composition",
+        "exact": 7792,
+        "group": "non-equivalence",
+        "scenario": "exceptions",
+        "score": 1.0,
+        "total": 7792
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 7792,
+        "group": "non-equivalence",
+        "scenario": "exceptions",
+        "score": 1.0,
+        "total": 7792
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 7792,
+        "group": "non-equivalence",
+        "scenario": "exceptions",
+        "score": 1.0,
+        "total": 7792
+      },
+      {
+        "arm": "pair-table",
+        "exact": 7792,
+        "group": "non-equivalence",
+        "scenario": "exceptions",
+        "score": 1.0,
+        "total": 7792
+      },
+      {
+        "arm": "hybrid",
+        "exact": 7792,
+        "group": "non-equivalence",
+        "scenario": "exceptions",
+        "score": 1.0,
+        "total": 7792
+      },
+      {
+        "arm": "learned-library",
+        "exact": 7792,
+        "group": "non-equivalence",
+        "scenario": "exceptions",
+        "score": 1.0,
+        "total": 7792
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 7792,
+        "group": "non-equivalence",
+        "scenario": "exceptions",
+        "score": 1.0,
+        "total": 7792
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 7792,
+        "group": "non-equivalence",
+        "scenario": "exceptions",
+        "score": 1.0,
+        "total": 7792
+      },
+      {
+        "arm": "global-composition",
+        "exact": 79943,
+        "group": "sequence",
+        "scenario": "novel",
+        "score": 0.36143211082175924,
+        "total": 221184
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 132868,
+        "group": "sequence",
+        "scenario": "novel",
+        "score": 0.6007125289351852,
+        "total": 221184
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 132492,
+        "group": "sequence",
+        "scenario": "novel",
+        "score": 0.5990125868055556,
+        "total": 221184
+      },
+      {
+        "arm": "pair-table",
+        "exact": 130961,
+        "group": "sequence",
+        "scenario": "novel",
+        "score": 0.5920907479745371,
+        "total": 221184
+      },
+      {
+        "arm": "hybrid",
+        "exact": 132604,
+        "group": "sequence",
+        "scenario": "novel",
+        "score": 0.5995189525462963,
+        "total": 221184
+      },
+      {
+        "arm": "learned-library",
+        "exact": 132554,
+        "group": "sequence",
+        "scenario": "novel",
+        "score": 0.5992928964120371,
+        "total": 221184
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 92632,
+        "group": "sequence",
+        "scenario": "novel",
+        "score": 0.41880063657407407,
+        "total": 221184
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 132276,
+        "group": "sequence",
+        "scenario": "novel",
+        "score": 0.5980360243055556,
+        "total": 221184
+      },
+      {
+        "arm": "global-composition",
+        "exact": 25019,
+        "group": "inverse",
+        "negative": 24738,
+        "positive": 2910,
+        "scenario": "novel",
+        "score": 0.581029435911028,
+        "tn": 24522,
+        "total": 27648,
+        "tp": 497
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 24738,
+        "group": "inverse",
+        "negative": 24738,
+        "positive": 2910,
+        "scenario": "novel",
+        "score": 0.5,
+        "tn": 24738,
+        "total": 27648,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 25785,
+        "group": "inverse",
+        "negative": 24738,
+        "positive": 2910,
+        "scenario": "novel",
+        "score": 0.8651636990714231,
+        "tn": 23516,
+        "total": 27648,
+        "tp": 2269
+      },
+      {
+        "arm": "pair-table",
+        "exact": 25435,
+        "group": "inverse",
+        "negative": 24738,
+        "positive": 2910,
+        "scenario": "novel",
+        "score": 0.8056326799706283,
+        "tn": 23512,
+        "total": 27648,
+        "tp": 1923
+      },
+      {
+        "arm": "hybrid",
+        "exact": 25603,
+        "group": "inverse",
+        "negative": 24738,
+        "positive": 2910,
+        "scenario": "novel",
+        "score": 0.8623948047704896,
+        "tn": 23328,
+        "total": 27648,
+        "tp": 2275
+      },
+      {
+        "arm": "learned-library",
+        "exact": 25566,
+        "group": "inverse",
+        "negative": 24738,
+        "positive": 2910,
+        "scenario": "novel",
+        "score": 0.8705919271074261,
+        "tn": 23232,
+        "total": 27648,
+        "tp": 2334
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 22078,
+        "group": "inverse",
+        "negative": 24738,
+        "positive": 2910,
+        "scenario": "novel",
+        "score": 0.5247702728720705,
+        "tn": 21560,
+        "total": 27648,
+        "tp": 518
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 25556,
+        "group": "inverse",
+        "negative": 24738,
+        "positive": 2910,
+        "scenario": "novel",
+        "score": 0.8703898089087034,
+        "tn": 23222,
+        "total": 27648,
+        "tp": 2334
+      },
+      {
+        "arm": "global-composition",
+        "exact": 20784,
+        "group": "equivalence",
+        "negative": 20784,
+        "positive": 2256,
+        "scenario": "novel",
+        "score": 0.5,
+        "tn": 20784,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 20784,
+        "group": "equivalence",
+        "negative": 20784,
+        "positive": 2256,
+        "scenario": "novel",
+        "score": 0.5,
+        "tn": 20784,
+        "total": 23040,
+        "tp": 0
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 21016,
+        "group": "equivalence",
+        "negative": 20784,
+        "positive": 2256,
+        "scenario": "novel",
+        "score": 0.8252563346600494,
+        "tn": 19398,
+        "total": 23040,
+        "tp": 1618
+      },
+      {
+        "arm": "pair-table",
+        "exact": 21016,
+        "group": "equivalence",
+        "negative": 20784,
+        "positive": 2256,
+        "scenario": "novel",
+        "score": 0.8252563346600494,
+        "tn": 19398,
+        "total": 23040,
+        "tp": 1618
+      },
+      {
+        "arm": "hybrid",
+        "exact": 21016,
+        "group": "equivalence",
+        "negative": 20784,
+        "positive": 2256,
+        "scenario": "novel",
+        "score": 0.8252563346600494,
+        "tn": 19398,
+        "total": 23040,
+        "tp": 1618
+      },
+      {
+        "arm": "learned-library",
+        "exact": 21016,
+        "group": "equivalence",
+        "negative": 20784,
+        "positive": 2256,
+        "scenario": "novel",
+        "score": 0.8252563346600494,
+        "tn": 19398,
+        "total": 23040,
+        "tp": 1618
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 21016,
+        "group": "equivalence",
+        "negative": 20784,
+        "positive": 2256,
+        "scenario": "novel",
+        "score": 0.8252563346600494,
+        "tn": 19398,
+        "total": 23040,
+        "tp": 1618
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 21016,
+        "group": "equivalence",
+        "negative": 20784,
+        "positive": 2256,
+        "scenario": "novel",
+        "score": 0.8252563346600494,
+        "tn": 19398,
+        "total": 23040,
+        "tp": 1618
+      },
+      {
+        "arm": "global-composition",
+        "exact": 10042,
+        "group": "non-equivalence",
+        "scenario": "novel",
+        "score": 1.0,
+        "total": 10042
+      },
+      {
+        "arm": "individual-composition",
+        "exact": 10042,
+        "group": "non-equivalence",
+        "scenario": "novel",
+        "score": 1.0,
+        "total": 10042
+      },
+      {
+        "arm": "learned-composition",
+        "exact": 9454,
+        "group": "non-equivalence",
+        "scenario": "novel",
+        "score": 0.9414459271061542,
+        "total": 10042
+      },
+      {
+        "arm": "pair-table",
+        "exact": 9454,
+        "group": "non-equivalence",
+        "scenario": "novel",
+        "score": 0.9414459271061542,
+        "total": 10042
+      },
+      {
+        "arm": "hybrid",
+        "exact": 9454,
+        "group": "non-equivalence",
+        "scenario": "novel",
+        "score": 0.9414459271061542,
+        "total": 10042
+      },
+      {
+        "arm": "learned-library",
+        "exact": 9454,
+        "group": "non-equivalence",
+        "scenario": "novel",
+        "score": 0.9414459271061542,
+        "total": 10042
+      },
+      {
+        "arm": "shuffled-library",
+        "exact": 9454,
+        "group": "non-equivalence",
+        "scenario": "novel",
+        "score": 0.9414459271061542,
+        "total": 10042
+      },
+      {
+        "arm": "oracle-library",
+        "exact": 9454,
+        "group": "non-equivalence",
+        "scenario": "novel",
+        "score": 0.9414459271061542,
+        "total": 10042
+      }
+    ],
+    "conclusion": "Pratik eşik +3 puan ve eşli seed bootstrap alt sınırı >0; çoklu sınama düzeltmesi yok.",
+    "paired_seed_bootstrap": [
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.014386212384259252,
+          0.016289605034722217
+        ],
+        "difference": 0.015322084780092587,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.3405300564236111,
+          0.35485478153935185
+        ],
+        "difference": 0.3473307291666667,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": true,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.4542368570963542,
+          0.4572574191623263
+        ],
+        "difference": 0.4557788990162037,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.4542324490017361,
+          0.4573614049840856
+        ],
+        "difference": 0.4557788990162037,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.07395507812499999,
+          0.097265625
+        ],
+        "difference": 0.08515625,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.4608870967741936,
+          0.4838709677419355
+        ],
+        "difference": 0.47237903225806455,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.4000000000000001,
+          0.4000000000000001
+        ],
+        "difference": 0.4000000000000001,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.4000000000000001,
+          0.4000000000000001
+        ],
+        "difference": 0.4000000000000001,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "clean"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          -0.00999654134114583,
+          -0.0056235984519676
+        ],
+        "difference": -0.007735640914351851,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": true,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0174602367259838,
+          0.024811921296296297
+        ],
+        "difference": 0.021050347222222227,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.22890376338252313,
+          0.23586832682291664
+        ],
+        "difference": 0.23233597366898148,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.3182007966218171,
+          0.33649099844473374
+        ],
+        "difference": 0.32707609953703703,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.6972565827546297,
+          0.7039484094690394
+        ],
+        "difference": 0.7006383825231481,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.4492861147280093,
+          0.45565773292824074
+        ],
+        "difference": 0.45249204282407407,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.42690248842592593,
+          0.43571912977430555
+        ],
+        "difference": 0.43144169560185186,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.4844620505712366,
+          0.490793220766129
+        ],
+        "difference": 0.4879368279569893,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": true,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.48449229250672043,
+          0.49075972362231185
+        ],
+        "difference": 0.4879368279569893,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.48419806367607526,
+          0.4906880040322581
+        ],
+        "difference": 0.4879368279569893,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.4410124747983871,
+          0.46769153225806454
+        ],
+        "difference": 0.45432207661290325,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.4845548765120968,
+          0.4907807249663979
+        ],
+        "difference": 0.4879368279569893,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.3848913180443549,
+          0.39193579889112906
+        ],
+        "difference": 0.38858786962365593,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          -0.1,
+          -0.098046875
+        ],
+        "difference": -0.09934895833333335,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.4013671875,
+          0.43619791666666663
+        ],
+        "difference": 0.4192708333333333,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.4010416666666667,
+          0.4365234375
+        ],
+        "difference": 0.4192708333333333,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.4010335286458333,
+          0.4378255208333333
+        ],
+        "difference": 0.4192708333333333,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          -0.0015101680049189783,
+          -0.00049280237268518
+        ],
+        "difference": -0.0009901258680555499,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": true,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.011691058123553243,
+          0.014870650679976853
+        ],
+        "difference": 0.013242368344907413,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.12828210901331016,
+          0.136737060546875
+        ],
+        "difference": 0.13243724681712965,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.01590417932581019,
+          0.024278880931712966
+        ],
+        "difference": 0.019947193287037042,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.2649142795138889,
+          0.276204992223669
+        ],
+        "difference": 0.2703495732060185,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.3974877251519098,
+          0.40938347710503475
+        ],
+        "difference": 0.40342881944444453,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.3840825963903357,
+          0.3963109899450231
+        ],
+        "difference": 0.39018645109953703,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.016371597782258072,
+          0.030401545698924736
+        ],
+        "difference": 0.023429099462365596,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.016612063172043015,
+          0.030550340221774188
+        ],
+        "difference": 0.023429099462365596,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.016913537466397854,
+          0.030767809139784948
+        ],
+        "difference": 0.023429099462365596,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.011373802923387098,
+          0.022355615759408587
+        ],
+        "difference": 0.016805275537634407,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.01687237483198925,
+          0.030902322748655914
+        ],
+        "difference": 0.023429099462365596,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.01654380880376345,
+          0.030372668850806448
+        ],
+        "difference": 0.023429099462365596,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          -0.0003255208333333322,
+          0.004231770833333331
+        ],
+        "difference": 0.0019531249999999991,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0006510416666666661,
+          0.004882812499999997
+        ],
+        "difference": 0.0026041666666666652,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0009765624999999991,
+          0.004882812499999998
+        ],
+        "difference": 0.0026041666666666652,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noise"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.014363493742766196,
+          0.016185958297164352
+        ],
+        "difference": 0.015322084780092587,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.34056712962962965,
+          0.3543836805555555
+        ],
+        "difference": 0.3473307291666667,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": true,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.45430049189814814,
+          0.45740209508825225
+        ],
+        "difference": 0.4557788990162037,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.45426873101128473,
+          0.45733868634259256
+        ],
+        "difference": 0.4557788990162037,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.07356770833333334,
+          0.09648763020833331
+        ],
+        "difference": 0.08515625,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.4604334677419355,
+          0.48462701612903225
+        ],
+        "difference": 0.47237903225806455,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.4000000000000001,
+          0.4000000000000001
+        ],
+        "difference": 0.4000000000000001,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.4000000000000001,
+          0.4000000000000001
+        ],
+        "difference": 0.4000000000000001,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "ambiguous"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.00027126736111111015,
+          0.0007866753472222194
+        ],
+        "difference": 0.0005154079861111093,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.3888888888888889,
+          0.4097249348958333
+        ],
+        "difference": 0.3995225694444444,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.003906249999999999
+        ],
+        "difference": 0.0015624999999999997,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.4418346774193549,
+          0.47449596774193553
+        ],
+        "difference": 0.4590725806451613,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": true,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "side-effects"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          -0.010154667607060179,
+          -0.00822844328703703
+        ],
+        "difference": -0.00916431568287036,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          -0.010240342881944434,
+          -0.008251048900462955
+        ],
+        "difference": -0.009205005787037028,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.011497214988425937,
+          0.0141196922019676
+        ],
+        "difference": 0.012821903935185194,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.3117305049189815,
+          0.3270774558738426
+        ],
+        "difference": 0.31948061342592593,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.020710584852430578,
+          0.027194892035590286
+        ],
+        "difference": 0.023903175636574084,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.4203964798538773,
+          0.4253294768156829
+        ],
+        "difference": 0.42284704137731477,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.43004455566406247,
+          0.4339920609085648
+        ],
+        "difference": 0.43205204716435186,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.03849341895668449,
+          0.05950685956232657
+        ],
+        "difference": 0.04890989422993165,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.03619266795664191,
+          0.05599761267530501
+        ],
+        "difference": 0.04578819306805958,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.15369262057496325,
+          0.18890335678076217
+        ],
+        "difference": 0.1714368001083464,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.4564069121710192,
+          0.48230101898494826
+        ],
+        "difference": 0.4691882890876038,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.49943823472743026,
+          0.5
+        ],
+        "difference": 0.49977860632844207,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.3555563701077292,
+          0.3585126894052099
+        ],
+        "difference": 0.35700340815823894,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.30064183495771607,
+          0.3209306690026955
+        ],
+        "difference": 0.31121521509017935,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 125,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conditional"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          -0.0029884620949073995,
+          -0.0013246889467592561
+        ],
+        "difference": -0.0020978009259259222,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          -0.0034315321180555577,
+          -0.0018988715277777814
+        ],
+        "difference": -0.0026267722800925944,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.006577668366608791,
+          0.008567866572627307
+        ],
+        "difference": 0.007590964988425922,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.22796811704282408,
+          0.24066422073929394
+        ],
+        "difference": 0.23443829571759256,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.013278537326388878,
+          0.020603434244791656
+        ],
+        "difference": 0.016890914351851836,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.23147221317997685,
+          0.2406879566333912
+        ],
+        "difference": 0.23627839265046297,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.23479422110098377,
+          0.2428117540147569
+        ],
+        "difference": 0.23890516493055555,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.07994791666666667,
+          0.10429687500000001
+        ],
+        "difference": 0.09205729166666667,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.4632518481182796,
+          0.48572360131048387
+        ],
+        "difference": 0.47484879032258065,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "difference": 0.5,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.4000000000000001,
+          0.4000000000000001
+        ],
+        "difference": 0.4000000000000001,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.4000000000000001,
+          0.4000000000000001
+        ],
+        "difference": 0.4000000000000001,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.4666573660714286,
+          0.4680059523809524
+        ],
+        "difference": 0.46730840773809523,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.46661086309523814,
+          0.4680059523809524
+        ],
+        "difference": 0.46730840773809523,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.4666573660714286,
+          0.4679594494047619
+        ],
+        "difference": 0.46730840773809523,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          -0.000736942997685187,
+          0.00025781702112268664
+        ],
+        "difference": -0.0002260561342592596,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          -0.00014467592592592315,
+          0.0006918447989004628
+        ],
+        "difference": 0.0002803096064814808,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.00652386700665509,
+          0.007880429868344904
+        ],
+        "difference": 0.007202148437499996,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.1754466869212963,
+          0.18569697627314813
+        ],
+        "difference": 0.18049225983796297,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          -0.002233434606481479,
+          -0.0007279007523148147
+        ],
+        "difference": -0.0014196325231481486,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.23456025300202543,
+          0.24111689814814816
+        ],
+        "difference": 0.23786078559027776,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.23439726652922455,
+          0.24100906937210648
+        ],
+        "difference": 0.23758047598379628,
+        "group": "sequence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.004848951356142441,
+          0.010147109099864951
+        ],
+        "difference": 0.007416710949980961,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.001778775047768951,
+          0.00701006175024563
+        ],
+        "difference": 0.004286916463184306,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.05627619914204259,
+          0.07758949219821981
+        ],
+        "difference": 0.06667959457338477,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.3424465427477277,
+          0.37595498845902064
+        ],
+        "difference": 0.35961948723996245,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.3735156123393207,
+          0.3966580801980131
+        ],
+        "difference": 0.38493904348547403,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.2902887435425345,
+          0.3111155552639215
+        ],
+        "difference": 0.3009712406473841,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.286482690741431,
+          0.30720829246935394
+        ],
+        "difference": 0.2966843241841999,
+        "group": "inverse",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          0.3336419280107431,
+          0.36988193887998577
+        ],
+        "difference": 0.351928307514245,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          0.3343402579709546,
+          0.3693863669304751
+        ],
+        "difference": 0.351928307514245,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          0.33477233374987275,
+          0.3695071242956985
+        ],
+        "difference": 0.351928307514245,
+        "group": "equivalence",
+        "n": 128,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "hybrid",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "learned-composition",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "pair-table",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "shuffled-library",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "individual-composition",
+        "ci95": [
+          -0.07161493651373428,
+          -0.04951064501726946
+        ],
+        "difference": -0.05993876573528882,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-library",
+        "b": "global-composition",
+        "ci95": [
+          -0.0702312009383336,
+          -0.04962098220435795
+        ],
+        "difference": -0.05993876573528882,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      },
+      {
+        "a": "learned-composition",
+        "b": "global-composition",
+        "ci95": [
+          -0.07056878833611116,
+          -0.049851014876212
+        ],
+        "difference": -0.05993876573528882,
+        "group": "non-equivalence",
+        "n": 128,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "novel"
+      }
+    ],
+    "primary": [
+      [
+        "sparse",
+        "sequence",
+        "learned-library",
+        "hybrid"
+      ],
+      [
+        "noise",
+        "sequence",
+        "learned-library",
+        "hybrid"
+      ],
+      [
+        "clean",
+        "sequence",
+        "learned-library",
+        "shuffled-library"
+      ],
+      [
+        "sparse",
+        "inverse",
+        "learned-library",
+        "hybrid"
+      ],
+      [
+        "side-effects",
+        "equivalence",
+        "learned-library",
+        "global-composition"
+      ],
+      [
+        "ambiguous",
+        "sequence",
+        "learned-library",
+        "individual-composition"
+      ]
+    ]
+  },
+  "version": "iliskilerin-dogusu-1"
+}

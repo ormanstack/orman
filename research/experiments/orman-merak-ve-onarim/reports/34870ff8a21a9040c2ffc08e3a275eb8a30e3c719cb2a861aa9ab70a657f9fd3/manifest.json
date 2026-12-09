@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-merak-ve-onarim.json",
+  "kind": "report",
+  "name": "orman-merak-ve-onarim.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merak-ve-onarim/report_zips/80d07641b621f555b8fc5fc95bd26fa40216c69bb332c421f841a3f32e83ca27/part-0001.zip",
+      "sha256": "80d07641b621f555b8fc5fc95bd26fa40216c69bb332c421f841a3f32e83ca27",
+      "size": 6031200
+    }
+  ],
+  "schema": 1,
+  "sha256": "34870ff8a21a9040c2ffc08e3a275eb8a30e3c719cb2a861aa9ab70a657f9fd3",
+  "size": 50114777
+}

@@ -1,0 +1,52 @@
+{
+  "config": {
+    "evolution_candidates": 64,
+    "evolution_dev": 24,
+    "id": "buyuk-gece-dilin-dogusu-smoke",
+    "name": "Büyük Gece Vardiyası — Yerel Smoke",
+    "numpy": "2.5.5",
+    "platform": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+    "smoke": true,
+    "stages": [
+      "Kavram merdiveni: devam",
+      "Yüzeyden bağımsız aktarım",
+      "Bağımsız dünya sınavı",
+      "Olumsuz kontroller",
+      "Türkçe kullanım köprüsü",
+      "Yöntem evrimi",
+      "Soru mu, deney mi?",
+      "Ayna kırıcı: temsil sınırları",
+      "Örnekten kurala",
+      "Analoji motoru",
+      "Uyku ve birikimli keşif",
+      "Türkçenin iskeleti",
+      "İlişkilerin birleşimi",
+      "Bilginin bedeli ve şüpheci asistan",
+      "Yüz oturumluk yaşam"
+    ],
+    "steps": 8,
+    "worlds": [
+      24,
+      24,
+      24,
+      24,
+      16,
+      24,
+      24,
+      24,
+      24,
+      24,
+      16,
+      16,
+      24,
+      24,
+      16
+    ]
+  },
+  "display_name": "Büyük Gece Vardiyası — Yerel Smoke",
+  "elapsed_seconds": 7.220379000005778,
+  "experiment": "Büyük Gece Vardiyası — Yerel Smoke",
+  "run_count": 15,
+  "state": "complete",
+  "version": "buyuk-gece-dilin-dogusu-smoke"
+}

@@ -1,0 +1,42 @@
+{
+  "config": {
+    "decision_unit": "paired world; Turkish repeated resplits descriptive only",
+    "max_worlds_per_step": [
+      512,
+      768,
+      1024,
+      1024,
+      256,
+      4
+    ],
+    "numpy": "2.5.5",
+    "platform": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+    "quick": false,
+    "seed_namespace": 27000000,
+    "smoke": false,
+    "stages": [
+      "Bilimsel kapı ve merak",
+      "Kısmi anlam, kavram merdiveni ve onarım",
+      "Yüzeyden bağımsız aktarım",
+      "Bağımsız dünya sınavı",
+      "Olumsuz kontroller",
+      "Türkçe kullanım köprüsü"
+    ],
+    "steps": 64,
+    "target_minutes": [
+      85,
+      205,
+      45,
+      40,
+      20,
+      10
+    ],
+    "total": 6
+  },
+  "display_name": "Gece Vardiyası: Öğrenmeyi Öğrenmek II",
+  "elapsed_seconds": 2618.9340845829574,
+  "experiment": "Gece Vardiyası: Öğrenmeyi Öğrenmek II",
+  "run_count": 1,
+  "state": "error",
+  "version": "gece-ogrenmeyi-ogrenmek-2"
+}

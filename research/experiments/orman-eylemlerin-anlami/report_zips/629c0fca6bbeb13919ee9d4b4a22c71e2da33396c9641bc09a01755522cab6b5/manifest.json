@@ -1,0 +1,21 @@
+{
+  "encoding": "identity",
+  "filename": "orman-eylemlerin-anlami.json.zip",
+  "kind": "report_zip",
+  "name": "orman-eylemlerin-anlami.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-eylemlerin-anlami/report_zips/629c0fca6bbeb13919ee9d4b4a22c71e2da33396c9641bc09a01755522cab6b5/part-0001.bin",
+      "sha256": "3fd881fdcd690e6d269719fcf0bd6092acb2a17c5f2b53cfc4b90d4025be4a67",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-eylemlerin-anlami/report_zips/629c0fca6bbeb13919ee9d4b4a22c71e2da33396c9641bc09a01755522cab6b5/part-0002.bin",
+      "sha256": "b66768e27e35c20dad2407b8b97d11aaa54bc3e215f9524cb1be950efe213651",
+      "size": 4465946
+    }
+  ],
+  "schema": 1,
+  "sha256": "629c0fca6bbeb13919ee9d4b4a22c71e2da33396c9641bc09a01755522cab6b5",
+  "size": 12854554
+}

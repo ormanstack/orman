@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-buyuk-gece-smoke.json",
+  "kind": "report",
+  "name": "orman-buyuk-gece-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-buyuk-gece-smoke/report_zips/f462532721abc24355f61b587f22dee12264f8c87309d1faf4f1b3e3ef597fd7/part-0001.zip",
+      "sha256": "f462532721abc24355f61b587f22dee12264f8c87309d1faf4f1b3e3ef597fd7",
+      "size": 80687
+    }
+  ],
+  "schema": 1,
+  "sha256": "5f7050427a4cf360e55554edefa8a5ab4321f5367be533cd9b556094f292b052",
+  "size": 479902
+}

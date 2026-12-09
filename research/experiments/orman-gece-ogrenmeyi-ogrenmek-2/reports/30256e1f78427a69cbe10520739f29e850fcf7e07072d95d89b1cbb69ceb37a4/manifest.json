@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-gece-ogrenmeyi-ogrenmek-2.json",
+  "kind": "report",
+  "name": "orman-gece-ogrenmeyi-ogrenmek-2.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-ogrenmeyi-ogrenmek-2/reports/30256e1f78427a69cbe10520739f29e850fcf7e07072d95d89b1cbb69ceb37a4/part-0001.gz",
+      "sha256": "6af1d5252cc978a1fe89331a40dedb7dde444b98ce3ddba298251c2ac09302aa",
+      "size": 5849320
+    }
+  ],
+  "schema": 1,
+  "sha256": "30256e1f78427a69cbe10520739f29e850fcf7e07072d95d89b1cbb69ceb37a4",
+  "size": 82654425
+}

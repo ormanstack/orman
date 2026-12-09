@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-buyuk-gece-dilin-dogusu.json.zip",
+  "kind": "report_zip",
+  "name": "orman-buyuk-gece-dilin-dogusu.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-buyuk-gece-dilin-dogusu/report_zips/7e5940674de9c194402958a60d93e5739864c3f9bd954c3d18b5dc6bbfe6f4e3/part-0001.zip",
+      "sha256": "7e5940674de9c194402958a60d93e5739864c3f9bd954c3d18b5dc6bbfe6f4e3",
+      "size": 614890
+    }
+  ],
+  "schema": 1,
+  "sha256": "7e5940674de9c194402958a60d93e5739864c3f9bd954c3d18b5dc6bbfe6f4e3",
+  "size": 614890
+}

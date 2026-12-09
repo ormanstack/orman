@@ -1,0 +1,26 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-iliskilerin-dogusu.json",
+  "kind": "report",
+  "name": "orman-iliskilerin-dogusu.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-iliskilerin-dogusu/report_zips/c1aa62ad5c7c22f6052ffb18bd909cfe5dc3b7f3aca3571956d9f4d96e63f01e/part-0001.bin",
+      "sha256": "c6c75a4a136ff56ab9c3e8922785a6bbe8763a6ce802649b72d3e16f3cf897eb",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-iliskilerin-dogusu/report_zips/c1aa62ad5c7c22f6052ffb18bd909cfe5dc3b7f3aca3571956d9f4d96e63f01e/part-0002.bin",
+      "sha256": "903393a062f3af5bcdd726e0d3146e8127a3dee114ec3f707f698544561b511d",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-iliskilerin-dogusu/report_zips/c1aa62ad5c7c22f6052ffb18bd909cfe5dc3b7f3aca3571956d9f4d96e63f01e/part-0003.bin",
+      "sha256": "a00f80665233b55d7730b487258c3df13ac01e841c5d18c0a92cd521278a3f6d",
+      "size": 3096099
+    }
+  ],
+  "schema": 1,
+  "sha256": "12eb40fdbdcfbcb176b58c712614fd99e79cfcb0343f2564521da0448038ed26",
+  "size": 166817040
+}

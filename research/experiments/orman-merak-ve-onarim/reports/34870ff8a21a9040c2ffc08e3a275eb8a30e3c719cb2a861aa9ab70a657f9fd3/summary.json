@@ -1,0 +1,951 @@
+{
+  "config": {
+    "policies": [
+      "random",
+      "entropy",
+      "disagreement-fixed",
+      "disagreement-learned",
+      "disagreement-shuffled",
+      "disagreement-no-library"
+    ],
+    "primary": [
+      [
+        "noise",
+        "query",
+        "disagreement-learned",
+        "random"
+      ],
+      [
+        "noise",
+        "query",
+        "disagreement-learned",
+        "entropy"
+      ],
+      [
+        "ambiguous",
+        "query",
+        "disagreement-learned",
+        "disagreement-fixed"
+      ],
+      [
+        "noise",
+        "query",
+        "disagreement-learned",
+        "disagreement-shuffled"
+      ],
+      [
+        "sparse",
+        "query",
+        "disagreement-learned",
+        "disagreement-no-library"
+      ],
+      [
+        "exceptions",
+        "repair",
+        "adaptive",
+        "global"
+      ],
+      [
+        "novel",
+        "repair",
+        "adaptive",
+        "fixed"
+      ]
+    ],
+    "query_budget": 12,
+    "repair_budget": 24,
+    "repairs": [
+      "fixed",
+      "global",
+      "pair-local",
+      "adaptive"
+    ],
+    "scenarios": [
+      "clean",
+      "sparse",
+      "noise",
+      "ambiguous",
+      "side-effects",
+      "conditional",
+      "exceptions",
+      "novel"
+    ],
+    "seeds": [
+      151000,
+      151001,
+      151002,
+      151003,
+      151004,
+      151005,
+      151006,
+      151007,
+      151008,
+      151009,
+      151010,
+      151011,
+      151012,
+      151013,
+      151014,
+      151015,
+      151016,
+      151017,
+      151018,
+      151019,
+      151020,
+      151021,
+      151022,
+      151023,
+      151024,
+      151025,
+      151026,
+      151027,
+      151028,
+      151029,
+      151030,
+      151031,
+      151032,
+      151033,
+      151034,
+      151035,
+      151036,
+      151037,
+      151038,
+      151039,
+      151040,
+      151041,
+      151042,
+      151043,
+      151044,
+      151045,
+      151046,
+      151047,
+      151048,
+      151049,
+      151050,
+      151051,
+      151052,
+      151053,
+      151054,
+      151055,
+      151056,
+      151057,
+      151058,
+      151059,
+      151060,
+      151061,
+      151062,
+      151063,
+      151064,
+      151065,
+      151066,
+      151067,
+      151068,
+      151069,
+      151070,
+      151071,
+      151072,
+      151073,
+      151074,
+      151075,
+      151076,
+      151077,
+      151078,
+      151079,
+      151080,
+      151081,
+      151082,
+      151083,
+      151084,
+      151085,
+      151086,
+      151087,
+      151088,
+      151089,
+      151090,
+      151091,
+      151092,
+      151093,
+      151094,
+      151095,
+      151096,
+      151097,
+      151098,
+      151099,
+      151100,
+      151101,
+      151102,
+      151103,
+      151104,
+      151105,
+      151106,
+      151107,
+      151108,
+      151109,
+      151110,
+      151111,
+      151112,
+      151113,
+      151114,
+      151115,
+      151116,
+      151117,
+      151118,
+      151119,
+      151120,
+      151121,
+      151122,
+      151123,
+      151124,
+      151125,
+      151126,
+      151127
+    ],
+    "source_targets": 2,
+    "steps": 4,
+    "test_targets": 4
+  },
+  "display_name": "Merak ve Onarım Zinciri",
+  "elapsed_seconds": 39.195975915994495,
+  "experiment": "Merak ve Onarım Zinciri",
+  "run_count": 1024,
+  "state": "complete",
+  "summary": {
+    "aggregates": [
+      {
+        "accuracy": 1.0,
+        "arm": "random",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "entropy",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-fixed",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-learned",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-shuffled",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-no-library",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "fixed",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "global",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "pair-local",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "adaptive",
+        "exact": 73728,
+        "scenario": "clean",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9788275824652778,
+        "arm": "random",
+        "exact": 72167,
+        "scenario": "sparse",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9788682725694444,
+        "arm": "entropy",
+        "exact": 72170,
+        "scenario": "sparse",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9765760633680556,
+        "arm": "disagreement-fixed",
+        "exact": 72001,
+        "scenario": "sparse",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9790988498263888,
+        "arm": "disagreement-learned",
+        "exact": 72187,
+        "scenario": "sparse",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9760335286458334,
+        "arm": "disagreement-shuffled",
+        "exact": 71961,
+        "scenario": "sparse",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9862467447916666,
+        "arm": "disagreement-no-library",
+        "exact": 72714,
+        "scenario": "sparse",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9788411458333334,
+        "arm": "fixed",
+        "exact": 72168,
+        "scenario": "sparse",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9783799913194444,
+        "arm": "global",
+        "exact": 72134,
+        "scenario": "sparse",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9788547092013888,
+        "arm": "pair-local",
+        "exact": 72169,
+        "scenario": "sparse",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9788411458333334,
+        "arm": "adaptive",
+        "exact": 72168,
+        "scenario": "sparse",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9385850694444444,
+        "arm": "random",
+        "exact": 69200,
+        "scenario": "noise",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9385850694444444,
+        "arm": "entropy",
+        "exact": 69200,
+        "scenario": "noise",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.927001953125,
+        "arm": "disagreement-fixed",
+        "exact": 68346,
+        "scenario": "noise",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9356418185763888,
+        "arm": "disagreement-learned",
+        "exact": 68983,
+        "scenario": "noise",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8860812717013888,
+        "arm": "disagreement-shuffled",
+        "exact": 65329,
+        "scenario": "noise",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9359402126736112,
+        "arm": "disagreement-no-library",
+        "exact": 69005,
+        "scenario": "noise",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9481879340277778,
+        "arm": "fixed",
+        "exact": 69908,
+        "scenario": "noise",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9275444878472222,
+        "arm": "global",
+        "exact": 68386,
+        "scenario": "noise",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9471164279513888,
+        "arm": "pair-local",
+        "exact": 69829,
+        "scenario": "noise",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9546576605902778,
+        "arm": "adaptive",
+        "exact": 70385,
+        "scenario": "noise",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "random",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "entropy",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-fixed",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-learned",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-shuffled",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-no-library",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "fixed",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "global",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "pair-local",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "adaptive",
+        "exact": 73728,
+        "scenario": "ambiguous",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "random",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "entropy",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-fixed",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-learned",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-shuffled",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "disagreement-no-library",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "fixed",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "global",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "pair-local",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 1.0,
+        "arm": "adaptive",
+        "exact": 73728,
+        "scenario": "side-effects",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9908989800347222,
+        "arm": "random",
+        "exact": 73057,
+        "scenario": "conditional",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9908989800347222,
+        "arm": "entropy",
+        "exact": 73057,
+        "scenario": "conditional",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9908989800347222,
+        "arm": "disagreement-fixed",
+        "exact": 73057,
+        "scenario": "conditional",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9908989800347222,
+        "arm": "disagreement-learned",
+        "exact": 73057,
+        "scenario": "conditional",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9895426432291666,
+        "arm": "disagreement-shuffled",
+        "exact": 72957,
+        "scenario": "conditional",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9998779296875,
+        "arm": "disagreement-no-library",
+        "exact": 73719,
+        "scenario": "conditional",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9908989800347222,
+        "arm": "fixed",
+        "exact": 73057,
+        "scenario": "conditional",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9908989800347222,
+        "arm": "global",
+        "exact": 73057,
+        "scenario": "conditional",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9908989800347222,
+        "arm": "pair-local",
+        "exact": 73057,
+        "scenario": "conditional",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.9908989800347222,
+        "arm": "adaptive",
+        "exact": 73057,
+        "scenario": "conditional",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.7798394097222222,
+        "arm": "random",
+        "exact": 57496,
+        "scenario": "exceptions",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.7710503472222222,
+        "arm": "entropy",
+        "exact": 56848,
+        "scenario": "exceptions",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.7826199001736112,
+        "arm": "disagreement-fixed",
+        "exact": 57701,
+        "scenario": "exceptions",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.7828640407986112,
+        "arm": "disagreement-learned",
+        "exact": 57719,
+        "scenario": "exceptions",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.7705620659722222,
+        "arm": "disagreement-shuffled",
+        "exact": 56812,
+        "scenario": "exceptions",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.781494140625,
+        "arm": "disagreement-no-library",
+        "exact": 57618,
+        "scenario": "exceptions",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.7666829427083334,
+        "arm": "fixed",
+        "exact": 56526,
+        "scenario": "exceptions",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.7823079427083334,
+        "arm": "global",
+        "exact": 57678,
+        "scenario": "exceptions",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.7717013888888888,
+        "arm": "pair-local",
+        "exact": 56896,
+        "scenario": "exceptions",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.7838541666666666,
+        "arm": "adaptive",
+        "exact": 57792,
+        "scenario": "exceptions",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8027615017361112,
+        "arm": "random",
+        "exact": 59186,
+        "scenario": "novel",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8008355034722222,
+        "arm": "entropy",
+        "exact": 59044,
+        "scenario": "novel",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8018391927083334,
+        "arm": "disagreement-fixed",
+        "exact": 59118,
+        "scenario": "novel",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8043077256944444,
+        "arm": "disagreement-learned",
+        "exact": 59300,
+        "scenario": "novel",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8011474609375,
+        "arm": "disagreement-shuffled",
+        "exact": 59067,
+        "scenario": "novel",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.804931640625,
+        "arm": "disagreement-no-library",
+        "exact": 59346,
+        "scenario": "novel",
+        "stage": "query",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8006591796875,
+        "arm": "fixed",
+        "exact": 59031,
+        "scenario": "novel",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8058539496527778,
+        "arm": "global",
+        "exact": 59414,
+        "scenario": "novel",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8017578125,
+        "arm": "pair-local",
+        "exact": 59112,
+        "scenario": "novel",
+        "stage": "repair",
+        "total": 73728
+      },
+      {
+        "accuracy": 0.8031684027777778,
+        "arm": "adaptive",
+        "exact": 59216,
+        "scenario": "novel",
+        "stage": "repair",
+        "total": 73728
+      }
+    ],
+    "decision": ">=3 points and paired bootstrap 95% lower bound >0; unadjusted exploratory comparisons",
+    "primary_comparisons": [
+      {
+        "a": "disagreement-learned",
+        "b": "disagreement-no-library",
+        "ci95": [
+          -0.009752739800347222,
+          -0.004611206054687501
+        ],
+        "difference": -0.007147894965277778,
+        "n": 128,
+        "practical_positive": false,
+        "scenario": "sparse",
+        "stage": "query"
+      },
+      {
+        "a": "disagreement-learned",
+        "b": "random",
+        "ci95": [
+          -0.009996202256944444,
+          0.0036922878689235944
+        ],
+        "difference": -0.002943250868055556,
+        "n": 128,
+        "practical_positive": false,
+        "scenario": "noise",
+        "stage": "query"
+      },
+      {
+        "a": "disagreement-learned",
+        "b": "entropy",
+        "ci95": [
+          -0.012926567925347224,
+          0.00796271430121527
+        ],
+        "difference": -0.0029432508680555546,
+        "n": 128,
+        "practical_positive": false,
+        "scenario": "noise",
+        "stage": "query"
+      },
+      {
+        "a": "disagreement-learned",
+        "b": "disagreement-shuffled",
+        "ci95": [
+          0.039482964409722224,
+          0.060047403971354156
+        ],
+        "difference": 0.049560546875,
+        "n": 128,
+        "practical_positive": true,
+        "scenario": "noise",
+        "stage": "query"
+      },
+      {
+        "a": "disagreement-learned",
+        "b": "disagreement-fixed",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "n": 128,
+        "practical_positive": false,
+        "scenario": "ambiguous",
+        "stage": "query"
+      },
+      {
+        "a": "adaptive",
+        "b": "global",
+        "ci95": [
+          -0.000637478298611111,
+          0.0045576307508680535
+        ],
+        "difference": 0.0015462239583333333,
+        "n": 128,
+        "practical_positive": false,
+        "scenario": "exceptions",
+        "stage": "repair"
+      },
+      {
+        "a": "adaptive",
+        "b": "fixed",
+        "ci95": [
+          0.001220703125,
+          0.004028998480902774
+        ],
+        "difference": 0.002509223090277778,
+        "n": 128,
+        "practical_positive": false,
+        "scenario": "novel",
+        "stage": "repair"
+      }
+    ]
+  },
+  "version": "merak-ve-onarim-1"
+}
