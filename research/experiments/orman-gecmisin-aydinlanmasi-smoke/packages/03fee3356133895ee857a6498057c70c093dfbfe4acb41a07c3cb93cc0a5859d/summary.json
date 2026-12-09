@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-gecmisin-aydinlanmasi-smoke",
+  "label": "Orman — Geçmişin Aydınlanması / Smoke",
+  "report": "orman-gecmisin-aydinlanmasi-smoke.json",
+  "steps": 64,
+  "total": 2
+}

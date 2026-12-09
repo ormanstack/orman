@@ -1,0 +1,130 @@
+{
+  "config": {
+    "candidate_cap": 96,
+    "dev_only": false,
+    "early_cap": 48,
+    "lineages": 64,
+    "source_sha256": {
+      "discoveries.json": "346490552f21fd3117ce1fba42064792f0bbb5054db8c3e8aff8412cff5e01fe",
+      "lab.json": "d7d880e4be5b81c01e5a5f8607a6f05170135246bc7b31f3afecdc73403db219",
+      "miras_engine.py": "aef3d1a8f6b157b0bc0c92ded9908eb712713189d34866f25a224fb8ed58e4e5",
+      "research.json": "ceedd929a028349466826e1f7e980105493351289699bc4eccddb0e235a15ae1",
+      "run.py": "a843fb5d187a7df215e4c816e19b7d30bdaa5b9510074ea47baadd87ac41bee2"
+    }
+  },
+  "display_name": "Orman — Geçmişin Aydınlanması / Smoke",
+  "elapsed_seconds": 45.20340579102049,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "noise": {
+      "cold_replay": {
+        "accuracy": 0.8134765625,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 6034.0
+      },
+      "frozen": {
+        "accuracy": 0.8349609375,
+        "mean_candidates": 48.0,
+        "mean_node_rows": 1913.5
+      },
+      "generic_replay": {
+        "accuracy": 0.8017578125,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 5967.625
+      },
+      "learned_replay": {
+        "accuracy": 0.8056640625,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 5991.25
+      },
+      "shuffled_replay": {
+        "accuracy": 0.8076171875,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 5979.5
+      }
+    },
+    "novel": {
+      "cold_replay": {
+        "accuracy": 0.6982421875,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 6047.0
+      },
+      "frozen": {
+        "accuracy": 0.68359375,
+        "mean_candidates": 48.0,
+        "mean_node_rows": 1920.0
+      },
+      "generic_replay": {
+        "accuracy": 0.68359375,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 5981.625
+      },
+      "learned_replay": {
+        "accuracy": 0.71484375,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 5999.875
+      },
+      "shuffled_replay": {
+        "accuracy": 0.685546875,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 6008.375
+      }
+    },
+    "outside": {
+      "cold_replay": {
+        "accuracy": 0.41796875,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 6063.5
+      },
+      "frozen": {
+        "accuracy": 0.421875,
+        "mean_candidates": 48.0,
+        "mean_node_rows": 1917.0
+      },
+      "generic_replay": {
+        "accuracy": 0.4169921875,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 5965.875
+      },
+      "learned_replay": {
+        "accuracy": 0.4189453125,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 5994.0
+      },
+      "shuffled_replay": {
+        "accuracy": 0.4111328125,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 5998.375
+      }
+    },
+    "related": {
+      "cold_replay": {
+        "accuracy": 0.6923828125,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 6066.0
+      },
+      "frozen": {
+        "accuracy": 0.681640625,
+        "mean_candidates": 48.0,
+        "mean_node_rows": 1923.5
+      },
+      "generic_replay": {
+        "accuracy": 0.6787109375,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 5986.375
+      },
+      "learned_replay": {
+        "accuracy": 0.69140625,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 6018.25
+      },
+      "shuffled_replay": {
+        "accuracy": 0.6875,
+        "mean_candidates": 96.0,
+        "mean_node_rows": 6000.25
+      }
+    }
+  },
+  "version": "orman-gecmisin-aydinlanmasi-smoke"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Geçmişin Aydınlanması / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gecmisin-aydinlanmasi-smoke/packages/03fee3356133895ee857a6498057c70c093dfbfe4acb41a07c3cb93cc0a5859d/part-0001.zip",
+      "sha256": "03fee3356133895ee857a6498057c70c093dfbfe4acb41a07c3cb93cc0a5859d",
+      "size": 10967
+    }
+  ],
+  "schema": 1,
+  "sha256": "03fee3356133895ee857a6498057c70c093dfbfe4acb41a07c3cb93cc0a5859d",
+  "size": 10967
+}

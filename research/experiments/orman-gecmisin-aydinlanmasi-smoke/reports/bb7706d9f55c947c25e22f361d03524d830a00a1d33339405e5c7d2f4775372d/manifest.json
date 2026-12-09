@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-gecmisin-aydinlanmasi-smoke.json",
+  "kind": "report",
+  "name": "orman-gecmisin-aydinlanmasi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gecmisin-aydinlanmasi-smoke/report_zips/d7246699da48511dcaeeb665687058152b43ff1ab324a087e2621ff315bb1b25/part-0001.zip",
+      "sha256": "d7246699da48511dcaeeb665687058152b43ff1ab324a087e2621ff315bb1b25",
+      "size": 15847
+    }
+  ],
+  "schema": 1,
+  "sha256": "bb7706d9f55c947c25e22f361d03524d830a00a1d33339405e5c7d2f4775372d",
+  "size": 225900
+}

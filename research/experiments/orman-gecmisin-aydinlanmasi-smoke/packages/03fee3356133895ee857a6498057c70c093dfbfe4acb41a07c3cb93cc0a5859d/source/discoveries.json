@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Anlamın Mirası / Ana Lab",
+    "source": "orman-anlamin-mirasi.json.zip",
+    "sha256": "00389101e4d7018151f3f340ff8ccf56b2618ded52cef431625a78cd03735ebb",
+    "report_sha256": "65ec63392bb724cbde64b830c777e8c2163037c352dd79b3341f093e3ad3dd22",
+    "research_kind": "doğrulama",
+    "research_area": "transfer",
+    "id": "miras-ana-aktarim-20261209",
+    "title": "Soyut kütüphane ana sınavda sıfırdan öğrenmeyi geçmedi",
+    "summary": "İlişkili hedeflerde öğrenilmiş kapı %68,29, sıfırdan %69,33; fark -1,04 puan, eşzamanlı yaklaşık güven aralığı [-1,87,-0,21].",
+    "evidence": "1024 bağımsız zincir, 819 dolu kütüphane, 98.304 yöntem-kavram-bütçe sınaması; kaynak ve kütüphane hashleri, ham skorlar ve 20 karşılaştırma yeniden doğrulandı.",
+    "limitation": "Sabit Boolean gramer; kapılı arama iki kola bölünüyor. Aday sınırı eşit, CPU maliyeti eşit değil; doğrulama bilgisi 16 ek satır."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Mirası / Ana Lab",
+    "source": "orman-anlamin-mirasi.json.zip",
+    "sha256": "00389101e4d7018151f3f340ff8ccf56b2618ded52cef431625a78cd03735ebb",
+    "report_sha256": "65ec63392bb724cbde64b830c777e8c2163037c352dd79b3341f093e3ad3dd22",
+    "research_kind": "doğrulama",
+    "research_area": "transfer",
+    "id": "miras-ana-negatif-20261209",
+    "title": "Aktarım kapısı farklı yapıda negatif aktarımı engellemedi",
+    "summary": "Farklı motiflerde kapılı kütüphane %66,11, sıfırdan %68,92; fark -2,82 puan, eşzamanlı yaklaşık aralık [-3,59,-2,04].",
+    "evidence": "1024 eşleştirilmiş zincir; önceden tanımlı birincil geçit başarısız. İlişkili hedeflerde güçlü genel kapılı rakibe fark +1,01 puan, hedef +3 puan aşılmadı.",
+    "limitation": "Kapı reddedildiğinde yarım bütçeli tabana dönülüyor; bu nedenle sonuç kütüphanenin kendisini tek başına izole etmiyor."
+  }
+]

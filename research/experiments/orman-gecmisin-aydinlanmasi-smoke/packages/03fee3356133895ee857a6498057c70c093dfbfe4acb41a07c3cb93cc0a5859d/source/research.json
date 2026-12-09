@@ -1,0 +1,6 @@
+{
+  "title": "Geçmişin Aydınlanması / Smoke",
+  "question": "Yeni öğrenilen soyutlamalar eski kayıtları yeni hedef kanıtı olmadan daha iyi açıklayabilir mi?",
+  "experiment": "64 bağımsız zincir, 4 hedef koşulu, 5 yöntem. Ortak ilk arama; devam aramalarında eşit aday sayısı.",
+  "next": "Eski kayıtları yeniden inceleme ile kütüphane aktarımı katkıları ayrıştırılır."
+}
