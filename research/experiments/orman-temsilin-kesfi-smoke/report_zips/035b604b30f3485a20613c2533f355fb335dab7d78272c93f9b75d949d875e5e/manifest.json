@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-temsilin-kesfi-smoke.json.zip",
+  "kind": "report_zip",
+  "name": "orman-temsilin-kesfi-smoke.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-temsilin-kesfi-smoke/report_zips/035b604b30f3485a20613c2533f355fb335dab7d78272c93f9b75d949d875e5e/part-0001.zip",
+      "sha256": "035b604b30f3485a20613c2533f355fb335dab7d78272c93f9b75d949d875e5e",
+      "size": 74719
+    }
+  ],
+  "schema": 1,
+  "sha256": "035b604b30f3485a20613c2533f355fb335dab7d78272c93f9b75d949d875e5e",
+  "size": 74719
+}

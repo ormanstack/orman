@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Yüz Gece / İkinci Zincir",
+    "source": "orman-yuz-gece-teshis.json.zip",
+    "sha256": "63581a8eb14e6f18fd3a99efdd1fa2eab9605e0f445452d733b2383d566dd921",
+    "report_sha256": "456ebcde721af9f1ed0e57e0cea19b0cc89b9e4790c79073c21cf238a59370f6",
+    "research_kind": "doğrulama",
+    "id": "yuz-gece-ikili-onarim-20261209",
+    "research_area": "retention",
+    "title": "İki zaman ölçeği değişen davranışlarda daha iyi betimsel sonuç verdi",
+    "summary": "Değişim döneminde doğruluk %85,76→%90,21; değişen durumlarda %50,57→%66,40.",
+    "evidence": "64 eşlenmiş yaşamda değişen durum doğruluğu ortalama farkı +15,48 puan, 59/64 pozitif; betimsel bootstrap %95 GA [12,63;18,46] puan. Kaynak hashleri ve ham özetler eşleşti.",
+    "limitation": "15 eşzamanlı Hoeffding karşılaştırmasının hiçbiri +4 puan alt sınırını geçmedi; işlem sayısı yaklaşık iki kat, eş-CPU değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Yüz Gece / İkinci Zincir",
+    "source": "orman-yuz-gece-teshis.json.zip",
+    "sha256": "63581a8eb14e6f18fd3a99efdd1fa2eab9605e0f445452d733b2383d566dd921",
+    "report_sha256": "456ebcde721af9f1ed0e57e0cea19b0cc89b9e4790c79073c21cf238a59370f6",
+    "research_kind": "doğrulama",
+    "id": "yuz-gece-ikinci-aktarim-20261209",
+    "research_area": "transfer",
+    "title": "Çok yaşamlı meta politika güçlü sabit rakibi geçmedi",
+    "summary": "Göç sonrası meta %70,12, sıfırlama %69,26, başlangıç stratejisi %70,63, sabit risk %71,32.",
+    "evidence": "64 bağımsız eşlenmiş yaşam; meta-sıfırlama +0,87 puan, betimsel GA [-0,66;2,52]; meta-ikili sabit -0,79 puan. Göç öncesi dört meta izi eşit; göçte dünya belleği boş; kaynak ve son bellek hashleri kontrol edildi.",
+    "limitation": "Ortak eğitim artifactına koşullu; yeni dünya grameri ilişkisel adayları zaten içeriyor. Eş-CPU ve uykusuz rakip yok; öğrenmeyi öğrenme kanıtlanmadı."
+  }
+]

@@ -1,0 +1,301 @@
+{
+  "config": {
+    "arms": [
+      "closed",
+      "always_expand",
+      "residual_expand",
+      "delayed_expand"
+    ],
+    "dev_only": false,
+    "regimes": [
+      "global",
+      "single_feature",
+      "and",
+      "xor",
+      "nested_override",
+      "noise",
+      "outside_grammar"
+    ],
+    "rounds": 24,
+    "source_sha256": {
+      "discoveries.json": "e901d335f6d20d9884cb5e0481a8ed55f720812c2810701bc227a8c38b20f0a8",
+      "lab.json": "0105363ef22f48c0b94d3367cb96876ff98582c78fc4c7e8fda713a048179484",
+      "research.json": "0861498a0822d1b21425a022a902477a93b81d18b178167e2cae7447f60cc6bf",
+      "run.py": "75a92914c8a4350761cacb618854a12dc0b61634fe19c7052abb41e92b14157b"
+    },
+    "worlds": 56
+  },
+  "display_name": "Orman — Temsilin Keşfi / Smoke",
+  "elapsed_seconds": 1.1394612500444055,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "and": {
+      "always_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.96875,
+        "curve_accuracy": 0.9365234375,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 9864192,
+        "wrong": 0.0322265625
+      },
+      "closed": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.9583333333333334,
+        "curve_accuracy": 0.79296875,
+        "expansion_rate": 0.0,
+        "final_accuracy": 0.828125,
+        "ops": 843648,
+        "wrong": 0.16536458333333334
+      },
+      "delayed_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.9583333333333334,
+        "curve_accuracy": 0.8756510416666666,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 8850048,
+        "wrong": 0.08268229166666667
+      },
+      "residual_expand": {
+        "accepted_composition_rate": 0.625,
+        "coverage": 0.9583333333333334,
+        "curve_accuracy": 0.8841145833333334,
+        "expansion_rate": 0.625,
+        "final_accuracy": 0.953125,
+        "ops": 5984424,
+        "wrong": 0.07421875
+      }
+    },
+    "global": {
+      "always_expand": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.984375,
+        "curve_accuracy": 0.984375,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 9864192,
+        "wrong": 0.0
+      },
+      "closed": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.984375,
+        "curve_accuracy": 0.984375,
+        "expansion_rate": 0.0,
+        "final_accuracy": 1.0,
+        "ops": 843648,
+        "wrong": 0.0
+      },
+      "delayed_expand": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.984375,
+        "curve_accuracy": 0.984375,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 8850048,
+        "wrong": 0.0
+      },
+      "residual_expand": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.984375,
+        "curve_accuracy": 0.984375,
+        "expansion_rate": 0.0,
+        "final_accuracy": 1.0,
+        "ops": 843648,
+        "wrong": 0.0
+      }
+    },
+    "nested_override": {
+      "always_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.9322916666666666,
+        "curve_accuracy": 0.9108072916666666,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 9864192,
+        "wrong": 0.021484375
+      },
+      "closed": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.9322916666666666,
+        "curve_accuracy": 0.783203125,
+        "expansion_rate": 0.0,
+        "final_accuracy": 0.84375,
+        "ops": 843648,
+        "wrong": 0.14908854166666666
+      },
+      "delayed_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.9322916666666666,
+        "curve_accuracy": 0.8704427083333334,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 8850048,
+        "wrong": 0.061848958333333336
+      },
+      "residual_expand": {
+        "accepted_composition_rate": 0.875,
+        "coverage": 0.9322916666666666,
+        "curve_accuracy": 0.8795572916666666,
+        "expansion_rate": 0.875,
+        "final_accuracy": 0.984375,
+        "ops": 8211760,
+        "wrong": 0.052734375
+      }
+    },
+    "noise": {
+      "always_expand": {
+        "accepted_composition_rate": 0.375,
+        "coverage": 0.921875,
+        "curve_accuracy": 0.8170572916666666,
+        "expansion_rate": 1.0,
+        "final_accuracy": 0.953125,
+        "ops": 9864192,
+        "wrong": 0.10481770833333333
+      },
+      "closed": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.921875,
+        "curve_accuracy": 0.79296875,
+        "expansion_rate": 0.0,
+        "final_accuracy": 0.96875,
+        "ops": 843648,
+        "wrong": 0.12890625
+      },
+      "delayed_expand": {
+        "accepted_composition_rate": 0.125,
+        "coverage": 0.921875,
+        "curve_accuracy": 0.8092447916666666,
+        "expansion_rate": 1.0,
+        "final_accuracy": 0.984375,
+        "ops": 8850048,
+        "wrong": 0.11263020833333333
+      },
+      "residual_expand": {
+        "accepted_composition_rate": 0.375,
+        "coverage": 0.9322916666666666,
+        "curve_accuracy": 0.810546875,
+        "expansion_rate": 1.0,
+        "final_accuracy": 0.953125,
+        "ops": 9527256,
+        "wrong": 0.12174479166666667
+      }
+    },
+    "outside_grammar": {
+      "always_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.8958333333333334,
+        "curve_accuracy": 0.48486328125,
+        "expansion_rate": 1.0,
+        "final_accuracy": 0.53515625,
+        "ops": 9864192,
+        "wrong": 0.4109700520833333
+      },
+      "closed": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.8541666666666666,
+        "curve_accuracy": 0.42822265625,
+        "expansion_rate": 0.0,
+        "final_accuracy": 0.47265625,
+        "ops": 843648,
+        "wrong": 0.4259440104166667
+      },
+      "delayed_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.8645833333333334,
+        "curve_accuracy": 0.46435546875,
+        "expansion_rate": 1.0,
+        "final_accuracy": 0.51953125,
+        "ops": 8850048,
+        "wrong": 0.4002278645833333
+      },
+      "residual_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.859375,
+        "curve_accuracy": 0.4599609375,
+        "expansion_rate": 1.0,
+        "final_accuracy": 0.51953125,
+        "ops": 9606208,
+        "wrong": 0.3994140625
+      }
+    },
+    "single_feature": {
+      "always_expand": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.96875,
+        "curve_accuracy": 0.9622395833333334,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 9864192,
+        "wrong": 0.006510416666666667
+      },
+      "closed": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.96875,
+        "curve_accuracy": 0.9622395833333334,
+        "expansion_rate": 0.0,
+        "final_accuracy": 1.0,
+        "ops": 843648,
+        "wrong": 0.006510416666666667
+      },
+      "delayed_expand": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.96875,
+        "curve_accuracy": 0.9622395833333334,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 8850048,
+        "wrong": 0.006510416666666667
+      },
+      "residual_expand": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.96875,
+        "curve_accuracy": 0.9622395833333334,
+        "expansion_rate": 0.0,
+        "final_accuracy": 1.0,
+        "ops": 843648,
+        "wrong": 0.006510416666666667
+      }
+    },
+    "xor": {
+      "always_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.9635416666666666,
+        "curve_accuracy": 0.953125,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 9864192,
+        "wrong": 0.010416666666666666
+      },
+      "closed": {
+        "accepted_composition_rate": 0.0,
+        "coverage": 0.921875,
+        "curve_accuracy": 0.6393229166666666,
+        "expansion_rate": 0.0,
+        "final_accuracy": 0.6875,
+        "ops": 843648,
+        "wrong": 0.2825520833333333
+      },
+      "delayed_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.921875,
+        "curve_accuracy": 0.83984375,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 8850048,
+        "wrong": 0.08203125
+      },
+      "residual_expand": {
+        "accepted_composition_rate": 1.0,
+        "coverage": 0.9270833333333334,
+        "curve_accuracy": 0.89453125,
+        "expansion_rate": 1.0,
+        "final_accuracy": 1.0,
+        "ops": 9606208,
+        "wrong": 0.032552083333333336
+      }
+    }
+  },
+  "version": "orman-temsilin-kesfi-smoke"
+}

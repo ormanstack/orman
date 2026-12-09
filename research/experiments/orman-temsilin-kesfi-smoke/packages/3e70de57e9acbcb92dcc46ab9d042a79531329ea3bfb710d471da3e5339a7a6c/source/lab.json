@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-temsilin-kesfi-smoke",
+  "label": "Orman — Temsilin Keşfi / Smoke",
+  "entrypoint": "run.py",
+  "report": "orman-temsilin-kesfi-smoke.json",
+  "steps": 56,
+  "total": 2
+}

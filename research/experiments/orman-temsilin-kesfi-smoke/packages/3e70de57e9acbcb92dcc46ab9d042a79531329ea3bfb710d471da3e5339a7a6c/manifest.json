@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Temsilin Keşfi / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-temsilin-kesfi-smoke/packages/3e70de57e9acbcb92dcc46ab9d042a79531329ea3bfb710d471da3e5339a7a6c/part-0001.zip",
+      "sha256": "3e70de57e9acbcb92dcc46ab9d042a79531329ea3bfb710d471da3e5339a7a6c",
+      "size": 6395
+    }
+  ],
+  "schema": 1,
+  "sha256": "3e70de57e9acbcb92dcc46ab9d042a79531329ea3bfb710d471da3e5339a7a6c",
+  "size": 6395
+}
