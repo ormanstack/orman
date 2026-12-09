@@ -1,0 +1,177 @@
+{
+  "config": {
+    "arms": [
+      "post_only",
+      "markov",
+      "global_bank",
+      "context_bank",
+      "random_dream",
+      "disagreement_dream",
+      "pooled_repair",
+      "recent_repair",
+      "local_repair",
+      "mixture_bank",
+      "mixture_random",
+      "mixture_entropy",
+      "mixture_value",
+      "mixture_frozen",
+      "mixture_pooled",
+      "mixture_recent",
+      "mixture_local"
+    ],
+    "comparisons": [
+      [
+        "representation",
+        "context_bank",
+        "markov",
+        "correct",
+        "all"
+      ],
+      [
+        "context",
+        "context_bank",
+        "global_bank",
+        "correct",
+        "all"
+      ],
+      [
+        "dream",
+        "disagreement_dream",
+        "random_dream",
+        "correct",
+        "all"
+      ],
+      [
+        "mixture",
+        "mixture_bank",
+        "context_bank",
+        "correct",
+        "all"
+      ],
+      [
+        "mixture_error",
+        "context_bank",
+        "mixture_bank",
+        "wrong",
+        "all"
+      ],
+      [
+        "question_entropy",
+        "mixture_entropy",
+        "mixture_random",
+        "correct",
+        "all"
+      ],
+      [
+        "question_value",
+        "mixture_value",
+        "mixture_entropy",
+        "correct",
+        "all"
+      ],
+      [
+        "question_value_random",
+        "mixture_value",
+        "mixture_random",
+        "correct",
+        "all"
+      ],
+      [
+        "repair",
+        "local_repair",
+        "pooled_repair",
+        "correct",
+        "all"
+      ],
+      [
+        "repair_recent",
+        "local_repair",
+        "recent_repair",
+        "correct",
+        "all"
+      ],
+      [
+        "repair_stable",
+        "local_repair",
+        "recent_repair",
+        "correct",
+        "stable"
+      ],
+      [
+        "repair_changed",
+        "local_repair",
+        "pooled_repair",
+        "correct",
+        "changed"
+      ],
+      [
+        "mixture_repair",
+        "mixture_local",
+        "mixture_pooled",
+        "correct",
+        "all"
+      ],
+      [
+        "mixture_vs_old",
+        "mixture_local",
+        "local_repair",
+        "correct",
+        "all"
+      ],
+      [
+        "mixture_wrong",
+        "local_repair",
+        "mixture_local",
+        "wrong",
+        "all"
+      ],
+      [
+        "mixture_stable",
+        "mixture_local",
+        "mixture_recent",
+        "correct",
+        "stable"
+      ],
+      [
+        "mixture_changed",
+        "mixture_local",
+        "mixture_frozen",
+        "correct",
+        "changed"
+      ]
+    ],
+    "deadline_seconds": null,
+    "family_size": 153,
+    "limits": "Finite supplied operator bank. Exact observed signatures, not discovered latent categories. Object-balanced mixture assumes training objects represent future objects. Question value uses a noiseless candidate-model proxy, not optimal human question selection. Same group can be unidentifiable. All observations simulated, no real tool dispatch, no natural Turkish, no Try promotion. Paired comparisons within worlds; across regimes aggregate is a balanced synthetic mixture, not population estimate.",
+    "quick": false,
+    "repair_order": [
+      "frozen",
+      "pooled_repair",
+      "recent_repair",
+      "local_repair",
+      "mixture_frozen",
+      "mixture_pooled",
+      "mixture_recent",
+      "mixture_local"
+    ],
+    "risk_thresholds": [
+      0.5,
+      0.65,
+      0.8,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "smoke_report_zip_sha256": "aa994b2a53551633f90ca2ba717003019906791d3404c02499169b90cfa9b427",
+    "source_hashes": {
+      "pilot.py": "9cc0a2d007b09698de0f8209de1a8013704784934368e160cc34a298d1de25e3",
+      "run.py": "3a21bcaa9b5ff4190ffe40134dae8b05592d32a9b05b9b7c822470d02a98375f"
+    },
+    "worlds_per_regime": 4096
+  },
+  "display_name": "Orman — Anlamın Davranışı / Ana Vardiya",
+  "elapsed_seconds": 3855.755008374981,
+  "run_count": 8,
+  "state": "complete",
+  "version": "orman-anlamin-davranisi"
+}

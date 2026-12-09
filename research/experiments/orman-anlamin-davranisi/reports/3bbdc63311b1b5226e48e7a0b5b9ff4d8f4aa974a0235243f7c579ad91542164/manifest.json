@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-davranisi.json",
+  "kind": "report",
+  "name": "orman-anlamin-davranisi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-davranisi/report_zips/a353f274386c32d20350abfada62cd22b5471c924ddbf7369df9bc56e9244ce3/part-0001.bin",
+      "sha256": "7e40da498adda94ea235d7078e20cb8afda57f37e642e60d4a36753c63b2992a",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-anlamin-davranisi/report_zips/a353f274386c32d20350abfada62cd22b5471c924ddbf7369df9bc56e9244ce3/part-0002.bin",
+      "sha256": "b2f8b4febb4caa4de0477f4512e5a286edbb61bf1145aaf85c2c315969327513",
+      "size": 314217
+    }
+  ],
+  "schema": 1,
+  "sha256": "3bbdc63311b1b5226e48e7a0b5b9ff4d8f4aa974a0235243f7c579ad91542164",
+  "size": 69801648
+}

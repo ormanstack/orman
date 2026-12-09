@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Davranışı / Ana Vardiya",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-davranisi/packages/ab8bfe86ecca7a0e75b54f81b26da80bd640b0110893c00a07ffeca927cf8b79/part-0001.zip",
+      "sha256": "ab8bfe86ecca7a0e75b54f81b26da80bd640b0110893c00a07ffeca927cf8b79",
+      "size": 12326
+    }
+  ],
+  "schema": 1,
+  "sha256": "ab8bfe86ecca7a0e75b54f81b26da80bd640b0110893c00a07ffeca927cf8b79",
+  "size": 12326
+}

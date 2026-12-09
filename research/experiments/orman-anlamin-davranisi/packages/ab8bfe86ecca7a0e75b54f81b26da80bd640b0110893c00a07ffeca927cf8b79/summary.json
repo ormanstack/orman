@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-anlamin-davranisi",
+  "label": "Orman — Anlamın Davranışı / Ana Vardiya",
+  "report": "orman-anlamin-davranisi.json",
+  "steps": 4096,
+  "total": 8
+}
