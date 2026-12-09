@@ -1,0 +1,96 @@
+{
+  "config": {
+    "deadline_seconds": null,
+    "mode": "smoke",
+    "scope": "Copies and synthetic fixtures only; no production modifications",
+    "snapshot_core": "0.9.43",
+    "source_hashes": {
+      "core_source_sha256": "37419409c49e1067c424fedc307c5c98787c398dd367326e300120bfce2c50f5",
+      "core_source_zip": "orman-research-0.9.43-fast-offload.zip",
+      "files": {
+        "evidence/old_summaries.json": "7e054dfc4ebe89203e0ef0664d803829161939960f337679918ce2882dd4eb39",
+        "evidence/orman-buyuk-gece-dilin-dogusu.json": "ac625fbeaa7ff64ebe3eff23f95c6c94eac2d93d1e8ca6df2630fa0278884d03",
+        "evidence/orman-buyuk-gece-smoke.json": "66545732893280bc7fc113cda0dbcf3181e22e3c40a1bd130bbe358bd162d747",
+        "evidence/orman-gece-ogrenmeyi-ogrenmek-2.json": "acb2949aa0cb5b600b13f52148b811aa4ce8056a13f553d8b90ec516b19b4389",
+        "snapshot_core/app.py": "b73e601a1e3da2601ee6c3dfab5be22e4b0dde58402c38fa47e0e2fa186371c2",
+        "snapshot_core/collect_store.py": "06a58f32755a70679d107e3366a05b798bd0a63b177b4392b7804225ec866042",
+        "snapshot_core/core_update.py": "3de1808bce9d2c197829285d51ebcca46a3179b003b80f397de3f930d8f3eb08",
+        "snapshot_core/dictionary_store.py": "b4e8c781f270363318005ebf5a95d7e1bcb7c47b9e9910160b0a595e265a2587",
+        "snapshot_core/discovery.py": "fea63d26beaa19ff362dce15070b2721f7371dfc68e737d12f076c01336a5673",
+        "snapshot_core/download_cleanup.py": "7725bee73fbee58a8f8885f250bb61fa1c7b01716e2ca008332e15786c75ecc2",
+        "snapshot_core/frontend_update.py": "4a252bcf52e6a3b7b673cf02d37a7c3eb0c73691286335281e31b125a47c9392",
+        "snapshot_core/git_batch.py": "9733210c7cfd4f07678c0483f3093100afa66f1a9e7ca0e9a4ebc4c64d52b75c",
+        "snapshot_core/github_offload.py": "a706074af79f14c7f2d19df641673398066a425a10f5e2c3427352c306881cc0",
+        "snapshot_core/grow.py": "113732c84cfdef4b4849660242379f15552847d3d33c084020c7b9dadc1f2802",
+        "snapshot_core/hypotheses_store.py": "a3b2417ae2919efef17b51b77852fbfa42f54703a02c6d8be9452424fecbf6d2",
+        "snapshot_core/keep_awake.py": "9b3543a28f780d647a006b22dfdce5bccbf5da0760f9fc7f9d19e418441c807a",
+        "snapshot_core/lab_eli5.py": "7d3368011e1980b24bdafc3da0ed3939dfad18cbd3a0194be9705c4711d0e5a7",
+        "snapshot_core/lab_jobs.py": "837d458a1e1f08c773197e636af7be00297776ed207c4ef8eddf4b2c24c58dc4",
+        "snapshot_core/lab_live.py": "5b859712a135e7f2e8fa79bd30cd5b771124b09868bc865da94ee93881e675b0",
+        "snapshot_core/lab_packages.py": "2ce19961368991ac7d2d213004fa0d84266548b693e79c6530189c030ead48e9",
+        "snapshot_core/mobile.py": "ec84ba1ac6c9b6fa433a9f85675846d937a6df0249a56edb723a63eb6399f6a8",
+        "snapshot_core/mobile_monitor.py": "217a846efeb82f26a3ca67abb2f83f43be70d1abc4ead02c053e565bffd6a4a5",
+        "snapshot_core/offload_jobs.py": "610fc089ca40e7c461c516fcf06b1eb8da6e3e54f48ae61ca925526baaf351d3",
+        "snapshot_core/orman_cli.py": "b008888e5e551184e18f0c78c8b7e315849dbc3a4685c9480ac4e5fd7aa6ea75",
+        "snapshot_core/paths.py": "4e99946183bba397a35fee76bc141e167432499e70eef76fdaaff3f405b364b5",
+        "snapshot_core/public_readme.py": "585f1fa1ee947d8da3baed5fa0c15129c47ff1191c133709c195c27947edf8bd",
+        "snapshot_core/research_links.py": "568d3de8b6ae0b8822e9425920d8ae1c276de144207ac84f4d0119f4bf77558c",
+        "snapshot_core/research_story.py": "1696b5930b8ced94d46106840099acd339f4fe052b03cc5a9fb421b8b681489e",
+        "snapshot_core/training_lock.py": "c8e7de63b40b456903ded2080ac1f4817ef9ae9c5e3531c3868956c598a30aeb",
+        "snapshot_core/web/findings-seed.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "snapshot_lab/bridge.py": "8211b8a5d4bfcc891e6c83e5264a2e96072f38e13147e9d4ea425925e7761c33",
+        "snapshot_lab/concepts.py": "c2135851d2075c2e0c79c7637190ec2fb0a8013b7469a857914af27b74109ad0",
+        "snapshot_lab/config.json": "0abaf5196d098f96fb3d392ed53495df504a31f1ef462c625db12a839c300627",
+        "snapshot_lab/deep.py": "b5ed048ffce9f72568c3b9e2ad7859dfb34f31482f621ec39deaeba58e221086",
+        "snapshot_lab/full_config.json": "dc533f64f625d2f4f1e3dc86a35eddc3d92b6291d8b06ac8ba3e05e2ec6819a0",
+        "snapshot_lab/local_smoke.json": "e2117ce605261b6b0f1ad39a43595c755b75329bad353ec52b48affd6ccbe539",
+        "snapshot_lab/native.py": "6a32b0001c7f4bfb5ac33b4d1cc0751e42effd3cfb364aab30edf0ea51092fbc",
+        "snapshot_lab/newlabs.py": "0186d733967c0376378c3d988a4e81dde519cba334d41d6750331234464a7779",
+        "snapshot_lab/previous.py": "60d44a0abc748beb0b5d8f11dd3a49e53fb9f3008c119bdb4dc122168bff078d",
+        "snapshot_lab/prior.json": "dd5d978d0b3ca97fe9d655ac5e56ee142440597a4f0d33de039ba05764c5d758",
+        "snapshot_lab/run.py": "ae7c4620dcaaf3fdbd42dfd5e6c9a65d0cf73865fb5a3c081edbcf8ebd779722",
+        "snapshot_lab/run_helpers.py": "008304e343e8eb44d5e60b5b7191a34e98b997c05c6feeb4d6997084b5fd163f",
+        "snapshot_lab/smoke_core.py": "31fcd126567dac8d69f0afd18564d47c0006bc84f78bb84cb7736d46647457ef"
+      },
+      "fixture_note": "snapshot_core/web/findings-seed.json is synthetic empty fixture, not original source",
+      "lab_source_sha256": "3edfb56ffed471f51e6809926147cd56b796a521b9563a894159c463414b27ce",
+      "lab_source_zip": "orman-buyuk-gece-dilin-dogusu.zip",
+      "reports": [
+        {
+          "file": "evidence/orman-buyuk-gece-dilin-dogusu.json",
+          "projection": "stage scores and summaries; raw traces omitted",
+          "projection_sha256": "ac625fbeaa7ff64ebe3eff23f95c6c94eac2d93d1e8ca6df2630fa0278884d03",
+          "source": "orman-buyuk-gece-dilin-dogusu.json.zip",
+          "source_json_bytes": 7673388,
+          "source_zip_sha256": "7e5940674de9c194402958a60d93e5739864c3f9bd954c3d18b5dc6bbfe6f4e3"
+        },
+        {
+          "file": "evidence/orman-gece-ogrenmeyi-ogrenmek-2.json",
+          "projection": "stage scores and summaries; raw traces omitted",
+          "projection_sha256": "acb2949aa0cb5b600b13f52148b811aa4ce8056a13f553d8b90ec516b19b4389",
+          "source": "orman-gece-ogrenmeyi-ogrenmek-2.json.zip",
+          "source_json_bytes": 89715193,
+          "source_zip_sha256": "e4e7cf2d366b2e08a300f611d57a11cb2d5c3b49af25217c228ce7782e9d11b7"
+        },
+        {
+          "file": "evidence/orman-buyuk-gece-smoke.json",
+          "projection": "stage scores and summaries; raw traces omitted",
+          "projection_sha256": "66545732893280bc7fc113cda0dbcf3181e22e3c40a1bd130bbe358bd162d747",
+          "source": "orman-buyuk-gece-smoke.json.zip",
+          "source_json_bytes": 539071,
+          "source_zip_sha256": "f462532721abc24355f61b587f22dee12264f8c87309d1faf4f1b3e3ef597fd7"
+        }
+      ]
+    }
+  },
+  "display_name": "Orman’ın Sağlaması — Smoke",
+  "elapsed_seconds": 0.8282376659917645,
+  "run_count": 12,
+  "state": "complete",
+  "summary": {
+    "FINDING": 13,
+    "PASS": 38,
+    "UNTESTED": 4
+  },
+  "version": "ormanin-saglamasi-smoke"
+}

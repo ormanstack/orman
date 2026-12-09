@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-saglama-smoke.json",
+  "kind": "report",
+  "name": "orman-saglama-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-saglama-smoke/report_zips/6287c80fc1094cf03b0bb780fa1ae20f3b2929e7a2ea76f878218efc28c272e8/part-0001.zip",
+      "sha256": "6287c80fc1094cf03b0bb780fa1ae20f3b2929e7a2ea76f878218efc28c272e8",
+      "size": 8282
+    }
+  ],
+  "schema": 1,
+  "sha256": "fb7f2682119af812869e7c5719c9ebdf1cb2647e100c6842136d31a240c9a3a4",
+  "size": 25187
+}
