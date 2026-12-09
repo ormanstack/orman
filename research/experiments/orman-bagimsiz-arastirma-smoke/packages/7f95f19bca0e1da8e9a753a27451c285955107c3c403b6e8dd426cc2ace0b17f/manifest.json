@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Bağımsız Araştırma / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bagimsiz-arastirma-smoke/packages/7f95f19bca0e1da8e9a753a27451c285955107c3c403b6e8dd426cc2ace0b17f/part-0001.zip",
+      "sha256": "7f95f19bca0e1da8e9a753a27451c285955107c3c403b6e8dd426cc2ace0b17f",
+      "size": 22940
+    }
+  ],
+  "schema": 1,
+  "sha256": "7f95f19bca0e1da8e9a753a27451c285955107c3c403b6e8dd426cc2ace0b17f",
+  "size": 22940
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Bağımsız Araştırma",
+  "question": "Sleep hangi durumda insanı meşgul etmeli, hangi durumda izinli gözlem aramalı veya yeni veriyi beklemeli?",
+  "experiment": "7 koşul; 112 öğrenme ve 112 sınav dünyası. Merakın Zekâsı modelinin gerçek öğrenilmiş soru politikası ile sabit ve öğrenilmiş araştırma eylemleri karşılaştırılır. Sekiz maliyet birimi, en fazla üç soru. Yeni erişilebilir nesnelerde görülmemiş durumlar ile tamamen yeni nesneler ayrı sınanır.",
+  "next": "Soru sayısı, maliyet, Bilmiyorum, doğru ve yanlış tahmin ile iki sınav grubunun başarısını denetle; smoke sonrası ana deney ve karantina tasarımını belirle."
+}

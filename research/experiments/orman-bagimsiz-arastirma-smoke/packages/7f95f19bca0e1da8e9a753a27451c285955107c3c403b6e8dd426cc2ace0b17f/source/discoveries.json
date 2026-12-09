@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Merakın Zekâsı",
+    "source": "orman-merakin-zekasi.json.zip",
+    "sha256": "6aa46a8939273765e34af9d0bc576ce078d29dcb24c26f1e432746fff4f83872",
+    "report_sha256": "1b063a167a07d2f5fc91c50d7d3bc818b8da3ba51ea0e6a224996dd5870d718c",
+    "research_kind": "doğrulama",
+    "id": "merak-birlestirme-20261209",
+    "title": "Ortak olasılıksal öğrenici daha çok doğru tahmin üretti",
+    "summary": "Eski özellik-ağırlıklı model %19,53; yeni ortak model %49,40 doğru.",
+    "evidence": "7168 eşli sınav dünyası, 1835008 girdi. Fark +29,8635 puan, eşzamanlı Hoeffding aralığı [24,8673;34,8597] puan. Kaynak ve artifact hashleri, ham skorlar ve karşılaştırmalar yeniden doğrulandı.",
+    "limitation": "Temsil ve olasılık modeli birlikte değişti. Yanlış tahmin %0,99 yerine %4,26. Hazır operatör ailesi ve simüle gürültü; nedensellik keşfi veya doğal dil değil.",
+    "research_area": "learning"
+  },
+  {
+    "status": "measured",
+    "experiment": "Merakın Zekâsı",
+    "source": "orman-merakin-zekasi.json.zip",
+    "sha256": "6aa46a8939273765e34af9d0bc576ce078d29dcb24c26f1e432746fff4f83872",
+    "report_sha256": "1b063a167a07d2f5fc91c50d7d3bc818b8da3ba51ea0e6a224996dd5870d718c",
+    "research_kind": "doğrulama",
+    "id": "merak-soru-politikasi-20261209",
+    "title": "Öğrenilmiş soru stratejisi sabit entropiyi geçemedi",
+    "summary": "Altı soru sonrası öğrenilmiş %58,31, sabit entropi %58,33, rastgele %51,89 doğru.",
+    "evidence": "1792 ayrı geliştirme ve 7168 sınav dünyası. Öğrenici 5520 dünyada entropi seçti. Testte öğrenilmiş strateji sabit; skorlar ve model hash doğrulandı.",
+    "limitation": "Dört hazır strateji arasında seçim; soru bütçesi eşit, CPU bütçesi eşit değil. Üstünlük gösterilmedi, eşdeğerlik kanıtı değil.",
+    "research_area": "curiosity"
+  },
+  {
+    "status": "measured",
+    "experiment": "Merakın Zekâsı",
+    "source": "orman-merakin-zekasi.json.zip",
+    "sha256": "6aa46a8939273765e34af9d0bc576ce078d29dcb24c26f1e432746fff4f83872",
+    "report_sha256": "1b063a167a07d2f5fc91c50d7d3bc818b8da3ba51ea0e6a224996dd5870d718c",
+    "research_kind": "doğrulama",
+    "id": "merak-bilgi-siniri-20261209",
+    "title": "Nesneye özgü anlamlar gözlemlenmeyen nesnelere taşınamadı",
+    "summary": "Entropi soruları sonrası küresel anlam %97,48, nesneye özgü anlam %0,82 doğru; karıştırılmış özellik %22,76.",
+    "evidence": "Her koşulda 1024 ayrı dünya. Sorular yalnız ilk 12 nesneye, sınav tamamen ayrı nesnelere. Öğrenilmiş yöntem genel %58,31 doğru, %4,81 yanlış, %63,13 kapsama; koşullu yanlış %7,63.",
+    "limitation": "Bu simülatörde nesneye özgü operatörler bağımsız rastgele; doğrudan bilgi olmadan genelleme beklenemez. Try için yeterli değil.",
+    "research_area": "uncertainty"
+  }
+]

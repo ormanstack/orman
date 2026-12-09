@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-bagimsiz-arastirma-smoke.json.zip",
+  "kind": "report_zip",
+  "name": "orman-bagimsiz-arastirma-smoke.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bagimsiz-arastirma-smoke/report_zips/1cbb7647dc67ef1042c62da977336dbb50a684c12154a8b3771b47e9a415496b/part-0001.zip",
+      "sha256": "1cbb7647dc67ef1042c62da977336dbb50a684c12154a8b3771b47e9a415496b",
+      "size": 153332
+    }
+  ],
+  "schema": 1,
+  "sha256": "1cbb7647dc67ef1042c62da977336dbb50a684c12154a8b3771b47e9a415496b",
+  "size": 153332
+}

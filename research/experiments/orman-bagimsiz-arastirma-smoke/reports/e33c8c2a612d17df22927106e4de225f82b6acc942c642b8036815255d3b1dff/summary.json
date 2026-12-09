@@ -1,0 +1,24 @@
+{
+  "config": {
+    "budget": 8,
+    "cost": {
+      "ask": 2,
+      "observe": 1,
+      "wait": 1
+    },
+    "dev_per_regime": 16,
+    "limits": "Synthetic fixed operators; action family and permissions supplied; one-step ridge reward not autonomous natural language. Newly observed cohort tested only on withheld states, disjoint novel objects separately. Cost units are simulated, not measured human time. Ask-only may underspend due to hard cap.",
+    "source_sha256": {
+      "baseline.py": "a48f3984ce327cebd7170b942185621ae9f754b30a56165d0b8a77707a003385",
+      "merak.py": "7aea02348bfc635aa7114b22accfd7f8331ce07970ac75bc4c0fed886c3590ad",
+      "prior_artifact.json": "3725b2e92ef50e08cfe53c975a806299ff048b716659faf9ec8f81eb4386eb4f",
+      "run.py": "cb0d4afcd4b3dcf71729772b80cf3804a39469aeaaef5fbee227fd0d641f2a7c"
+    },
+    "test_per_regime": 16
+  },
+  "display_name": "Orman — Bağımsız Araştırma / Smoke",
+  "elapsed_seconds": 22.368837583984714,
+  "run_count": 15,
+  "state": "complete",
+  "version": "orman-bagimsiz-arastirma-smoke"
+}
