@@ -1,0 +1,32 @@
+{
+  "config": {
+    "arms": [
+      "majority",
+      "recent",
+      "independent",
+      "correlation",
+      "passive_gate",
+      "passive_accumulate",
+      "target_gate",
+      "target_accumulate",
+      "target_no_correlation",
+      "target_unknown_cap"
+    ],
+    "confirmation_budget": 5,
+    "limits": "Synthetic closed operator/structure grammar; same exogenous fit evidence and 5 fresh direct measurements/round/arm, different selection, not equal CPU. Accumulation exact candidate-incumbent identity, not sequential calibrated confidence. No real tools, Turkish or Brain.",
+    "rounds": 8,
+    "source_sha256": {
+      "base.py": "c30592b879f427be6ae2fdcd95609bdfdc8fa5a1f7340a6db38ee28bc1a2c12a",
+      "discoveries.json": "f4c9483dbea631b2da541524b8e510fe630c4187080a6021a70c9e9ba910ef9c",
+      "lab.json": "43b093f720664026a4694c794874b652648410e6a88cd4241d8e27ae7d0549a4",
+      "research.json": "0531027719d1533f34f96e8d94ffb052b89e64a519544220832ca2769cc3f434",
+      "run.py": "bc9b7a08c1aa78b0096e0ba0a71e0aeb8df857afa1a8cb35d6e4ce7440321401"
+    },
+    "worlds_per_regime": 1024
+  },
+  "display_name": "Orman — Bilginin Dayanıklılığı / Ana Lab",
+  "elapsed_seconds": 1057.6390302079963,
+  "run_count": 9,
+  "state": "complete",
+  "version": "orman-bilginin-dayanikliligi"
+}

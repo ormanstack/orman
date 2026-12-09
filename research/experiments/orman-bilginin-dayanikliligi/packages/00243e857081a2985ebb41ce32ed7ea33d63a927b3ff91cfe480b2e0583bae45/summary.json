@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-bilginin-dayanikliligi",
+  "label": "Orman — Bilginin Dayanıklılığı / Ana Lab",
+  "report": "orman-bilginin-dayanikliligi.json",
+  "steps": 1024,
+  "total": 9
+}

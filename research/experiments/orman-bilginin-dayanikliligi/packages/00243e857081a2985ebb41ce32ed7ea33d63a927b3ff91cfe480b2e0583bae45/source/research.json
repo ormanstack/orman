@@ -1,0 +1,6 @@
+{
+  "title": "Bilginin Dayanıklılığı / Ana Lab",
+  "question": "Eşit ölçüm hakkıyla hedefli yanlışlama ve birikimli doğrulama gerçek istisnayı öğrenirken eski bilgiyi korur mu?",
+  "experiment": "8 koşul, 8192 yeni dünya, 8 tur, 10 yöntem. Beş izinli taze ölçüm hakkı, rastgele veya hipotez ayrıştıran seçim.",
+  "next": "Karantina ve hedefli doğrulama dengesini denetle; başarılı olan mekanizmayı Yüz Gece zincirine aday yap."
+}

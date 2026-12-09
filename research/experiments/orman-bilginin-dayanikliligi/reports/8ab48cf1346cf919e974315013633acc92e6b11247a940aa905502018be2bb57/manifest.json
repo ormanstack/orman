@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-bilginin-dayanikliligi.json",
+  "kind": "report",
+  "name": "orman-bilginin-dayanikliligi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-dayanikliligi/report_zips/42dfbcf84fc904a5e75bb58c361576614f607ecf2cbaac7b4f234eada228e14e/part-0001.zip",
+      "sha256": "42dfbcf84fc904a5e75bb58c361576614f607ecf2cbaac7b4f234eada228e14e",
+      "size": 4172827
+    }
+  ],
+  "schema": 1,
+  "sha256": "8ab48cf1346cf919e974315013633acc92e6b11247a940aa905502018be2bb57",
+  "size": 232503027
+}

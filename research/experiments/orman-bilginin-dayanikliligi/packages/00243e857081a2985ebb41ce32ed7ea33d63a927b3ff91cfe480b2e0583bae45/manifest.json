@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Bilginin Dayanıklılığı / Ana Lab",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-dayanikliligi/packages/00243e857081a2985ebb41ce32ed7ea33d63a927b3ff91cfe480b2e0583bae45/part-0001.zip",
+      "sha256": "00243e857081a2985ebb41ce32ed7ea33d63a927b3ff91cfe480b2e0583bae45",
+      "size": 11599
+    }
+  ],
+  "schema": 1,
+  "sha256": "00243e857081a2985ebb41ce32ed7ea33d63a927b3ff91cfe480b2e0583bae45",
+  "size": 11599
+}

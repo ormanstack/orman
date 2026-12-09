@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Bilginin Dayanıklılığı / Smoke",
+    "source": "orman-bilginin-dayanikliligi-smoke.json.zip",
+    "sha256": "064e389632f8fdcc58117c2c0f5b185dcdc8c2f351938be2175cb31a65170ad8",
+    "report_sha256": "a166a02d0f2cfef5acfe76618f12faf4fc556aeeb86cc6a4e8b6a972621298a5",
+    "research_kind": "doğrulama",
+    "research_area": "verification",
+    "id": "dayaniklilik-smoke-yanki-20261209",
+    "title": "Taze doğrulama tekrarlanan yanlış iddiaları engelledi",
+    "summary": "Bağımlı yanlış iddia koşulunda çoğunluk değişmeyen kurallarda %77,11 hata, karantina %0 hata.",
+    "evidence": "32 dünya/koşul, 3456 nesne-tur. ZIP bütünlüğü, dört kaynak hash ve değişim sonrası hata/doğruluk toplamları denetlendi.",
+    "limitation": "Betimsel smoke; %0 gözlenen hata garanti değildir. Kapalı hipotez grameri, aynı kanıt akışı ve elle belirlenen onay eşiği. Korelasyonsuz karantina da %0 hata aldı."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Dayanıklılığı / Smoke",
+    "source": "orman-bilginin-dayanikliligi-smoke.json.zip",
+    "sha256": "064e389632f8fdcc58117c2c0f5b185dcdc8c2f351938be2175cb31a65170ad8",
+    "report_sha256": "a166a02d0f2cfef5acfe76618f12faf4fc556aeeb86cc6a4e8b6a972621298a5",
+    "research_kind": "doğrulama",
+    "research_area": "verification",
+    "id": "dayaniklilik-smoke-istisna-20261209",
+    "title": "Pasif karantina gerçek istisnalarda öğrenmeyi engelledi",
+    "summary": "Tekil istisna doğruluğu çoğunluk %80,73, karantina %4,69; yeni bağlam %95,33 ve %68,97.",
+    "evidence": "32 dünya/koşul. Tekil istisnada 192 değişmiş nesne-tur; karantina 9 doğru. Kod aynı turda en az iki net bağımsız ölçüm kazanımı gerektiriyor.",
+    "limitation": "Hedefli doğrulamanın faydası henüz bilinmiyor. Simüle edilmiş veri; bağımsız doğrulama istatistiksel güven garantisi değildir."
+  }
+]
