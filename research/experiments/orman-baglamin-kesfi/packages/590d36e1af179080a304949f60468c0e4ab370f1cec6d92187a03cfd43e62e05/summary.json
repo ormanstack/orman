@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "baglamin-kesfi-1",
+  "label": "Bağlamın Keşfi Vardiyası",
+  "report": "orman-baglamin-kesfi.json",
+  "steps": 3,
+  "total": 1536
+}

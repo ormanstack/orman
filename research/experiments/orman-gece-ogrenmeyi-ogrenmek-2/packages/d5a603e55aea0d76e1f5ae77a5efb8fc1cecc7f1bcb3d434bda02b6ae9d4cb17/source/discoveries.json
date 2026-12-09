@@ -1,0 +1,54 @@
+[
+  {
+    "id": "iliskilerin-dogusu-sparse-inverse",
+    "status": "measured",
+    "title": "Az örnekte geri alma kısayolu yararlı",
+    "experiment": "İlişkilerin Doğuşu",
+    "summary": "Öğrenilmiş ilişki kütüphanesi seyrek gözlemde tersinir eylemleri ayırt etmeyi iyileştirdi.",
+    "evidence": "128 dünya, dengeli doğruluk hibrit 0.5000, kütüphane 0.9879; ham doğru 27162/27648. Altı ana karşılaştırmanın 2 tanesi eşiği geçti.",
+    "limitation": "Dengeli doğruluk, genel doğruluk değil. Durum/eylem kimlikleri ve aday kısayollar hazır; diğer görevlerde genel üstünlük gösterilmedi.",
+    "source": "orman-iliskilerin-dogusu.json.zip",
+    "sha256": "c1aa62ad5c7c22f6052ffb18bd909cfe5dc3b7f3aca3571956d9f4d96e63f01e",
+    "research_area": "transfer",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "merak-onarim-question-negative",
+    "status": "measured",
+    "title": "Hedefli soru seçimi rastgeleyi geçmedi",
+    "experiment": "Merak ve Onarım Zinciri",
+    "summary": "Gürültülü dünyada öğrenilmiş güvenilirlikli soru seçimi rastgele yöntemden güvenilir üstünlük göstermedi.",
+    "evidence": "128 eşli dünya: fark -0,294 puan, %95 bootstrap GA [-0,9996; +0,3692] puan; 7 ana karşılaştırmanın 1 tanesi pratik eşiği geçti.",
+    "limitation": "Belirli soru bütçesi ve aday profiller; eşdeğerlik kanıtı değil. Güven aralığı dünya biriminde; çoklu sınama düzeltmesi yok.",
+    "source": "orman-merak-ve-onarim.json.zip",
+    "sha256": "80d07641b621f555b8fc5fc95bd26fa40216c69bb332c421f841a3f32e83ca27",
+    "research_area": "curiosity",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "merak-onarim-teacher-reliability",
+    "status": "measured",
+    "title": "Kaynak güvenilirliği katkı sağladı",
+    "experiment": "Merak ve Onarım Zinciri",
+    "summary": "Öğrenilmiş kaynak güveni karıştırılmış güvene karşı daha iyi sonuç verdi.",
+    "evidence": "Gürültü koşulunda +4,956 puan; %95 GA [+3,948; +6,005], 128 dünya.",
+    "limitation": "96 doğrulanmış kalibrasyon örneği, hazır öğretmen kimlikleri. Soru seçiminin katkısından ayrı tutulmalı.",
+    "source": "orman-merak-ve-onarim.json.zip",
+    "sha256": "80d07641b621f555b8fc5fc95bd26fa40216c69bb332c421f841a3f32e83ca27",
+    "research_area": "verification",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "merak-onarim-revision-negative",
+    "status": "measured",
+    "title": "Mevcut onarım pratik üstünlük göstermedi",
+    "experiment": "Merak ve Onarım Zinciri",
+    "summary": "Uyarlanabilir onarım istisnalarda genel güncellemeyi aşmakta yetersiz kaldı.",
+    "evidence": "128 dünya: +0,155 puan, %95 GA [-0,064; +0,456]; yeni nesne koşulunda sabite karşı +0,251 puan, önceden belirlenen +3 puan eşiğinin altında.",
+    "limitation": "Onarım yeni açıklama üretmiyor; mevcut profilleri tekrar ağırlıklandırıyor. Düzeltme için karşı-örnek güdümlü genişletme gerekli bir hipotezdir.",
+    "source": "orman-merak-ve-onarim.json.zip",
+    "sha256": "80d07641b621f555b8fc5fc95bd26fa40216c69bb332c421f841a3f32e83ca27",
+    "research_area": "learning",
+    "research_kind": "derinleştirme"
+  }
+]

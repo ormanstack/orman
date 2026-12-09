@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Büyük Gece Vardiyası — Dilin Doğuşu",
+  "parts": [
+    {
+      "path": "research/experiments/orman-buyuk-gece-dilin-dogusu/packages/3edfb56ffed471f51e6809926147cd56b796a521b9563a894159c463414b27ce/part-0001.zip",
+      "sha256": "3edfb56ffed471f51e6809926147cd56b796a521b9563a894159c463414b27ce",
+      "size": 418553
+    }
+  ],
+  "schema": 1,
+  "sha256": "3edfb56ffed471f51e6809926147cd56b796a521b9563a894159c463414b27ce",
+  "size": 418553
+}

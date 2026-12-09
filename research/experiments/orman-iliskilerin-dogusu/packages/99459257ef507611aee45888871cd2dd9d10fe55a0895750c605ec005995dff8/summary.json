@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "iliskilerin-dogusu-1",
+  "label": "İlişkilerin Doğuşu Vardiyası",
+  "report": "orman-iliskilerin-dogusu.json",
+  "steps": 3,
+  "total": 1024
+}

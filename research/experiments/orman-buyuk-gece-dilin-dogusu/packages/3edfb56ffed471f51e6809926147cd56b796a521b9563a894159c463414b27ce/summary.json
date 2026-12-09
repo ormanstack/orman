@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "buyuk-gece-dilin-dogusu",
+  "label": "Büyük Gece Vardiyası — Dilin Doğuşu",
+  "report": "orman-buyuk-gece-dilin-dogusu.json",
+  "steps": 128,
+  "total": 22
+}

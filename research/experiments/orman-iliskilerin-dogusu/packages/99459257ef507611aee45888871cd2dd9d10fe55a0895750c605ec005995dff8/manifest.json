@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "İlişkilerin Doğuşu Vardiyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-iliskilerin-dogusu/packages/99459257ef507611aee45888871cd2dd9d10fe55a0895750c605ec005995dff8/part-0001.zip",
+      "sha256": "99459257ef507611aee45888871cd2dd9d10fe55a0895750c605ec005995dff8",
+      "size": 12468
+    }
+  ],
+  "schema": 1,
+  "sha256": "99459257ef507611aee45888871cd2dd9d10fe55a0895750c605ec005995dff8",
+  "size": 12468
+}

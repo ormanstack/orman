@@ -1,0 +1,36 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-baglamin-kesfi.json",
+  "kind": "report",
+  "name": "orman-baglamin-kesfi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-baglamin-kesfi/report_zips/43e3762f1cfbe3f80d4cbe298864c3d2d353156b1eb569ab4abb5225657bebc1/part-0001.bin",
+      "sha256": "015e39e6836102dea03a15ca08383b2451e8655be8ee375480568da019547183",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-baglamin-kesfi/report_zips/43e3762f1cfbe3f80d4cbe298864c3d2d353156b1eb569ab4abb5225657bebc1/part-0002.bin",
+      "sha256": "47cfa436028c1f0064339520a77786d011f7c43e385b0f5a6f082cc984b0783e",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-baglamin-kesfi/report_zips/43e3762f1cfbe3f80d4cbe298864c3d2d353156b1eb569ab4abb5225657bebc1/part-0003.bin",
+      "sha256": "5be0e8e1f5a4ea53087ad8fc6bfc70ddd7320fdc75022830ec943baca6081e3a",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-baglamin-kesfi/report_zips/43e3762f1cfbe3f80d4cbe298864c3d2d353156b1eb569ab4abb5225657bebc1/part-0004.bin",
+      "sha256": "d0c224834beab75a18bf6c10c7124babea41d9e394c0fd25243a1615a7bdf30b",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-baglamin-kesfi/report_zips/43e3762f1cfbe3f80d4cbe298864c3d2d353156b1eb569ab4abb5225657bebc1/part-0005.bin",
+      "sha256": "16cd8069d438d24af499d364d6cc4389e3a86c09b7fecf05d2ba95a018c519fb",
+      "size": 1341763
+    }
+  ],
+  "schema": 1,
+  "sha256": "3450664aee62e56a8523c93a110f9fba7d6eea08e26c0712a7daddaf1d685b16",
+  "size": 151182880
+}

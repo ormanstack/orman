@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "gece-ogrenmeyi-ogrenmek-2",
+  "label": "Gece Vardiyası: Öğrenmeyi Öğrenmek II",
+  "report": "orman-gece-ogrenmeyi-ogrenmek-2.json",
+  "steps": 64,
+  "total": 6
+}

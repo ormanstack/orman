@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Merak ve Onarım Zinciri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merak-ve-onarim/packages/c27556a961fc403bafedf739bf7d6fa6be6713f5173a238b0bb55a03a90f5747/part-0001.zip",
+      "sha256": "c27556a961fc403bafedf739bf7d6fa6be6713f5173a238b0bb55a03a90f5747",
+      "size": 14456
+    }
+  ],
+  "schema": 1,
+  "sha256": "c27556a961fc403bafedf739bf7d6fa6be6713f5173a238b0bb55a03a90f5747",
+  "size": 14456
+}

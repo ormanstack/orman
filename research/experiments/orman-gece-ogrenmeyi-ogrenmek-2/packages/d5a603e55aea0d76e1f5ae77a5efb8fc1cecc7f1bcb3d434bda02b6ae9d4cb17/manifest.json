@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Gece Vardiyası: Öğrenmeyi Öğrenmek II",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-ogrenmeyi-ogrenmek-2/packages/d5a603e55aea0d76e1f5ae77a5efb8fc1cecc7f1bcb3d434bda02b6ae9d4cb17/part-0001.zip",
+      "sha256": "d5a603e55aea0d76e1f5ae77a5efb8fc1cecc7f1bcb3d434bda02b6ae9d4cb17",
+      "size": 20625
+    }
+  ],
+  "schema": 1,
+  "sha256": "d5a603e55aea0d76e1f5ae77a5efb8fc1cecc7f1bcb3d434bda02b6ae9d4cb17",
+  "size": 20625
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "eylemlerin-anlami-1",
+  "label": "Eylemlerin Anlamı Vardiyası",
+  "report": "orman-eylemlerin-anlami.json",
+  "steps": 3,
+  "total": 1024
+}

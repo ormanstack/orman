@@ -1,0 +1,50 @@
+[
+  {
+    "id": "baglamin-kesfi-context-partition-20261208",
+    "status": "measured",
+    "title": "Anonim bağlam ayrımı aktarımı iyileştiriyor",
+    "experiment": "Bağlamın Keşfi Vardiyası",
+    "summary": "Hangi gözlemin önemli olduğunu öğrenmek yeni örneklerde işe yaradı.",
+    "evidence": "Tek özellikte öğrenilmiş bölümleme ham yakınlıktan +12,17 puan (CI [11,24;13,04]); XOR +21,44 ([20,30;22,60]); iki özellikte karıştırılmış kontrolden +8,26 ([7,38;9,17]). 1.536 dünya ve 18.432 yöntem sınavı; 192 seed/koşul. Ham task exact/total ve ilişki exact/total, TP/TN tüm 192 toplu satırda yeniden hesaplandı.",
+    "limitation": "Aday bölümlemeler ve dört anonim özellik hazır, görevler etiketli. CI rapordan alındı, bootstrap bağımsız tekrar edilmedi.",
+    "source": "orman-baglamin-kesfi.json.zip",
+    "sha256": "43e3762f1cfbe3f80d4cbe298864c3d2d353156b1eb569ab4abb5225657bebc1",
+    "report_sha256": "3450664aee62e56a8523c93a110f9fba7d6eea08e26c0712a7daddaf1d685b16",
+    "eli5_title": "Bağlamı öğrenmek faydalı",
+    "eli5_summary": "Hangi gözlemin önemli olduğunu öğrenmek yeni örneklerde işe yaradı.",
+    "research_area": "transfer",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "baglamin-kesfi-context-questions-20261208",
+    "status": "measured",
+    "title": "Hedefli sorular belirli koşullarda rastgeleyi geçiyor",
+    "experiment": "Bağlamın Keşfi Vardiyası",
+    "summary": "Eksik hedef bilgisine yönelik sorular bazı koşullarda daha faydalı.",
+    "evidence": "Yanıltıcı gözlemde hedefli−rastgele +17,55 puan (CI [15,85;19,21]); az gözlemde hedefli−entropi +8,63 ([7,48;9,76]). Önceden belirlenen +3 puan eşiğini geçti.",
+    "limitation": "Hazır soru havuzu, sentetik yanıtlar, hedef bağlamların etiketsiz özellikleri hazır. Tek özellikte hedefli yöntem entropiyi geçmedi; her durumda üstün değil. CI rapordan.",
+    "source": "orman-baglamin-kesfi.json.zip",
+    "sha256": "43e3762f1cfbe3f80d4cbe298864c3d2d353156b1eb569ab4abb5225657bebc1",
+    "report_sha256": "3450664aee62e56a8523c93a110f9fba7d6eea08e26c0712a7daddaf1d685b16",
+    "eli5_title": "Doğru sorunun katkısı",
+    "eli5_summary": "Eksik hedef bilgisine yönelik sorular bazı koşullarda daha faydalı.",
+    "research_area": "transfer",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "baglamin-kesfi-context-limits-20261208",
+    "status": "measured",
+    "title": "İstisna ve aday aile dışı dünyalarda bağlam öğrenimi sınırlı",
+    "experiment": "Bağlamın Keşfi Vardiyası",
+    "summary": "Doğru kural adaylar arasında olmayınca öğrenici zorlandı.",
+    "evidence": "İstisna dengeli ilişki doğruluğunda learned−global −0,22 puan (CI [−0,70;0,21]); aday aile dışı hedefli soru görev doğruluğu %23,40, öğrenilmiş %18,86. Gürültüde doğru bölümleme 76/192.",
+    "limitation": "Aday aile dışında gerçek bölümleme banka içinde yok; hedefli sorulara rağmen düşük mutlak doğruluk. Bu doğal Türkçe sonucu değil. CI rapordan.",
+    "source": "orman-baglamin-kesfi.json.zip",
+    "sha256": "43e3762f1cfbe3f80d4cbe298864c3d2d353156b1eb569ab4abb5225657bebc1",
+    "report_sha256": "3450664aee62e56a8523c93a110f9fba7d6eea08e26c0712a7daddaf1d685b16",
+    "eli5_title": "Her açıklama hazır adaylarda yok",
+    "eli5_summary": "Doğru kural adaylar arasında olmayınca öğrenici zorlandı.",
+    "research_area": "transfer",
+    "research_kind": "derinleştirme"
+  }
+]

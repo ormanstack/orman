@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "buyuk-gece-dilin-dogusu-smoke",
+  "label": "Büyük Gece Vardiyası — Yerel Smoke",
+  "report": "orman-buyuk-gece-smoke.json",
+  "steps": 8,
+  "total": 15
+}

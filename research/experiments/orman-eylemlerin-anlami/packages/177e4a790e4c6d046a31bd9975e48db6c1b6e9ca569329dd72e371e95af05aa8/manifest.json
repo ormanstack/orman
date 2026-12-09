@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Eylemlerin Anlamı Vardiyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-eylemlerin-anlami/packages/177e4a790e4c6d046a31bd9975e48db6c1b6e9ca569329dd72e371e95af05aa8/part-0001.zip",
+      "sha256": "177e4a790e4c6d046a31bd9975e48db6c1b6e9ca569329dd72e371e95af05aa8",
+      "size": 10927
+    }
+  ],
+  "schema": 1,
+  "sha256": "177e4a790e4c6d046a31bd9975e48db6c1b6e9ca569329dd72e371e95af05aa8",
+  "size": 10927
+}

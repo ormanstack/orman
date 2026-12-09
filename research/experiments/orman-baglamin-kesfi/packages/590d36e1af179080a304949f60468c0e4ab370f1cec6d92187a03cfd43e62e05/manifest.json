@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Bağlamın Keşfi Vardiyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-baglamin-kesfi/packages/590d36e1af179080a304949f60468c0e4ab370f1cec6d92187a03cfd43e62e05/part-0001.zip",
+      "sha256": "590d36e1af179080a304949f60468c0e4ab370f1cec6d92187a03cfd43e62e05",
+      "size": 11607
+    }
+  ],
+  "schema": 1,
+  "sha256": "590d36e1af179080a304949f60468c0e4ab370f1cec6d92187a03cfd43e62e05",
+  "size": 11607
+}

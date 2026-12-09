@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "merak-ve-onarim-1",
+  "label": "Merak ve Onarım Zinciri",
+  "report": "orman-merak-ve-onarim.json",
+  "steps": 4,
+  "total": 1024
+}

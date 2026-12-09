@@ -1,0 +1,5974 @@
+{
+  "config": {
+    "arms": [
+      "global",
+      "local",
+      "raw-neighbor",
+      "anchor-top",
+      "learned",
+      "uniform-bank",
+      "permuted",
+      "oracle-partition",
+      "questions-random",
+      "questions-entropy",
+      "questions-goal",
+      "questions-extra-local"
+    ],
+    "limitations": [
+      "Synthetic discrete task labels/candidate sets and four anonymous binary context features supplied. No natural text, no independent discovery of features or task categories. Candidate grouping operators (subsets and XOR pairs) engineered; outside-family and exceptions deliberately violate assumptions.",
+      "Anchor and target expressions disjoint. Held target contexts are provided as unlabeled goals to query policy (transductive); all arms share observations, query budget and test set. Only queried teacher answers consumed; fixed teacher noise estimate may be wrong.",
+      "Partition selection uses anchor marginal likelihood with uniform task prior, model evidence tempered; generator distinct within-group tasks not explicitly modeled. Relation probabilities multiply marginal predictions; independence is approximate. Oracle true partition diagnostic, not deployable and may be wrong at exceptions.",
+      "Raw neighbor is a fixed simple Hamming weighted likelihood; no external baseline tuning. Query arms use direct discrete teacher answers, not natural language question generation. Goal policy maximizes expected entropy reduction at held contexts, not expected exact accuracy.",
+      "Intervention permutes learned context maps with weights retained; group sizes preserved, target observations reused. Paired seed bootstrap conditional on generator, unadjusted for multiple comparisons. +3pp and CI lower >0 is a prespecified practical threshold, not a universal law. No private data."
+    ],
+    "primary": [
+      [
+        "single",
+        "task",
+        "learned",
+        "raw-neighbor"
+      ],
+      [
+        "conjunction",
+        "task",
+        "learned",
+        "permuted"
+      ],
+      [
+        "parity",
+        "task",
+        "learned",
+        "raw-neighbor"
+      ],
+      [
+        "revision",
+        "task",
+        "questions-goal",
+        "questions-random"
+      ],
+      [
+        "sparse",
+        "task",
+        "questions-goal",
+        "questions-entropy"
+      ],
+      [
+        "exceptions",
+        "relation",
+        "learned",
+        "global"
+      ]
+    ],
+    "queries_per_expression": 2,
+    "scenarios": [
+      "single",
+      "conjunction",
+      "parity",
+      "sparse",
+      "noisy",
+      "revision",
+      "exceptions",
+      "outside-family"
+    ],
+    "seeds": [
+      120000,
+      120001,
+      120002,
+      120003,
+      120004,
+      120005,
+      120006,
+      120007,
+      120008,
+      120009,
+      120010,
+      120011,
+      120012,
+      120013,
+      120014,
+      120015,
+      120016,
+      120017,
+      120018,
+      120019,
+      120020,
+      120021,
+      120022,
+      120023,
+      120024,
+      120025,
+      120026,
+      120027,
+      120028,
+      120029,
+      120030,
+      120031,
+      120032,
+      120033,
+      120034,
+      120035,
+      120036,
+      120037,
+      120038,
+      120039,
+      120040,
+      120041,
+      120042,
+      120043,
+      120044,
+      120045,
+      120046,
+      120047,
+      120048,
+      120049,
+      120050,
+      120051,
+      120052,
+      120053,
+      120054,
+      120055,
+      120056,
+      120057,
+      120058,
+      120059,
+      120060,
+      120061,
+      120062,
+      120063,
+      120064,
+      120065,
+      120066,
+      120067,
+      120068,
+      120069,
+      120070,
+      120071,
+      120072,
+      120073,
+      120074,
+      120075,
+      120076,
+      120077,
+      120078,
+      120079,
+      120080,
+      120081,
+      120082,
+      120083,
+      120084,
+      120085,
+      120086,
+      120087,
+      120088,
+      120089,
+      120090,
+      120091,
+      120092,
+      120093,
+      120094,
+      120095,
+      120096,
+      120097,
+      120098,
+      120099,
+      120100,
+      120101,
+      120102,
+      120103,
+      120104,
+      120105,
+      120106,
+      120107,
+      120108,
+      120109,
+      120110,
+      120111,
+      120112,
+      120113,
+      120114,
+      120115,
+      120116,
+      120117,
+      120118,
+      120119,
+      120120,
+      120121,
+      120122,
+      120123,
+      120124,
+      120125,
+      120126,
+      120127,
+      120128,
+      120129,
+      120130,
+      120131,
+      120132,
+      120133,
+      120134,
+      120135,
+      120136,
+      120137,
+      120138,
+      120139,
+      120140,
+      120141,
+      120142,
+      120143,
+      120144,
+      120145,
+      120146,
+      120147,
+      120148,
+      120149,
+      120150,
+      120151,
+      120152,
+      120153,
+      120154,
+      120155,
+      120156,
+      120157,
+      120158,
+      120159,
+      120160,
+      120161,
+      120162,
+      120163,
+      120164,
+      120165,
+      120166,
+      120167,
+      120168,
+      120169,
+      120170,
+      120171,
+      120172,
+      120173,
+      120174,
+      120175,
+      120176,
+      120177,
+      120178,
+      120179,
+      120180,
+      120181,
+      120182,
+      120183,
+      120184,
+      120185,
+      120186,
+      120187,
+      120188,
+      120189,
+      120190,
+      120191
+    ],
+    "steps": 3
+  },
+  "display_name": "Bağlamın Keşfi Vardiyası",
+  "elapsed_seconds": 63.09079591598129,
+  "experiment": "Bağlamın Keşfi Vardiyası",
+  "run_count": 1536,
+  "state": "complete",
+  "summary": {
+    "aggregates": [
+      {
+        "accuracy": 0.315185546875,
+        "arm": "global",
+        "balanced_accuracy": null,
+        "brier_sum": 4264.1636939174605,
+        "exact": 3873,
+        "group": "task",
+        "high": 3100,
+        "high_wrong": 2004,
+        "mean_brier": 0.34701852977843917,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16463216145833334,
+        "arm": "local",
+        "balanced_accuracy": null,
+        "brier_sum": 1690.0000000000002,
+        "exact": 2023,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13753255208333334,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.3761393229166667,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": null,
+        "brier_sum": 2810.3034636277457,
+        "exact": 4622,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.2287030813499142,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5311686197916666,
+        "arm": "anchor-top",
+        "balanced_accuracy": null,
+        "brier_sum": 2511.403679618009,
+        "exact": 6527,
+        "group": "task",
+        "high": 710,
+        "high_wrong": 63,
+        "mean_brier": 0.2043785546564135,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.497802734375,
+        "arm": "learned",
+        "balanced_accuracy": null,
+        "brier_sum": 2393.6367338528626,
+        "exact": 6117,
+        "group": "task",
+        "high": 710,
+        "high_wrong": 63,
+        "mean_brier": 0.1947946560752655,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.3653971354166667,
+        "arm": "uniform-bank",
+        "balanced_accuracy": null,
+        "brier_sum": 2865.095993715838,
+        "exact": 4490,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.2331621088635936,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.2958984375,
+        "arm": "permuted",
+        "balanced_accuracy": null,
+        "brier_sum": 3299.376336053913,
+        "exact": 3636,
+        "group": "task",
+        "high": 457,
+        "high_wrong": 292,
+        "mean_brier": 0.26850393359813746,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5311686197916666,
+        "arm": "oracle-partition",
+        "balanced_accuracy": null,
+        "brier_sum": 2511.403679618009,
+        "exact": 6527,
+        "group": "task",
+        "high": 710,
+        "high_wrong": 63,
+        "mean_brier": 0.2043785546564135,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8494466145833334,
+        "arm": "questions-random",
+        "balanced_accuracy": null,
+        "brier_sum": 857.8449058943457,
+        "exact": 10438,
+        "group": "task",
+        "high": 8688,
+        "high_wrong": 164,
+        "mean_brier": 0.06981159715937059,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.9451497395833334,
+        "arm": "questions-entropy",
+        "balanced_accuracy": null,
+        "brier_sum": 466.09339721171733,
+        "exact": 11614,
+        "group": "task",
+        "high": 10913,
+        "high_wrong": 222,
+        "mean_brier": 0.03793077776788064,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.9418131510416666,
+        "arm": "questions-goal",
+        "balanced_accuracy": null,
+        "brier_sum": 464.8610526151657,
+        "exact": 11573,
+        "group": "task",
+        "high": 10934,
+        "high_wrong": 208,
+        "mean_brier": 0.03783048930787481,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16463216145833334,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": null,
+        "brier_sum": 1690.0000000000002,
+        "exact": 2023,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13753255208333334,
+        "scenario": "single",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7990993923611112,
+        "arm": "global",
+        "balanced_accuracy": 0.5163998311345015,
+        "brier_sum": 2909.4347170912247,
+        "exact": 14729,
+        "group": "relation",
+        "mean_brier": 0.15784693560607774,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 14455,
+        "total": 18432,
+        "tp": 274
+      },
+      {
+        "accuracy": 0.8292100694444444,
+        "arm": "local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2610.666666666666,
+        "exact": 15284,
+        "group": "relation",
+        "mean_brier": 0.14163773148148145,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15284,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8292100694444444,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2562.0534242867707,
+        "exact": 15284,
+        "group": "relation",
+        "mean_brier": 0.13900029428639163,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15284,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8363172743055556,
+        "arm": "anchor-top",
+        "balanced_accuracy": 0.5314006940844201,
+        "brier_sum": 2286.2390419320473,
+        "exact": 15415,
+        "group": "relation",
+        "mean_brier": 0.12403640635482027,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15200,
+        "total": 18432,
+        "tp": 215
+      },
+      {
+        "accuracy": 0.8363172743055556,
+        "arm": "learned",
+        "balanced_accuracy": 0.5314006940844201,
+        "brier_sum": 2286.4067869305522,
+        "exact": 15415,
+        "group": "relation",
+        "mean_brier": 0.12404550710343708,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15200,
+        "total": 18432,
+        "tp": 215
+      },
+      {
+        "accuracy": 0.8292100694444444,
+        "arm": "uniform-bank",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2580.9642507777567,
+        "exact": 15284,
+        "group": "relation",
+        "mean_brier": 0.1400262722861196,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15284,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8231336805555556,
+        "arm": "permuted",
+        "balanced_accuracy": 0.5032724756885891,
+        "brier_sum": 2692.7143573183803,
+        "exact": 15172,
+        "group": "relation",
+        "mean_brier": 0.14608910358715171,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15117,
+        "total": 18432,
+        "tp": 55
+      },
+      {
+        "accuracy": 0.8363172743055556,
+        "arm": "oracle-partition",
+        "balanced_accuracy": 0.5314006940844201,
+        "brier_sum": 2286.2390419320473,
+        "exact": 15415,
+        "group": "relation",
+        "mean_brier": 0.12403640635482027,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15200,
+        "total": 18432,
+        "tp": 215
+      },
+      {
+        "accuracy": 0.9302300347222222,
+        "arm": "questions-random",
+        "balanced_accuracy": 0.8200839206325506,
+        "brier_sum": 952.2196798895163,
+        "exact": 17146,
+        "group": "relation",
+        "mean_brier": 0.051661223952339214,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15091,
+        "total": 18432,
+        "tp": 2055
+      },
+      {
+        "accuracy": 0.9686957465277778,
+        "arm": "questions-entropy",
+        "balanced_accuracy": 0.931560048843963,
+        "brier_sum": 484.8799829879235,
+        "exact": 17855,
+        "group": "relation",
+        "mean_brier": 0.02630642268814689,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15100,
+        "total": 18432,
+        "tp": 2755
+      },
+      {
+        "accuracy": 0.9661458333333334,
+        "arm": "questions-goal",
+        "balanced_accuracy": 0.9244733428285536,
+        "brier_sum": 492.2163943747497,
+        "exact": 17808,
+        "group": "relation",
+        "mean_brier": 0.026704448479532863,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15097,
+        "total": 18432,
+        "tp": 2711
+      },
+      {
+        "accuracy": 0.8292100694444444,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2610.666666666666,
+        "exact": 15284,
+        "group": "relation",
+        "mean_brier": 0.14163773148148145,
+        "negative": 15284,
+        "positive": 3148,
+        "scenario": "single",
+        "tn": 15284,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.17057291666666666,
+        "arm": "global",
+        "balanced_accuracy": null,
+        "brier_sum": 4701.025260345768,
+        "exact": 2096,
+        "group": "task",
+        "high": 2228,
+        "high_wrong": 1868,
+        "mean_brier": 0.3825704150672012,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16707356770833334,
+        "arm": "local",
+        "balanced_accuracy": null,
+        "brier_sum": 1710.0000000000002,
+        "exact": 2053,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13916015625000003,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.2041015625,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": null,
+        "brier_sum": 2322.678346397833,
+        "exact": 2508,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.18902004772117784,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.3177083333333333,
+        "arm": "anchor-top",
+        "balanced_accuracy": null,
+        "brier_sum": 2408.030905878533,
+        "exact": 3904,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1959660567935004,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.2515462239583333,
+        "arm": "learned",
+        "balanced_accuracy": null,
+        "brier_sum": 2036.0852787489928,
+        "exact": 3091,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.16569704416902611,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.197998046875,
+        "arm": "uniform-bank",
+        "balanced_accuracy": null,
+        "brier_sum": 2169.3030725813064,
+        "exact": 2433,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.17653833598480684,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.1689453125,
+        "arm": "permuted",
+        "balanced_accuracy": null,
+        "brier_sum": 2119.726984543536,
+        "exact": 2076,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.17250382361194141,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.3177083333333333,
+        "arm": "oracle-partition",
+        "balanced_accuracy": null,
+        "brier_sum": 2408.030905878533,
+        "exact": 3904,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1959660567935004,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.4864095052083333,
+        "arm": "questions-random",
+        "balanced_accuracy": null,
+        "brier_sum": 1330.3282040287065,
+        "exact": 5977,
+        "group": "task",
+        "high": 4223,
+        "high_wrong": 140,
+        "mean_brier": 0.1082623863955653,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.602783203125,
+        "arm": "questions-entropy",
+        "balanced_accuracy": null,
+        "brier_sum": 1291.5935411991418,
+        "exact": 7407,
+        "group": "task",
+        "high": 5771,
+        "high_wrong": 217,
+        "mean_brier": 0.10511015146477391,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.656982421875,
+        "arm": "questions-goal",
+        "balanced_accuracy": null,
+        "brier_sum": 1161.797939206976,
+        "exact": 8073,
+        "group": "task",
+        "high": 6582,
+        "high_wrong": 227,
+        "mean_brier": 0.09454735833390104,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16707356770833334,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": null,
+        "brier_sum": 1710.0000000000002,
+        "exact": 2053,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13916015625000003,
+        "scenario": "conjunction",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.798828125,
+        "arm": "global",
+        "balanced_accuracy": 0.5022589740417993,
+        "brier_sum": 3013.0024093005895,
+        "exact": 14724,
+        "group": "relation",
+        "mean_brier": 0.16346584251847818,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 14556,
+        "total": 18432,
+        "tp": 168
+      },
+      {
+        "accuracy": 0.8306749131944444,
+        "arm": "local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2592.666666666666,
+        "exact": 15311,
+        "group": "relation",
+        "mean_brier": 0.14066116898148145,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15311,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8306749131944444,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2604.4447116159613,
+        "exact": 15311,
+        "group": "relation",
+        "mean_brier": 0.14130016881597013,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15311,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8306206597222222,
+        "arm": "anchor-top",
+        "balanced_accuracy": 0.5000948925420698,
+        "brier_sum": 2529.480805001121,
+        "exact": 15310,
+        "group": "relation",
+        "mean_brier": 0.13723311659077264,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15309,
+        "total": 18432,
+        "tp": 1
+      },
+      {
+        "accuracy": 0.8306206597222222,
+        "arm": "learned",
+        "balanced_accuracy": 0.5000948925420698,
+        "brier_sum": 2529.5376634529543,
+        "exact": 15310,
+        "group": "relation",
+        "mean_brier": 0.13723620135920978,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15309,
+        "total": 18432,
+        "tp": 1
+      },
+      {
+        "accuracy": 0.8306749131944444,
+        "arm": "uniform-bank",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2596.347376760221,
+        "exact": 15311,
+        "group": "relation",
+        "mean_brier": 0.14086086028430017,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15311,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.83056640625,
+        "arm": "permuted",
+        "balanced_accuracy": 0.5000622362818647,
+        "brier_sum": 2613.79970736431,
+        "exact": 15309,
+        "group": "relation",
+        "mean_brier": 0.14180770981794216,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15308,
+        "total": 18432,
+        "tp": 1
+      },
+      {
+        "accuracy": 0.8306206597222222,
+        "arm": "oracle-partition",
+        "balanced_accuracy": 0.5000948925420698,
+        "brier_sum": 2529.480805001121,
+        "exact": 15310,
+        "group": "relation",
+        "mean_brier": 0.13723311659077264,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15309,
+        "total": 18432,
+        "tp": 1
+      },
+      {
+        "accuracy": 0.8627387152777778,
+        "arm": "questions-random",
+        "balanced_accuracy": 0.6047575473053814,
+        "brier_sum": 2010.1493163252264,
+        "exact": 15902,
+        "group": "relation",
+        "mean_brier": 0.10905758009576966,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15232,
+        "total": 18432,
+        "tp": 670
+      },
+      {
+        "accuracy": 0.8874240451388888,
+        "arm": "questions-entropy",
+        "balanced_accuracy": 0.6895128893453348,
+        "brier_sum": 1637.3148704996008,
+        "exact": 16357,
+        "group": "relation",
+        "mean_brier": 0.08883001684568147,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15139,
+        "total": 18432,
+        "tp": 1218
+      },
+      {
+        "accuracy": 0.9041341145833334,
+        "arm": "questions-goal",
+        "balanced_accuracy": 0.7386009509846172,
+        "brier_sum": 1421.855563554566,
+        "exact": 16665,
+        "group": "relation",
+        "mean_brier": 0.07714060132131978,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15141,
+        "total": 18432,
+        "tp": 1524
+      },
+      {
+        "accuracy": 0.8306749131944444,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2592.666666666666,
+        "exact": 15311,
+        "group": "relation",
+        "mean_brier": 0.14066116898148145,
+        "negative": 15311,
+        "positive": 3121,
+        "scenario": "conjunction",
+        "tn": 15311,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.31982421875,
+        "arm": "global",
+        "balanced_accuracy": null,
+        "brier_sum": 4276.539334788479,
+        "exact": 3930,
+        "group": "task",
+        "high": 3140,
+        "high_wrong": 2012,
+        "mean_brier": 0.34802566201078117,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16666666666666666,
+        "arm": "local",
+        "balanced_accuracy": null,
+        "brier_sum": 1706.6666666666667,
+        "exact": 2048,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1388888888888889,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.288818359375,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": null,
+        "brier_sum": 2636.1332187141993,
+        "exact": 3549,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.2145290705333821,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5408528645833334,
+        "arm": "anchor-top",
+        "balanced_accuracy": null,
+        "brier_sum": 2526.6393246444663,
+        "exact": 6646,
+        "group": "task",
+        "high": 709,
+        "high_wrong": 79,
+        "mean_brier": 0.2056184346227593,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.503173828125,
+        "arm": "learned",
+        "balanced_accuracy": null,
+        "brier_sum": 2390.719493493805,
+        "exact": 6183,
+        "group": "task",
+        "high": 709,
+        "high_wrong": 79,
+        "mean_brier": 0.19455725044708702,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.3265787760416667,
+        "arm": "uniform-bank",
+        "balanced_accuracy": null,
+        "brier_sum": 2710.3315386754184,
+        "exact": 4013,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.22056734526980945,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.3015950520833333,
+        "arm": "permuted",
+        "balanced_accuracy": null,
+        "brier_sum": 3261.570614954307,
+        "exact": 3706,
+        "group": "task",
+        "high": 370,
+        "high_wrong": 239,
+        "mean_brier": 0.2654272961388596,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5408528645833334,
+        "arm": "oracle-partition",
+        "balanced_accuracy": null,
+        "brier_sum": 2526.6393246444663,
+        "exact": 6646,
+        "group": "task",
+        "high": 709,
+        "high_wrong": 79,
+        "mean_brier": 0.2056184346227593,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8531087239583334,
+        "arm": "questions-random",
+        "balanced_accuracy": null,
+        "brier_sum": 842.2832446320674,
+        "exact": 10483,
+        "group": "task",
+        "high": 8689,
+        "high_wrong": 147,
+        "mean_brier": 0.06854518592383362,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.9334309895833334,
+        "arm": "questions-entropy",
+        "balanced_accuracy": null,
+        "brier_sum": 513.0879175410088,
+        "exact": 11470,
+        "group": "task",
+        "high": 10704,
+        "high_wrong": 214,
+        "mean_brier": 0.041755201622803446,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.9351399739583334,
+        "arm": "questions-goal",
+        "balanced_accuracy": null,
+        "brier_sum": 497.13750343881316,
+        "exact": 11491,
+        "group": "task",
+        "high": 10701,
+        "high_wrong": 198,
+        "mean_brier": 0.04045715360016383,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16666666666666666,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": null,
+        "brier_sum": 1706.6666666666667,
+        "exact": 2048,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1388888888888889,
+        "scenario": "parity",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8021918402777778,
+        "arm": "global",
+        "balanced_accuracy": 0.5165765878512629,
+        "brier_sum": 2881.0145923972823,
+        "exact": 14786,
+        "group": "relation",
+        "mean_brier": 0.15630504516044283,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 14520,
+        "total": 18432,
+        "tp": 266
+      },
+      {
+        "accuracy": 0.8313259548611112,
+        "arm": "local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2584.666666666666,
+        "exact": 15323,
+        "group": "relation",
+        "mean_brier": 0.14022714120370366,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15323,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8313259548611112,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2571.0853924167545,
+        "exact": 15323,
+        "group": "relation",
+        "mean_brier": 0.13949030991844372,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15323,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8388129340277778,
+        "arm": "anchor-top",
+        "balanced_accuracy": 0.5336027843620487,
+        "brier_sum": 2243.1540923276384,
+        "exact": 15461,
+        "group": "relation",
+        "mean_brier": 0.12169889823826163,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15234,
+        "total": 18432,
+        "tp": 227
+      },
+      {
+        "accuracy": 0.8388129340277778,
+        "arm": "learned",
+        "balanced_accuracy": 0.5336027843620487,
+        "brier_sum": 2243.216299502974,
+        "exact": 15461,
+        "group": "relation",
+        "mean_brier": 0.12170227319352073,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15234,
+        "total": 18432,
+        "tp": 227
+      },
+      {
+        "accuracy": 0.8313259548611112,
+        "arm": "uniform-bank",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2563.8671386229485,
+        "exact": 15323,
+        "group": "relation",
+        "mean_brier": 0.1390986945867485,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15323,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8257378472222222,
+        "arm": "permuted",
+        "balanced_accuracy": 0.5013821703623236,
+        "brier_sum": 2664.8295542070023,
+        "exact": 15220,
+        "group": "relation",
+        "mean_brier": 0.14457625619612643,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15183,
+        "total": 18432,
+        "tp": 37
+      },
+      {
+        "accuracy": 0.8388129340277778,
+        "arm": "oracle-partition",
+        "balanced_accuracy": 0.5336027843620487,
+        "brier_sum": 2243.1540923276384,
+        "exact": 15461,
+        "group": "relation",
+        "mean_brier": 0.12169889823826163,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15234,
+        "total": 18432,
+        "tp": 227
+      },
+      {
+        "accuracy": 0.9323459201388888,
+        "arm": "questions-random",
+        "balanced_accuracy": 0.8220151208646274,
+        "brier_sum": 915.5892560734459,
+        "exact": 17185,
+        "group": "relation",
+        "mean_brier": 0.0496738962713458,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15147,
+        "total": 18432,
+        "tp": 2038
+      },
+      {
+        "accuracy": 0.9657118055555556,
+        "arm": "questions-entropy",
+        "balanced_accuracy": 0.920280557986618,
+        "brier_sum": 512.5765962038697,
+        "exact": 17800,
+        "group": "relation",
+        "mean_brier": 0.027809060123907863,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15152,
+        "total": 18432,
+        "tp": 2648
+      },
+      {
+        "accuracy": 0.9656032986111112,
+        "arm": "questions-goal",
+        "balanced_accuracy": 0.9180360202049542,
+        "brier_sum": 502.03903234547266,
+        "exact": 17798,
+        "group": "relation",
+        "mean_brier": 0.027237360695826426,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15167,
+        "total": 18432,
+        "tp": 2631
+      },
+      {
+        "accuracy": 0.8313259548611112,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2584.666666666666,
+        "exact": 15323,
+        "group": "relation",
+        "mean_brier": 0.14022714120370366,
+        "negative": 15323,
+        "positive": 3109,
+        "scenario": "parity",
+        "tn": 15323,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.17268880208333334,
+        "arm": "global",
+        "balanced_accuracy": null,
+        "brier_sum": 2984.487227417845,
+        "exact": 2122,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.24287819233543662,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16707356770833334,
+        "arm": "local",
+        "balanced_accuracy": null,
+        "brier_sum": 1710.0000000000002,
+        "exact": 2053,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13916015625000003,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.174072265625,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": null,
+        "brier_sum": 1852.7849669752331,
+        "exact": 2139,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.15078002660931258,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.219970703125,
+        "arm": "anchor-top",
+        "balanced_accuracy": null,
+        "brier_sum": 2025.0288001614385,
+        "exact": 2703,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1647972656381379,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.17594401041666666,
+        "arm": "learned",
+        "balanced_accuracy": null,
+        "brier_sum": 1714.2815615163481,
+        "exact": 2162,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1395085906181924,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.174072265625,
+        "arm": "uniform-bank",
+        "balanced_accuracy": null,
+        "brier_sum": 1831.0793334750176,
+        "exact": 2139,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.14901361763305807,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.1728515625,
+        "arm": "permuted",
+        "balanced_accuracy": null,
+        "brier_sum": 1844.6650791561692,
+        "exact": 2124,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.15011922844695388,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.219970703125,
+        "arm": "oracle-partition",
+        "balanced_accuracy": null,
+        "brier_sum": 2025.0288001614385,
+        "exact": 2703,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1647972656381379,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.4056803385416667,
+        "arm": "questions-random",
+        "balanced_accuracy": null,
+        "brier_sum": 896.759909159834,
+        "exact": 4985,
+        "group": "task",
+        "high": 4410,
+        "high_wrong": 185,
+        "mean_brier": 0.07297850823240837,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.4998372395833333,
+        "arm": "questions-entropy",
+        "balanced_accuracy": null,
+        "brier_sum": 930.3215724478491,
+        "exact": 6142,
+        "group": "task",
+        "high": 5770,
+        "high_wrong": 270,
+        "mean_brier": 0.07570976338280022,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5861002604166666,
+        "arm": "questions-goal",
+        "balanced_accuracy": null,
+        "brier_sum": 818.494376590182,
+        "exact": 7202,
+        "group": "task",
+        "high": 6878,
+        "high_wrong": 282,
+        "mean_brier": 0.0666092428865708,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16707356770833334,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": null,
+        "brier_sum": 1710.0000000000002,
+        "exact": 2053,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13916015625000003,
+        "scenario": "sparse",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8338216145833334,
+        "arm": "global",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2679.3532144171354,
+        "exact": 15369,
+        "group": "relation",
+        "mean_brier": 0.14536421519190187,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15369,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8338216145833334,
+        "arm": "local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2553.999999999999,
+        "exact": 15369,
+        "group": "relation",
+        "mean_brier": 0.1385633680555555,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15369,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8338216145833334,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2554.2419715405067,
+        "exact": 15369,
+        "group": "relation",
+        "mean_brier": 0.138576495851807,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15369,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8338216145833334,
+        "arm": "anchor-top",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2542.5679020610887,
+        "exact": 15369,
+        "group": "relation",
+        "mean_brier": 0.1379431370475851,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15369,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8338216145833334,
+        "arm": "learned",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2542.5781991309973,
+        "exact": 15369,
+        "group": "relation",
+        "mean_brier": 0.13794369569938136,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15369,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8338216145833334,
+        "arm": "uniform-bank",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2553.6972463305897,
+        "exact": 15369,
+        "group": "relation",
+        "mean_brier": 0.13854694261776201,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15369,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8338216145833334,
+        "arm": "permuted",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2557.7690492389324,
+        "exact": 15369,
+        "group": "relation",
+        "mean_brier": 0.13876785206374417,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15369,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8338216145833334,
+        "arm": "oracle-partition",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2542.5679020610887,
+        "exact": 15369,
+        "group": "relation",
+        "mean_brier": 0.1379431370475851,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15369,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8672960069444444,
+        "arm": "questions-random",
+        "balanced_accuracy": 0.608168471213757,
+        "brier_sum": 2025.2480352246978,
+        "exact": 15986,
+        "group": "relation",
+        "mean_brier": 0.10987673802217328,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15312,
+        "total": 18432,
+        "tp": 674
+      },
+      {
+        "accuracy": 0.8832465277777778,
+        "arm": "questions-entropy",
+        "balanced_accuracy": 0.6640029737921502,
+        "brier_sum": 1766.0357291239088,
+        "exact": 16280,
+        "group": "relation",
+        "mean_brier": 0.09581357037347596,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15252,
+        "total": 18432,
+        "tp": 1028
+      },
+      {
+        "accuracy": 0.9071723090277778,
+        "arm": "questions-goal",
+        "balanced_accuracy": 0.7413501515987797,
+        "brier_sum": 1444.154719898159,
+        "exact": 16721,
+        "group": "relation",
+        "mean_brier": 0.07835040798058589,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15211,
+        "total": 18432,
+        "tp": 1510
+      },
+      {
+        "accuracy": 0.8338216145833334,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2553.999999999999,
+        "exact": 15369,
+        "group": "relation",
+        "mean_brier": 0.1385633680555555,
+        "negative": 15369,
+        "positive": 3063,
+        "scenario": "sparse",
+        "tn": 15369,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.166748046875,
+        "arm": "global",
+        "balanced_accuracy": null,
+        "brier_sum": 4686.122044978566,
+        "exact": 2049,
+        "group": "task",
+        "high": 2204,
+        "high_wrong": 1852,
+        "mean_brier": 0.38135758829578176,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16707356770833334,
+        "arm": "local",
+        "balanced_accuracy": null,
+        "brier_sum": 1710.0000000000002,
+        "exact": 2053,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13916015625000003,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.18961588541666666,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": null,
+        "brier_sum": 2277.6400948137643,
+        "exact": 2330,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.18535482542429724,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.2099609375,
+        "arm": "anchor-top",
+        "balanced_accuracy": null,
+        "brier_sum": 2016.49115541859,
+        "exact": 2580,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1641024703302889,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.21638997395833334,
+        "arm": "learned",
+        "balanced_accuracy": null,
+        "brier_sum": 2033.7401758068918,
+        "exact": 2659,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1655061992030348,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.18302408854166666,
+        "arm": "uniform-bank",
+        "balanced_accuracy": null,
+        "brier_sum": 2098.562247654362,
+        "exact": 2249,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.17078143291458026,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.171142578125,
+        "arm": "permuted",
+        "balanced_accuracy": null,
+        "brier_sum": 1834.5993327552253,
+        "exact": 2103,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.14930007590781455,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.2561848958333333,
+        "arm": "oracle-partition",
+        "balanced_accuracy": null,
+        "brier_sum": 2308.1312422393316,
+        "exact": 3148,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.18783620135411228,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.40625,
+        "arm": "questions-random",
+        "balanced_accuracy": null,
+        "brier_sum": 2340.002983850843,
+        "exact": 4992,
+        "group": "task",
+        "high": 538,
+        "high_wrong": 61,
+        "mean_brier": 0.19042993032640324,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.4908854166666667,
+        "arm": "questions-entropy",
+        "balanced_accuracy": null,
+        "brier_sum": 2549.879830811957,
+        "exact": 6032,
+        "group": "task",
+        "high": 704,
+        "high_wrong": 95,
+        "mean_brier": 0.20750975185644183,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5266927083333334,
+        "arm": "questions-goal",
+        "balanced_accuracy": null,
+        "brier_sum": 2539.3207192119276,
+        "exact": 6472,
+        "group": "task",
+        "high": 933,
+        "high_wrong": 116,
+        "mean_brier": 0.2066504491546165,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16707356770833334,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": null,
+        "brier_sum": 1710.0000000000002,
+        "exact": 2053,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13916015625000003,
+        "scenario": "noisy",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7988823784722222,
+        "arm": "global",
+        "balanced_accuracy": 0.5024918315795885,
+        "brier_sum": 2994.047815362419,
+        "exact": 14725,
+        "group": "relation",
+        "mean_brier": 0.16243748998277013,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 14553,
+        "total": 18432,
+        "tp": 172
+      },
+      {
+        "accuracy": 0.8314344618055556,
+        "arm": "local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2583.3333333333326,
+        "exact": 15325,
+        "group": "relation",
+        "mean_brier": 0.1401548032407407,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15325,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8314344618055556,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2601.3133478738737,
+        "exact": 15325,
+        "group": "relation",
+        "mean_brier": 0.1411302814601711,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15325,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8314344618055556,
+        "arm": "anchor-top",
+        "balanced_accuracy": 0.5001283005117634,
+        "brier_sum": 2582.2957080781025,
+        "exact": 15325,
+        "group": "relation",
+        "mean_brier": 0.140098508467779,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15324,
+        "total": 18432,
+        "tp": 1
+      },
+      {
+        "accuracy": 0.8314344618055556,
+        "arm": "learned",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2577.41475843317,
+        "exact": 15325,
+        "group": "relation",
+        "mean_brier": 0.1398337000017996,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15325,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8314344618055556,
+        "arm": "uniform-bank",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2590.1154364227614,
+        "exact": 15325,
+        "group": "relation",
+        "mean_brier": 0.14052275588231128,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15325,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8314344618055556,
+        "arm": "permuted",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2584.900738287997,
+        "exact": 15325,
+        "group": "relation",
+        "mean_brier": 0.14023984040190954,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15325,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8314344618055556,
+        "arm": "oracle-partition",
+        "balanced_accuracy": 0.5001283005117634,
+        "brier_sum": 2581.7854153047856,
+        "exact": 15325,
+        "group": "relation",
+        "mean_brier": 0.14007082331297666,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15324,
+        "total": 18432,
+        "tp": 1
+      },
+      {
+        "accuracy": 0.8349066840277778,
+        "arm": "questions-random",
+        "balanced_accuracy": 0.5167143496950264,
+        "brier_sum": 2466.0868885416066,
+        "exact": 15389,
+        "group": "relation",
+        "mean_brier": 0.13379377650507848,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15275,
+        "total": 18432,
+        "tp": 114
+      },
+      {
+        "accuracy": 0.8375108506944444,
+        "arm": "questions-entropy",
+        "balanced_accuracy": 0.5309821688751023,
+        "brier_sum": 2369.0956789846387,
+        "exact": 15437,
+        "group": "relation",
+        "mean_brier": 0.12853166661157978,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15224,
+        "total": 18432,
+        "tp": 213
+      },
+      {
+        "accuracy": 0.8412543402777778,
+        "arm": "questions-goal",
+        "balanced_accuracy": 0.5455502414954182,
+        "brier_sum": 2302.9841898581135,
+        "exact": 15506,
+        "group": "relation",
+        "mean_brier": 0.12494488877268412,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15197,
+        "total": 18432,
+        "tp": 309
+      },
+      {
+        "accuracy": 0.8314344618055556,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2583.3333333333326,
+        "exact": 15325,
+        "group": "relation",
+        "mean_brier": 0.1401548032407407,
+        "negative": 15325,
+        "positive": 3107,
+        "scenario": "noisy",
+        "tn": 15325,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.16178385416666666,
+        "arm": "global",
+        "balanced_accuracy": null,
+        "brier_sum": 4599.884199782641,
+        "exact": 1988,
+        "group": "task",
+        "high": 2000,
+        "high_wrong": 1671,
+        "mean_brier": 0.3743395344875196,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16707356770833334,
+        "arm": "local",
+        "balanced_accuracy": null,
+        "brier_sum": 1710.0000000000002,
+        "exact": 2053,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13916015625000003,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.15226236979166666,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": null,
+        "brier_sum": 2145.904497094122,
+        "exact": 1871,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.17463415503695653,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.11726888020833333,
+        "arm": "anchor-top",
+        "balanced_accuracy": null,
+        "brier_sum": 1980.6590000295882,
+        "exact": 1441,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.16118644205969956,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.13395182291666666,
+        "arm": "learned",
+        "balanced_accuracy": null,
+        "brier_sum": 2095.995256325546,
+        "exact": 1646,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.17057253062545133,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.15291341145833334,
+        "arm": "uniform-bank",
+        "balanced_accuracy": null,
+        "brier_sum": 1942.4847837941745,
+        "exact": 1879,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1580798163894999,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16276041666666666,
+        "arm": "permuted",
+        "balanced_accuracy": null,
+        "brier_sum": 2064.4357192583766,
+        "exact": 2000,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.16800420892402154,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.11726888020833333,
+        "arm": "oracle-partition",
+        "balanced_accuracy": null,
+        "brier_sum": 1980.6590000295882,
+        "exact": 1441,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.16118644205969956,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.4000651041666667,
+        "arm": "questions-random",
+        "balanced_accuracy": null,
+        "brier_sum": 1563.476923548501,
+        "exact": 4916,
+        "group": "task",
+        "high": 2979,
+        "high_wrong": 185,
+        "mean_brier": 0.12723607776273607,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5067545572916666,
+        "arm": "questions-entropy",
+        "balanced_accuracy": null,
+        "brier_sum": 1500.7854961617306,
+        "exact": 6227,
+        "group": "task",
+        "high": 4104,
+        "high_wrong": 241,
+        "mean_brier": 0.12213423634128667,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5755208333333334,
+        "arm": "questions-goal",
+        "balanced_accuracy": null,
+        "brier_sum": 1444.611276502391,
+        "exact": 7072,
+        "group": "task",
+        "high": 4534,
+        "high_wrong": 257,
+        "mean_brier": 0.11756276664244719,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.16707356770833334,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": null,
+        "brier_sum": 1710.0000000000002,
+        "exact": 2053,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.13916015625000003,
+        "scenario": "revision",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.7963324652777778,
+        "arm": "global",
+        "balanced_accuracy": 0.5032067664120271,
+        "brier_sum": 3045.4156504258153,
+        "exact": 14678,
+        "group": "relation",
+        "mean_brier": 0.16522437339549778,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 14498,
+        "total": 18432,
+        "tp": 180
+      },
+      {
+        "accuracy": 0.8283962673611112,
+        "arm": "local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2620.666666666666,
+        "exact": 15269,
+        "group": "relation",
+        "mean_brier": 0.14218026620370366,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15269,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8283962673611112,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2640.0976859792427,
+        "exact": 15269,
+        "group": "relation",
+        "mean_brier": 0.143234466470228,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15269,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8284505208333334,
+        "arm": "anchor-top",
+        "balanced_accuracy": 0.5002834094616873,
+        "brier_sum": 2638.5371835214355,
+        "exact": 15270,
+        "group": "relation",
+        "mean_brier": 0.14314980379348066,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15268,
+        "total": 18432,
+        "tp": 2
+      },
+      {
+        "accuracy": 0.8284505208333334,
+        "arm": "learned",
+        "balanced_accuracy": 0.5002834094616873,
+        "brier_sum": 2638.458266579936,
+        "exact": 15270,
+        "group": "relation",
+        "mean_brier": 0.14314552227538715,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15268,
+        "total": 18432,
+        "tp": 2
+      },
+      {
+        "accuracy": 0.8283962673611112,
+        "arm": "uniform-bank",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2628.3202911239214,
+        "exact": 15269,
+        "group": "relation",
+        "mean_brier": 0.1425955019055947,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15269,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8280707465277778,
+        "arm": "permuted",
+        "balanced_accuracy": 0.49980352347894424,
+        "brier_sum": 2657.4196045119857,
+        "exact": 15263,
+        "group": "relation",
+        "mean_brier": 0.1441742406961798,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15263,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8284505208333334,
+        "arm": "oracle-partition",
+        "balanced_accuracy": 0.5002834094616873,
+        "brier_sum": 2638.5371835214355,
+        "exact": 15270,
+        "group": "relation",
+        "mean_brier": 0.14314980379348066,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15268,
+        "total": 18432,
+        "tp": 2
+      },
+      {
+        "accuracy": 0.85791015625,
+        "arm": "questions-random",
+        "balanced_accuracy": 0.5958955125064894,
+        "brier_sum": 2270.8382528370244,
+        "exact": 15813,
+        "group": "relation",
+        "mean_brier": 0.12320086007145314,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15190,
+        "total": 18432,
+        "tp": 623
+      },
+      {
+        "accuracy": 0.8835720486111112,
+        "arm": "questions-entropy",
+        "balanced_accuracy": 0.6805675030401682,
+        "brier_sum": 1946.178801870126,
+        "exact": 16286,
+        "group": "relation",
+        "mean_brier": 0.10558695756673861,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15111,
+        "total": 18432,
+        "tp": 1175
+      },
+      {
+        "accuracy": 0.9000651041666666,
+        "arm": "questions-goal",
+        "balanced_accuracy": 0.729625799916088,
+        "brier_sum": 1675.9245149691872,
+        "exact": 16590,
+        "group": "relation",
+        "mean_brier": 0.09092472411942204,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15103,
+        "total": 18432,
+        "tp": 1487
+      },
+      {
+        "accuracy": 0.8283962673611112,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2620.666666666666,
+        "exact": 15269,
+        "group": "relation",
+        "mean_brier": 0.14218026620370366,
+        "negative": 15269,
+        "positive": 3163,
+        "scenario": "revision",
+        "tn": 15269,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.177978515625,
+        "arm": "global",
+        "balanced_accuracy": null,
+        "brier_sum": 4616.208272106103,
+        "exact": 2187,
+        "group": "task",
+        "high": 2148,
+        "high_wrong": 1775,
+        "mean_brier": 0.3756679908940514,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.164794921875,
+        "arm": "local",
+        "balanced_accuracy": null,
+        "brier_sum": 1691.3333333333335,
+        "exact": 2025,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1376410590277778,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.20768229166666666,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": null,
+        "brier_sum": 2312.5735391647386,
+        "exact": 2552,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.18819771640338043,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.29541015625,
+        "arm": "anchor-top",
+        "balanced_accuracy": null,
+        "brier_sum": 2367.162580269114,
+        "exact": 3630,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1926401839411714,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.23917643229166666,
+        "arm": "learned",
+        "balanced_accuracy": null,
+        "brier_sum": 2051.894333142916,
+        "exact": 2939,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.16698358830915658,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.20084635416666666,
+        "arm": "uniform-bank",
+        "balanced_accuracy": null,
+        "brier_sum": 2158.882824503415,
+        "exact": 2468,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.17569033402534304,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.17342122395833334,
+        "arm": "permuted",
+        "balanced_accuracy": null,
+        "brier_sum": 2153.395026290451,
+        "exact": 2131,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.17524373586348072,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.29541015625,
+        "arm": "oracle-partition",
+        "balanced_accuracy": null,
+        "brier_sum": 2367.162580269114,
+        "exact": 3630,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1926401839411714,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.43603515625,
+        "arm": "questions-random",
+        "balanced_accuracy": null,
+        "brier_sum": 1757.0457513814827,
+        "exact": 5358,
+        "group": "task",
+        "high": 3978,
+        "high_wrong": 516,
+        "mean_brier": 0.14298874929862326,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.5425618489583334,
+        "arm": "questions-entropy",
+        "balanced_accuracy": null,
+        "brier_sum": 1893.3910003973888,
+        "exact": 6667,
+        "group": "task",
+        "high": 5548,
+        "high_wrong": 791,
+        "mean_brier": 0.15408455406879792,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.58935546875,
+        "arm": "questions-goal",
+        "balanced_accuracy": null,
+        "brier_sum": 1844.7051668349256,
+        "exact": 7242,
+        "group": "task",
+        "high": 6233,
+        "high_wrong": 838,
+        "mean_brier": 0.15012249079060266,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.164794921875,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": null,
+        "brier_sum": 1691.3333333333335,
+        "exact": 2025,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1376410590277778,
+        "scenario": "exceptions",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.80322265625,
+        "arm": "global",
+        "balanced_accuracy": 0.5023135854008727,
+        "brier_sum": 2932.6398246324698,
+        "exact": 14805,
+        "group": "relation",
+        "mean_brier": 0.15910589326348035,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 14642,
+        "total": 18432,
+        "tp": 163
+      },
+      {
+        "accuracy": 0.8353949652777778,
+        "arm": "local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2534.666666666666,
+        "exact": 15398,
+        "group": "relation",
+        "mean_brier": 0.13751446759259256,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 15398,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8353949652777778,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2546.123125340131,
+        "exact": 15398,
+        "group": "relation",
+        "mean_brier": 0.13813602025499844,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 15398,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8352322048611112,
+        "arm": "anchor-top",
+        "balanced_accuracy": 0.4999025847512664,
+        "brier_sum": 2504.2500538504237,
+        "exact": 15395,
+        "group": "relation",
+        "mean_brier": 0.13586426073407246,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 15395,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8352322048611112,
+        "arm": "learned",
+        "balanced_accuracy": 0.4999025847512664,
+        "brier_sum": 2504.241496123821,
+        "exact": 15395,
+        "group": "relation",
+        "mean_brier": 0.13586379644768995,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 15395,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8353949652777778,
+        "arm": "uniform-bank",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2537.603509416354,
+        "exact": 15398,
+        "group": "relation",
+        "mean_brier": 0.13767380150913378,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 15398,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8353407118055556,
+        "arm": "permuted",
+        "balanced_accuracy": 0.4999675282504221,
+        "brier_sum": 2560.9106956469936,
+        "exact": 15397,
+        "group": "relation",
+        "mean_brier": 0.13893829728987594,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 15397,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8352322048611112,
+        "arm": "oracle-partition",
+        "balanced_accuracy": 0.4999025847512664,
+        "brier_sum": 2504.2500538504237,
+        "exact": 15395,
+        "group": "relation",
+        "mean_brier": 0.13586426073407246,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 15395,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8534071180555556,
+        "arm": "questions-random",
+        "balanced_accuracy": 0.57972308982418,
+        "brier_sum": 2212.272961192443,
+        "exact": 15730,
+        "group": "relation",
+        "mean_brier": 0.1200234896480275,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 15209,
+        "total": 18432,
+        "tp": 521
+      },
+      {
+        "accuracy": 0.8615451388888888,
+        "arm": "questions-entropy",
+        "balanced_accuracy": 0.6364661129787421,
+        "brier_sum": 2060.4717181139927,
+        "exact": 15880,
+        "group": "relation",
+        "mean_brier": 0.111787745123372,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 14967,
+        "total": 18432,
+        "tp": 913
+      },
+      {
+        "accuracy": 0.87353515625,
+        "arm": "questions-goal",
+        "balanced_accuracy": 0.6777827861283425,
+        "brier_sum": 1905.3851617820744,
+        "exact": 16101,
+        "group": "relation",
+        "mean_brier": 0.10337376094737817,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 14930,
+        "total": 18432,
+        "tp": 1171
+      },
+      {
+        "accuracy": 0.8353949652777778,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2534.666666666666,
+        "exact": 15398,
+        "group": "relation",
+        "mean_brier": 0.13751446759259256,
+        "negative": 15398,
+        "positive": 3034,
+        "scenario": "exceptions",
+        "tn": 15398,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.17854817708333334,
+        "arm": "global",
+        "balanced_accuracy": null,
+        "brier_sum": 4609.559434750479,
+        "exact": 2194,
+        "group": "task",
+        "high": 2124,
+        "high_wrong": 1763,
+        "mean_brier": 0.37512690712487623,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.17000325520833334,
+        "arm": "local",
+        "balanced_accuracy": null,
+        "brier_sum": 1734.0000000000002,
+        "exact": 2089,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.14111328125000003,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.18009440104166666,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": null,
+        "brier_sum": 2255.265543827759,
+        "exact": 2213,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.18353397980369132,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.17757161458333334,
+        "arm": "anchor-top",
+        "balanced_accuracy": null,
+        "brier_sum": 1790.4453767721368,
+        "exact": 2182,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.14570681777116998,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.18863932291666666,
+        "arm": "learned",
+        "balanced_accuracy": null,
+        "brier_sum": 1881.5043552678937,
+        "exact": 2318,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.1531172164117752,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.17960611979166666,
+        "arm": "uniform-bank",
+        "balanced_accuracy": null,
+        "brier_sum": 2082.62160939511,
+        "exact": 2207,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.16948418045207603,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.17626953125,
+        "arm": "permuted",
+        "balanced_accuracy": null,
+        "brier_sum": 1798.1185884715471,
+        "exact": 2166,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.14633126533785376,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.3233235677083333,
+        "arm": "oracle-partition",
+        "balanced_accuracy": null,
+        "brier_sum": 2472.336430231393,
+        "exact": 3973,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.2011992537623204,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.214599609375,
+        "arm": "questions-random",
+        "balanced_accuracy": null,
+        "brier_sum": 2016.8388304166092,
+        "exact": 2637,
+        "group": "task",
+        "high": 75,
+        "high_wrong": 32,
+        "mean_brier": 0.16413076419406,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.22314453125,
+        "arm": "questions-entropy",
+        "balanced_accuracy": null,
+        "brier_sum": 2062.735069588707,
+        "exact": 2742,
+        "group": "task",
+        "high": 87,
+        "high_wrong": 40,
+        "mean_brier": 0.16786580969960183,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.23396809895833334,
+        "arm": "questions-goal",
+        "balanced_accuracy": null,
+        "brier_sum": 2129.14619160875,
+        "exact": 2875,
+        "group": "task",
+        "high": 115,
+        "high_wrong": 47,
+        "mean_brier": 0.17327036064524334,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.17000325520833334,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": null,
+        "brier_sum": 1734.0000000000002,
+        "exact": 2089,
+        "group": "task",
+        "high": 0,
+        "high_wrong": 0,
+        "mean_brier": 0.14111328125000003,
+        "scenario": "outside-family",
+        "total": 12288
+      },
+      {
+        "accuracy": 0.8042534722222222,
+        "arm": "global",
+        "balanced_accuracy": 0.5037305487639637,
+        "brier_sum": 2926.0699681997817,
+        "exact": 14824,
+        "group": "relation",
+        "mean_brier": 0.1587494557400055,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 14653,
+        "total": 18432,
+        "tp": 171
+      },
+      {
+        "accuracy": 0.8360460069444444,
+        "arm": "local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2526.666666666666,
+        "exact": 15410,
+        "group": "relation",
+        "mean_brier": 0.13708043981481477,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15410,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8360460069444444,
+        "arm": "raw-neighbor",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2541.653162343041,
+        "exact": 15410,
+        "group": "relation",
+        "mean_brier": 0.13789350924170143,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15410,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8360460069444444,
+        "arm": "anchor-top",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2527.3658067134797,
+        "exact": 15410,
+        "group": "relation",
+        "mean_brier": 0.13711837058992404,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15410,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8360460069444444,
+        "arm": "learned",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2526.238718632734,
+        "exact": 15410,
+        "group": "relation",
+        "mean_brier": 0.1370572221480433,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15410,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8360460069444444,
+        "arm": "uniform-bank",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2530.9995772127854,
+        "exact": 15410,
+        "group": "relation",
+        "mean_brier": 0.13731551525677005,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15410,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8360460069444444,
+        "arm": "permuted",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2527.4677105791384,
+        "exact": 15410,
+        "group": "relation",
+        "mean_brier": 0.13712389922846888,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15410,
+        "total": 18432,
+        "tp": 0
+      },
+      {
+        "accuracy": 0.8362630208333334,
+        "arm": "oracle-partition",
+        "balanced_accuracy": 0.50066181336863,
+        "brier_sum": 2460.659748211727,
+        "exact": 15414,
+        "group": "relation",
+        "mean_brier": 0.13349933529794528,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15410,
+        "total": 18432,
+        "tp": 4
+      },
+      {
+        "accuracy": 0.8361002604166666,
+        "arm": "questions-random",
+        "balanced_accuracy": 0.5017615358880217,
+        "brier_sum": 2511.604218673802,
+        "exact": 15411,
+        "group": "relation",
+        "mean_brier": 0.13626324971103526,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15398,
+        "total": 18432,
+        "tp": 13
+      },
+      {
+        "accuracy": 0.8366970486111112,
+        "arm": "questions-entropy",
+        "balanced_accuracy": 0.5034485157729324,
+        "brier_sum": 2493.2394757464003,
+        "exact": 15422,
+        "group": "relation",
+        "mean_brier": 0.13526689864075522,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15399,
+        "total": 18432,
+        "tp": 23
+      },
+      {
+        "accuracy": 0.8366970486111112,
+        "arm": "questions-goal",
+        "balanced_accuracy": 0.5049115914399745,
+        "brier_sum": 2472.8632421369043,
+        "exact": 15422,
+        "group": "relation",
+        "mean_brier": 0.13416141721662891,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15388,
+        "total": 18432,
+        "tp": 34
+      },
+      {
+        "accuracy": 0.8360460069444444,
+        "arm": "questions-extra-local",
+        "balanced_accuracy": 0.5,
+        "brier_sum": 2526.666666666666,
+        "exact": 15410,
+        "group": "relation",
+        "mean_brier": 0.13708043981481477,
+        "negative": 15410,
+        "positive": 3022,
+        "scenario": "outside-family",
+        "tn": 15410,
+        "total": 18432,
+        "tp": 0
+      }
+    ],
+    "conclusion": "Birincil karşılaştırmalarda +3 puan ve CI alt sınırı >0 koşulu aranır. Görev doğruluğu ve ilişki dengeli doğruluğu ayrı; dış ailede oracle yalnız teşhis. Düzeltmelerde hem yanlış→doğru hem doğru→yanlış sayılır. Diğer karşılaştırmalar keşifsel.",
+    "paired_seed_bootstrap": [
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.17089436848958334,
+          0.194580078125
+        ],
+        "difference": 0.1826171875,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.3162434895833333,
+          0.349365234375
+        ],
+        "difference": 0.3331705729166667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.11238606770833333,
+          0.13037109375
+        ],
+        "difference": 0.12166341145833333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": true,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          -0.045166015625,
+          -0.021484375
+        ],
+        "difference": -0.033365885416666664,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.122802734375,
+          0.14192708333333334
+        ],
+        "difference": 0.13240559895833334,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.189208984375,
+          0.21525065104166666
+        ],
+        "difference": 0.201904296875,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.021807861328125,
+          0.045166015625
+        ],
+        "difference": 0.033365885416666664,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.07958780924479167,
+          0.10555013020833333
+        ],
+        "difference": 0.09236653645833333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          -0.007161458333333333,
+          0.000244140625
+        ],
+        "difference": -0.0033365885416666665,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.42561645507812496,
+          0.4627298990885417
+        ],
+        "difference": 0.4440104166666667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.7635904947916666,
+          0.79052734375
+        ],
+        "difference": 0.7771809895833334,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.33308715820312496,
+          0.3707682291666667
+        ],
+        "difference": 0.3516438802083333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.007586182530863259,
+          0.022883610053496012
+        ],
+        "difference": 0.015266017025166029,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.025771212162874417,
+          0.03676682186853253
+        ],
+        "difference": 0.031276397751292845,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.02571416634017769,
+          0.03697500148134619
+        ],
+        "difference": 0.031276397751292845,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.025916266698764324,
+          0.036871261509736214
+        ],
+        "difference": 0.031276397751292845,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.021936705876041022,
+          0.03380807901688669
+        ],
+        "difference": 0.027850508912378783,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.0879503477555452,
+          0.11822152715954806
+        ],
+        "difference": 0.10302318159838515,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          -0.01276091019221694,
+          -0.0012570145840627256
+        ],
+        "difference": -0.006793309375204916,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.3776786109703131,
+          0.40738255693963626
+        ],
+        "difference": 0.39300001479983493,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.41216208808974497,
+          0.4363907069581812
+        ],
+        "difference": 0.4242764125511278,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.2744292314528073,
+          0.3056384756404039
+        ],
+        "difference": 0.2899768332014498,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "single"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.07226359049479167,
+          0.08960164388020835
+        ],
+        "difference": 0.08097330729166667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.07177734375,
+          0.09725138346354167
+        ],
+        "difference": 0.08447265625,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.04052734375,
+          0.054606119791666664
+        ],
+        "difference": 0.047444661458333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          -0.07698567708333333,
+          -0.055419921875
+        ],
+        "difference": -0.066162109375,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.046468098958333336,
+          0.060628255208333336
+        ],
+        "difference": 0.053548177083333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.07381184895833333,
+          0.09171752929687502
+        ],
+        "difference": 0.08260091145833333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": true,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.055338541666666664,
+          0.076904296875
+        ],
+        "difference": 0.066162109375,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.1533203125,
+          0.188232421875
+        ],
+        "difference": 0.17057291666666666,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.045166015625,
+          0.06363932291666667
+        ],
+        "difference": 0.05419921875,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.3748372395833333,
+          0.43530680338541666
+        ],
+        "difference": 0.4054361979166667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.4639485677083333,
+          0.5166015625
+        ],
+        "difference": 0.4899088541666667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.21541341145833334,
+          0.2544779459635417
+        ],
+        "difference": 0.23486328125,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          -0.007154446722550779,
+          0.001965523164372335
+        ],
+        "difference": -0.0024894672920499124,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          -0.00013657630845130813,
+          0.00048828125
+        ],
+        "difference": 9.656699109824127e-05,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          -0.00013657630845130813,
+          0.00048828125
+        ],
+        "difference": 9.656699109824127e-05,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          -0.00013657630845130813,
+          0.00048828125
+        ],
+        "difference": 9.656699109824127e-05,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          -0.00038581561325187985,
+          0.0005208530127578239
+        ],
+        "difference": 6.572817530876764e-05,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.11840076205077978,
+          0.14792401197198055
+        ],
+        "difference": 0.13282494924066438,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.03809799885533151,
+          0.05840867739872237
+        ],
+        "difference": 0.04790632968321767,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.2216336186982333,
+          0.25481575689983815
+        ],
+        "difference": 0.23806446926791178,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.2212201676933358,
+          0.2549634188218615
+        ],
+        "difference": 0.23816103625901,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.09490926845322406,
+          0.11589581908841352
+        ],
+        "difference": 0.10523952002724739,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "conjunction"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.17146809895833334,
+          0.19531453450520833
+        ],
+        "difference": 0.183349609375,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.3194986979166667,
+          0.3538411458333333
+        ],
+        "difference": 0.3365071614583333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.20304158528645833,
+          0.22599283854166666
+        ],
+        "difference": 0.21435546875,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": true,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          -0.049560546875,
+          -0.025634765625
+        ],
+        "difference": -0.037679036458333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.16609700520833334,
+          0.18684895833333334
+        ],
+        "difference": 0.17659505208333334,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.18929036458333334,
+          0.213623046875
+        ],
+        "difference": 0.20157877604166666,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.025146484375,
+          0.049967447916666664
+        ],
+        "difference": 0.037679036458333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.07088216145833333,
+          0.09415690104166667
+        ],
+        "difference": 0.08203125,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          -0.00146484375,
+          0.004884847005208341
+        ],
+        "difference": 0.001708984375,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.41186319986979164,
+          0.4517435709635417
+        ],
+        "difference": 0.4319661458333333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.7528462727864583,
+          0.7837727864583334
+        ],
+        "difference": 0.7684733072916666,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.3312174479166667,
+          0.3695475260416667
+        ],
+        "difference": 0.3499348958333333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.01058158837945285,
+          0.025431754606025498
+        ],
+        "difference": 0.01798216358502682,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.02735719944446266,
+          0.039592023178220956
+        ],
+        "difference": 0.033478318189112385,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.027516284450566485,
+          0.03938369001926331
+        ],
+        "difference": 0.033478318189112385,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.027743958070223788,
+          0.03967206360235667
+        ],
+        "difference": 0.033478318189112385,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.02623738734553381,
+          0.03796743318352971
+        ],
+        "difference": 0.03190764968383663,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.08006323220307589,
+          0.1100516560344638
+        ],
+        "difference": 0.09473347820852784,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          -0.008739721817677666,
+          0.002203535828655332
+        ],
+        "difference": -0.003312544399902294,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.36777351192411767,
+          0.3994299439076023
+        ],
+        "difference": 0.384130326605378,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.40289838269776634,
+          0.43137454791307894
+        ],
+        "difference": 0.41760864479449045,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.27330888078211113,
+          0.3052411547645203
+        ],
+        "difference": 0.28939684839685026,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "parity"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.00146484375,
+          0.005045572916666667
+        ],
+        "difference": 0.0032552083333333335,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          -0.000732421875,
+          0.018229166666666668
+        ],
+        "difference": 0.008870442708333334,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.00048828125,
+          0.0032552083333333335
+        ],
+        "difference": 0.0018717447916666667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          -0.053141276041666664,
+          -0.034586588541666664
+        ],
+        "difference": -0.044026692708333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.00048828125,
+          0.003173828125
+        ],
+        "difference": 0.0018717447916666667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.00146484375,
+          0.004720052083333333
+        ],
+        "difference": 0.0030924479166666665,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.03466796875,
+          0.053548177083333336
+        ],
+        "difference": 0.044026692708333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.16235148111979167,
+          0.19791666666666666
+        ],
+        "difference": 0.180419921875,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.074786376953125,
+          0.09757690429687502
+        ],
+        "difference": 0.08626302083333333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": true,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.3778483072916667,
+          0.441162109375
+        ],
+        "difference": 0.41015625,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.3911946614583333,
+          0.4469401041666667
+        ],
+        "difference": 0.4190266927083333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.208251953125,
+          0.25065307617187504
+        ],
+        "difference": 0.229736328125,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.12124718142573229,
+          0.1516781693217358
+        ],
+        "difference": 0.13657371384204028,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.06703549290780214,
+          0.09100026840833876
+        ],
+        "difference": 0.07892580344992521,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.22951090739566998,
+          0.26343800404108
+        ],
+        "difference": 0.24658928621636544,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.22965807336955626,
+          0.2631691527360849
+        ],
+        "difference": 0.24658928621636544,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.0997368273812125,
+          0.12034862061894704
+        ],
+        "difference": 0.11001557237432519,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "sparse"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.04248046875,
+          0.057373046875
+        ],
+        "difference": 0.049641927083333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.038492838541666664,
+          0.06030476888020834
+        ],
+        "difference": 0.04931640625,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.020914713541666668,
+          0.03271484375
+        ],
+        "difference": 0.026774088541666668,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          -0.005045572916666667,
+          0.017903645833333332
+        ],
+        "difference": 0.006429036458333333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.027506510416666668,
+          0.0390625
+        ],
+        "difference": 0.033365885416666664,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.036944580078125004,
+          0.053792317708333336
+        ],
+        "difference": 0.045247395833333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.029134114583333332,
+          0.05029296875
+        ],
+        "difference": 0.039794921875,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.10449015299479167,
+          0.13696492513020833
+        ],
+        "difference": 0.12044270833333333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.026041666666666668,
+          0.046549479166666664
+        ],
+        "difference": 0.035807291666666664,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.28637491861979164,
+          0.3352884928385417
+        ],
+        "difference": 0.310302734375,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.3362630208333333,
+          0.38427734375
+        ],
+        "difference": 0.359619140625,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.174560546875,
+          0.205487060546875
+        ],
+        "difference": 0.18986002604166666,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          -0.007854953615474105,
+          0.001564297828205707
+        ],
+        "difference": -0.0030725234045192104,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          -0.00045955882352941187,
+          0.00010416666666666647
+        ],
+        "difference": -0.0001184640522875818,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          -0.00010416666666666647,
+          0.00045955882352941187
+        ],
+        "difference": 0.0001184640522875818,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.021594640956858552,
+          0.03642884238368902
+        ],
+        "difference": 0.02888123294796194,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.010894796973456886,
+          0.021912069976332244
+        ],
+        "difference": 0.016132920814982465,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.03753765974411372,
+          0.05777962906368254
+        ],
+        "difference": 0.04740835059292473,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.03744668011834715,
+          0.058182150565615674
+        ],
+        "difference": 0.04740835059292473,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.013048484922166457,
+          0.024139571962842235
+        ],
+        "difference": 0.018527117644962798,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "noisy"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          -0.03466796875,
+          -0.02099609375
+        ],
+        "difference": -0.02783203125,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          -0.042317708333333336,
+          -0.023598225911458326
+        ],
+        "difference": -0.033121744791666664,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          -0.024007161458333332,
+          -0.012369791666666666
+        ],
+        "difference": -0.018310546875,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          0.007810465494791668,
+          0.025962320963541674
+        ],
+        "difference": 0.016682942708333332,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          -0.025311279296875,
+          -0.012451171875
+        ],
+        "difference": -0.018961588541666668,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          -0.035807291666666664,
+          -0.02197265625
+        ],
+        "difference": -0.02880859375,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          -0.025960286458333332,
+          -0.007649739583333333
+        ],
+        "difference": -0.016682942708333332,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.15852864583333334,
+          0.19205729166666666
+        ],
+        "difference": 0.17545572916666666,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": true,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.058756510416666664,
+          0.07942708333333333
+        ],
+        "difference": 0.06876627604166667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.4137349446614583,
+          0.4695658365885417
+        ],
+        "difference": 0.4415690104166667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.3795552571614583,
+          0.4386393229166667
+        ],
+        "difference": 0.408447265625,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.24845174153645833,
+          0.2840983072916667
+        ],
+        "difference": 0.26611328125,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          -0.008099474887306472,
+          0.002085229748022143
+        ],
+        "difference": -0.0028980383549777598,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          -6.592827004219387e-05,
+          0.0006200396825396833
+        ],
+        "difference": 0.00022125213482017316,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          -6.592827004219387e-05,
+          0.0006324404761904769
+        ],
+        "difference": 0.00022125213482017316,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          -6.592827004219387e-05,
+          0.0006262400793650801
+        ],
+        "difference": 0.00022125213482017316,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          6.472226510239778e-05,
+          0.000899772893552479
+        ],
+        "difference": 0.00041960926834362357,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.11527271283217376,
+          0.14628207863456477
+        ],
+        "difference": 0.13059567225867832,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.037698374185028444,
+          0.0565797364943042
+        ],
+        "difference": 0.047052822833630575,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.210881041560226,
+          0.24527255728545214
+        ],
+        "difference": 0.2280042172108299,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.21065654398780587,
+          0.24539922083227417
+        ],
+        "difference": 0.22822546934565005,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.08778812278092846,
+          0.10683637300174946
+        ],
+        "difference": 0.09740854495215157,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "revision"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.052897135416666664,
+          0.069091796875
+        ],
+        "difference": 0.061197916666666664,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.06217244466145833,
+          0.08593953450520835
+        ],
+        "difference": 0.07438151041666667,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.023844401041666668,
+          0.038901774088541674
+        ],
+        "difference": 0.031494140625,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          -0.06827799479166667,
+          -0.04467569986979166
+        ],
+        "difference": -0.056233723958333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.030843098958333332,
+          0.045819091796875
+        ],
+        "difference": 0.038330078125,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.057373046875,
+          0.07430013020833333
+        ],
+        "difference": 0.06575520833333333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.044108072916666664,
+          0.06827799479166667
+        ],
+        "difference": 0.056233723958333336,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.136962890625,
+          0.16927286783854167
+        ],
+        "difference": 0.1533203125,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.038411458333333336,
+          0.055501302083333336
+        ],
+        "difference": 0.046793619791666664,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.3253580729166667,
+          0.37589721679687504
+        ],
+        "difference": 0.3501790364583333,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.4016927083333333,
+          0.4474283854166667
+        ],
+        "difference": 0.424560546875,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.18025716145833334,
+          0.213055419921875
+        ],
+        "difference": 0.19685872395833334,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          -0.006956597414072432,
+          0.0021367132881183757
+        ],
+        "difference": -0.00218547126671645,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": true,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          -0.0002645583144000865,
+          0.0
+        ],
+        "difference": -9.931502217894617e-05,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          -0.0002645583144000865,
+          0.0
+        ],
+        "difference": -9.931502217894617e-05,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          -0.0002645583144000865,
+          0.0
+        ],
+        "difference": -9.931502217894617e-05,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          -0.00023363330696202453,
+          6.592827004219387e-05
+        ],
+        "difference": -6.635088715784924e-05,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.08466392383824509,
+          0.11049265534141386
+        ],
+        "difference": 0.09764168599510015,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.03121873415081025,
+          0.04943915692395895
+        ],
+        "difference": 0.040115052995847694,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.16359126485155923,
+          0.19094680114502488
+        ],
+        "difference": 0.17713770418713826,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.1627090123986367,
+          0.19144248517371493
+        ],
+        "difference": 0.17703838916495931,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.07085512930422472,
+          0.08891323136736745
+        ],
+        "difference": 0.07949601819203814,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "exceptions"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          0.0020345052083333335,
+          0.01806640625
+        ],
+        "difference": 0.010091145833333334,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.007486979166666667,
+          0.029703776041666668
+        ],
+        "difference": 0.018636067708333332,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.0026041666666666665,
+          0.014729817708333334
+        ],
+        "difference": 0.008544921875,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          0.0003255208333333333,
+          0.02262573242187501
+        ],
+        "difference": 0.011067708333333334,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.0027669270833333335,
+          0.015706380208333332
+        ],
+        "difference": 0.009033203125,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.0037434895833333335,
+          0.021242268880208342
+        ],
+        "difference": 0.012369791666666666,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.12215169270833333,
+          0.146728515625
+        ],
+        "difference": 0.13468424479166666,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.006266276041666667,
+          0.03296101888020834
+        ],
+        "difference": 0.019368489583333332,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          0.0009765625,
+          0.020345052083333332
+        ],
+        "difference": 0.010823567708333334,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.02441202799479167,
+          0.067138671875
+        ],
+        "difference": 0.045328776041666664,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.04443155924479167,
+          0.08471883138020835
+        ],
+        "difference": 0.06396484375,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": true,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.010498046875,
+          0.041585286458333336
+        ],
+        "difference": 0.025960286458333332,
+        "group": "task",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "global",
+        "ci95": [
+          -0.007245780366450281,
+          0.0018032755130743061
+        ],
+        "difference": -0.002546236905486507,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "local",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "raw-neighbor",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "anchor-top",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "uniform-bank",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "learned",
+        "b": "permuted",
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "oracle-partition",
+        "b": "learned",
+        "ci95": [
+          0.00011837121212121202,
+          0.001453894412878788
+        ],
+        "difference": 0.0006621824866310163,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-random",
+        "ci95": [
+          0.00036292865191725064,
+          0.006427113961377936
+        ],
+        "difference": 0.0030771318622698405,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-entropy",
+        "ci95": [
+          -0.0012095501098858918,
+          0.0040434460040481325
+        ],
+        "difference": 0.001261662555663709,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-goal",
+        "b": "learned",
+        "ci95": [
+          0.0014966933191437872,
+          0.00895813266649637
+        ],
+        "difference": 0.0049402002650403,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-goal",
+        "b": "questions-extra-local",
+        "ci95": [
+          0.0016311169945674524,
+          0.008890620438468198
+        ],
+        "difference": 0.0049402002650403,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      },
+      {
+        "a": "questions-random",
+        "b": "learned",
+        "ci95": [
+          0.0004237495868701881,
+          0.0035948938112478606
+        ],
+        "difference": 0.0018630684027704598,
+        "group": "relation",
+        "n_seeds": 192,
+        "practical_positive": false,
+        "primary": false,
+        "scenario": "outside-family"
+      }
+    ],
+    "partition_discovery": [
+      {
+        "in_bank": 192,
+        "mean_true_weight": 0.9990246028043095,
+        "n": 192,
+        "scenario": "single",
+        "top_correct": 192
+      },
+      {
+        "in_bank": 192,
+        "mean_true_weight": 0.9988836343926781,
+        "n": 192,
+        "scenario": "conjunction",
+        "top_correct": 192
+      },
+      {
+        "in_bank": 192,
+        "mean_true_weight": 0.9996278683698164,
+        "n": 192,
+        "scenario": "parity",
+        "top_correct": 192
+      },
+      {
+        "in_bank": 192,
+        "mean_true_weight": 0.9988836343926781,
+        "n": 192,
+        "scenario": "sparse",
+        "top_correct": 192
+      },
+      {
+        "in_bank": 192,
+        "mean_true_weight": 0.31157954477039723,
+        "n": 192,
+        "scenario": "noisy",
+        "top_correct": 76
+      },
+      {
+        "in_bank": 192,
+        "mean_true_weight": 0.9988836343926781,
+        "n": 192,
+        "scenario": "revision",
+        "top_correct": 192
+      },
+      {
+        "in_bank": 192,
+        "mean_true_weight": 0.9991659296189007,
+        "n": 192,
+        "scenario": "exceptions",
+        "top_correct": 192
+      },
+      {
+        "in_bank": 0,
+        "mean_true_weight": null,
+        "n": 192,
+        "scenario": "outside-family",
+        "top_correct": 0
+      }
+    ],
+    "revision": [
+      {
+        "arm": "questions-random",
+        "initial_right": 6117,
+        "initial_wrong": 6171,
+        "right_to_wrong": 220,
+        "scenario": "single",
+        "wrong_to_right": 4541
+      },
+      {
+        "arm": "questions-entropy",
+        "initial_right": 6117,
+        "initial_wrong": 6171,
+        "right_to_wrong": 218,
+        "scenario": "single",
+        "wrong_to_right": 5715
+      },
+      {
+        "arm": "questions-goal",
+        "initial_right": 6117,
+        "initial_wrong": 6171,
+        "right_to_wrong": 201,
+        "scenario": "single",
+        "wrong_to_right": 5657
+      },
+      {
+        "arm": "questions-extra-local",
+        "initial_right": 6117,
+        "initial_wrong": 6171,
+        "right_to_wrong": 5037,
+        "scenario": "single",
+        "wrong_to_right": 943
+      },
+      {
+        "arm": "questions-random",
+        "initial_right": 3091,
+        "initial_wrong": 9197,
+        "right_to_wrong": 706,
+        "scenario": "conjunction",
+        "wrong_to_right": 3592
+      },
+      {
+        "arm": "questions-entropy",
+        "initial_right": 3091,
+        "initial_wrong": 9197,
+        "right_to_wrong": 633,
+        "scenario": "conjunction",
+        "wrong_to_right": 4949
+      },
+      {
+        "arm": "questions-goal",
+        "initial_right": 3091,
+        "initial_wrong": 9197,
+        "right_to_wrong": 534,
+        "scenario": "conjunction",
+        "wrong_to_right": 5516
+      },
+      {
+        "arm": "questions-extra-local",
+        "initial_right": 3091,
+        "initial_wrong": 9197,
+        "right_to_wrong": 2547,
+        "scenario": "conjunction",
+        "wrong_to_right": 1509
+      },
+      {
+        "arm": "questions-random",
+        "initial_right": 6183,
+        "initial_wrong": 6105,
+        "right_to_wrong": 212,
+        "scenario": "parity",
+        "wrong_to_right": 4512
+      },
+      {
+        "arm": "questions-entropy",
+        "initial_right": 6183,
+        "initial_wrong": 6105,
+        "right_to_wrong": 218,
+        "scenario": "parity",
+        "wrong_to_right": 5505
+      },
+      {
+        "arm": "questions-goal",
+        "initial_right": 6183,
+        "initial_wrong": 6105,
+        "right_to_wrong": 170,
+        "scenario": "parity",
+        "wrong_to_right": 5478
+      },
+      {
+        "arm": "questions-extra-local",
+        "initial_right": 6183,
+        "initial_wrong": 6105,
+        "right_to_wrong": 5143,
+        "scenario": "parity",
+        "wrong_to_right": 1008
+      },
+      {
+        "arm": "questions-random",
+        "initial_right": 2162,
+        "initial_wrong": 10126,
+        "right_to_wrong": 905,
+        "scenario": "sparse",
+        "wrong_to_right": 3728
+      },
+      {
+        "arm": "questions-entropy",
+        "initial_right": 2162,
+        "initial_wrong": 10126,
+        "right_to_wrong": 916,
+        "scenario": "sparse",
+        "wrong_to_right": 4896
+      },
+      {
+        "arm": "questions-goal",
+        "initial_right": 2162,
+        "initial_wrong": 10126,
+        "right_to_wrong": 731,
+        "scenario": "sparse",
+        "wrong_to_right": 5771
+      },
+      {
+        "arm": "questions-extra-local",
+        "initial_right": 2162,
+        "initial_wrong": 10126,
+        "right_to_wrong": 1542,
+        "scenario": "sparse",
+        "wrong_to_right": 1433
+      },
+      {
+        "arm": "questions-random",
+        "initial_right": 2659,
+        "initial_wrong": 9629,
+        "right_to_wrong": 642,
+        "scenario": "noisy",
+        "wrong_to_right": 2975
+      },
+      {
+        "arm": "questions-entropy",
+        "initial_right": 2659,
+        "initial_wrong": 9629,
+        "right_to_wrong": 579,
+        "scenario": "noisy",
+        "wrong_to_right": 3952
+      },
+      {
+        "arm": "questions-goal",
+        "initial_right": 2659,
+        "initial_wrong": 9629,
+        "right_to_wrong": 581,
+        "scenario": "noisy",
+        "wrong_to_right": 4394
+      },
+      {
+        "arm": "questions-extra-local",
+        "initial_right": 2659,
+        "initial_wrong": 9629,
+        "right_to_wrong": 2197,
+        "scenario": "noisy",
+        "wrong_to_right": 1591
+      },
+      {
+        "arm": "questions-random",
+        "initial_right": 1646,
+        "initial_wrong": 10642,
+        "right_to_wrong": 459,
+        "scenario": "revision",
+        "wrong_to_right": 3729
+      },
+      {
+        "arm": "questions-entropy",
+        "initial_right": 1646,
+        "initial_wrong": 10642,
+        "right_to_wrong": 346,
+        "scenario": "revision",
+        "wrong_to_right": 4927
+      },
+      {
+        "arm": "questions-goal",
+        "initial_right": 1646,
+        "initial_wrong": 10642,
+        "right_to_wrong": 300,
+        "scenario": "revision",
+        "wrong_to_right": 5726
+      },
+      {
+        "arm": "questions-extra-local",
+        "initial_right": 1646,
+        "initial_wrong": 10642,
+        "right_to_wrong": 1360,
+        "scenario": "revision",
+        "wrong_to_right": 1767
+      },
+      {
+        "arm": "questions-random",
+        "initial_right": 2939,
+        "initial_wrong": 9349,
+        "right_to_wrong": 746,
+        "scenario": "exceptions",
+        "wrong_to_right": 3165
+      },
+      {
+        "arm": "questions-entropy",
+        "initial_right": 2939,
+        "initial_wrong": 9349,
+        "right_to_wrong": 663,
+        "scenario": "exceptions",
+        "wrong_to_right": 4391
+      },
+      {
+        "arm": "questions-goal",
+        "initial_right": 2939,
+        "initial_wrong": 9349,
+        "right_to_wrong": 602,
+        "scenario": "exceptions",
+        "wrong_to_right": 4905
+      },
+      {
+        "arm": "questions-extra-local",
+        "initial_right": 2939,
+        "initial_wrong": 9349,
+        "right_to_wrong": 2426,
+        "scenario": "exceptions",
+        "wrong_to_right": 1512
+      },
+      {
+        "arm": "questions-random",
+        "initial_right": 2318,
+        "initial_wrong": 9970,
+        "right_to_wrong": 1107,
+        "scenario": "outside-family",
+        "wrong_to_right": 1426
+      },
+      {
+        "arm": "questions-entropy",
+        "initial_right": 2318,
+        "initial_wrong": 9970,
+        "right_to_wrong": 1143,
+        "scenario": "outside-family",
+        "wrong_to_right": 1567
+      },
+      {
+        "arm": "questions-goal",
+        "initial_right": 2318,
+        "initial_wrong": 9970,
+        "right_to_wrong": 1225,
+        "scenario": "outside-family",
+        "wrong_to_right": 1782
+      },
+      {
+        "arm": "questions-extra-local",
+        "initial_right": 2318,
+        "initial_wrong": 9970,
+        "right_to_wrong": 1878,
+        "scenario": "outside-family",
+        "wrong_to_right": 1649
+      }
+    ]
+  },
+  "version": "baglamin-kesfi-1"
+}

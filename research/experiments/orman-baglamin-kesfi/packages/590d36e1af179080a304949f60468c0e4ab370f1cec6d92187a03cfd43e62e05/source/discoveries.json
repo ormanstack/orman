@@ -1,0 +1,50 @@
+[
+  {
+    "id": "anlamin-baglari-contextual-20261208",
+    "status": "measured",
+    "title": "Bağlama özgü eşdeğerlik yanlış aktarımı azaltıyor",
+    "experiment": "Anlamın Bağları Vardiyası",
+    "summary": "Bağlama özgü eşdeğerlik aktarımı, değişmiş bağlamlarda küresel eşdeğerlikten daha başarılı; mutlak başarı düşük.",
+    "evidence": "768 dünya, 9216 yöntem sınavı; 288 toplu ölçüm satırının exact/total değerleri ham tahminlerden yeniden hesaplandı. Contextual/shifted: bağlama özgü−global +3,83 puan, eşli seed %95 CI [1,57;5,98]; havuzlanmış %35,56 vs %31,50. Önceden belirlenen +3 puan ve CI altı >0 eşiğini geçti.",
+    "limitation": "Sentetik bağlam ve görev kimlikleri hazır; doğal dil genellemesi değil. CI rapordan, bağımsız bootstrap yeniden çalıştırılmadı.",
+    "source": "orman-anlamin-baglari.json.zip",
+    "eli5_title": "Aynı anlam her yerde geçerli değil",
+    "eli5_summary": "Bir ilişkinin nerede geçerli olduğunu korumak yanlış genellemeyi azalttı; zor örneklerde hâlâ çok hata var.",
+    "sha256": "01ffbbf7e3750369d2b1bb92fe5554ef323d7661b5b8ff3a54127d3a0a30c3d0",
+    "report_sha256": "708f47c0bdf6f574b3821a2f3fbc873d7573d813740262727714072d0f70ad98",
+    "research_area": "transfer",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "anlamin-baglari-structured-controls-20261208",
+    "status": "measured",
+    "title": "Yapılandırılmış ilişki bilgisi ek gözlemlere üstünlük göstermedi",
+    "experiment": "Anlamın Bağları Vardiyası",
+    "summary": "Yapılandırılmış eşdeğerlik bilgisi ilişki tahminine küçük katkı sağladı; aynı sayıda yeni gözlem karşısında üstünlük gösterilemedi.",
+    "evidence": "Contextual/relations structured−contextual +2,56 puan, CI [2,14;2,97], +3 puan eşiğini geçmedi. Sparse/all structured−extra-one −0,39 puan, CI [−1,56;0,75]; havuzlanmış %53,74 vs %54,13.",
+    "limitation": "Hazır sentetik görev ve bağlamlar; eşit kayıt sayısı eşit bilgi içeriği veya insan maliyeti değildir. CI rapordan. Gerçek Collect verisi yok.",
+    "source": "orman-anlamin-baglari.json.zip",
+    "eli5_title": "Yapılandırılmış bilgi henüz üstün değil",
+    "eli5_summary": "İlişki bilgisi işe yarıyor ama doğrudan ek gözlemden daha iyi olduğunu henüz gösteremedik.",
+    "sha256": "01ffbbf7e3750369d2b1bb92fe5554ef323d7661b5b8ff3a54127d3a0a30c3d0",
+    "report_sha256": "708f47c0bdf6f574b3821a2f3fbc873d7573d813740262727714072d0f70ad98",
+    "research_area": "learning",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "anlamin-baglari-active-combined-20261208",
+    "status": "measured",
+    "title": "Birleşik zorlukta hedefli sorular rastgeleyi geçmedi",
+    "experiment": "Anlamın Bağları Vardiyası",
+    "summary": "Birleşik zorlukta 12 soruluk hedefli seçim rastgele seçime üstünlük göstermedi.",
+    "evidence": "Combined/all active−random −0,33 puan, CI [−1,30;0,62]; havuzlanmış %20,08 vs %20,41. Önceden kayıtlı pratik katkı eşiği geçilmedi.",
+    "limitation": "Soru havuzu ve cevaplar hazır; bağımsız soru üretimi sınanmıyor. CI rapordan.",
+    "source": "orman-anlamin-baglari.json.zip",
+    "eli5_title": "Merak yöntemimiz zor durumda yetmedi",
+    "eli5_summary": "Zorluklar birleştiğinde hedefli sorular rastgele sorulardan daha iyi olmadı.",
+    "sha256": "01ffbbf7e3750369d2b1bb92fe5554ef323d7661b5b8ff3a54127d3a0a30c3d0",
+    "report_sha256": "708f47c0bdf6f574b3821a2f3fbc873d7573d813740262727714072d0f70ad98",
+    "research_area": "curiosity",
+    "research_kind": "derinleştirme"
+  }
+]
