@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-kokun-siniri.json",
+  "kind": "report",
+  "name": "orman-kokun-siniri.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kokun-siniri/report_zips/e6056ecc197e86add7973aa1e68cf6f4fd5123e20cc6b9dfa330dd2e25295a1d/part-0001.bin",
+      "sha256": "8dd20fc72267dc441b2fe9b85620fbb039d75fae0bf61ed3e6910e406f79a0b6",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-kokun-siniri/report_zips/e6056ecc197e86add7973aa1e68cf6f4fd5123e20cc6b9dfa330dd2e25295a1d/part-0002.bin",
+      "sha256": "59e3c6f9d66fb5d60df4a4ea7abbf7f59918161cc00d0c2ea40c8b0d7969bf20",
+      "size": 4124529
+    }
+  ],
+  "schema": 1,
+  "sha256": "88064b4009a426ca0b3b7b3041928f9b04afe85814ab6cebebfc023dd8bcaa4b",
+  "size": 116676479
+}
