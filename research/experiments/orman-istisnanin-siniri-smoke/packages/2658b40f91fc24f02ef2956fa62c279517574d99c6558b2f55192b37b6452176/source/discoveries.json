@@ -1,0 +1,24 @@
+[
+  {
+    "id": "bilinmeyen-izi-main-local-shield",
+    "status": "measured",
+    "title": "Komşuluk kalkanı doğru bilgiyi kısmen koruyor",
+    "experiment": "Bilinmeyenin İzi ana araştırma",
+    "summary": "48 gözlemde eski biçim vetosu yerine geniş tarama ve Hamming kalkanı nadir biçim doğruluğunu artırdı, yanlışları azalttı.",
+    "evidence": "1024 bağımsız zincir; nadir birleşik biçim doğru %54,92 → %72,40; yanlış %6,45 → %2,46; ilişkili doğru %99,95 → %99,87.",
+    "limitation": "Politika ve karar kuralı birlikte değişiyor; 4 betimsel başarı koşulunun tümünü hiçbir yöntem karşılamadı. Yapay sonlu gramer, kaynak kimlikleri ve durum bitleri hazır.",
+    "source": "orman-bilinmeyenin-izi.json.zip",
+    "sha256": "a02a6f8d0e9852196d7a8bddf660e48ff2b660ba462bc6b884adb857e717e1ae"
+  },
+  {
+    "id": "bilinmeyen-izi-main-calibration-abstain",
+    "status": "measured",
+    "title": "Kalibrasyon bütün cevapları susturdu",
+    "experiment": "Bilinmeyenin İzi ana araştırma",
+    "summary": "Ayrı kalibrasyon zincirlerinde risk kontrolü tüm bütçelerde 1,01 güven eşiğini seçti.",
+    "evidence": "256 kalibrasyon ve 1024 sınav zinciri; 24/48/96 gözlemde eşik 1,01, doğru ve yanlış tahmin oranı %0.",
+    "limitation": "Sabit güven eşiği ailesi ve aynı üretici dağılımı; sonuç conformal risk kontrolünün genel başarısızlığı değildir.",
+    "source": "orman-bilinmeyenin-izi.json.zip",
+    "sha256": "a02a6f8d0e9852196d7a8bddf660e48ff2b660ba462bc6b884adb857e717e1ae"
+  }
+]

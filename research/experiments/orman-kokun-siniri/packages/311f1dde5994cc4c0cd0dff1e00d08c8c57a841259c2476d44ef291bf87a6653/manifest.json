@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kökün Sınırı / Ana Lab",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kokun-siniri/packages/311f1dde5994cc4c0cd0dff1e00d08c8c57a841259c2476d44ef291bf87a6653/part-0001.zip",
+      "sha256": "311f1dde5994cc4c0cd0dff1e00d08c8c57a841259c2476d44ef291bf87a6653",
+      "size": 11104
+    }
+  ],
+  "schema": 1,
+  "sha256": "311f1dde5994cc4c0cd0dff1e00d08c8c57a841259c2476d44ef291bf87a6653",
+  "size": 11104
+}

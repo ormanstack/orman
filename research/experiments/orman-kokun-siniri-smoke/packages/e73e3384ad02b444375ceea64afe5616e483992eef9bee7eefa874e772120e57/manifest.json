@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kökün Sınırı / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kokun-siniri-smoke/packages/e73e3384ad02b444375ceea64afe5616e483992eef9bee7eefa874e772120e57/part-0001.zip",
+      "sha256": "e73e3384ad02b444375ceea64afe5616e483992eef9bee7eefa874e772120e57",
+      "size": 8686
+    }
+  ],
+  "schema": 1,
+  "sha256": "e73e3384ad02b444375ceea64afe5616e483992eef9bee7eefa874e772120e57",
+  "size": 8686
+}

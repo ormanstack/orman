@@ -1,0 +1,26 @@
+{
+  "encoding": "identity",
+  "filename": "orman-anlamin-donusumleri.json.zip",
+  "kind": "report_zip",
+  "name": "orman-anlamin-donusumleri.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-donusumleri/report_zips/e3b7455694e49acffe7dd16d1323e9e06d1142f7f02813403aeadad8a9bcb307/part-0001.bin",
+      "sha256": "e126c357a53264c57f4252ceb5c3ffe6871df77dd7719e429ae1f2cdaa01f9eb",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-anlamin-donusumleri/report_zips/e3b7455694e49acffe7dd16d1323e9e06d1142f7f02813403aeadad8a9bcb307/part-0002.bin",
+      "sha256": "b1edacbe0853de2d38877a1d8837603c05e9a5d789e104d793e6b58fdf532172",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-anlamin-donusumleri/report_zips/e3b7455694e49acffe7dd16d1323e9e06d1142f7f02813403aeadad8a9bcb307/part-0003.bin",
+      "sha256": "629f335dd0a98877953e0f5323a063f974c2df609428028f86c56359b036f5d3",
+      "size": 1618284
+    }
+  ],
+  "schema": 1,
+  "sha256": "e3b7455694e49acffe7dd16d1323e9e06d1142f7f02813403aeadad8a9bcb307",
+  "size": 18395500
+}

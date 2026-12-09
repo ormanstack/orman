@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-anlamin-donusumleri",
+  "label": "Orman — Anlamın Dönüşümleri / Ana Lab",
+  "report": "orman-anlamin-donusumleri.json",
+  "steps": 2048,
+  "total": 2
+}

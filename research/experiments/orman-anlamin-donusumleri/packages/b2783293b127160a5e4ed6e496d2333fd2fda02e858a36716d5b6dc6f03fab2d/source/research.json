@@ -1,0 +1,6 @@
+{
+  "title": "Anlamın Dönüşümleri / Ana Lab",
+  "question": "Aynı kanıtlarla öğrenilmiş dönüşüm önseli fayda sağlıyor mu; yanlış aktarım ve bilinmeyen davranış güvenilir biçimde ayırt ediliyor mu?",
+  "experiment": "2048 bağımsız zincir; 6 rejim, 5 iç içe kanıt bütçesi, 7 yöntem. Her bütçede aynı hedef kayıtları ve aynı bağımsız sınav hücreleri.",
+  "next": "Örnek verimi, olumsuz aktarım, belirsiz kök ve açık dünya sonuçlarını ayrı denetle; Yüz Gece öncesinde kanıtla desteklenen mekanizmaları seç."
+}

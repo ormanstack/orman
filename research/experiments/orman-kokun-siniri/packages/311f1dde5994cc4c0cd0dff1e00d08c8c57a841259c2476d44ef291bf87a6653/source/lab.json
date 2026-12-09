@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-kokun-siniri",
+  "label": "Orman — Kökün Sınırı / Ana Lab",
+  "entrypoint": "run.py",
+  "report": "orman-kokun-siniri.json",
+  "steps": 1024,
+  "total": 2
+}

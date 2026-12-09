@@ -1,0 +1,28 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Anlamın Dönüşümleri / Ana Lab",
+    "source": "orman-anlamin-donusumleri.json.zip",
+    "sha256": "e3b7455694e49acffe7dd16d1323e9e06d1142f7f02813403aeadad8a9bcb307",
+    "research_kind": "doğrulama",
+    "id": "donusum-main-equal-transfer-20261209",
+    "research_area": "transfer",
+    "title": "Eşit hedef kanıtıyla öğrenilmiş dönüşüm aktarımı",
+    "summary": "İlişkili iki örnekte açık karışım %54,73, açık soğuk %36,32; dört örnekte %86,27 ve %73,98.",
+    "evidence": "2048 bağımsız zincir; iki örnekte +18,41 puan, eşzamanlı yaklaşık güven aralığı [+16,81,+20,00]. Yanlış oran farkı -0,29 puan. Kaynak hashleri, 4096 kütüphane hashi ve ham sayımlar denetlendi.",
+    "limitation": "Kaynak görevlerin ek bilgi ve hesaplama maliyeti vardır. Kökler, nesne adları, ek yuvaları ve 48 aday hazır; doğal Türkçe değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Dönüşümleri / Ana Lab",
+    "source": "orman-anlamin-donusumleri.json.zip",
+    "sha256": "e3b7455694e49acffe7dd16d1323e9e06d1142f7f02813403aeadad8a9bcb307",
+    "research_kind": "doğrulama",
+    "id": "donusum-main-open-limit-20261209",
+    "research_area": "uncertainty",
+    "title": "Düzenli gramer dışı davranışta yanlış güven sürüyor",
+    "summary": "Açık karışım yanlış tahmin oranı 4 hedef örnekte %14,44, 12 örnekte %18,76. Değişmiş anlamda 2 örnekte soğuk %36,66, karışım %31,19.",
+    "evidence": "2048 eşleştirilmiş zincir; gramer dışı 12 örnekte 32265/172032 yanlış. Belirsiz kök koşulunda 4 örnekte 73666 doğru ve sıfır yanlış, ancak tüm yalın biçimlerde çekimser.",
+    "limitation": "Uniform açık kanal deterministik yeni yasa keşfetmez. Sıfır gözlenen hata sıfır risk kanıtı değildir."
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "title": "Bilinmeyenin İzi",
+  "question": "Geniş tarama ve yakınlık kalkanı, doğruları koruyarak yanlış güveni azaltabilir mi?",
+  "experiment": "256 ayrı kalibrasyon + 1024 bağımsız sınav zinciri; 7 koşul, 3 gözlem politikası, 5 karar kuralı ve kalibre rakip. 24/48/96 aynı akış bütçesi.",
+  "next": "Güvenlik hedeflerini ve öğretmen desteğiyle Yüz Gece tasarımını değerlendir."
+}

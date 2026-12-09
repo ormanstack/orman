@@ -1,0 +1,28 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Kökün Sınırı / Smoke",
+    "source": "orman-kokun-siniri-smoke.json.zip",
+    "sha256": "ecd8141cc3088de149dd80e2d5df42d0c2a2f88f31f7c0e1d563314fd1f1517a",
+    "research_kind": "doğrulama",
+    "id": "kok-smoke-transfer-20261209",
+    "research_area": "transfer",
+    "title": "Gizli kök biçiminde anlam aktarımı",
+    "summary": "İlişkili dört örnekte karışım %85,79; soğuk %72,97. Ek tuzağında aktarım 36/128 doğru kök, 0/128 yanlış; otomatik kesme 128/128 yanlış.",
+    "evidence": "128 zincir; eşleştirilmiş fark +12,82 puan, düzeltilmiş yaklaşık aralık [+6,94,+18,70]. Kaynak ve kütüphane hashleri, ham toplamlar eşleşti.",
+    "limitation": "Bilinen ek yazımı ve gruplandırılmış kayıtlar; iki biçimin aday kesişimi kökü ele verebilir. Sıfır gözlenen hata sıfır risk değildir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Kökün Sınırı / Smoke",
+    "source": "orman-kokun-siniri-smoke.json.zip",
+    "sha256": "ecd8141cc3088de149dd80e2d5df42d0c2a2f88f31f7c0e1d563314fd1f1517a",
+    "research_kind": "doğrulama",
+    "id": "kok-smoke-open-failure-20261209",
+    "research_area": "uncertainty",
+    "title": "Düzenli gramer dışı yanlış güven artışı",
+    "summary": "Karışım yanlış oranı 4 örnekte %15,68, 12 örnekte %19,49.",
+    "evidence": "128 zincir; sırasıyla 1686/10752 ve 2096/10752 yanlış tahmin.",
+    "limitation": "Açık kanal düzgün rastgele; yalnız ortak gramer dışı sentetik koşul, doğal dil değil."
+  }
+]

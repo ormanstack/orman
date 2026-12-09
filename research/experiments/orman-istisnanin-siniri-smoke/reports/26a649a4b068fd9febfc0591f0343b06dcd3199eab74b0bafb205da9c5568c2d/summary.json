@@ -1,0 +1,1211 @@
+{
+  "config": {
+    "arms": [
+      "shield48",
+      "patch48",
+      "guard48",
+      "shield60",
+      "patch60",
+      "guard60",
+      "active60",
+      "teacher60",
+      "random_teacher60"
+    ],
+    "dev_only": false,
+    "extension_attempts": 12,
+    "initial_budget": 48,
+    "lineages": 128,
+    "regimes": [
+      "related",
+      "shifted",
+      "noisy",
+      "outside_parity",
+      "outside_context",
+      "outside_rare",
+      "echo",
+      "outside_unseen"
+    ],
+    "source_sha256": {
+      "baseline.py": "f7444b5276af368c9a8dc7d7e95b58fa9e6b1b859c45b06b1c06011c7c4cb535",
+      "discoveries.json": "ce7329bb81d95d1c7708b176b63999565cdcd731f8ce1eff9c149a82a578a03e",
+      "lab.json": "62a5fe6ed73913f4257c8b65357937c7434e90499629d3d47fcf8a7b1072e338",
+      "primitives.py": "ade869c31f8b1664302bb65fa78d7144316a7c8b189040c683eca20202b032fd",
+      "research.json": "2bdfd9f40b5295a029110de7e61d8fbe97d4b7447c7c82d5c5ddcb8da45c0a0b",
+      "run.py": "010338814e9de65bfbaba9a5ff666dcd72fd05bed50d21f72dbe68f33c5f1813"
+    }
+  },
+  "elapsed_seconds": 101.77584945899434,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "echo": {
+      "active60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard48": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch48": {
+        "all": [
+          0.9969075520833333,
+          0.0008138020833333333
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          0.9958767361111112,
+          0.0010850694444444445
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch60": {
+        "all": [
+          0.9982096354166666,
+          0.0008138020833333333
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          0.9976128472222222,
+          0.0010850694444444445
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "random_teacher60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 9.546875,
+        "teacher_asked": 12.0
+      },
+      "shield48": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "shield60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "teacher60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      }
+    },
+    "noisy": {
+      "active60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard48": {
+        "all": [
+          0.9763997395833335,
+          0.0
+        ],
+        "joint_form": [
+          0.9824218749999999,
+          0.0
+        ],
+        "other_forms": [
+          0.9743923611111113,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard60": {
+        "all": [
+          0.9791666666666666,
+          0.0
+        ],
+        "joint_form": [
+          0.9843749999999998,
+          0.0
+        ],
+        "other_forms": [
+          0.9774305555555557,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch48": {
+        "all": [
+          0.9754231770833335,
+          0.0
+        ],
+        "joint_form": [
+          0.9824218749999999,
+          0.0
+        ],
+        "other_forms": [
+          0.9730902777777779,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch60": {
+        "all": [
+          0.9793294270833334,
+          0.0
+        ],
+        "joint_form": [
+          0.9843749999999998,
+          0.0
+        ],
+        "other_forms": [
+          0.9776475694444446,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "random_teacher60": {
+        "all": [
+          0.9794921875,
+          0.0
+        ],
+        "joint_form": [
+          0.9850260416666665,
+          0.0
+        ],
+        "other_forms": [
+          0.9776475694444445,
+          0.0
+        ],
+        "teacher_answered": 9.734375,
+        "teacher_asked": 12.0
+      },
+      "shield48": {
+        "all": [
+          0.9763997395833335,
+          0.0
+        ],
+        "joint_form": [
+          0.9824218749999999,
+          0.0
+        ],
+        "other_forms": [
+          0.9743923611111113,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "shield60": {
+        "all": [
+          0.9791666666666666,
+          0.0
+        ],
+        "joint_form": [
+          0.9843749999999998,
+          0.0
+        ],
+        "other_forms": [
+          0.9774305555555557,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "teacher60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.8828125,
+        "teacher_asked": 1.140625
+      }
+    },
+    "outside_context": {
+      "active60": {
+        "all": [
+          0.9405924479166669,
+          0.0087890625
+        ],
+        "joint_form": [
+          0.7623697916666667,
+          0.03515625
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard48": {
+        "all": [
+          0.8680013020833339,
+          0.014811197916666664
+        ],
+        "joint_form": [
+          0.473958333333333,
+          0.05924479166666666
+        ],
+        "other_forms": [
+          0.9993489583333333,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard60": {
+        "all": [
+          0.9482421875000002,
+          0.00732421875
+        ],
+        "joint_form": [
+          0.7949218750000001,
+          0.029296875
+        ],
+        "other_forms": [
+          0.9993489583333333,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch48": {
+        "all": [
+          0.9409179687500002,
+          0.007324218749999999
+        ],
+        "joint_form": [
+          0.8066406250000002,
+          0.004557291666666667
+        ],
+        "other_forms": [
+          0.9856770833333334,
+          0.008246527777777776
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch60": {
+        "all": [
+          0.9760742187500003,
+          0.00390625
+        ],
+        "joint_form": [
+          0.9238281250000001,
+          0.004557291666666667
+        ],
+        "other_forms": [
+          0.9934895833333334,
+          0.0036892361111111106
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "random_teacher60": {
+        "all": [
+          0.8816731770833338,
+          0.014160156249999997
+        ],
+        "joint_form": [
+          0.5410156250000001,
+          0.052734374999999986
+        ],
+        "other_forms": [
+          0.9952256944444444,
+          0.0013020833333333333
+        ],
+        "teacher_answered": 9.65625,
+        "teacher_asked": 12.0
+      },
+      "shield48": {
+        "all": [
+          0.7918294270833335,
+          0.023437500000000007
+        ],
+        "joint_form": [
+          0.16927083333333337,
+          0.09375000000000003
+        ],
+        "other_forms": [
+          0.9993489583333333,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "shield60": {
+        "all": [
+          0.7884114583333338,
+          0.020345052083333332
+        ],
+        "joint_form": [
+          0.15559895833333337,
+          0.08138020833333333
+        ],
+        "other_forms": [
+          0.9993489583333333,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "teacher60": {
+        "all": [
+          0.9366861979166669,
+          0.010253906250000002
+        ],
+        "joint_form": [
+          0.7467447916666667,
+          0.04101562500000001
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 3.1015625,
+        "teacher_asked": 3.9765625
+      }
+    },
+    "outside_parity": {
+      "active60": {
+        "all": [
+          0.6435546875000002,
+          0.08805338541666669
+        ],
+        "joint_form": [
+          0.07096354166666667,
+          0.126953125
+        ],
+        "other_forms": [
+          0.8344184027777782,
+          0.07508680555555555
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard48": {
+        "all": [
+          0.7303059895833334,
+          0.023274739583333336
+        ],
+        "joint_form": [
+          0.027343750000000003,
+          0.07356770833333336
+        ],
+        "other_forms": [
+          0.9646267361111113,
+          0.006510416666666667
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard60": {
+        "all": [
+          0.72021484375,
+          0.037923177083333336
+        ],
+        "joint_form": [
+          0.03776041666666666,
+          0.09309895833333334
+        ],
+        "other_forms": [
+          0.9476996527777778,
+          0.01953125
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch48": {
+        "all": [
+          0.6806640624999998,
+          0.19189453125000008
+        ],
+        "joint_form": [
+          0.14973958333333331,
+          0.6035156249999999
+        ],
+        "other_forms": [
+          0.8576388888888891,
+          0.054687499999999986
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch60": {
+        "all": [
+          0.652506510416667,
+          0.2351888020833333
+        ],
+        "joint_form": [
+          0.1360677083333333,
+          0.6803385416666665
+        ],
+        "other_forms": [
+          0.8246527777777778,
+          0.08680555555555552
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "random_teacher60": {
+        "all": [
+          0.7250976562499999,
+          0.029785156249999997
+        ],
+        "joint_form": [
+          0.024739583333333336,
+          0.078125
+        ],
+        "other_forms": [
+          0.9585503472222223,
+          0.013671875
+        ],
+        "teacher_answered": 9.6484375,
+        "teacher_asked": 12.0
+      },
+      "shield48": {
+        "all": [
+          0.7381184895833333,
+          0.019531250000000007
+        ],
+        "joint_form": [
+          0.027343750000000003,
+          0.07356770833333336
+        ],
+        "other_forms": [
+          0.9750434027777779,
+          0.001519097222222222
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "shield60": {
+        "all": [
+          0.72998046875,
+          0.03255208333333333
+        ],
+        "joint_form": [
+          0.03776041666666666,
+          0.09309895833333334
+        ],
+        "other_forms": [
+          0.9607204861111113,
+          0.012369791666666668
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "teacher60": {
+        "all": [
+          0.6551106770833335,
+          0.08577473958333334
+        ],
+        "joint_form": [
+          0.06445312499999999,
+          0.14322916666666666
+        ],
+        "other_forms": [
+          0.8519965277777781,
+          0.06662326388888887
+        ],
+        "teacher_answered": 9.4140625,
+        "teacher_asked": 11.890625
+      }
+    },
+    "outside_rare": {
+      "active60": {
+        "all": [
+          0.9085286458333334,
+          0.009928385416666666
+        ],
+        "joint_form": [
+          0.6673177083333333,
+          0.026692708333333332
+        ],
+        "other_forms": [
+          0.9889322916666667,
+          0.004340277777777778
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard48": {
+        "all": [
+          0.9251302083333335,
+          0.005533854166666666
+        ],
+        "joint_form": [
+          0.7076822916666667,
+          0.016927083333333332
+        ],
+        "other_forms": [
+          0.9976128472222222,
+          0.001736111111111111
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard60": {
+        "all": [
+          0.9285481770833333,
+          0.0029296875
+        ],
+        "joint_form": [
+          0.7161458333333333,
+          0.01171875
+        ],
+        "other_forms": [
+          0.9993489583333334,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch48": {
+        "all": [
+          0.9340820312499998,
+          0.007649739583333332
+        ],
+        "joint_form": [
+          0.7565104166666664,
+          0.016927083333333332
+        ],
+        "other_forms": [
+          0.9932725694444445,
+          0.004557291666666666
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch60": {
+        "all": [
+          0.9361979166666665,
+          0.004069010416666666
+        ],
+        "joint_form": [
+          0.7584635416666665,
+          0.01171875
+        ],
+        "other_forms": [
+          0.9954427083333334,
+          0.001519097222222222
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "random_teacher60": {
+        "all": [
+          0.9285481770833333,
+          0.005533854166666666
+        ],
+        "joint_form": [
+          0.7213541666666665,
+          0.016927083333333332
+        ],
+        "other_forms": [
+          0.9976128472222222,
+          0.001736111111111111
+        ],
+        "teacher_answered": 9.46875,
+        "teacher_asked": 12.0
+      },
+      "shield48": {
+        "all": [
+          0.9212239583333335,
+          0.005045572916666666
+        ],
+        "joint_form": [
+          0.6868489583333333,
+          0.020182291666666664
+        ],
+        "other_forms": [
+          0.9993489583333334,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "shield60": {
+        "all": [
+          0.9241536458333335,
+          0.0029296875
+        ],
+        "joint_form": [
+          0.6985677083333334,
+          0.01171875
+        ],
+        "other_forms": [
+          0.9993489583333334,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "teacher60": {
+        "all": [
+          0.9111328125000001,
+          0.008626302083333334
+        ],
+        "joint_form": [
+          0.677734375,
+          0.021484374999999997
+        ],
+        "other_forms": [
+          0.9889322916666666,
+          0.004340277777777778
+        ],
+        "teacher_answered": 5.9609375,
+        "teacher_asked": 7.4140625
+      }
+    },
+    "outside_unseen": {
+      "active60": {
+        "all": [
+          0.7260742187499999,
+          0.025878906250000007
+        ],
+        "joint_form": [
+          0.0078125,
+          0.041015624999999986
+        ],
+        "other_forms": [
+          0.9654947916666664,
+          0.020833333333333332
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard48": {
+        "all": [
+          0.7407226562499999,
+          0.025390625
+        ],
+        "joint_form": [
+          0.02604166666666667,
+          0.05859374999999998
+        ],
+        "other_forms": [
+          0.9789496527777777,
+          0.014322916666666666
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard60": {
+        "all": [
+          0.7457682291666662,
+          0.025878906250000003
+        ],
+        "joint_form": [
+          0.025390625000000014,
+          0.07031249999999999
+        ],
+        "other_forms": [
+          0.9858940972222222,
+          0.011067708333333334
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch48": {
+        "all": [
+          0.6971028645833336,
+          0.17154947916666655
+        ],
+        "joint_form": [
+          0.08854166666666664,
+          0.5123697916666666
+        ],
+        "other_forms": [
+          0.8999565972222221,
+          0.057942708333333336
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch60": {
+        "all": [
+          0.69482421875,
+          0.18896484374999994
+        ],
+        "joint_form": [
+          0.10091145833333337,
+          0.548828125
+        ],
+        "other_forms": [
+          0.8927951388888887,
+          0.06901041666666667
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "random_teacher60": {
+        "all": [
+          0.7343749999999997,
+          0.02897135416666667
+        ],
+        "joint_form": [
+          0.027343750000000007,
+          0.06380208333333331
+        ],
+        "other_forms": [
+          0.9700520833333331,
+          0.017361111111111112
+        ],
+        "teacher_answered": 9.7578125,
+        "teacher_asked": 12.0
+      },
+      "shield48": {
+        "all": [
+          0.7553710937499998,
+          0.014648437499999995
+        ],
+        "joint_form": [
+          0.02604166666666667,
+          0.05859374999999998
+        ],
+        "other_forms": [
+          0.9984809027777778,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "shield60": {
+        "all": [
+          0.7563476562499994,
+          0.017578124999999997
+        ],
+        "joint_form": [
+          0.025390625000000014,
+          0.07031249999999999
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "teacher60": {
+        "all": [
+          0.7262369791666665,
+          0.03157552083333334
+        ],
+        "joint_form": [
+          0.01627604166666666,
+          0.055338541666666644
+        ],
+        "other_forms": [
+          0.9628906249999999,
+          0.023654513888888888
+        ],
+        "teacher_answered": 9.5078125,
+        "teacher_asked": 12.0
+      }
+    },
+    "related": {
+      "active60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard48": {
+        "all": [
+          0.9986979166666666,
+          0.0
+        ],
+        "joint_form": [
+          0.9973958333333333,
+          0.0
+        ],
+        "other_forms": [
+          0.9991319444444444,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard60": {
+        "all": [
+          0.9986979166666666,
+          0.0
+        ],
+        "joint_form": [
+          0.9973958333333333,
+          0.0
+        ],
+        "other_forms": [
+          0.9991319444444444,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch48": {
+        "all": [
+          0.9986979166666666,
+          0.0
+        ],
+        "joint_form": [
+          0.9973958333333333,
+          0.0
+        ],
+        "other_forms": [
+          0.9991319444444444,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch60": {
+        "all": [
+          0.9986979166666666,
+          0.0
+        ],
+        "joint_form": [
+          0.9973958333333333,
+          0.0
+        ],
+        "other_forms": [
+          0.9991319444444444,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "random_teacher60": {
+        "all": [
+          0.9986979166666666,
+          0.0
+        ],
+        "joint_form": [
+          0.9973958333333333,
+          0.0
+        ],
+        "other_forms": [
+          0.9991319444444444,
+          0.0
+        ],
+        "teacher_answered": 9.7109375,
+        "teacher_asked": 12.0
+      },
+      "shield48": {
+        "all": [
+          0.9986979166666666,
+          0.0
+        ],
+        "joint_form": [
+          0.9973958333333333,
+          0.0
+        ],
+        "other_forms": [
+          0.9991319444444444,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "shield60": {
+        "all": [
+          0.9986979166666666,
+          0.0
+        ],
+        "joint_form": [
+          0.9973958333333333,
+          0.0
+        ],
+        "other_forms": [
+          0.9991319444444444,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "teacher60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.015625,
+        "teacher_asked": 0.0234375
+      }
+    },
+    "shifted": {
+      "active60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard48": {
+        "all": [
+          0.9983723958333334,
+          0.0
+        ],
+        "joint_form": [
+          0.998046875,
+          0.0
+        ],
+        "other_forms": [
+          0.9984809027777778,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "guard60": {
+        "all": [
+          0.9978841145833334,
+          0.0
+        ],
+        "joint_form": [
+          0.99609375,
+          0.0
+        ],
+        "other_forms": [
+          0.9984809027777778,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch48": {
+        "all": [
+          0.9534505208333333,
+          0.0185546875
+        ],
+        "joint_form": [
+          0.8906249999999999,
+          0.04882812499999999
+        ],
+        "other_forms": [
+          0.9743923611111112,
+          0.008463541666666668
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "patch60": {
+        "all": [
+          0.953125,
+          0.02490234375
+        ],
+        "joint_form": [
+          0.9010416666666666,
+          0.05989583333333334
+        ],
+        "other_forms": [
+          0.9704861111111112,
+          0.013237847222222224
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "random_teacher60": {
+        "all": [
+          0.9990234375,
+          0.0
+        ],
+        "joint_form": [
+          0.998046875,
+          0.0
+        ],
+        "other_forms": [
+          0.9993489583333333,
+          0.0
+        ],
+        "teacher_answered": 9.359375,
+        "teacher_asked": 12.0
+      },
+      "shield48": {
+        "all": [
+          0.9983723958333334,
+          0.0
+        ],
+        "joint_form": [
+          0.998046875,
+          0.0
+        ],
+        "other_forms": [
+          0.9984809027777778,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "shield60": {
+        "all": [
+          0.9978841145833334,
+          0.0
+        ],
+        "joint_form": [
+          0.99609375,
+          0.0
+        ],
+        "other_forms": [
+          0.9984809027777778,
+          0.0
+        ],
+        "teacher_answered": 0.0,
+        "teacher_asked": 0.0
+      },
+      "teacher60": {
+        "all": [
+          1.0,
+          0.0
+        ],
+        "joint_form": [
+          1.0,
+          0.0
+        ],
+        "other_forms": [
+          1.0,
+          0.0
+        ],
+        "teacher_answered": 0.03125,
+        "teacher_asked": 0.0390625
+      }
+    }
+  },
+  "version": "orman-istisnanin-siniri-smoke"
+}

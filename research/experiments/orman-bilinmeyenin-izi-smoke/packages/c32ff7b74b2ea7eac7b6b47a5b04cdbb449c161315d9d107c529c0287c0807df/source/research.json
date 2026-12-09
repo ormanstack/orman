@@ -1,0 +1,6 @@
+{
+  "title": "Bilinmeyenin İzi",
+  "question": "Emin olunan bilgileri de denetlemek ve yinelenen çelişkileri yerel tutmak, bilinmeyen davranışlarda yanlış güveni azaltır mı?",
+  "experiment": "128 zincir; 6 koşul, 3 gözlem seçme politikası, 4 kabul kuralı, 3 bütçe; ayrık sınav hücreleri.",
+  "next": "Smoke sonrasında dilbilimciyle odaklı değerlendirme; yalnız güvenlik açığını araştır."
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — İstisnanın Sınırı / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-istisnanin-siniri-smoke/packages/2658b40f91fc24f02ef2956fa62c279517574d99c6558b2f55192b37b6452176/part-0001.zip",
+      "sha256": "2658b40f91fc24f02ef2956fa62c279517574d99c6558b2f55192b37b6452176",
+      "size": 14543
+    }
+  ],
+  "schema": 1,
+  "sha256": "2658b40f91fc24f02ef2956fa62c279517574d99c6558b2f55192b37b6452176",
+  "size": 14543
+}

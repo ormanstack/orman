@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Anlamın Dönüşümleri / Köprü Smoke",
+    "source": "orman-anlamin-donusumleri-smoke.json.zip",
+    "sha256": "96d19dc87b7e1d3b63ecbbad0c656f982e3d1583fb059cc2905e3b4b4af34f6c",
+    "report_sha256": "ca89076d039947ba08e2eaada8aaf73b9f718899dfd3966ce26f4ba1ba3b68bc",
+    "research_kind": "doğrulama",
+    "research_area": "transfer",
+    "id": "donusum-smoke-transfer-20261209",
+    "title": "Öğrenilmiş dönüşüm önseli az keşif örneğiyle aktarım kazancı sağladı",
+    "summary": "Dört keşif kaydında ilişkili hedef doğruluğu %75,11 → %91,32; gürültülü hedeflerde %56,63 → %79,02.",
+    "evidence": "128 bağımsız zincir; ilişkili 4 örnekte +16,21 puan, raporun eşzamanlı yaklaşık aralığı [+10,72,+21,70] puan. Paket ve kütüphane hashleri, doğru/yanlış/toplam özetleri yeniden denetlendi.",
+    "limitation": "Hazır kök çapasına ve 48 davranış adayına dayanır. Dört ek eski doğrulama kaydını da kullanan soğuk yöntem %95,06; tüm kanıtları kullanan eşit karşılaştırma eksik. Gerçek Türkçe ve eşit toplam CPU kanıtı değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Dönüşümleri / Köprü Smoke",
+    "source": "orman-anlamin-donusumleri-smoke.json.zip",
+    "sha256": "96d19dc87b7e1d3b63ecbbad0c656f982e3d1583fb059cc2905e3b4b4af34f6c",
+    "report_sha256": "ca89076d039947ba08e2eaada8aaf73b9f718899dfd3966ce26f4ba1ba3b68bc",
+    "research_kind": "doğrulama",
+    "research_area": "uncertainty",
+    "id": "donusum-smoke-conflict-20261209",
+    "title": "Sert kabul kapısı olumsuz aktarımı azaltırken faydalı aktarımı da sınırlandırdı",
+    "summary": "Dört keşif kaydında değişmiş anlamlarda kütüphane %66,65, soğuk ve kapılı yöntem %75,14; ilişkili hedeflerde kapılı %83,54, düz kütüphane %91,32.",
+    "evidence": "Aynı 128 bağımsız zincir; ham sayımların özetleriyle uyumu doğrulandı.",
+    "limitation": "Kapı dört eski kaydı yalnızca seçim için kullanır; sonuçlar yumuşak karışımın üstünlüğünü kanıtlamaz. Kapalı hipotez uzayı, sentetik gürültü ve sabit eşik."
+  }
+]

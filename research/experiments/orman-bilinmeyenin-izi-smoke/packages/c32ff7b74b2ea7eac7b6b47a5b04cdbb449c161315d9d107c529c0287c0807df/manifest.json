@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Bilinmeyenin İzi / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilinmeyenin-izi-smoke/packages/c32ff7b74b2ea7eac7b6b47a5b04cdbb449c161315d9d107c529c0287c0807df/part-0001.zip",
+      "sha256": "c32ff7b74b2ea7eac7b6b47a5b04cdbb449c161315d9d107c529c0287c0807df",
+      "size": 8907
+    }
+  ],
+  "schema": 1,
+  "sha256": "c32ff7b74b2ea7eac7b6b47a5b04cdbb449c161315d9d107c529c0287c0807df",
+  "size": 8907
+}

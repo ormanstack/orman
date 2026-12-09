@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-bilinmeyenin-izi.json",
+  "kind": "report",
+  "name": "orman-bilinmeyenin-izi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilinmeyenin-izi/report_zips/a02a6f8d0e9852196d7a8bddf660e48ff2b660ba462bc6b884adb857e717e1ae/part-0001.bin",
+      "sha256": "080f43cd9664a1a0f9070227efa5423ac85e2fa356c91c1c23fd5be40ed63f69",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-bilinmeyenin-izi/report_zips/a02a6f8d0e9852196d7a8bddf660e48ff2b660ba462bc6b884adb857e717e1ae/part-0002.bin",
+      "sha256": "1766c3cab46fd2d46516d187eb5772cf419ee14ea365fe31333cf8a28980e74a",
+      "size": 562953
+    }
+  ],
+  "schema": 1,
+  "sha256": "8b56969897d4fb153be4a31b28e7ed7d0fb2e7c62df2a168d68600002669a761",
+  "size": 80306530
+}

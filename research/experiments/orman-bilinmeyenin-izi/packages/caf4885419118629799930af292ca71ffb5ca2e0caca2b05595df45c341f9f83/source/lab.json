@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-bilinmeyenin-izi",
+  "label": "Orman — Bilinmeyenin İzi / Ana Araştırma",
+  "entrypoint": "run.py",
+  "report": "orman-bilinmeyenin-izi.json",
+  "steps": 1024,
+  "total": 3
+}

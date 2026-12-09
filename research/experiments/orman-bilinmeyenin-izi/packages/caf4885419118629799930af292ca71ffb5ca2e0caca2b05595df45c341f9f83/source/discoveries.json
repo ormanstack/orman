@@ -1,0 +1,15 @@
+[
+  {
+    "id": "bilinmeyen-smoke-local-20261209",
+    "status": "measured",
+    "title": "Yerel karşı kanıt yanlış güveni düşürdü",
+    "experiment": "Bilinmeyenin İzi / Smoke",
+    "summary": "48 gözlemde dengeli kapsama ile karmaşık gramer dışı yanlış %19,97→%0,94; bağlamsal %11,95→%0,96. İlişkili doğruluk %100 korundu.",
+    "evidence": "128 eşleştirilmiş zincir, ayrık gözlem ve sınav hücreleri; kaynak ve kütüphane hashleri doğrulandı.",
+    "limitation": "Biçim düzeyinde veto; nadir sorunlu biçimde doğru %53,39, yanlış %6,77. Bağımsız kaynak kimliği yok; doğal Türkçe değil.",
+    "source": "orman-bilinmeyenin-izi-smoke.json.zip",
+    "sha256": "2412e25c7d5cfd43ee5d3885e240e7beb68ab12cd0305d0d4320df73a65b5d9f",
+    "research_kind": "doğrulama",
+    "research_area": "uncertainty"
+  }
+]

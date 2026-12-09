@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-bilinmeyenin-izi-smoke.json",
+  "kind": "report",
+  "name": "orman-bilinmeyenin-izi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilinmeyenin-izi-smoke/report_zips/2412e25c7d5cfd43ee5d3885e240e7beb68ab12cd0305d0d4320df73a65b5d9f/part-0001.zip",
+      "sha256": "2412e25c7d5cfd43ee5d3885e240e7beb68ab12cd0305d0d4320df73a65b5d9f",
+      "size": 577765
+    }
+  ],
+  "schema": 1,
+  "sha256": "b78d6c76fba901dc8bbaff90b76c2d9a22c854a41b0a159f4905cdec06d8fba4",
+  "size": 5268458
+}

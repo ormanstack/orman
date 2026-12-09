@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Bilinmeyenin İzi / Ana Araştırma",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilinmeyenin-izi/packages/caf4885419118629799930af292ca71ffb5ca2e0caca2b05595df45c341f9f83/part-0001.zip",
+      "sha256": "caf4885419118629799930af292ca71ffb5ca2e0caca2b05595df45c341f9f83",
+      "size": 9227
+    }
+  ],
+  "schema": 1,
+  "sha256": "caf4885419118629799930af292ca71ffb5ca2e0caca2b05595df45c341f9f83",
+  "size": 9227
+}

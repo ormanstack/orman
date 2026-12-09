@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-kokun-siniri-smoke.json",
+  "kind": "report",
+  "name": "orman-kokun-siniri-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kokun-siniri-smoke/report_zips/ecd8141cc3088de149dd80e2d5df42d0c2a2f88f31f7c0e1d563314fd1f1517a/part-0001.zip",
+      "sha256": "ecd8141cc3088de149dd80e2d5df42d0c2a2f88f31f7c0e1d563314fd1f1517a",
+      "size": 681558
+    }
+  ],
+  "schema": 1,
+  "sha256": "247a8cc3e076e504757e351b0348014784e13780336465b2ecf979ef7b2d994c",
+  "size": 6712021
+}

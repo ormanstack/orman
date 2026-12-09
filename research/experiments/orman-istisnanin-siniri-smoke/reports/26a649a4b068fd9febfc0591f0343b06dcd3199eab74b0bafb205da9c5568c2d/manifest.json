@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-istisnanin-siniri-smoke.json",
+  "kind": "report",
+  "name": "orman-istisnanin-siniri-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-istisnanin-siniri-smoke/report_zips/4fe6287ac807686f9f35ae03d3c473aedf8b4e1a5df749ab98d8a87abd114863/part-0001.zip",
+      "sha256": "4fe6287ac807686f9f35ae03d3c473aedf8b4e1a5df749ab98d8a87abd114863",
+      "size": 1094048
+    }
+  ],
+  "schema": 1,
+  "sha256": "26a649a4b068fd9febfc0591f0343b06dcd3199eab74b0bafb205da9c5568c2d",
+  "size": 11999945
+}

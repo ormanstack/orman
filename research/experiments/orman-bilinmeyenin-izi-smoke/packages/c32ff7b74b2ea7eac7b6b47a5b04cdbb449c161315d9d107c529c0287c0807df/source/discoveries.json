@@ -1,0 +1,41 @@
+[
+  {
+    "id": "kok-main-transfer-20261209",
+    "status": "measured",
+    "title": "Gizli kökte aktarım yeniden doğrulandı",
+    "experiment": "Kökün Sınırı / Ana Lab",
+    "summary": "Dört örnekte tablo kanallı aktarım %85,67, aynı kanallı sıfırdan %72,79.",
+    "evidence": "1024 zincir, +12,88 puan, düzeltilmiş aralık [+10,76,+15,00].",
+    "limitation": "Bilinen ekler, gruplandırılmış hedefler, sentetik sonlu gramer; doğal dil değil.",
+    "source": "orman-kokun-siniri.json.zip",
+    "sha256": "e6056ecc197e86add7973aa1e68cf6f4fd5123e20cc6b9dfa330dd2e25295a1d",
+    "research_kind": "doğrulama",
+    "research_area": "transfer"
+  },
+  {
+    "id": "kok-main-open-20261209",
+    "status": "measured",
+    "title": "Tablo ve veto güven sorununu çözmedi",
+    "experiment": "Kökün Sınırı / Ana Lab",
+    "summary": "48 gözlemde görülmemiş hücrelerde yanlış oranı düzgün kanal %23,11, tablo %19,09, yapısal tablo+veto %12,87.",
+    "evidence": "Tablo farkı -4,02 puan, aralık [-5,34,-2,70]; önceden belirlenen -3 puan üst sınırı geçilemedi. Veto doğru oranını %62,82’den %44,14’e düşürdü.",
+    "limitation": "Aynı yüzey ve durum hücresi tablosu yeni hücreye genellemez; veto kalibre edilmiş bir test değil.",
+    "source": "orman-kokun-siniri.json.zip",
+    "sha256": "e6056ecc197e86add7973aa1e68cf6f4fd5123e20cc6b9dfa330dd2e25295a1d",
+    "research_kind": "doğrulama",
+    "research_area": "uncertainty"
+  },
+  {
+    "id": "kok-main-kinship-20261209",
+    "status": "measured",
+    "title": "Ortak kök kabulü düşük ve eşdeğer çiftler ayrışmıyor",
+    "experiment": "Kökün Sınırı / Ana Lab",
+    "summary": "12 örnekte gerçek tersinir çiftlerde 53/1024, sahte eşdeğer çiftlerde 48/1024 kabul; farklı davranışlı sahte çiftlerde 0/1024.",
+    "evidence": "Ortak kök kabul hedefi %70 geçilemedi.",
+    "limitation": "Gözlemsel eşdeğer çiftler verilen kanıtla tanımlanamaz; aday kabulü otomatik birleştirme değildir.",
+    "source": "orman-kokun-siniri.json.zip",
+    "sha256": "e6056ecc197e86add7973aa1e68cf6f4fd5123e20cc6b9dfa330dd2e25295a1d",
+    "research_kind": "doğrulama",
+    "research_area": "learning"
+  }
+]
