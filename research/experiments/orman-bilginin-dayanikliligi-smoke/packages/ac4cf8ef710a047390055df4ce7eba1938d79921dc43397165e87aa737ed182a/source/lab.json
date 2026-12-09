@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-bilginin-dayanikliligi-smoke",
+  "label": "Orman — Bilginin Dayanıklılığı / Smoke",
+  "entrypoint": "run.py",
+  "report": "orman-bilginin-dayanikliligi-smoke.json",
+  "steps": 32,
+  "total": 6
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Bilginin Dayanıklılığı / Smoke",
+  "question": "Bağımlı yanlış iddiaları, tekil istisnaları ve gerçek anlam değişimini ayırt edebilir miyiz?",
+  "experiment": "6 koşul, 32 dünya/koşul, 8 ardışık tur ve 6 yöntem. Kaynak güveni ayrı kalibrasyon kayıtlarından öğrenilir; karantina adayı yalnız taze doğrudan ölçümlerle karşılaştırır.",
+  "next": "Ham sonuç, korunan eski kural, gerçek değişime uyum ve yeni nesne tahminlerini denetle. Ana Lab öncesi aday kapsamı ve onarım geçidini yeniden değerlendir."
+}

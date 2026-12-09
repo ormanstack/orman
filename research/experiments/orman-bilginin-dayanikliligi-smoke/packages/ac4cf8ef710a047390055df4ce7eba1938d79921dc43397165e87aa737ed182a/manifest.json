@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Bilginin Dayanıklılığı / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-dayanikliligi-smoke/packages/ac4cf8ef710a047390055df4ce7eba1938d79921dc43397165e87aa737ed182a/part-0001.zip",
+      "sha256": "ac4cf8ef710a047390055df4ce7eba1938d79921dc43397165e87aa737ed182a",
+      "size": 7570
+    }
+  ],
+  "schema": 1,
+  "sha256": "ac4cf8ef710a047390055df4ce7eba1938d79921dc43397165e87aa737ed182a",
+  "size": 7570
+}

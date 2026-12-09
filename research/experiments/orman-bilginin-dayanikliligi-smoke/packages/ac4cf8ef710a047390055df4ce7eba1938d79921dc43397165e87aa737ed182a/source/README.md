@@ -1,0 +1,7 @@
+# Bilginin Dayanıklılığı / Smoke
+
+Orman API 1, Import → Start. NumPy gerektirir. 192 sentetik dünya, 6 koşul, 8 ardışık tur, 6 yöntem. Önceden verilmiş 4 operatör (aç/kapat/koru/tersine çevir) ve genel/nesne/özellik/zaman aday ailesi. 12 erişilebilir + 6 yalnız sınav nesnesi.
+
+Kaynak güveni ve hata korelasyonu 48 ayrı kalibrasyon olayından öğrenilir; referanslar da gürültülüdür. Tüm yöntemler aynı kanıt akışını alır. Dört temel rakip: eşit ağırlıklı tüm geçmiş, yakın geçmiş, kaynak ağırlığı, korelasyon indirimi. Karantina bağımsız yeni ölçüm olaylarında mevcut kurala karşı en az iki net kazanım gerektirir; korelasyonsuz karantina ayrıştırma kontrolüdür. Doğrudan gözlem ağırlığı ve kabul eşiği elle belirlenmiştir, öğrenilmiş değildir. Bilinmeyen yeni kaynakların bağımlılığı kalibrasyondan çıkarılamaz. Sınav altın kuralları yalnız raporlama içindir. İlk turdan itibaren her yöntemin kendi kabul ettiği kural sonraki tura aktarılır.
+
+Her turda eski değişmemiş kurallardaki hata, değişmiş kurallarda doğruluk, yeni nesne başarısı ve terfi kaydedilir. Altı koşul: temiz, bağımlı yanlış iddialar, tekil istisna, yeni bağlam, genel değişim, gürültülü gözlem ve yeni kaynaklar. Smoke betimseldir; doğrulayıcı üstünlük testi değildir. Tüm kolların bilgi bütçesi eşittir, CPU değil. Önceki araştırma politikası burada aktarılmaz: bu modül sabit kanıt akışı üzerinde bağımsız sınanır, sonraki bütünleşik döngüye adaydır. Doğal Türkçe, gerçek araçlar, kişisel veri, ağ veya gerçek Brain güncellemesi yok.

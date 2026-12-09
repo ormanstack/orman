@@ -1,0 +1,26 @@
+{
+  "config": {
+    "arms": [
+      "majority",
+      "recent",
+      "independent",
+      "correlation",
+      "quarantine",
+      "quarantine_uncorrelated"
+    ],
+    "limits": "Simulated closed operators and supplied hypothesis grammar; shared exogenous evidence, no adaptive acquisition; calibration references noisy, unknown sources neutral; no real Brain, causal identification or Turkish.",
+    "rounds": 8,
+    "source_sha256": {
+      "discoveries.json": "c037382d00648f8bb41d46e5313b2db2d6473ad9dda5d34646a42da354407093",
+      "lab.json": "98e8321f8ef960a63212fa9cd65adb8eb832ea0e004a3d65f58cbe8e8a6b1bb1",
+      "research.json": "795124a1f40161dc1d585085dd39c69dfa79134e166733544bc1fbc5195d6a1b",
+      "run.py": "c30592b879f427be6ae2fdcd95609bdfdc8fa5a1f7340a6db38ee28bc1a2c12a"
+    },
+    "worlds_per_regime": 32
+  },
+  "display_name": "Orman — Bilginin Dayanıklılığı / Smoke",
+  "elapsed_seconds": 9.244485792005435,
+  "run_count": 6,
+  "state": "complete",
+  "version": "orman-bilginin-dayanikliligi-smoke"
+}

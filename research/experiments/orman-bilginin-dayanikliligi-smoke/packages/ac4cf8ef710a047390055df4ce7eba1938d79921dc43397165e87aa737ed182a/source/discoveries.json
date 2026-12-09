@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Bağımsız Araştırma / Ana Lab",
+    "source": "orman-bagimsiz-arastirma.json.zip",
+    "sha256": "fe4e4f6e6f2f703effb19a34100291fedc859a50eee6117f310a1e2af05768ca",
+    "report_sha256": "b894ff4e8ee62fb46b394ae927f176238d7849d5a3822f5502b073b4efd121de",
+    "research_kind": "doğrulama",
+    "research_area": "curiosity",
+    "id": "arastirma-ana-politika-20261209",
+    "title": "Öğrenilmiş araştırma politikası basit uyarlanan rakibi geçemedi",
+    "summary": "Yeni nesne doğruluğu öğrenilmiş %57,68, uyarlanan %58,02. Dünya başına soru 1,15 ve 0,89.",
+    "evidence": "8960 bağımsız sınav dünyası; 2240 geliştirme, 840 seçim; 108 eşli karşılaştırmada alt sınır >3 puan yok. Kaynak ve artifact SHA256, tüm ham toplamlar ve karşılaştırma sınırları yeniden hesaplandı.",
+    "limitation": "Simüle edilmiş kanallar ve hazır operatörler. Eşit maliyet üst sınırı, eşit gerçekleşen maliyet veya CPU değil; üstünlük bulunmaması eşdeğerlik kanıtı değildir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bağımsız Araştırma / Ana Lab",
+    "source": "orman-bagimsiz-arastirma.json.zip",
+    "sha256": "fe4e4f6e6f2f703effb19a34100291fedc859a50eee6117f310a1e2af05768ca",
+    "report_sha256": "b894ff4e8ee62fb46b394ae927f176238d7849d5a3822f5502b073b4efd121de",
+    "research_kind": "doğrulama",
+    "research_area": "curiosity",
+    "id": "arastirma-ana-kanal-20261209",
+    "title": "Kanal seçimi değişen ortamlara göre farklılaştı",
+    "summary": "Öğrenilmiş politika gözlem kolay ortamda 12538 gözlem, insan bilgisi değerli ortamda 5373 soru ve pasif veri ortamında 7945 bekleme seçti.",
+    "evidence": "Her kanal rejimi 1792 sınav dünyası. Öğrenilmiş politika yeni nesne yanlış oranı %4,57, kapsama %62,25; cevap verdiğinde yanlış %7,33.",
+    "limitation": "Davranış farklılaşması üstünlük veya gerçek insan sorusu üretimi kanıtı değildir. Basit uyarlanan rakip tüm beş rejimde daha yüksek yeni nesne doğruluğu aldı."
+  }
+]
