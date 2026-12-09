@@ -1,0 +1,16 @@
+{
+  "config": {
+    "development_worlds": 80,
+    "limits": "Exploratory smoke, no inferential claims. Supplied seven operators and five feature dimensions; single-feature CV is not causal identification. Policy selects one of three supplied acquisition strategies; no free-form question generation. Simulated unknown replies, not real people. Development evaluates all three arms and has additional feedback observations; equal test budgets, offline training cost separate. No actual tools or private data.",
+    "question_budget": 6,
+    "source_sha256": "a48f3984ce327cebd7170b942185621ae9f754b30a56165d0b8a77707a003385",
+    "test_worlds": 80,
+    "threshold": 0.8,
+    "worlds_per_regime": 16
+  },
+  "display_name": "Orman — Merakın Zekâsı / Smoke",
+  "elapsed_seconds": 51.6720658330014,
+  "run_count": 10,
+  "state": "complete",
+  "version": "orman-merakin-zekasi-smoke"
+}

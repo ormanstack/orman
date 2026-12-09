@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Anlamın Davranışı",
+    "source": "orman-anlamin-davranisi.json.zip",
+    "sha256": "a353f274386c32d20350abfada62cd22b5471c924ddbf7369df9bc56e9244ce3",
+    "report_sha256": "3bbdc63311b1b5226e48e7a0b5b9ff4d8f4aa974a0235243f7c579ad91542164",
+    "research_kind": "doğrulama",
+    "id": "davranis-dream-20261209",
+    "title": "Belirsizlik odaklı sorular rastgele soruları geçti",
+    "summary": "Sekiz eşit bütçeli sorudan sonra doğru tahmin %82,63; rastgele %66,92.",
+    "evidence": "32768 eşli dünya. Doğru tahmin farkı 15.7048 puan; eşzamanlı Hoeffding aralığı [13.3979, 18.0117]. Ham skor toplamları ve kaynak hashleri yeniden doğrulandı.",
+    "limitation": "Hazır yedi operatör, simüle gözlemler ve soru yanıtları; sabit entropi stratejisi, doğal soru üretimi yok. Yanlış tahmin oranı tüm girdilerde %8,36; Try aktarımı değil.",
+    "research_area": "curiosity"
+  },
+  {
+    "status": "measured",
+    "experiment": "Anlamın Davranışı",
+    "source": "orman-anlamin-davranisi.json.zip",
+    "sha256": "a353f274386c32d20350abfada62cd22b5471c924ddbf7369df9bc56e9244ce3",
+    "report_sha256": "3bbdc63311b1b5226e48e7a0b5b9ff4d8f4aa974a0235243f7c579ad91542164",
+    "research_kind": "doğrulama",
+    "id": "davranis-karisim-risk-20261209",
+    "title": "Nesne dengeli karışım daha çok çekimser kaldı",
+    "summary": "Yerel onarım %89,10 doğru ve %8,34 yanlış; karışımlı yerel onarım %73,89 doğru ve %2,32 yanlış.",
+    "evidence": "32768 dünya, aynı test yapısı; karışımlı kapsama 76.21%, cevaplar içindeki yanlış 3.04%. Ham toplamlar doğrulandı.",
+    "limitation": "Soru seçimi ve temsil birlikte değişiyor; yalnız onarımın nedensel kazancı değil. Çekimserlik başarı değildir. Simüle bağlam; Try geçidi yok.",
+    "research_area": "uncertainty"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-merakin-zekasi-smoke.json.zip",
+  "kind": "report_zip",
+  "name": "orman-merakin-zekasi-smoke.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-zekasi-smoke/report_zips/5a95a04321350d97958424a3524b58663ff20b38b3c659ddd4a7b61436f06384/part-0001.zip",
+      "sha256": "5a95a04321350d97958424a3524b58663ff20b38b3c659ddd4a7b61436f06384",
+      "size": 249041
+    }
+  ],
+  "schema": 1,
+  "sha256": "5a95a04321350d97958424a3524b58663ff20b38b3c659ddd4a7b61436f06384",
+  "size": 249041
+}

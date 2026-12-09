@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Merakın Zekâsı / Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-zekasi-smoke/packages/3478a8cc7341c961a93d3e04c51181a57844afe26bc50e74a8b557fad60f3436/part-0001.zip",
+      "sha256": "3478a8cc7341c961a93d3e04c51181a57844afe26bc50e74a8b557fad60f3436",
+      "size": 8233
+    }
+  ],
+  "schema": 1,
+  "sha256": "3478a8cc7341c961a93d3e04c51181a57844afe26bc50e74a8b557fad60f3436",
+  "size": 8233
+}
