@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Yüz Gece / İkinci Zincir",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-gece-teshis/packages/ecb60f3695159bbd00454d3668c89365d47f9579758eadbc75613d24307b634d/part-0001.zip",
+      "sha256": "ecb60f3695159bbd00454d3668c89365d47f9579758eadbc75613d24307b634d",
+      "size": 11052
+    }
+  ],
+  "schema": 1,
+  "sha256": "ecb60f3695159bbd00454d3668c89365d47f9579758eadbc75613d24307b634d",
+  "size": 11052
+}

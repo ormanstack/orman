@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-yuz-gece-teshis.json",
+  "kind": "report",
+  "name": "orman-yuz-gece-teshis.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-gece-teshis/report_zips/63581a8eb14e6f18fd3a99efdd1fa2eab9605e0f445452d733b2383d566dd921/part-0001.zip",
+      "sha256": "63581a8eb14e6f18fd3a99efdd1fa2eab9605e0f445452d733b2383d566dd921",
+      "size": 8363441
+    }
+  ],
+  "schema": 1,
+  "sha256": "456ebcde721af9f1ed0e57e0cea19b0cc89b9e4790c79073c21cf238a59370f6",
+  "size": 38894139
+}

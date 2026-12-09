@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Yüz Gece / Zincir Smoke",
+    "source": "orman-yuz-gece-smoke.json.zip",
+    "sha256": "3971c71337e1e68ce941768a1b427efb10bb70aff127af693669b73ecd34b96b",
+    "report_sha256": "f31f465b59118079deb7780a16be8cfb6312bae6ce6c34063bc8108f07b0d0bc",
+    "research_kind": "doğrulama",
+    "research_area": "learning",
+    "id": "yuz-gece-zincir-20261209",
+    "title": "Gerçek dünya ve strateji belleği ayrıştırılabildi",
+    "summary": "12 yaşam × 5 kol × 100 gece; 6.000 kol-gece. Üç meta ikizi 75. geceye kadar özdeş; göçte dünya belleği boş.",
+    "evidence": "Rapor complete, kaynak ZIP içindeki 4 hash eşleşti, 75/100. gece dünya ve meta hashleri yeniden hesaplandı, 12 ikiz izi eşleşti. Kaynak her gece gerçek JSON durumunu yeniden yüklüyor.",
+    "limitation": "Bağımsız örnek sayısı 12. Önceki tüm şampiyon mekanizmaların birebir entegrasyonu değil; sentetik, kapalı temsil, eşit CPU değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Yüz Gece / Zincir Smoke",
+    "source": "orman-yuz-gece-smoke.json.zip",
+    "sha256": "3971c71337e1e68ce941768a1b427efb10bb70aff127af693669b73ecd34b96b",
+    "report_sha256": "f31f465b59118079deb7780a16be8cfb6312bae6ce6c34063bc8108f07b0d0bc",
+    "research_kind": "doğrulama",
+    "research_area": "learning",
+    "id": "yuz-gece-negatif-aktarim-20261209",
+    "title": "İlk strateji aktarımı üstünlük göstermedi",
+    "summary": "Göç sonrası meta %68,72; sıfırlama %70,23; karıştırılmış %69,62; sabit risk %73,77.",
+    "evidence": "12 eşlenmiş yaşam; meta-sıfırlama ortalama -1,51 puan, 0/12 pozitif fark; sabit risk karşısında -5,06 puan. Ham doğruluk ve farklar yeniden hesaplandı.",
+    "limitation": "Betimsel smoke. Bağımsız yeni yapısal dünya aileleri ve güçlü eş-CPU rakipleri yok; stratejinin faydasızlığının genel kanıtı değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Yüz Gece / Zincir Smoke",
+    "source": "orman-yuz-gece-smoke.json.zip",
+    "sha256": "3971c71337e1e68ce941768a1b427efb10bb70aff127af693669b73ecd34b96b",
+    "report_sha256": "f31f465b59118079deb7780a16be8cfb6312bae6ce6c34063bc8108f07b0d0bc",
+    "research_kind": "doğrulama",
+    "research_area": "learning",
+    "id": "yuz-gece-degisim-hatasi-20261209",
+    "title": "Değişim döneminde hata birikimi",
+    "summary": "Meta ikizlerinin 51–75. gecelerde %15,55 yanlış tahmini, %84,45 doğruluğu ve %100 kapsaması var.",
+    "evidence": "12 yaşamın ilgili 300 kol-gecesinde doğru/yanlış/kapsama toplamları yeniden hesaplandı. Sabit risk yanlış tahmini %16,95.",
+    "limitation": "Aynı dönem hem drift hem istisna hem kopya yanlış iddia içeriyor; tek neden ayrıştırılmadı. Kapalı gramer bazı koşullu istisnaları temsil edemiyor."
+  }
+]

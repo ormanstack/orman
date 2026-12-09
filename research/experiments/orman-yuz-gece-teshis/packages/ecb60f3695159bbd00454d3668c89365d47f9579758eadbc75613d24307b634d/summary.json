@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-yuz-gece-teshis",
+  "label": "Orman — Yüz Gece / İkinci Zincir",
+  "report": "orman-yuz-gece-teshis.json",
+  "steps": 64,
+  "total": 3
+}
