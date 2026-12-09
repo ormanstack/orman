@@ -1,0 +1,30 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Temsilin Keşfi / Smoke",
+    "source": "orman-temsilin-kesfi-smoke.json.zip",
+    "sha256": "035b604b30f3485a20613c2533f355fb335dab7d78272c93f9b75d949d875e5e",
+    "report_sha256": "00c7024a50e92d50987223579002c687ea4b759a23004ec7997f6c0ebf375da0",
+    "research_kind": "doğrulama",
+    "id": "temsil-bilesim-smoke-20261209",
+    "research_area": "learning",
+    "title": "Genişletilmiş anlam adayları bileşik koşullarda yararlı oldu",
+    "summary": "Son turda AND %95,31, XOR %100, iç içe koşul %98,44.",
+    "evidence": "56 dünya, koşul başına 8; residual_expand son tur ham özetleri. Dört kaynak hash eşleşti.",
+    "limitation": "Hazır adaylar önceden hesaplandı, eğitim ve sınav aynı özellik birleşimlerini paylaşıyor; eşit işlem bütçesi yok, serbest sentez veya aktarım kanıtı değil."
+  },
+  {
+    "status": "measured",
+    "experiment": "Temsilin Keşfi / Smoke",
+    "source": "orman-temsilin-kesfi-smoke.json.zip",
+    "sha256": "035b604b30f3485a20613c2533f355fb335dab7d78272c93f9b75d949d875e5e",
+    "report_sha256": "00c7024a50e92d50987223579002c687ea4b759a23004ec7997f6c0ebf375da0",
+    "research_kind": "doğrulama",
+    "id": "temsil-gurultu-smoke-20261209",
+    "research_area": "verification",
+    "title": "Gürültü genişletilmiş adaylarla sahte temsil üretebiliyor",
+    "summary": "Gürültü koşulunda 8 dünyadan 3 tanesinde gereksiz bileşik aday kabul edildi.",
+    "evidence": "residual_expand accepted_composition_rate=0,375; %30 bağımsız ikili etiket çevirme; 8 özellik birleşimi iki nesne grubunda da var.",
+    "limitation": "Küçük betimsel smoke; yeni bağımsız birleşimler ve yapı/gürültü ayrımıyla yeniden sınanmalı."
+  }
+]

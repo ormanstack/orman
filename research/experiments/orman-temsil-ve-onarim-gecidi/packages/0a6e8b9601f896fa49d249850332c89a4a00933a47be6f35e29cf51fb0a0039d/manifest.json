@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Temsil ve Onarım Geçidi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-temsil-ve-onarim-gecidi/packages/0a6e8b9601f896fa49d249850332c89a4a00933a47be6f35e29cf51fb0a0039d/part-0001.zip",
+      "sha256": "0a6e8b9601f896fa49d249850332c89a4a00933a47be6f35e29cf51fb0a0039d",
+      "size": 14630
+    }
+  ],
+  "schema": 1,
+  "sha256": "0a6e8b9601f896fa49d249850332c89a4a00933a47be6f35e29cf51fb0a0039d",
+  "size": 14630
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-temsil-ve-onarim-gecidi.json.zip",
+  "kind": "report_zip",
+  "name": "orman-temsil-ve-onarim-gecidi.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-temsil-ve-onarim-gecidi/report_zips/ae45687e53797fd710b6bd9d2c3cb64d2bf4322cec6b01209e8cf55f7268fb51/part-0001.zip",
+      "sha256": "ae45687e53797fd710b6bd9d2c3cb64d2bf4322cec6b01209e8cf55f7268fb51",
+      "size": 659985
+    }
+  ],
+  "schema": 1,
+  "sha256": "ae45687e53797fd710b6bd9d2c3cb64d2bf4322cec6b01209e8cf55f7268fb51",
+  "size": 659985
+}

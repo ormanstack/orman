@@ -1,0 +1,180 @@
+{
+  "config": {
+    "arms": [
+      "base",
+      "expanded",
+      "gated"
+    ],
+    "dev_only": false,
+    "regimes": [
+      "global",
+      "single",
+      "and",
+      "xor",
+      "nested",
+      "noise",
+      "outside"
+    ],
+    "repair_arms": [
+      "fixed_risk",
+      "dual_risk",
+      "event_risk"
+    ],
+    "repair_lives": 16,
+    "source_sha256": {
+      "discoveries.json": "bd966ddb3a4fefff77ce30f3c8027cdce2769201c3a63e8a0df938ed305d8be2",
+      "lab.json": "062d3f1835ad5ce822c622bd10e0037c72c9cdc3b4141067713615147a3f85e0",
+      "repair.py": "eea3330ca983e1da25419af39b9b6c87fc4c896c635d3005fcc5323240af5bb4",
+      "research.json": "4a20fd789a0983ea3078c733d7e5835907828cdf96ecbe819ecbc4ef5f16b50e",
+      "run.py": "47e35c0023077064293bbda4410250e12006dfce5449dbbb30ce6c4c7a54bdf2"
+    },
+    "worlds": 112
+  },
+  "display_name": "Orman — Temsil ve Onarım Geçidi",
+  "elapsed_seconds": 73.49463595898123,
+  "run_count": 3,
+  "state": "complete",
+  "summary": {
+    "and": {
+      "base": {
+        "accuracy": 0.8046875,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      },
+      "expanded": {
+        "accuracy": 1.0,
+        "composition_rate": 1.0,
+        "n": 16,
+        "work": 3389440
+      },
+      "gated": {
+        "accuracy": 0.9140625,
+        "composition_rate": 0.5,
+        "n": 16,
+        "work": 1759744
+      }
+    },
+    "global": {
+      "base": {
+        "accuracy": 1.0,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      },
+      "expanded": {
+        "accuracy": 1.0,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 3341824
+      },
+      "gated": {
+        "accuracy": 1.0,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      }
+    },
+    "nested": {
+      "base": {
+        "accuracy": 0.8828125,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      },
+      "expanded": {
+        "accuracy": 0.93359375,
+        "composition_rate": 0.75,
+        "n": 16,
+        "work": 3486208
+      },
+      "gated": {
+        "accuracy": 0.890625,
+        "composition_rate": 0.125,
+        "n": 16,
+        "work": 1612288
+      }
+    },
+    "noise": {
+      "base": {
+        "accuracy": 0.9765625,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      },
+      "expanded": {
+        "accuracy": 0.91015625,
+        "composition_rate": 0.5625,
+        "n": 16,
+        "work": 3415552
+      },
+      "gated": {
+        "accuracy": 0.9765625,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      }
+    },
+    "outside": {
+      "base": {
+        "accuracy": 0.56640625,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      },
+      "expanded": {
+        "accuracy": 0.46875,
+        "composition_rate": 1.0,
+        "n": 16,
+        "work": 3533824
+      },
+      "gated": {
+        "accuracy": 0.50390625,
+        "composition_rate": 0.1875,
+        "n": 16,
+        "work": 3533824
+      }
+    },
+    "single": {
+      "base": {
+        "accuracy": 1.0,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      },
+      "expanded": {
+        "accuracy": 1.0,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 3446272
+      },
+      "gated": {
+        "accuracy": 1.0,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      }
+    },
+    "xor": {
+      "base": {
+        "accuracy": 0.55078125,
+        "composition_rate": 0.0,
+        "n": 16,
+        "work": 134656
+      },
+      "expanded": {
+        "accuracy": 1.0,
+        "composition_rate": 1.0,
+        "n": 16,
+        "work": 3550720
+      },
+      "gated": {
+        "accuracy": 1.0,
+        "composition_rate": 1.0,
+        "n": 16,
+        "work": 3550720
+      }
+    }
+  },
+  "version": "orman-temsil-ve-onarim-gecidi"
+}

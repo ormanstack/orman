@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-temsil-ve-onarim-gecidi",
+  "label": "Orman — Temsil ve Onarım Geçidi",
+  "report": "orman-temsil-ve-onarim-gecidi.json",
+  "steps": 112,
+  "total": 3
+}
