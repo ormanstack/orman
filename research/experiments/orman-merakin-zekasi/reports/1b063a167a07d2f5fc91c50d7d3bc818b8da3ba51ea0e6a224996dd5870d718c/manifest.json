@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-merakin-zekasi.json",
+  "kind": "report",
+  "name": "orman-merakin-zekasi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-zekasi/report_zips/6aa46a8939273765e34af9d0bc576ce078d29dcb24c26f1e432746fff4f83872/part-0001.bin",
+      "sha256": "e7a1289c283003698c832a7c5fb8a99c4d3359c4a25ecb5ac64226c9a9a7a3e2",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-merakin-zekasi/report_zips/6aa46a8939273765e34af9d0bc576ce078d29dcb24c26f1e432746fff4f83872/part-0002.bin",
+      "sha256": "15aab80f265fdceb6e624cfd989630f7cc24492f1a0fa495c7e9e980ec6e81da",
+      "size": 4648422
+    }
+  ],
+  "schema": 1,
+  "sha256": "1b063a167a07d2f5fc91c50d7d3bc818b8da3ba51ea0e6a224996dd5870d718c",
+  "size": 53688554
+}

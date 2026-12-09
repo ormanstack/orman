@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Merakın Zekâsı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merakin-zekasi/packages/b9ea43b2b28348ee5d21018764e04a07a21193954aa691bf8bc82f0b0f9aceef/part-0001.zip",
+      "sha256": "b9ea43b2b28348ee5d21018764e04a07a21193954aa691bf8bc82f0b0f9aceef",
+      "size": 16286
+    }
+  ],
+  "schema": 1,
+  "sha256": "b9ea43b2b28348ee5d21018764e04a07a21193954aa691bf8bc82f0b0f9aceef",
+  "size": 16286
+}

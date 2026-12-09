@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-merakin-zekasi",
+  "label": "Orman — Merakın Zekâsı",
+  "report": "orman-merakin-zekasi.json",
+  "steps": 1024,
+  "total": 15
+}
