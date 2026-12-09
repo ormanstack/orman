@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-yuz-gece-smoke",
+  "label": "Orman — Yüz Gece / Zincir Smoke",
+  "entrypoint": "run.py",
+  "report": "orman-yuz-gece-smoke.json",
+  "steps": 12,
+  "total": 2
+}

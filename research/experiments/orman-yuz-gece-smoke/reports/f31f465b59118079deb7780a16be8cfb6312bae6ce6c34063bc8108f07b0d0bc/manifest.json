@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-yuz-gece-smoke.json",
+  "kind": "report",
+  "name": "orman-yuz-gece-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-gece-smoke/report_zips/3971c71337e1e68ce941768a1b427efb10bb70aff127af693669b73ecd34b96b/part-0001.zip",
+      "sha256": "3971c71337e1e68ce941768a1b427efb10bb70aff127af693669b73ecd34b96b",
+      "size": 854990
+    }
+  ],
+  "schema": 1,
+  "sha256": "f31f465b59118079deb7780a16be8cfb6312bae6ce6c34063bc8108f07b0d0bc",
+  "size": 3873314
+}

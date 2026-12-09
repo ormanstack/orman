@@ -1,0 +1,44 @@
+[
+  {
+    "status": "measured",
+    "experiment": "Bilginin Dayanıklılığı / Ana Lab",
+    "source": "orman-bilginin-dayanikliligi.json.zip",
+    "sha256": "42dfbcf84fc904a5e75bb58c361576614f607ecf2cbaac7b4f234eada228e14e",
+    "report_sha256": "8ab48cf1346cf919e974315013633acc92e6b11247a940aa905502018be2bb57",
+    "research_kind": "doğrulama",
+    "research_area": "verification",
+    "id": "dayaniklilik-ana-hedefli-20261209",
+    "title": "Hedefli gözlem pasif karantinayı geçti",
+    "summary": "Tekil istisna doğruluğu %6,02 → %75,81; yeni bağlam %73,58 → %95,85. Tekil istisna koşulunda değişmeyen eski kurallar %0 gözlenen hata.",
+    "evidence": "1024 bağımsız dünya/koşul; eşit 5 taze gözlem/tur. 152 eşzamanlı Hoeffding karşılaştırmasında hedefli-pasif istisna farkı +69,79 puan, yeni bağlam +24,54 puan; ikisi de alt sınır >3 puan. Ham toplamlar ve tüm kaynak hashleri yeniden hesaplandı.",
+    "limitation": "Kapalı yapı grameri, elle belirlenen terfi eşiği; eşit gözlem, eşit CPU değil. %0 gözlenen hata garanti değildir."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Dayanıklılığı / Ana Lab",
+    "source": "orman-bilginin-dayanikliligi.json.zip",
+    "sha256": "42dfbcf84fc904a5e75bb58c361576614f607ecf2cbaac7b4f234eada228e14e",
+    "report_sha256": "8ab48cf1346cf919e974315013633acc92e6b11247a940aa905502018be2bb57",
+    "research_kind": "doğrulama",
+    "research_area": "verification",
+    "id": "dayaniklilik-ana-yankisiniri-20261209",
+    "title": "Yeni kaynak kopyalarını sınırlamak istisnaları kurtardı",
+    "summary": "Yeni kaynak yankısı + gerçek istisna koşulunda hedefli birikimli yöntem %1,56, bilinmeyen kaynak grubu ağırlık sınırı eklenince %66,36 değişmiş kural doğruluğu; eski bilgi hata oranı %0,03.",
+    "evidence": "1024 dünya; eşlenmiş fark +64,79 puan, eşzamanlı alt sınır >3 puan. Kaynaklar ortak item kimliği üzerinden gruplandı.",
+    "limitation": "Ortak köken bilgisi kayıt kimliğinde mevcut; bağımsız sitelerden kopya ilişkisinin keşfi sınanmadı."
+  },
+  {
+    "status": "measured",
+    "experiment": "Bilginin Dayanıklılığı / Ana Lab",
+    "source": "orman-bilginin-dayanikliligi.json.zip",
+    "sha256": "42dfbcf84fc904a5e75bb58c361576614f607ecf2cbaac7b4f234eada228e14e",
+    "report_sha256": "8ab48cf1346cf919e974315013633acc92e6b11247a940aa905502018be2bb57",
+    "research_kind": "doğrulama",
+    "research_area": "verification",
+    "id": "dayaniklilik-ana-birikim-20261209",
+    "title": "Turlar arası doğrulama birikimi ek üstünlük göstermedi",
+    "summary": "Hedefli aynı-tur ve hedefli birikimli doğrulama tekil istisnada %75,81; yeni bağlamda %95,85 ve %95,86.",
+    "evidence": "Her koşulda 1024 dünya, karşılaştırmaların hiçbirinde birikimli hedefli yöntemin hedefli aynı-tur yönteme karşı önceden belirlenmiş +3 puan üstünlük eşiği desteklenmedi.",
+    "limitation": "Eşdeğerlik kanıtı değildir. Birikim yalnızca aday ve mevcut kural kimliği değişmediğinde sürüyor."
+  }
+]

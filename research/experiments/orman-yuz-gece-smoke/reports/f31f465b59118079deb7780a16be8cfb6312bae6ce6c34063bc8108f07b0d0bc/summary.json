@@ -1,0 +1,388 @@
+{
+  "config": {
+    "arms": [
+      "fixed_entropy",
+      "fixed_risk",
+      "meta_transfer",
+      "meta_reset",
+      "meta_shuffled"
+    ],
+    "dev_only": false,
+    "limits": "Integration smoke: new compact learner inspired by prior experiments, not identical prior champion; supplied grammar incl XOR/neighbor, no open synthesis or actual source discovery, equal daily data/maximum queries not equal CPU; fresh independent feedback noisy; no wake-only comparison, no causal or Turkish claim.",
+    "lives": 12,
+    "nights": 100,
+    "source_sha256": {
+      "discoveries.json": "e1fb02b01c69f96629ccf991891c0578f8db34d224a7df43f48a60bbb232cb97",
+      "lab.json": "c1b9aa7e91416ee16ab68d1ad11dbac09656651c4003797a0fa28dabc96d5959",
+      "research.json": "3f8748ca20a9b9c046abfb27e101e848df7c1fbf478f5c49cf83aa001f2134a2",
+      "run.py": "26c3047377636749975e4d15d133f8e26b44c4f216510c0c6125013b435d5a61"
+    }
+  },
+  "display_name": "Orman — Yüz Gece / Zincir Smoke",
+  "elapsed_seconds": 92.38988512498327,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "fixed_entropy": {
+      "phase1": {
+        "accuracy": 0.7173327664399093,
+        "coverage": 0.7301587301587301,
+        "observations_per_night": 2.0,
+        "ops": 9265440,
+        "questions_per_night": 2.0633333333333335,
+        "strategy_counts": {
+          "entropy": 300,
+          "novel": 0,
+          "risk": 0
+        },
+        "unknown": 127,
+        "wrong": 0.012825963718820861
+      },
+      "phase2": {
+        "accuracy": 0.9247685185185185,
+        "coverage": 0.96,
+        "observations_per_night": 2.0,
+        "ops": 31282080,
+        "questions_per_night": 2.1266666666666665,
+        "strategy_counts": {
+          "entropy": 300,
+          "novel": 0,
+          "risk": 0
+        },
+        "unknown": 284,
+        "wrong": 0.03523148148148148
+      },
+      "phase3": {
+        "accuracy": 0.754537037037037,
+        "coverage": 0.9833333333333333,
+        "observations_per_night": 2.0,
+        "ops": 60778400,
+        "questions_per_night": 2.8333333333333335,
+        "strategy_counts": {
+          "entropy": 300,
+          "novel": 0,
+          "risk": 0
+        },
+        "unknown": 161,
+        "wrong": 0.2287962962962963
+      },
+      "transfer": {
+        "accuracy": 0.5316220238095238,
+        "coverage": 0.5459183673469388,
+        "observations_per_night": 2.0,
+        "ops": 9171680,
+        "questions_per_night": 2.71,
+        "strategy_counts": {
+          "entropy": 300,
+          "novel": 0,
+          "risk": 0
+        },
+        "unknown": 226,
+        "wrong": 0.014296343537414966
+      },
+      "transfer_first10": {
+        "accuracy": 0.3815104166666667,
+        "coverage": 0.390625,
+        "observations_per_night": 2.0,
+        "ops": 1866080,
+        "questions_per_night": 2.4833333333333334,
+        "strategy_counts": {
+          "entropy": 120,
+          "novel": 0,
+          "risk": 0
+        },
+        "unknown": 92,
+        "wrong": 0.009114583333333334
+      }
+    },
+    "fixed_risk": {
+      "phase1": {
+        "accuracy": 0.8305697278911565,
+        "coverage": 0.8344671201814059,
+        "observations_per_night": 2.0,
+        "ops": 9378560,
+        "questions_per_night": 2.0433333333333334,
+        "strategy_counts": {
+          "entropy": 0,
+          "novel": 0,
+          "risk": 300
+        },
+        "unknown": 125,
+        "wrong": 0.003897392290249433
+      },
+      "phase2": {
+        "accuracy": 0.973912037037037,
+        "coverage": 1.0,
+        "observations_per_night": 2.0,
+        "ops": 31657600,
+        "questions_per_night": 2.0733333333333333,
+        "strategy_counts": {
+          "entropy": 0,
+          "novel": 0,
+          "risk": 300
+        },
+        "unknown": 274,
+        "wrong": 0.026087962962962962
+      },
+      "phase3": {
+        "accuracy": 0.8305324074074074,
+        "coverage": 1.0,
+        "observations_per_night": 2.0,
+        "ops": 65372000,
+        "questions_per_night": 2.8433333333333333,
+        "strategy_counts": {
+          "entropy": 0,
+          "novel": 0,
+          "risk": 300
+        },
+        "unknown": 171,
+        "wrong": 0.1694675925925926
+      },
+      "transfer": {
+        "accuracy": 0.7377232142857143,
+        "coverage": 0.752125850340136,
+        "observations_per_night": 2.0,
+        "ops": 9335840,
+        "questions_per_night": 2.703333333333333,
+        "strategy_counts": {
+          "entropy": 0,
+          "novel": 0,
+          "risk": 300
+        },
+        "unknown": 215,
+        "wrong": 0.014402636054421769
+      },
+      "transfer_first10": {
+        "accuracy": 0.5786675347222222,
+        "coverage": 0.6006944444444444,
+        "observations_per_night": 2.0,
+        "ops": 1946560,
+        "questions_per_night": 2.533333333333333,
+        "strategy_counts": {
+          "entropy": 0,
+          "novel": 0,
+          "risk": 120
+        },
+        "unknown": 87,
+        "wrong": 0.022026909722222224
+      }
+    },
+    "meta_reset": {
+      "phase1": {
+        "accuracy": 0.824015022675737,
+        "coverage": 0.8293650793650794,
+        "observations_per_night": 2.0,
+        "ops": 9311360,
+        "questions_per_night": 2.0433333333333334,
+        "strategy_counts": {
+          "entropy": 20,
+          "novel": 14,
+          "risk": 266
+        },
+        "unknown": 132,
+        "wrong": 0.005350056689342403
+      },
+      "phase2": {
+        "accuracy": 0.9746759259259259,
+        "coverage": 1.0,
+        "observations_per_night": 2.0,
+        "ops": 30662080,
+        "questions_per_night": 1.8966666666666667,
+        "strategy_counts": {
+          "entropy": 18,
+          "novel": 19,
+          "risk": 263
+        },
+        "unknown": 248,
+        "wrong": 0.025324074074074075
+      },
+      "phase3": {
+        "accuracy": 0.8444907407407407,
+        "coverage": 1.0,
+        "observations_per_night": 2.0,
+        "ops": 63648000,
+        "questions_per_night": 2.8966666666666665,
+        "strategy_counts": {
+          "entropy": 21,
+          "novel": 10,
+          "risk": 269
+        },
+        "unknown": 168,
+        "wrong": 0.15550925925925926
+      },
+      "transfer": {
+        "accuracy": 0.7023012329931972,
+        "coverage": 0.717687074829932,
+        "observations_per_night": 2.0,
+        "ops": 9320000,
+        "questions_per_night": 2.7133333333333334,
+        "strategy_counts": {
+          "entropy": 25,
+          "novel": 53,
+          "risk": 222
+        },
+        "unknown": 217,
+        "wrong": 0.015385841836734694
+      },
+      "transfer_first10": {
+        "accuracy": 0.505859375,
+        "coverage": 0.5225694444444444,
+        "observations_per_night": 2.0,
+        "ops": 1943200,
+        "questions_per_night": 2.5,
+        "strategy_counts": {
+          "entropy": 8,
+          "novel": 16,
+          "risk": 96
+        },
+        "unknown": 79,
+        "wrong": 0.016710069444444444
+      }
+    },
+    "meta_shuffled": {
+      "phase1": {
+        "accuracy": 0.824015022675737,
+        "coverage": 0.8293650793650794,
+        "observations_per_night": 2.0,
+        "ops": 9311360,
+        "questions_per_night": 2.0433333333333334,
+        "strategy_counts": {
+          "entropy": 20,
+          "novel": 14,
+          "risk": 266
+        },
+        "unknown": 132,
+        "wrong": 0.005350056689342403
+      },
+      "phase2": {
+        "accuracy": 0.9746759259259259,
+        "coverage": 1.0,
+        "observations_per_night": 2.0,
+        "ops": 30662080,
+        "questions_per_night": 1.8966666666666667,
+        "strategy_counts": {
+          "entropy": 18,
+          "novel": 19,
+          "risk": 263
+        },
+        "unknown": 248,
+        "wrong": 0.025324074074074075
+      },
+      "phase3": {
+        "accuracy": 0.8444907407407407,
+        "coverage": 1.0,
+        "observations_per_night": 2.0,
+        "ops": 63648000,
+        "questions_per_night": 2.8966666666666665,
+        "strategy_counts": {
+          "entropy": 21,
+          "novel": 10,
+          "risk": 269
+        },
+        "unknown": 168,
+        "wrong": 0.15550925925925926
+      },
+      "transfer": {
+        "accuracy": 0.6961894132653061,
+        "coverage": 0.7113095238095238,
+        "observations_per_night": 2.0,
+        "ops": 9423040,
+        "questions_per_night": 2.73,
+        "strategy_counts": {
+          "entropy": 16,
+          "novel": 19,
+          "risk": 265
+        },
+        "unknown": 213,
+        "wrong": 0.015120110544217687
+      },
+      "transfer_first10": {
+        "accuracy": 0.4890407986111111,
+        "coverage": 0.5069444444444444,
+        "observations_per_night": 2.0,
+        "ops": 1954080,
+        "questions_per_night": 2.5416666666666665,
+        "strategy_counts": {
+          "entropy": 7,
+          "novel": 11,
+          "risk": 102
+        },
+        "unknown": 78,
+        "wrong": 0.017903645833333332
+      }
+    },
+    "meta_transfer": {
+      "phase1": {
+        "accuracy": 0.824015022675737,
+        "coverage": 0.8293650793650794,
+        "observations_per_night": 2.0,
+        "ops": 9311360,
+        "questions_per_night": 2.0433333333333334,
+        "strategy_counts": {
+          "entropy": 20,
+          "novel": 14,
+          "risk": 266
+        },
+        "unknown": 132,
+        "wrong": 0.005350056689342403
+      },
+      "phase2": {
+        "accuracy": 0.9746759259259259,
+        "coverage": 1.0,
+        "observations_per_night": 2.0,
+        "ops": 30662080,
+        "questions_per_night": 1.8966666666666667,
+        "strategy_counts": {
+          "entropy": 18,
+          "novel": 19,
+          "risk": 263
+        },
+        "unknown": 248,
+        "wrong": 0.025324074074074075
+      },
+      "phase3": {
+        "accuracy": 0.8444907407407407,
+        "coverage": 1.0,
+        "observations_per_night": 2.0,
+        "ops": 63648000,
+        "questions_per_night": 2.8966666666666665,
+        "strategy_counts": {
+          "entropy": 21,
+          "novel": 10,
+          "risk": 269
+        },
+        "unknown": 168,
+        "wrong": 0.15550925925925926
+      },
+      "transfer": {
+        "accuracy": 0.6871545493197279,
+        "coverage": 0.7002551020408163,
+        "observations_per_night": 2.0,
+        "ops": 9329440,
+        "questions_per_night": 2.7666666666666666,
+        "strategy_counts": {
+          "entropy": 32,
+          "novel": 35,
+          "risk": 233
+        },
+        "unknown": 240,
+        "wrong": 0.013100552721088435
+      },
+      "transfer_first10": {
+        "accuracy": 0.4896918402777778,
+        "coverage": 0.5052083333333334,
+        "observations_per_night": 2.0,
+        "ops": 1920320,
+        "questions_per_night": 2.6,
+        "strategy_counts": {
+          "entropy": 17,
+          "novel": 17,
+          "risk": 86
+        },
+        "unknown": 97,
+        "wrong": 0.015516493055555556
+      }
+    }
+  },
+  "version": "orman-yuz-gece-smoke"
+}

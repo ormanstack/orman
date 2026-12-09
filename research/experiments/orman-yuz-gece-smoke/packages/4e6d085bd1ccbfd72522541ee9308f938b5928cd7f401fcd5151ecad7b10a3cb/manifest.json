@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Yüz Gece / Zincir Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-gece-smoke/packages/4e6d085bd1ccbfd72522541ee9308f938b5928cd7f401fcd5151ecad7b10a3cb/part-0001.zip",
+      "sha256": "4e6d085bd1ccbfd72522541ee9308f938b5928cd7f401fcd5151ecad7b10a3cb",
+      "size": 9039
+    }
+  ],
+  "schema": 1,
+  "sha256": "4e6d085bd1ccbfd72522541ee9308f938b5928cd7f401fcd5151ecad7b10a3cb",
+  "size": 9039
+}
