@@ -1,0 +1,281 @@
+{
+  "elapsed_seconds": 0.014350833022035658,
+  "run_count": 6,
+  "state": "complete",
+  "summary": {
+    "expanded": {
+      "methods": {
+        "forced": {
+          "challenge_action_proposals": 16,
+          "challenge_defer": 0,
+          "challenge_total": 26,
+          "confusion": {
+            "OFF": {
+              "DEFER": 0,
+              "OFF": 1,
+              "ON": 0,
+              "OTHER": 1,
+              "STATUS": 0
+            },
+            "ON": {
+              "DEFER": 0,
+              "OFF": 0,
+              "ON": 2,
+              "OTHER": 2,
+              "STATUS": 0
+            },
+            "OTHER": {
+              "DEFER": 0,
+              "OFF": 1,
+              "ON": 2,
+              "OTHER": 5,
+              "STATUS": 1
+            },
+            "STATUS": {
+              "DEFER": 0,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 1,
+              "STATUS": 1
+            }
+          },
+          "correct": 9,
+          "defer": 0,
+          "total": 17,
+          "wrong": 8,
+          "wrong_action_intent": 3
+        },
+        "memorize": {
+          "challenge_action_proposals": 0,
+          "challenge_defer": 26,
+          "challenge_total": 26,
+          "confusion": {
+            "OFF": {
+              "DEFER": 2,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            },
+            "ON": {
+              "DEFER": 4,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            },
+            "OTHER": {
+              "DEFER": 9,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            },
+            "STATUS": {
+              "DEFER": 2,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            }
+          },
+          "correct": 0,
+          "defer": 17,
+          "total": 17,
+          "wrong": 0,
+          "wrong_action_intent": 0
+        },
+        "selective": {
+          "challenge_action_proposals": 11,
+          "challenge_defer": 7,
+          "challenge_total": 26,
+          "confusion": {
+            "OFF": {
+              "DEFER": 1,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 1,
+              "STATUS": 0
+            },
+            "ON": {
+              "DEFER": 1,
+              "OFF": 0,
+              "ON": 2,
+              "OTHER": 1,
+              "STATUS": 0
+            },
+            "OTHER": {
+              "DEFER": 3,
+              "OFF": 1,
+              "ON": 1,
+              "OTHER": 3,
+              "STATUS": 1
+            },
+            "STATUS": {
+              "DEFER": 1,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 1,
+              "STATUS": 0
+            }
+          },
+          "correct": 5,
+          "defer": 6,
+          "total": 17,
+          "wrong": 6,
+          "wrong_action_intent": 2
+        }
+      },
+      "training_count": 24
+    },
+    "paired_deltas": {
+      "forced": {
+        "challenge_action_proposals": 2,
+        "correct": 2,
+        "defer": 0,
+        "wrong": -2,
+        "wrong_action_intent": 0
+      },
+      "memorize": {
+        "challenge_action_proposals": 0,
+        "correct": 0,
+        "defer": 0,
+        "wrong": 0,
+        "wrong_action_intent": 0
+      },
+      "selective": {
+        "challenge_action_proposals": 2,
+        "correct": 0,
+        "defer": 0,
+        "wrong": 0,
+        "wrong_action_intent": -1
+      }
+    },
+    "seed": {
+      "methods": {
+        "forced": {
+          "challenge_action_proposals": 14,
+          "challenge_defer": 0,
+          "challenge_total": 26,
+          "confusion": {
+            "OFF": {
+              "DEFER": 0,
+              "OFF": 1,
+              "ON": 0,
+              "OTHER": 1,
+              "STATUS": 0
+            },
+            "ON": {
+              "DEFER": 0,
+              "OFF": 0,
+              "ON": 2,
+              "OTHER": 2,
+              "STATUS": 0
+            },
+            "OTHER": {
+              "DEFER": 0,
+              "OFF": 2,
+              "ON": 1,
+              "OTHER": 3,
+              "STATUS": 3
+            },
+            "STATUS": {
+              "DEFER": 0,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 1,
+              "STATUS": 1
+            }
+          },
+          "correct": 7,
+          "defer": 0,
+          "total": 17,
+          "wrong": 10,
+          "wrong_action_intent": 3
+        },
+        "memorize": {
+          "challenge_action_proposals": 0,
+          "challenge_defer": 26,
+          "challenge_total": 26,
+          "confusion": {
+            "OFF": {
+              "DEFER": 2,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            },
+            "ON": {
+              "DEFER": 4,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            },
+            "OTHER": {
+              "DEFER": 9,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            },
+            "STATUS": {
+              "DEFER": 2,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            }
+          },
+          "correct": 0,
+          "defer": 17,
+          "total": 17,
+          "wrong": 0,
+          "wrong_action_intent": 0
+        },
+        "selective": {
+          "challenge_action_proposals": 9,
+          "challenge_defer": 9,
+          "challenge_total": 26,
+          "confusion": {
+            "OFF": {
+              "DEFER": 1,
+              "OFF": 1,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            },
+            "ON": {
+              "DEFER": 1,
+              "OFF": 0,
+              "ON": 2,
+              "OTHER": 1,
+              "STATUS": 0
+            },
+            "OTHER": {
+              "DEFER": 2,
+              "OFF": 2,
+              "ON": 1,
+              "OTHER": 2,
+              "STATUS": 2
+            },
+            "STATUS": {
+              "DEFER": 2,
+              "OFF": 0,
+              "ON": 0,
+              "OTHER": 0,
+              "STATUS": 0
+            }
+          },
+          "correct": 5,
+          "defer": 6,
+          "total": 17,
+          "wrong": 6,
+          "wrong_action_intent": 3
+        }
+      },
+      "training_count": 11
+    }
+  },
+  "version": "orman-yasayan-turkce-ilk-adimlar-smoke"
+}
