@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Frenleri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-frenleri/packages/f19a151f8a7581e5d5c085762686eb40a9573841d6993b7d686457f0d23da340/part-0001.zip",
+      "sha256": "f19a151f8a7581e5d5c085762686eb40a9573841d6993b7d686457f0d23da340",
+      "size": 103969
+    }
+  ],
+  "schema": 1,
+  "sha256": "f19a151f8a7581e5d5c085762686eb40a9573841d6993b7d686457f0d23da340",
+  "size": 103969
+}

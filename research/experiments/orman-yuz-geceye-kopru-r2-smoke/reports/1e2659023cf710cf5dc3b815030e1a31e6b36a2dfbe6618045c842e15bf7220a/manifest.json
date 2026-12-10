@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-yuz-geceye-kopru-r2-smoke.json",
+  "kind": "report",
+  "name": "orman-yuz-geceye-kopru-r2-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-geceye-kopru-r2-smoke/report_zips/34225da2b666433e9a190c820b221ea54b2c382650b9f3402b859fe30e5972aa/part-0001.zip",
+      "sha256": "34225da2b666433e9a190c820b221ea54b2c382650b9f3402b859fe30e5972aa",
+      "size": 386856
+    }
+  ],
+  "schema": 1,
+  "sha256": "1e2659023cf710cf5dc3b815030e1a31e6b36a2dfbe6618045c842e15bf7220a",
+  "size": 9380956
+}

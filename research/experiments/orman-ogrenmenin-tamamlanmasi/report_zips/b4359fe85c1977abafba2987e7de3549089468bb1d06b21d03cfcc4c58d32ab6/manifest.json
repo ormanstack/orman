@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-ogrenmenin-tamamlanmasi.json.zip",
+  "kind": "report_zip",
+  "name": "orman-ogrenmenin-tamamlanmasi.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-tamamlanmasi/report_zips/b4359fe85c1977abafba2987e7de3549089468bb1d06b21d03cfcc4c58d32ab6/part-0001.zip",
+      "sha256": "b4359fe85c1977abafba2987e7de3549089468bb1d06b21d03cfcc4c58d32ab6",
+      "size": 163933
+    }
+  ],
+  "schema": 1,
+  "sha256": "b4359fe85c1977abafba2987e7de3549089468bb1d06b21d03cfcc4c58d32ab6",
+  "size": 163933
+}

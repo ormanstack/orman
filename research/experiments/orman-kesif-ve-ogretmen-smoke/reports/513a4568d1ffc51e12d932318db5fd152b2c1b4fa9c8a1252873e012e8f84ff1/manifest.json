@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-kesif-ve-ogretmen-smoke.json",
+  "kind": "report",
+  "name": "orman-kesif-ve-ogretmen-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kesif-ve-ogretmen-smoke/report_zips/3264adc962539d9dc38a5a6ac2ca4e4b173be7dfc9e2665a9a0ce34b53cdb92c/part-0001.zip",
+      "sha256": "3264adc962539d9dc38a5a6ac2ca4e4b173be7dfc9e2665a9a0ce34b53cdb92c",
+      "size": 1258136
+    }
+  ],
+  "schema": 1,
+  "sha256": "513a4568d1ffc51e12d932318db5fd152b2c1b4fa9c8a1252873e012e8f84ff1",
+  "size": 8947546
+}

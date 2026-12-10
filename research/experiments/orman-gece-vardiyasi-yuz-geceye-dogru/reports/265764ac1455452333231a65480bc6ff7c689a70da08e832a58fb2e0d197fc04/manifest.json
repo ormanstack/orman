@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-gece-vardiyasi-yuz-geceye-dogru.json",
+  "kind": "report",
+  "name": "orman-gece-vardiyasi-yuz-geceye-dogru.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-yuz-geceye-dogru/report_zips/e807a3cce33b57e88ebb792e17b11f5e2e86d847375d514c6aec68fd894d9323/part-0001.bin",
+      "sha256": "ad5fdff0ba405e0b500c1a4e41480237cef947e237c0e94ebe324a0f38d9ce20",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-yuz-geceye-dogru/report_zips/e807a3cce33b57e88ebb792e17b11f5e2e86d847375d514c6aec68fd894d9323/part-0002.bin",
+      "sha256": "2554feb62f1700e6171628a8a3ddbabbfb52ed96d7e792930d506c32d3e13875",
+      "size": 3313055
+    }
+  ],
+  "schema": 1,
+  "sha256": "265764ac1455452333231a65480bc6ff7c689a70da08e832a58fb2e0d197fc04",
+  "size": 253186181
+}

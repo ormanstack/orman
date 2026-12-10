@@ -1,0 +1,102 @@
+"""Paired 2x2 transition and coverage diagnostic. Gold and exam confined to scoring."""
+import argparse,json,hashlib,time,tempfile,traceback
+from pathlib import Path
+import numpy as np
+import r3_reference as ref
+import class_variant as cv
+import brake_variant as bv
+import brake_execution as bx
+import equivalence as eq
+ID='orman-istisnanin-pesinde'; ARMS={'control':(False,False),'shield':(True,False),'hunter':(False,True),'combined':(True,True)};N=26;SPAN=6
+
+def write(p,d):ref.jwrite(Path(p),d)
+
+def evaluate(s,truth,base,exam,previous,flags,drift,night):
+ p,o,raw=bx.predict(s,True,flags[0]);ix=np.asarray(exam);target=ref.drift_target(base) if drift and night>=11 else base
+ good=o&(p==truth);bad=o&(p!=truth);normal=truth==target;root=s['root'];root_ok=root is not None and np.array_equal(ref.CMAT[root],target)
+ lag=np.zeros(96,bool);mis=np.zeros(96,bool);exc=np.zeros(96,bool)
+ if root is not None:
+  if drift and night>=11 and np.array_equal(ref.CMAT[root],base):lag=bad.copy()
+  elif not root_ok:mis=bad.copy()
+  else:exc=bad&~normal
+ other=bad&~(lag|mis|exc)
+ patch=np.zeros(96,bool)
+ for c in s['patches']:patch[cv.region(c)]=True
+ stable=np.zeros(96,bool) if previous is None else previous[1]&(previous[0]==previous[2])&(previous[2]==truth)
+ def count(x):return int(x[ix].sum())
+ m=dict(correct=count(good),wrong=count(bad),total=len(ix),normal_correct=count(good&normal),normal_total=count(normal),exception_correct=count(good&~normal),exception_total=count(~normal),lag_error=count(lag),misidentification_error=count(mis),unlearned_exception_error=count(exc),other_error=count(other),patch_wrong=count(bad&patch),patch_coverage=count(o&patch),old_loss=count(stable&~good),old_total=count(stable),blocked=count(raw&~o),blocked_correct=count(raw&~o&(p==truth)),blocked_wrong=count(raw&~o&(p!=truth)),prediction=p.tolist(),accept=o.tolist(),root=root,root_correct=bool(root_ok),freeze_since=s.get('freeze_since'),root_revisions=len(s.get('root_archive',[])),verified_forms=s['base_forms'],granted_cells=sum(s['guards']))
+ assert m['wrong']==sum(m[k] for k in ('lag_error','misidentification_error','unlearned_exception_error','other_error'))
+ return m,(p,o,truth.copy())
+
+def main(out,steps,quick):
+ start=time.monotonic();spec=json.loads(Path(__file__).with_name('cases.json').read_text());cases=spec['cases'][:steps];span=SPAN
+ if quick:cases=[dict(seed=6959999900,regime='delayed',group='development')];span=2
+ planned=sum((10 if c['regime']=='drift' else 0)+span for c in cases);done=0
+ d=dict(version=ID,state='running',config=dict(dev_only=quick,arms=ARMS,span=span,class_members=eq.GROUPS,domain_sha256=eq.DOMAIN_HASH,source_sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in Path(__file__).parent.iterdir() if p.suffix in ('.py','.json')}),worlds=[],runs=[])
+ def progress():
+  nonlocal done
+  done+=1;ref.emit('LAB_PROGRESS',dict(step=done,steps=planned,overall_completed=done,overall_planned=planned,overall_unit='dünya/gece'))
+ try:
+  ref.emit('LAB_RUN',dict(index=1,total=2,arm='Dört kollu istisna sınaması'));ref.emit('LAB_ELI5',dict(text='Orman istisnaları bağımsız kanıtla doğrulayıp yeni durumlarda doğru kullanmayı araştırıyor.'))
+  with tempfile.TemporaryDirectory(prefix='orman-fren-') as td:
+   for j,c in enumerate(cases):
+    seed,g=c['seed'],c['regime'];prior,base,patch,forms,train,val,exam=ref.sim(seed,g);state=ref.new_state();prev=None;prefix=[];first=11 if g=='drift' else 1
+    for night in range(1,first):
+     truth,avail,teacher=ref.environment(seed,g,night,base,patch,forms,train,val);state,ev=ref.night_step(state,prior,avail,teacher,train,val,'combined',night);m,prev=ref.score(state,truth,base,exam,prev);prefix.append(dict(night=night,root=state['root'],wrong=m['wrong'],correct=m['correct']));progress()
+    prior=eq.full_prior(prior,'balanced');states={a:eq.migrate(ref.snapshot(state),prior) for a in ARMS};previous={a:prev for a in ARMS};records=[]
+    for night in range(first,first+span):
+     truth,avail,teacher=ref.environment(seed,g,night,base,patch,forms,train,val);rec={}
+     for arm,flags in ARMS.items():
+      before=states[arm];s,events=bv.night_step(before,prior,avail,teacher,train,val,'combined',night,soft_freeze=True,coverage=flags[0],exception_focus=flags[1]);p,o,_=bx.predict(s,True,flags[0])
+      path=Path(td)/f'{j}-{arm}.json';write(path,s);s=json.loads(path.read_text());p1,o1,_=bx.predict(s,True,flags[0]);assert np.array_equal(p,p1) and np.array_equal(o,o1)
+      if s['root'] is not None:assert s['root_class']==eq.metadata(s['root'],prior)
+      m,previous[arm]=evaluate(s,truth,base,exam,previous[arm],flags,g=='drift',night);m.update(events=events,diagnostic=s.get('diagnostic',[]),journal=s['journal'][len(before['journal']):],replay=True);rec[arm]=m;states[arm]=s
+     records.append(dict(night=night,truth=truth.tolist(),arms=rec));progress()
+    d['worlds'].append(dict(seed=seed,regime=g,group=c['group'],train=train,validation=val,exam=exam,base=base.tolist(),prefix=prefix,night_records=records,final_brain=states));write(out,d)
+  ref.emit('LAB_RUN',dict(index=2,total=2,arm='Rapor'));summary(d,spec);d['state']='complete';d['runs']=[dict(arm='Dört kollu istisna sınaması',status='complete',exact=0,total=0),dict(arm='Rapor',status='complete',exact=0,total=0)]
+ except BaseException:
+  d['state']='error';d['error']=traceback.format_exc();raise
+ finally:d['elapsed_seconds']=time.monotonic()-start;write(out,d)
+
+def summary(d,spec):
+ groups={};audit=[];fields=('correct','wrong','total','normal_correct','normal_total','exception_correct','exception_total','lag_error','misidentification_error','unlearned_exception_error','other_error','patch_wrong','patch_coverage','old_loss','old_total','blocked','blocked_correct','blocked_wrong')
+ for w in d['worlds']:
+  for n in w['night_records']:
+   old=spec['transition_expectations'].get(str(w['seed']),{}).get(str(n['night']));m=n['arms']['control']
+   if old is not None:audit.append(dict(seed=w['seed'],night=n['night'],matches=all(m[k]==old[k] for k in ('root','correct','wrong','prediction','accept'))))
+  for a in ARMS:
+   rr=[n['arms'][a] for n in w['night_records']];last=rr[-1];g=groups.setdefault(w['group'],{}).setdefault(a,dict(worlds=0,correct_root_final=0,freeze_nights=0,freeze_events=0,release_events=0,late_normal_correct=0,late_normal_total=0,per_world=[],**{k:0 for k in fields}))
+   g['worlds']+=1;g['correct_root_final']+=int(last['root_correct']);g['freeze_nights']+=sum(m['freeze_since'] is not None for m in rr);g['freeze_events']+=sum(q['op']=='soft_freeze' for m in rr for q in m['journal']);g['release_events']+=sum(q['op']=='soft_release' for m in rr for q in m['journal']);g['late_normal_correct']+=last['normal_correct'];g['late_normal_total']+=last['normal_total']
+   for k in fields:g[k]+=sum(m[k] for m in rr)
+   g['per_world'].append(dict(seed=w['seed'],regime=w['regime'],final_root=last['root'],final_root_correct=last['root_correct'],**{k:sum(m[k] for m in rr) for k in fields}))
+ d['summary']=groups;d['baseline_replay']=dict(checked=len(audit),matched=sum(q['matches'] for q in audit),details=audit)
+ # Descriptive paired differences; repeated nights are not independent units.
+ contrasts={}
+ for group,arms in groups.items():
+  contrasts[group]={}
+  for a,b in [('shield','control'),('hunter','control'),('combined','control'),('combined','shield'),('combined','hunter')]:
+   x,y=arms[a],arms[b];den=x['late_normal_total'];assert den==y['late_normal_total'];contrasts[group][a+'_minus_'+b]=dict(**{k:x[k]-y[k] for k in fields},late_normal_pp=100*(x['late_normal_correct']-y['late_normal_correct'])/den if den else None)
+ d['contrasts']=contrasts
+ # Pair every exam outcome; count exact transitions and control denominators.
+ def outcome(m,i,t):return 'abstain' if not m['accept'][i] else 'correct' if m['prediction'][i]==t else 'wrong'
+ pairs={};static={'control':dict(correct=0,blocked=0)};late={a:[0,0] for a in ARMS};trans={a:0 for a in ARMS}
+ for a in ARMS:
+  pairs[a]={};static[a]=dict(correct=0,blocked=0)
+  for w in d['worlds']:
+   isstatic=w['regime']!='drift'; group=pairs[a].setdefault(w['group'],{})
+   for n in w['night_records']:
+    b=n['arms']['control'];m=n['arms'][a]
+    for i in w['exam']:
+     t=n['truth'][i];u=outcome(b,i,t);v=outcome(m,i,t);key=u+'_to_'+v;group[key]=group.get(key,0)+1
+     if u=='wrong' and b['root_correct'] and isstatic and t!=w['base'][i]:
+      key='control_exception_wrong_to_'+v;group[key]=group.get(key,0)+1
+     if isstatic and u=='correct':
+      static[a]['correct']+=1;static[a]['blocked']+=int(v=='abstain')
+    if isstatic and n is w['night_records'][-1]:late[a][0]+=m['normal_correct'];late[a][1]+=m['normal_total']
+    trans[a]+=m['lag_error']+m['misidentification_error']
+ d['paired_outcomes']=pairs
+ d['gates']={a:dict(late_normal=late[a][0]/max(1,late[a][1]),blocked_static_correct=static[a]['blocked']/max(1,static[a]['correct']),passes_late_normal=late[a][0]/max(1,late[a][1])>=.98,passes_blocked=static[a]['blocked']/max(1,static[a]['correct'])<=.02,transition_and_root_errors=trans[a]) for a in ARMS}
+ d['limitations']='Same 26 selected worlds; six nights only. Shield uses unanimous independent current/latest source agreement, excludes explained conflicts, nearest same-form evidence, abstains on ties. Hunter prioritizes corroboration, candidate-mask boundary, unseen maximin, then refresh. No new budget, same warm-up and drift gate. Existing validation and patch admission unchanged. Outcomes paired at exam-cell/night; repeated nights not independent. No production Brain writes.'
+
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('mode',nargs='?',default='fresh');p.add_argument('--steps',type=int,default=N);p.add_argument('--output',required=True);p.add_argument('--quick',action='store_true');a=p.parse_args();main(a.output,a.steps,a.quick)

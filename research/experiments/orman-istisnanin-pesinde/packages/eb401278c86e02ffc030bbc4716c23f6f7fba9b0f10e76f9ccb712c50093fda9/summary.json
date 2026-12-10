@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-istisnanin-pesinde",
+  "label": "Orman — İstisnanın Peşinde",
+  "report": "orman-istisnanin-pesinde.json",
+  "steps": 26,
+  "total": 2
+}

@@ -1,0 +1,1223 @@
+{
+  "config": {
+    "arms": {
+      "both": [
+        true,
+        true
+      ],
+      "focus": [
+        false,
+        true
+      ],
+      "memory": [
+        true,
+        false
+      ],
+      "r3": [
+        false,
+        false
+      ]
+    },
+    "dev_only": false,
+    "source_sha256": {
+      "baseline.py": "f7444b5276af368c9a8dc7d7e95b58fa9e6b1b859c45b06b1c06011c7c4cb535",
+      "cases.json": "b1531f4941feb9fcde30ae641d2d458c5237aedfe6422bdf1bc5af600dbdf90e",
+      "discoveries.json": "391730d0a81c465583d32fdf2e8fe0e0ae20baffabfd48f3e0a1020935aaf54c",
+      "durability.py": "f0773cb2aa800fc1a5ca8bcd40f5a55f2a226a3abf3fea429a04781fb324a076",
+      "generator.py": "ee6eea8441a0653136025d1ded38228033a5817e1023d0469355d93b43c1f068",
+      "isolation.py": "d31cd0dcb629cdce22c771bc202f1b9c7ff9e0c620a06a45b92f7dcc2f475874",
+      "lab.json": "4bdc4df0f1073606d99b8bced2081e00bc71c9bfa656e66edb9a53589820ef4d",
+      "legacy.py": "010338814e9de65bfbaba9a5ff666dcd72fd05bed50d21f72dbe68f33c5f1813",
+      "previous.py": "df2125ac325725bfb155c3852a15da462deaa1c7caf0568a263d84749c91318f",
+      "primitives.py": "ade869c31f8b1664302bb65fa78d7144316a7c8b189040c683eca20202b032fd",
+      "prior_run.py": "82e0d3a45e81076f68f1176b3f05e2034d8b8929e43a4453e871f73ad05654de",
+      "r2_reference.py": "46461f8431500a269ef625bf65be41efe4909a012fde1f3f0fe0c54834598a42",
+      "r3_reference.py": "e131862936724e8a08b7f117091f911a560cb5053ce8ec49dd59ad300ae70392",
+      "research.json": "675bb8c801b42d1de8f11fad2069da98dd015b3d26d753e04cbdfd98273cd289",
+      "run.py": "8c01ee133a7343807f67aeefb71e92c1c288fb88d586c19f4a7de648f684791b",
+      "scope_previous.py": "1bf9c2d57e545c155e4ec8bef6d574e3616d293c31c9d16e4e3c94c1280992c1",
+      "source_model.py": "83cfad896feb669da24a65c6192074b4788a6bad45fd07f07a597c334a58ab1d",
+      "source_previous_run.py": "616980d22be9c5ec240d39e449af1ad70d70aaad4338d368ac0c320f51b28d11",
+      "sparse_previous.py": "80c90bbe2c335e973dc1c3a8ee683c2cf10c26a33c86e96424224285a18092f5",
+      "two_scale.py": "1d24b44bc471a4898d1c8ecc97e650eabdf80cba5faef22361c622db49ad7c94",
+      "variant.py": "f8d9b3cd795c7fd0e1c4468530f643a0508180e21b9cc69bdfde6691d7925af5"
+    },
+    "span": 6
+  },
+  "elapsed_seconds": 167.71995645802235,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "fresh_drift": {
+      "both": {
+        "correct": 0,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 0,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6940000400,
+            "wrong": 0
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 6
+        },
+        "total": 144,
+        "worlds": 1,
+        "wrong": 0,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      },
+      "focus": {
+        "correct": 0,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 0,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6940000400,
+            "wrong": 0
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 6
+        },
+        "total": 144,
+        "worlds": 1,
+        "wrong": 0,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      },
+      "memory": {
+        "correct": 0,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 0,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6940000400,
+            "wrong": 0
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 5,
+          "support_forms": 1
+        },
+        "total": 144,
+        "worlds": 1,
+        "wrong": 0,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      },
+      "r3": {
+        "correct": 0,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 0,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6940000400,
+            "wrong": 0
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 5,
+          "support_forms": 1
+        },
+        "total": 144,
+        "worlds": 1,
+        "wrong": 0,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      }
+    },
+    "fresh_static": {
+      "both": {
+        "correct": 398,
+        "correct_root_any": 3,
+        "correct_root_final": 3,
+        "first_correct_root_nights": [
+          null,
+          1,
+          1,
+          1
+        ],
+        "old_loss": 0,
+        "old_total": 326,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6940000000,
+            "wrong": 0
+          },
+          {
+            "correct": 141,
+            "final_root": 29,
+            "final_root_correct": true,
+            "first_correct_root_night": 1,
+            "regime": "stack",
+            "seed": 6940000100,
+            "wrong": 3
+          },
+          {
+            "correct": 141,
+            "final_root": 1,
+            "final_root_correct": true,
+            "first_correct_root_night": 1,
+            "regime": "noisy",
+            "seed": 6940000200,
+            "wrong": 3
+          },
+          {
+            "correct": 116,
+            "final_root": 41,
+            "final_root_correct": true,
+            "first_correct_root_night": 1,
+            "regime": "retention",
+            "seed": 6940000300,
+            "wrong": 5
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 6,
+          "validation_attempt": 3
+        },
+        "total": 576,
+        "worlds": 4,
+        "wrong": 11,
+        "wrong_exception_predictions": 11,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      },
+      "focus": {
+        "correct": 398,
+        "correct_root_any": 3,
+        "correct_root_final": 3,
+        "first_correct_root_nights": [
+          null,
+          1,
+          1,
+          1
+        ],
+        "old_loss": 0,
+        "old_total": 326,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6940000000,
+            "wrong": 0
+          },
+          {
+            "correct": 141,
+            "final_root": 29,
+            "final_root_correct": true,
+            "first_correct_root_night": 1,
+            "regime": "stack",
+            "seed": 6940000100,
+            "wrong": 3
+          },
+          {
+            "correct": 141,
+            "final_root": 1,
+            "final_root_correct": true,
+            "first_correct_root_night": 1,
+            "regime": "noisy",
+            "seed": 6940000200,
+            "wrong": 3
+          },
+          {
+            "correct": 116,
+            "final_root": 41,
+            "final_root_correct": true,
+            "first_correct_root_night": 1,
+            "regime": "retention",
+            "seed": 6940000300,
+            "wrong": 5
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 6,
+          "validation_attempt": 3
+        },
+        "total": 576,
+        "worlds": 4,
+        "wrong": 11,
+        "wrong_exception_predictions": 11,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      },
+      "memory": {
+        "correct": 352,
+        "correct_root_any": 3,
+        "correct_root_final": 3,
+        "first_correct_root_nights": [
+          null,
+          1,
+          2,
+          2
+        ],
+        "old_loss": 0,
+        "old_total": 278,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6940000000,
+            "wrong": 0
+          },
+          {
+            "correct": 131,
+            "final_root": 29,
+            "final_root_correct": true,
+            "first_correct_root_night": 1,
+            "regime": "stack",
+            "seed": 6940000100,
+            "wrong": 1
+          },
+          {
+            "correct": 117,
+            "final_root": 1,
+            "final_root_correct": true,
+            "first_correct_root_night": 2,
+            "regime": "noisy",
+            "seed": 6940000200,
+            "wrong": 3
+          },
+          {
+            "correct": 104,
+            "final_root": 41,
+            "final_root_correct": true,
+            "first_correct_root_night": 2,
+            "regime": "retention",
+            "seed": 6940000300,
+            "wrong": 4
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 6,
+          "support_forms": 1,
+          "validation_attempt": 4,
+          "validation_failed": 1
+        },
+        "total": 576,
+        "worlds": 4,
+        "wrong": 8,
+        "wrong_exception_predictions": 8,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      },
+      "r3": {
+        "correct": 352,
+        "correct_root_any": 3,
+        "correct_root_final": 3,
+        "first_correct_root_nights": [
+          null,
+          1,
+          2,
+          2
+        ],
+        "old_loss": 0,
+        "old_total": 278,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6940000000,
+            "wrong": 0
+          },
+          {
+            "correct": 131,
+            "final_root": 29,
+            "final_root_correct": true,
+            "first_correct_root_night": 1,
+            "regime": "stack",
+            "seed": 6940000100,
+            "wrong": 1
+          },
+          {
+            "correct": 117,
+            "final_root": 1,
+            "final_root_correct": true,
+            "first_correct_root_night": 2,
+            "regime": "noisy",
+            "seed": 6940000200,
+            "wrong": 3
+          },
+          {
+            "correct": 104,
+            "final_root": 41,
+            "final_root_correct": true,
+            "first_correct_root_night": 2,
+            "regime": "retention",
+            "seed": 6940000300,
+            "wrong": 4
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 6,
+          "support_forms": 1,
+          "validation_attempt": 4,
+          "validation_failed": 1
+        },
+        "total": 576,
+        "worlds": 4,
+        "wrong": 8,
+        "wrong_exception_predictions": 8,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      }
+    },
+    "stuck_drift": {
+      "both": {
+        "correct": 96,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 74,
+        "per_world": [
+          {
+            "correct": 30,
+            "final_root": 28,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920000400,
+            "wrong": 114
+          },
+          {
+            "correct": 32,
+            "final_root": 34,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920020400,
+            "wrong": 108
+          },
+          {
+            "correct": 0,
+            "final_root": 23,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920050400,
+            "wrong": 140
+          },
+          {
+            "correct": 30,
+            "final_root": 22,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920080400,
+            "wrong": 114
+          },
+          {
+            "correct": 4,
+            "final_root": 14,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920130400,
+            "wrong": 140
+          }
+        ],
+        "root_gate_failures": {},
+        "total": 720,
+        "worlds": 5,
+        "wrong": 616,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 616
+      },
+      "focus": {
+        "correct": 170,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 128,
+        "per_world": [
+          {
+            "correct": 27,
+            "final_root": 28,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920000400,
+            "wrong": 114
+          },
+          {
+            "correct": 78,
+            "final_root": 42,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920020400,
+            "wrong": 24
+          },
+          {
+            "correct": 4,
+            "final_root": 23,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920050400,
+            "wrong": 125
+          },
+          {
+            "correct": 44,
+            "final_root": 22,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920080400,
+            "wrong": 97
+          },
+          {
+            "correct": 17,
+            "final_root": 14,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920130400,
+            "wrong": 126
+          }
+        ],
+        "root_gate_failures": {},
+        "total": 720,
+        "worlds": 5,
+        "wrong": 486,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 486
+      },
+      "memory": {
+        "correct": 106,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 76,
+        "per_world": [
+          {
+            "correct": 45,
+            "final_root": 28,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920000400,
+            "wrong": 96
+          },
+          {
+            "correct": 15,
+            "final_root": 34,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920020400,
+            "wrong": 121
+          },
+          {
+            "correct": 0,
+            "final_root": 23,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920050400,
+            "wrong": 144
+          },
+          {
+            "correct": 36,
+            "final_root": 22,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920080400,
+            "wrong": 94
+          },
+          {
+            "correct": 10,
+            "final_root": 14,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920130400,
+            "wrong": 129
+          }
+        ],
+        "root_gate_failures": {},
+        "total": 720,
+        "worlds": 5,
+        "wrong": 584,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 584
+      },
+      "r3": {
+        "correct": 106,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 76,
+        "per_world": [
+          {
+            "correct": 45,
+            "final_root": 28,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920000400,
+            "wrong": 96
+          },
+          {
+            "correct": 15,
+            "final_root": 34,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920020400,
+            "wrong": 121
+          },
+          {
+            "correct": 0,
+            "final_root": 23,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920050400,
+            "wrong": 144
+          },
+          {
+            "correct": 36,
+            "final_root": 22,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920080400,
+            "wrong": 94
+          },
+          {
+            "correct": 10,
+            "final_root": 14,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "drift",
+            "seed": 6920130400,
+            "wrong": 129
+          }
+        ],
+        "root_gate_failures": {},
+        "total": 720,
+        "worlds": 5,
+        "wrong": 584,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 584
+      }
+    },
+    "stuck_static": {
+      "both": {
+        "correct": 0,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 0,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "stack",
+            "seed": 6920000100,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920050000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920060200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920100200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920110000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "retention",
+            "seed": 6920120300,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920140000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "retention",
+            "seed": 6920150300,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920160200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920230000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920230200,
+            "wrong": 0
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 66
+        },
+        "total": 1584,
+        "worlds": 11,
+        "wrong": 0,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      },
+      "focus": {
+        "correct": 0,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 0,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "stack",
+            "seed": 6920000100,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920050000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920060200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920100200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920110000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "retention",
+            "seed": 6920120300,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920140000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "retention",
+            "seed": 6920150300,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920160200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920230000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920230200,
+            "wrong": 0
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 66
+        },
+        "total": 1584,
+        "worlds": 11,
+        "wrong": 0,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      },
+      "memory": {
+        "correct": 0,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 0,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "stack",
+            "seed": 6920000100,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920050000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920060200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920100200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920110000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "retention",
+            "seed": 6920120300,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920140000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "retention",
+            "seed": 6920150300,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920160200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920230000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920230200,
+            "wrong": 0
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 66
+        },
+        "total": 1584,
+        "worlds": 11,
+        "wrong": 0,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      },
+      "r3": {
+        "correct": 0,
+        "correct_root_any": 0,
+        "correct_root_final": 0,
+        "first_correct_root_nights": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "old_loss": 0,
+        "old_total": 0,
+        "per_world": [
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "stack",
+            "seed": 6920000100,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920050000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920060200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920100200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920110000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "retention",
+            "seed": 6920120300,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920140000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "retention",
+            "seed": 6920150300,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920160200,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "delayed",
+            "seed": 6920230000,
+            "wrong": 0
+          },
+          {
+            "correct": 0,
+            "final_root": null,
+            "final_root_correct": false,
+            "first_correct_root_night": null,
+            "regime": "noisy",
+            "seed": 6920230200,
+            "wrong": 0
+          }
+        ],
+        "root_gate_failures": {
+          "posterior": 66
+        },
+        "total": 1584,
+        "worlds": 11,
+        "wrong": 0,
+        "wrong_exception_predictions": 0,
+        "wrong_other_predictions": 0,
+        "wrong_root_predictions": 0
+      }
+    }
+  },
+  "version": "orman-cikmazdan-kurtulus"
+}

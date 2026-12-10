@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Dayanıklılığı (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-dayanikliligi-smoke/packages/e1a439eac75f51feed7c88c778410cd5e9cb1cc286af7a5324508a77f4c3bc0c/part-0001.zip",
+      "sha256": "e1a439eac75f51feed7c88c778410cd5e9cb1cc286af7a5324508a77f4c3bc0c",
+      "size": 24898
+    }
+  ],
+  "schema": 1,
+  "sha256": "e1a439eac75f51feed7c88c778410cd5e9cb1cc286af7a5324508a77f4c3bc0c",
+  "size": 24898
+}

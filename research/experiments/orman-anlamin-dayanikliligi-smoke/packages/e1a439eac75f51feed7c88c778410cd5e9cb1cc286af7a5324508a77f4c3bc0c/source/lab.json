@@ -1,0 +1,1 @@
+{"api": 1, "id": "orman-anlamin-dayanikliligi-smoke", "label": "Orman — Anlamın Dayanıklılığı (Smoke)", "entrypoint": "run.py", "report": "orman-anlamin-dayanikliligi-smoke.json", "steps": 24, "total": 2}

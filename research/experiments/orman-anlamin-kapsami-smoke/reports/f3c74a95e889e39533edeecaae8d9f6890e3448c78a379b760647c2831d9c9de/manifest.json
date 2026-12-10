@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-kapsami-smoke.json",
+  "kind": "report",
+  "name": "orman-anlamin-kapsami-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-kapsami-smoke/report_zips/8a733c73da5c0436b65396b6a12cbdb7a0437204f0fc5a057ee4e325f27476df/part-0001.zip",
+      "sha256": "8a733c73da5c0436b65396b6a12cbdb7a0437204f0fc5a057ee4e325f27476df",
+      "size": 507910
+    }
+  ],
+  "schema": 1,
+  "sha256": "f3c74a95e889e39533edeecaae8d9f6890e3448c78a379b760647c2831d9c9de",
+  "size": 4758221
+}

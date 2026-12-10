@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-cikmazdan-kurtulus.json",
+  "kind": "report",
+  "name": "orman-cikmazdan-kurtulus.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-cikmazdan-kurtulus/report_zips/6f0d50721c70f0dc49092362969628a82657f6feb5823b18e5802f1a5c950676/part-0001.zip",
+      "sha256": "6f0d50721c70f0dc49092362969628a82657f6feb5823b18e5802f1a5c950676",
+      "size": 181657
+    }
+  ],
+  "schema": 1,
+  "sha256": "55ec397e5275b89eabddb5e22d5f6baecd9d094b5eca9414dcbec5f0d7e88c35",
+  "size": 3269667
+}

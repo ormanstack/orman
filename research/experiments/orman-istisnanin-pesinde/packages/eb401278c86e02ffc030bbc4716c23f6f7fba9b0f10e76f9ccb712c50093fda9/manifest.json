@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — İstisnanın Peşinde",
+  "parts": [
+    {
+      "path": "research/experiments/orman-istisnanin-pesinde/packages/eb401278c86e02ffc030bbc4716c23f6f7fba9b0f10e76f9ccb712c50093fda9/part-0001.zip",
+      "sha256": "eb401278c86e02ffc030bbc4716c23f6f7fba9b0f10e76f9ccb712c50093fda9",
+      "size": 104489
+    }
+  ],
+  "schema": 1,
+  "sha256": "eb401278c86e02ffc030bbc4716c23f6f7fba9b0f10e76f9ccb712c50093fda9",
+  "size": 104489
+}

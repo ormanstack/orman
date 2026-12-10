@@ -1,0 +1,1748 @@
+{
+  "config": {
+    "arms": [
+      "sleep_base",
+      "sleep_patch",
+      "dream_base",
+      "dream_ordinary",
+      "dream_teacher",
+      "dream_ordinary_validated",
+      "dream_teacher_validated",
+      "dream_ordinary_patch",
+      "dream_teacher_patch"
+    ],
+    "boundary_validation_max": 12,
+    "budgets": [
+      42,
+      48,
+      60
+    ],
+    "dev_only": false,
+    "dream_extra": 6,
+    "lineages": 24,
+    "regimes": [
+      "clean",
+      "structured",
+      "structured_noisy",
+      "sparse",
+      "unseen",
+      "teacher_gap"
+    ],
+    "source_sha256": {
+      "baseline.py": "f7444b5276af368c9a8dc7d7e95b58fa9e6b1b859c45b06b1c06011c7c4cb535",
+      "discoveries.json": "9bae60f016c6c3a92730a569122dab663ff152b1c02be5df346986ce703b0e8d",
+      "durability.py": "f0773cb2aa800fc1a5ca8bcd40f5a55f2a226a3abf3fea429a04781fb324a076",
+      "generator.py": "ee6eea8441a0653136025d1ded38228033a5817e1023d0469355d93b43c1f068",
+      "isolation.py": "d31cd0dcb629cdce22c771bc202f1b9c7ff9e0c620a06a45b92f7dcc2f475874",
+      "lab.json": "d1aae252f4e64db937373b767bf26890357164bb8972940f361b43f121e4114d",
+      "legacy.py": "010338814e9de65bfbaba9a5ff666dcd72fd05bed50d21f72dbe68f33c5f1813",
+      "previous.py": "df2125ac325725bfb155c3852a15da462deaa1c7caf0568a263d84749c91318f",
+      "primitives.py": "ade869c31f8b1664302bb65fa78d7144316a7c8b189040c683eca20202b032fd",
+      "prior_run.py": "82e0d3a45e81076f68f1176b3f05e2034d8b8929e43a4453e871f73ad05654de",
+      "research.json": "cac47a747dc95f40d76dfab908d74eaab600cf53a3c86ca80092ac181612dac7",
+      "run.py": "1bf9c2d57e545c155e4ec8bef6d574e3616d293c31c9d16e4e3c94c1280992c1",
+      "source_model.py": "83cfad896feb669da24a65c6192074b4788a6bad45fd07f07a597c334a58ab1d",
+      "source_previous_run.py": "616980d22be9c5ec240d39e449af1ad70d70aaad4338d368ac0c320f51b28d11",
+      "sparse_previous.py": "80c90bbe2c335e973dc1c3a8ee683c2cf10c26a33c86e96424224285a18092f5",
+      "two_scale.py": "1d24b44bc471a4898d1c8ecc97e650eabdf80cba5faef22361c622db49ad7c94"
+    }
+  },
+  "elapsed_seconds": 369.2306085830205,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "clean": {
+      "dream_base": {
+        "abstain": 0.0,
+        "correct": 1.0,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          0
+        ],
+        "normal_exam": [
+          960,
+          0,
+          960
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_ordinary": {
+        "abstain": 0.0,
+        "correct": 1.0,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          0
+        ],
+        "normal_exam": [
+          960,
+          0,
+          960
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_ordinary_patch": {
+        "abstain": 0.0,
+        "correct": 1.0,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          0
+        ],
+        "normal_exam": [
+          960,
+          0,
+          960
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_ordinary_validated": {
+        "abstain": 0.0,
+        "correct": 1.0,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          0
+        ],
+        "normal_exam": [
+          960,
+          0,
+          960
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_teacher": {
+        "abstain": 0.0,
+        "correct": 1.0,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          0
+        ],
+        "normal_exam": [
+          960,
+          0,
+          960
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 21,
+        "teacher_unknown": 4,
+        "wrong": 0.0
+      },
+      "dream_teacher_patch": {
+        "abstain": 0.0,
+        "correct": 1.0,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          0
+        ],
+        "normal_exam": [
+          960,
+          0,
+          960
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_teacher_validated": {
+        "abstain": 0.0,
+        "correct": 1.0,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          0
+        ],
+        "normal_exam": [
+          960,
+          0,
+          960
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "old_acquisition": {
+        "42": {
+          "exam_correct": 960,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 152,
+          "repeat_exception": 0,
+          "seen_exception": 0,
+          "tp": 0
+        },
+        "48": {
+          "exam_correct": 960,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 288,
+          "repeat_exception": 0,
+          "seen_exception": 0,
+          "tp": 0
+        },
+        "60": {
+          "exam_correct": 960,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 576,
+          "repeat_exception": 0,
+          "seen_exception": 0,
+          "tp": 0
+        }
+      },
+      "sleep_base": {
+        "abstain": 0.0,
+        "correct": 1.0,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          0
+        ],
+        "normal_exam": [
+          960,
+          0,
+          960
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "sleep_patch": {
+        "abstain": 0.0,
+        "correct": 1.0,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          0
+        ],
+        "normal_exam": [
+          960,
+          0,
+          960
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "two_acquisition": {
+        "42": {
+          "exam_correct": 960,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 1,
+          "normal_repeats": 144,
+          "repeat_exception": 0,
+          "seen_exception": 0,
+          "tp": 0
+        },
+        "48": {
+          "exam_correct": 960,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 1,
+          "normal_repeats": 288,
+          "repeat_exception": 0,
+          "seen_exception": 0,
+          "tp": 0
+        },
+        "60": {
+          "exam_correct": 960,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 1,
+          "normal_repeats": 576,
+          "repeat_exception": 0,
+          "seen_exception": 0,
+          "tp": 0
+        }
+      }
+    },
+    "sparse": {
+      "dream_base": {
+        "abstain": 0.010416666666666666,
+        "correct": 0.9760416666666667,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          13,
+          13
+        ],
+        "normal_exam": [
+          937,
+          0,
+          947
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.013541666666666667
+      },
+      "dream_ordinary": {
+        "abstain": 0.0,
+        "correct": 0.9864583333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          13,
+          13
+        ],
+        "normal_exam": [
+          947,
+          0,
+          947
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.013541666666666667
+      },
+      "dream_ordinary_patch": {
+        "abstain": 0.0,
+        "correct": 0.9864583333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          13,
+          13
+        ],
+        "normal_exam": [
+          947,
+          0,
+          947
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.013541666666666667
+      },
+      "dream_ordinary_validated": {
+        "abstain": 0.0,
+        "correct": 0.9864583333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          13,
+          13
+        ],
+        "normal_exam": [
+          947,
+          0,
+          947
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.013541666666666667
+      },
+      "dream_teacher": {
+        "abstain": 0.0,
+        "correct": 0.9864583333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          13,
+          13
+        ],
+        "normal_exam": [
+          947,
+          0,
+          947
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 11,
+        "teacher_unknown": 5,
+        "wrong": 0.013541666666666667
+      },
+      "dream_teacher_patch": {
+        "abstain": 0.0,
+        "correct": 0.9864583333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          13,
+          13
+        ],
+        "normal_exam": [
+          947,
+          0,
+          947
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.013541666666666667
+      },
+      "dream_teacher_validated": {
+        "abstain": 0.0,
+        "correct": 0.9864583333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          13,
+          13
+        ],
+        "normal_exam": [
+          947,
+          0,
+          947
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.013541666666666667
+      },
+      "old_acquisition": {
+        "42": {
+          "exam_correct": 887,
+          "exam_total": 960,
+          "exam_wrong": 13,
+          "fp": 0,
+          "normal_repeats": 146,
+          "repeat_exception": 9,
+          "seen_exception": 9,
+          "tp": 6
+        },
+        "48": {
+          "exam_correct": 887,
+          "exam_total": 960,
+          "exam_wrong": 13,
+          "fp": 0,
+          "normal_repeats": 270,
+          "repeat_exception": 9,
+          "seen_exception": 9,
+          "tp": 6
+        },
+        "60": {
+          "exam_correct": 887,
+          "exam_total": 960,
+          "exam_wrong": 13,
+          "fp": 0,
+          "normal_repeats": 558,
+          "repeat_exception": 9,
+          "seen_exception": 9,
+          "tp": 6
+        }
+      },
+      "sleep_base": {
+        "abstain": 0.0,
+        "correct": 0.9864583333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          13,
+          13
+        ],
+        "normal_exam": [
+          947,
+          0,
+          947
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.013541666666666667
+      },
+      "sleep_patch": {
+        "abstain": 0.0,
+        "correct": 0.9864583333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          13,
+          13
+        ],
+        "normal_exam": [
+          947,
+          0,
+          947
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.013541666666666667
+      },
+      "two_acquisition": {
+        "42": {
+          "exam_correct": 947,
+          "exam_total": 960,
+          "exam_wrong": 13,
+          "fp": 0,
+          "normal_repeats": 127,
+          "repeat_exception": 9,
+          "seen_exception": 9,
+          "tp": 8
+        },
+        "48": {
+          "exam_correct": 947,
+          "exam_total": 960,
+          "exam_wrong": 13,
+          "fp": 0,
+          "normal_repeats": 270,
+          "repeat_exception": 9,
+          "seen_exception": 9,
+          "tp": 8
+        },
+        "60": {
+          "exam_correct": 947,
+          "exam_total": 960,
+          "exam_wrong": 13,
+          "fp": 0,
+          "normal_repeats": 558,
+          "repeat_exception": 9,
+          "seen_exception": 9,
+          "tp": 8
+        }
+      }
+    },
+    "structured": {
+      "dream_base": {
+        "abstain": 0.19791666666666666,
+        "correct": 0.76875,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          32,
+          126
+        ],
+        "normal_exam": [
+          738,
+          0,
+          834
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.03333333333333333
+      },
+      "dream_ordinary": {
+        "abstain": 0.21875,
+        "correct": 0.7604166666666666,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          20,
+          126
+        ],
+        "normal_exam": [
+          730,
+          0,
+          834
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.020833333333333332
+      },
+      "dream_ordinary_patch": {
+        "abstain": 0.16875,
+        "correct": 0.8104166666666667,
+        "coverage": {
+          "exam": 48,
+          "exception": 48,
+          "new_correct": 48,
+          "wrong": 0
+        },
+        "exception_exam": [
+          48,
+          20,
+          126
+        ],
+        "normal_exam": [
+          730,
+          0,
+          834
+        ],
+        "patches_admitted": 12,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.020833333333333332
+      },
+      "dream_ordinary_validated": {
+        "abstain": 0.21875,
+        "correct": 0.7604166666666666,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          20,
+          126
+        ],
+        "normal_exam": [
+          730,
+          0,
+          834
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.020833333333333332
+      },
+      "dream_teacher": {
+        "abstain": 0.21875,
+        "correct": 0.7604166666666666,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          20,
+          126
+        ],
+        "normal_exam": [
+          730,
+          0,
+          834
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 3,
+        "teacher_unknown": 0,
+        "wrong": 0.020833333333333332
+      },
+      "dream_teacher_patch": {
+        "abstain": 0.16875,
+        "correct": 0.8104166666666667,
+        "coverage": {
+          "exam": 48,
+          "exception": 48,
+          "new_correct": 48,
+          "wrong": 0
+        },
+        "exception_exam": [
+          48,
+          20,
+          126
+        ],
+        "normal_exam": [
+          730,
+          0,
+          834
+        ],
+        "patches_admitted": 12,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.020833333333333332
+      },
+      "dream_teacher_validated": {
+        "abstain": 0.21875,
+        "correct": 0.7604166666666666,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          20,
+          126
+        ],
+        "normal_exam": [
+          730,
+          0,
+          834
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.020833333333333332
+      },
+      "old_acquisition": {
+        "42": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 106,
+          "repeat_exception": 98,
+          "seen_exception": 100,
+          "tp": 97
+        },
+        "48": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 179,
+          "repeat_exception": 99,
+          "seen_exception": 100,
+          "tp": 98
+        },
+        "60": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 447,
+          "repeat_exception": 100,
+          "seen_exception": 100,
+          "tp": 99
+        }
+      },
+      "sleep_base": {
+        "abstain": 0.22916666666666666,
+        "correct": 0.7552083333333334,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          15,
+          126
+        ],
+        "normal_exam": [
+          725,
+          0,
+          834
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.015625
+      },
+      "sleep_patch": {
+        "abstain": 0.175,
+        "correct": 0.809375,
+        "coverage": {
+          "exam": 52,
+          "exception": 52,
+          "new_correct": 52,
+          "wrong": 0
+        },
+        "exception_exam": [
+          52,
+          15,
+          126
+        ],
+        "normal_exam": [
+          725,
+          0,
+          834
+        ],
+        "patches_admitted": 13,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.015625
+      },
+      "two_acquisition": {
+        "42": {
+          "exam_correct": 730,
+          "exam_total": 960,
+          "exam_wrong": 20,
+          "fp": 1,
+          "normal_repeats": 54,
+          "repeat_exception": 86,
+          "seen_exception": 100,
+          "tp": 96
+        },
+        "48": {
+          "exam_correct": 725,
+          "exam_total": 960,
+          "exam_wrong": 15,
+          "fp": 0,
+          "normal_repeats": 173,
+          "repeat_exception": 98,
+          "seen_exception": 100,
+          "tp": 96
+        },
+        "60": {
+          "exam_correct": 725,
+          "exam_total": 960,
+          "exam_wrong": 15,
+          "fp": 0,
+          "normal_repeats": 458,
+          "repeat_exception": 100,
+          "seen_exception": 100,
+          "tp": 98
+        }
+      }
+    },
+    "structured_noisy": {
+      "dream_base": {
+        "abstain": 0.22916666666666666,
+        "correct": 0.7552083333333334,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          15,
+          121
+        ],
+        "normal_exam": [
+          725,
+          0,
+          839
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.015625
+      },
+      "dream_ordinary": {
+        "abstain": 0.23958333333333334,
+        "correct": 0.7552083333333334,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          5,
+          121
+        ],
+        "normal_exam": [
+          725,
+          0,
+          839
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.005208333333333333
+      },
+      "dream_ordinary_patch": {
+        "abstain": 0.23854166666666668,
+        "correct": 0.75625,
+        "coverage": {
+          "exam": 1,
+          "exception": 1,
+          "new_correct": 1,
+          "wrong": 0
+        },
+        "exception_exam": [
+          1,
+          5,
+          121
+        ],
+        "normal_exam": [
+          725,
+          0,
+          839
+        ],
+        "patches_admitted": 1,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.005208333333333333
+      },
+      "dream_ordinary_validated": {
+        "abstain": 0.23958333333333334,
+        "correct": 0.7552083333333334,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          5,
+          121
+        ],
+        "normal_exam": [
+          725,
+          0,
+          839
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.005208333333333333
+      },
+      "dream_teacher": {
+        "abstain": 0.23958333333333334,
+        "correct": 0.7552083333333334,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          5,
+          121
+        ],
+        "normal_exam": [
+          725,
+          0,
+          839
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 11,
+        "teacher_unknown": 3,
+        "wrong": 0.005208333333333333
+      },
+      "dream_teacher_patch": {
+        "abstain": 0.24895833333333334,
+        "correct": 0.7458333333333333,
+        "coverage": {
+          "exam": 1,
+          "exception": 1,
+          "new_correct": 1,
+          "wrong": 0
+        },
+        "exception_exam": [
+          1,
+          5,
+          121
+        ],
+        "normal_exam": [
+          715,
+          0,
+          839
+        ],
+        "patches_admitted": 1,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.005208333333333333
+      },
+      "dream_teacher_validated": {
+        "abstain": 0.25,
+        "correct": 0.7447916666666666,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          5,
+          121
+        ],
+        "normal_exam": [
+          715,
+          0,
+          839
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.005208333333333333
+      },
+      "old_acquisition": {
+        "42": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 1,
+          "normal_repeats": 178,
+          "repeat_exception": 107,
+          "seen_exception": 112,
+          "tp": 101
+        },
+        "48": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 1,
+          "normal_repeats": 217,
+          "repeat_exception": 108,
+          "seen_exception": 113,
+          "tp": 102
+        },
+        "60": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 1,
+          "normal_repeats": 410,
+          "repeat_exception": 110,
+          "seen_exception": 113,
+          "tp": 104
+        }
+      },
+      "sleep_base": {
+        "abstain": 0.2604166666666667,
+        "correct": 0.7395833333333334,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          121
+        ],
+        "normal_exam": [
+          710,
+          0,
+          839
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "sleep_patch": {
+        "abstain": 0.246875,
+        "correct": 0.753125,
+        "coverage": {
+          "exam": 13,
+          "exception": 13,
+          "new_correct": 13,
+          "wrong": 0
+        },
+        "exception_exam": [
+          13,
+          0,
+          121
+        ],
+        "normal_exam": [
+          710,
+          0,
+          839
+        ],
+        "patches_admitted": 4,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "two_acquisition": {
+        "42": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 6,
+          "normal_repeats": 166,
+          "repeat_exception": 83,
+          "seen_exception": 113,
+          "tp": 102
+        },
+        "48": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 5,
+          "normal_repeats": 201,
+          "repeat_exception": 98,
+          "seen_exception": 113,
+          "tp": 102
+        },
+        "60": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 5,
+          "normal_repeats": 423,
+          "repeat_exception": 108,
+          "seen_exception": 113,
+          "tp": 102
+        }
+      }
+    },
+    "teacher_gap": {
+      "dream_base": {
+        "abstain": 0.22916666666666666,
+        "correct": 0.7583333333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          12,
+          124
+        ],
+        "normal_exam": [
+          728,
+          0,
+          836
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0125
+      },
+      "dream_ordinary": {
+        "abstain": 0.23958333333333334,
+        "correct": 0.7520833333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          8,
+          124
+        ],
+        "normal_exam": [
+          722,
+          0,
+          836
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.008333333333333333
+      },
+      "dream_ordinary_patch": {
+        "abstain": 0.23125,
+        "correct": 0.7604166666666666,
+        "coverage": {
+          "exam": 8,
+          "exception": 8,
+          "new_correct": 8,
+          "wrong": 0
+        },
+        "exception_exam": [
+          8,
+          8,
+          124
+        ],
+        "normal_exam": [
+          722,
+          0,
+          836
+        ],
+        "patches_admitted": 2,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.008333333333333333
+      },
+      "dream_ordinary_validated": {
+        "abstain": 0.23958333333333334,
+        "correct": 0.7520833333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          8,
+          124
+        ],
+        "normal_exam": [
+          722,
+          0,
+          836
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.008333333333333333
+      },
+      "dream_teacher": {
+        "abstain": 0.23958333333333334,
+        "correct": 0.7520833333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          8,
+          124
+        ],
+        "normal_exam": [
+          722,
+          0,
+          836
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 105,
+        "teacher_unknown": 27,
+        "wrong": 0.008333333333333333
+      },
+      "dream_teacher_patch": {
+        "abstain": 0.209375,
+        "correct": 0.7822916666666667,
+        "coverage": {
+          "exam": 29,
+          "exception": 29,
+          "new_correct": 29,
+          "wrong": 0
+        },
+        "exception_exam": [
+          29,
+          8,
+          124
+        ],
+        "normal_exam": [
+          722,
+          0,
+          836
+        ],
+        "patches_admitted": 7,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.008333333333333333
+      },
+      "dream_teacher_validated": {
+        "abstain": 0.23958333333333334,
+        "correct": 0.7520833333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          8,
+          124
+        ],
+        "normal_exam": [
+          722,
+          0,
+          836
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.008333333333333333
+      },
+      "old_acquisition": {
+        "42": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 120,
+          "repeat_exception": 108,
+          "seen_exception": 109,
+          "tp": 108
+        },
+        "48": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 171,
+          "repeat_exception": 108,
+          "seen_exception": 109,
+          "tp": 108
+        },
+        "60": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 439,
+          "repeat_exception": 109,
+          "seen_exception": 109,
+          "tp": 109
+        }
+      },
+      "sleep_base": {
+        "abstain": 0.23958333333333334,
+        "correct": 0.7520833333333333,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          8,
+          124
+        ],
+        "normal_exam": [
+          722,
+          0,
+          836
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.008333333333333333
+      },
+      "sleep_patch": {
+        "abstain": 0.17916666666666667,
+        "correct": 0.8125,
+        "coverage": {
+          "exam": 58,
+          "exception": 58,
+          "new_correct": 58,
+          "wrong": 0
+        },
+        "exception_exam": [
+          58,
+          8,
+          124
+        ],
+        "normal_exam": [
+          722,
+          0,
+          836
+        ],
+        "patches_admitted": 13,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.008333333333333333
+      },
+      "two_acquisition": {
+        "42": {
+          "exam_correct": 724,
+          "exam_total": 960,
+          "exam_wrong": 16,
+          "fp": 0,
+          "normal_repeats": 58,
+          "repeat_exception": 82,
+          "seen_exception": 109,
+          "tp": 107
+        },
+        "48": {
+          "exam_correct": 724,
+          "exam_total": 960,
+          "exam_wrong": 16,
+          "fp": 0,
+          "normal_repeats": 165,
+          "repeat_exception": 108,
+          "seen_exception": 109,
+          "tp": 108
+        },
+        "60": {
+          "exam_correct": 724,
+          "exam_total": 960,
+          "exam_wrong": 16,
+          "fp": 0,
+          "normal_repeats": 450,
+          "repeat_exception": 109,
+          "seen_exception": 109,
+          "tp": 109
+        }
+      }
+    },
+    "unseen": {
+      "dream_base": {
+        "abstain": 0.25,
+        "correct": 0.75,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          210
+        ],
+        "normal_exam": [
+          720,
+          0,
+          750
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_ordinary": {
+        "abstain": 0.25,
+        "correct": 0.75,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          210
+        ],
+        "normal_exam": [
+          720,
+          0,
+          750
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_ordinary_patch": {
+        "abstain": 0.25,
+        "correct": 0.75,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          210
+        ],
+        "normal_exam": [
+          720,
+          0,
+          750
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_ordinary_validated": {
+        "abstain": 0.25,
+        "correct": 0.75,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          210
+        ],
+        "normal_exam": [
+          720,
+          0,
+          750
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_teacher": {
+        "abstain": 0.25,
+        "correct": 0.75,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          210
+        ],
+        "normal_exam": [
+          720,
+          0,
+          750
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 1,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_teacher_patch": {
+        "abstain": 0.25,
+        "correct": 0.75,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          210
+        ],
+        "normal_exam": [
+          720,
+          0,
+          750
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "dream_teacher_validated": {
+        "abstain": 0.25,
+        "correct": 0.75,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          210
+        ],
+        "normal_exam": [
+          720,
+          0,
+          750
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "old_acquisition": {
+        "42": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 83,
+          "repeat_exception": 190,
+          "seen_exception": 190,
+          "tp": 187
+        },
+        "48": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 115,
+          "repeat_exception": 190,
+          "seen_exception": 190,
+          "tp": 187
+        },
+        "60": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 363,
+          "repeat_exception": 190,
+          "seen_exception": 190,
+          "tp": 187
+        }
+      },
+      "sleep_base": {
+        "abstain": 0.25,
+        "correct": 0.75,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          210
+        ],
+        "normal_exam": [
+          720,
+          0,
+          750
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "sleep_patch": {
+        "abstain": 0.25,
+        "correct": 0.75,
+        "coverage": {
+          "exam": 0,
+          "exception": 0,
+          "new_correct": 0,
+          "wrong": 0
+        },
+        "exception_exam": [
+          0,
+          0,
+          210
+        ],
+        "normal_exam": [
+          720,
+          0,
+          750
+        ],
+        "patches_admitted": 0,
+        "teacher_calls": 0,
+        "teacher_unknown": 0,
+        "wrong": 0.0
+      },
+      "two_acquisition": {
+        "42": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 44,
+          "repeat_exception": 93,
+          "seen_exception": 190,
+          "tp": 188
+        },
+        "48": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 80,
+          "repeat_exception": 188,
+          "seen_exception": 190,
+          "tp": 188
+        },
+        "60": {
+          "exam_correct": 720,
+          "exam_total": 960,
+          "exam_wrong": 0,
+          "fp": 0,
+          "normal_repeats": 366,
+          "repeat_exception": 190,
+          "seen_exception": 190,
+          "tp": 188
+        }
+      }
+    }
+  },
+  "version": "orman-anlamin-kapsami-smoke"
+}
