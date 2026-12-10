@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kelimelerin Dünyası: İlk Tokenizer",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kelimelerin-dunyasi-01/packages/2ace5a3a5c7095d9142993928aea03550e1087ed0a164be1d04d6e964affb755/part-0001.zip",
+      "sha256": "2ace5a3a5c7095d9142993928aea03550e1087ed0a164be1d04d6e964affb755",
+      "size": 20696
+    }
+  ],
+  "schema": 1,
+  "sha256": "2ace5a3a5c7095d9142993928aea03550e1087ed0a164be1d04d6e964affb755",
+  "size": 20696
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kelimelerin Dünyası: Büyüyen Brain",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kelimelerin-dunyasi-02/packages/884b9668c7564501a95b96d2b740f1073e0366e38730729e79da33d1ff1cff43/part-0001.zip",
+      "sha256": "884b9668c7564501a95b96d2b740f1073e0366e38730729e79da33d1ff1cff43",
+      "size": 25761
+    }
+  ],
+  "schema": 1,
+  "sha256": "884b9668c7564501a95b96d2b740f1073e0366e38730729e79da33d1ff1cff43",
+  "size": 25761
+}

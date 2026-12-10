@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-merhaba-ahraz-ilk-model",
+  "label": "Orman — Merhaba Ahraz: İlk Model",
+  "entrypoint": "run.py",
+  "report": "orman-merhaba-ahraz-ilk-model.json",
+  "steps": 600,
+  "total": 1
+}

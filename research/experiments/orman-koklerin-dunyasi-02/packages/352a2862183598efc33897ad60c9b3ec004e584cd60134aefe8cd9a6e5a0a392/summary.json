@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-koklerin-dunyasi-02",
+  "label": "Orman — Köklerin Dünyası 02",
+  "report": "orman-koklerin-dunyasi-02.json",
+  "steps": 600,
+  "total": 6
+}

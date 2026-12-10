@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Ahraz: İlk Transformer",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-transformer-01/packages/62ca095ce0d5f52393b342cd2fe73713c1a9b5f454580cd63f55fb7f4d36e495/part-0001.zip",
+      "sha256": "62ca095ce0d5f52393b342cd2fe73713c1a9b5f454580cd63f55fb7f4d36e495",
+      "size": 18192
+    }
+  ],
+  "schema": 1,
+  "sha256": "62ca095ce0d5f52393b342cd2fe73713c1a9b5f454580cd63f55fb7f4d36e495",
+  "size": 18192
+}

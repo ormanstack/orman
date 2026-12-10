@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Merhaba Ahraz: İkinci Ders",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merhaba-ahraz-ikinci-ders/packages/497f536b715ef2aeb3e49a9b1aae6755be8bfa231edf84a70c8eee89d56cd6fd/part-0001.zip",
+      "sha256": "497f536b715ef2aeb3e49a9b1aae6755be8bfa231edf84a70c8eee89d56cd6fd",
+      "size": 17648
+    }
+  ],
+  "schema": 1,
+  "sha256": "497f536b715ef2aeb3e49a9b1aae6755be8bfa231edf84a70c8eee89d56cd6fd",
+  "size": 17648
+}

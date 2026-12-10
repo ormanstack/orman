@@ -1,0 +1,15 @@
+[
+  {
+    "id": "kelimelerin-dunyasi-02-butce",
+    "status": "measured",
+    "title": "Sabit eğitim bütçesinde büyüyen Brain daha zor öğrenildi",
+    "experiment": "Kelimelerin Dünyası 02",
+    "summary": "53 eğitim sohbetinden 109 sohbete çıkıldığında sabit 600 adımda eğitim birebir başarısı belirgin düştü.",
+    "evidence": "Eski karakter 211/225, BPE 207/225; güncel karakter 12/393, BPE 23/393; 3 seed. Güncel eğitim 131 cevap.",
+    "limitation": "Sabit adım ve yaklaşık eşit hedef karakter örnekleme bütçesi; veri niteliği, çeşitlilik ve bütçe ayrıştırılamıyor. Birebir başarı anlam doğruluğu değil.",
+    "source": "orman-kelimelerin-dunyasi-02.json.zip",
+    "sha256": "fa0173bef0f1fb3fe7317e510d2fdf2190efa0e1e95dac0a8b2de0ded700546e",
+    "research_area": "learning",
+    "research_kind": "doğrulama"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-kelimelerin-dunyasi-01",
+  "label": "Orman — Kelimelerin Dünyası: İlk Tokenizer",
+  "report": "orman-kelimelerin-dunyasi-01.json",
+  "steps": 600,
+  "total": 6
+}

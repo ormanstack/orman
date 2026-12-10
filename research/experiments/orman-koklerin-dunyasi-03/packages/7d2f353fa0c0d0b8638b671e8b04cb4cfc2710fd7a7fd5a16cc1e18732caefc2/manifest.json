@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Köklerin Dünyası 03",
+  "parts": [
+    {
+      "path": "research/experiments/orman-koklerin-dunyasi-03/packages/7d2f353fa0c0d0b8638b671e8b04cb4cfc2710fd7a7fd5a16cc1e18732caefc2/part-0001.zip",
+      "sha256": "7d2f353fa0c0d0b8638b671e8b04cb4cfc2710fd7a7fd5a16cc1e18732caefc2",
+      "size": 19334
+    }
+  ],
+  "schema": 1,
+  "sha256": "7d2f353fa0c0d0b8638b671e8b04cb4cfc2710fd7a7fd5a16cc1e18732caefc2",
+  "size": 19334
+}

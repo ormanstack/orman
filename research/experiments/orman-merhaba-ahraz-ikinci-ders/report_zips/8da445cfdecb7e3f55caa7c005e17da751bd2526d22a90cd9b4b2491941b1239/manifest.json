@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-merhaba-ahraz-ikinci-ders.json.zip",
+  "kind": "report_zip",
+  "name": "orman-merhaba-ahraz-ikinci-ders.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merhaba-ahraz-ikinci-ders/report_zips/8da445cfdecb7e3f55caa7c005e17da751bd2526d22a90cd9b4b2491941b1239/part-0001.zip",
+      "sha256": "8da445cfdecb7e3f55caa7c005e17da751bd2526d22a90cd9b4b2491941b1239",
+      "size": 1847863
+    }
+  ],
+  "schema": 1,
+  "sha256": "8da445cfdecb7e3f55caa7c005e17da751bd2526d22a90cd9b4b2491941b1239",
+  "size": 1847863
+}

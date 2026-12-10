@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Merhaba Ahraz: İlk Model",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merhaba-ahraz-ilk-model/packages/5f6f998b6d80ab154bb6f54fac7e680a995ac788e2ac1e319c790aa11ce5f850/part-0001.zip",
+      "sha256": "5f6f998b6d80ab154bb6f54fac7e680a995ac788e2ac1e319c790aa11ce5f850",
+      "size": 13384
+    }
+  ],
+  "schema": 1,
+  "sha256": "5f6f998b6d80ab154bb6f54fac7e680a995ac788e2ac1e319c790aa11ce5f850",
+  "size": 13384
+}

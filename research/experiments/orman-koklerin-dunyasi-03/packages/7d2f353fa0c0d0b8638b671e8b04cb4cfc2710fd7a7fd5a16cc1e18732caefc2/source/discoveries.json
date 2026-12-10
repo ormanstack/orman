@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ahraz-transformer-01-genelleme",
+    "status": "measured",
+    "title": "İlk Transformer eğitim örneklerini öğrendi, bağımsız birebir sınavda başarılı olmadı",
+    "experiment": "Ahraz — İlk Transformer",
+    "summary": "109 sohbet ve 131 hedef cevapla dört MLX Transformer eğitildi. Eğitimde yüksek birebir eşleşme, sabit geliştirme sınavına taşınmadı.",
+    "evidence": "Karakter 123/131 ve 103/131; BPE 124/131 ve 124/131. Dört model de bağımsız sohbet sınavında 0/6 birebir doğru.",
+    "limitation": "Birebir eşleşme anlam doğruluğu değildir; veri küçük, iki seed, referans geçmişi; mimari veya tokenizer için tekil nedensellik gösterilmedi.",
+    "source": "orman-ahraz-transformer-01.json.zip",
+    "sha256": "6944cdfc96c24fc54a7614aba82c06a1492329bbac23ae305ed98d1619329edd"
+  },
+  {
+    "id": "koklerin-dunyasi-01-kanonik-plan",
+    "status": "measured",
+    "title": "Kanonik plan açık çekim görevinde genelleşti; yüzey üretimi ayrı problem",
+    "experiment": "Köklerin Dünyası 01",
+    "summary": "36 eğitim ve 12 ayrılmış kök/çekim birleşiminde kanonik oracle planı üstün geldi. Karakter kolu görülmemiş dolab gövdesinde doğal üretimde avantaj gösterdi.",
+    "evidence": "3 seed × 24 sınav: karakter 34/72, BPE 40/72, yüzey oracle 36/72, kanonik oracle 72/72. dolap: karakter 9/12, BPE ve yüzey oracle 0/12. Tüm kollar eğitimde 72/72 her seed.",
+    "limitation": "Açık çekim komutları; 12 bağımsız birleşim, tekrar eden çerçeveler. Kanonik yüzey biçimi hazır tablodan; yüzey oracle bilinmeyen parçaları karakterlere bölebiliyor. Eşit parametre, eşit hesaplama değil. Doğal sohbet veya genel morfoloji kanıtı değil.",
+    "source": "orman-koklerin-dunyasi-01.json.zip",
+    "sha256": "846f65f320f21b8d708c1c61a3d3724f9a9b4d298314a89e47ccfd97d221f8a0"
+  },
+  {
+    "id": "koklerin-dunyasi-02-ogrenilmis-yuzey",
+    "status": "measured",
+    "title": "Öğrenilmiş karakter çözücü kanonik planı yüzeye çevirebildi",
+    "experiment": "Köklerin Dünyası 02",
+    "summary": "36 ayrı eğitim çiftiyle eğitilen 11.232 parametreli çözücü, doğru kanonik plan verildiğinde 12 ayrılmış birleşimin 9’unu her seed için doğru gerçekleştirdi.",
+    "evidence": "Plan 72/72; öğrenilmiş yüzey ve uçtan uca 54/72; dolabı/dolaba 12/12. Tekil birleşim başına üç seed: 27/36. Hatalar evden, evler, odayı.",
+    "limitation": "Açık çekim görevi, insan etiketleri, önceki sınav yeniden kullanıldı. Hazır tablo yalnızca teşhis; genelleme tüm Türkçeye kanıt değil. Ağırlıklar raporda yok.",
+    "source": "orman-koklerin-dunyasi-02.json.zip",
+    "sha256": "48b9f85e6f242a1eb39eb158be26178ca956bd618e588f252e938ff66796254b"
+  }
+]

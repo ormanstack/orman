@@ -1,0 +1,15 @@
+[
+  {
+    "id": "kelimelerin-dunyasi-01-token-baski",
+    "status": "measured",
+    "title": "BPE daha kısa temsil sağladı; sınav üstünlüğü kanıtlanmadı",
+    "experiment": "Kelimelerin Dünyası 01",
+    "summary": "53 sohbet / 75 hedef cevapla BPE temsil uzunluğunu %33,5 azalttı. Üç karakter ve üç BPE modelinin sabit günlük sohbet sınavında birebir başarısı sıfırdı.",
+    "evidence": "Karakter 2882, BPE 1917 eğitim tokenı; her tokenizer 3 seed, 600 adım. Günlük sohbet exact 0/18 ve 0/18.",
+    "limitation": "Küçük veri ve sabit geliştirme sınavı; anlam değerlendirmesi ayrı. Parametre, FLOP ve bağlam karakter bütçesi tam eşit değil.",
+    "source": "orman-kelimelerin-dunyasi-01.json.zip",
+    "sha256": "aa0cbb3daf096b5dd030dd19035c3790134dfad09b3974e9d8be1122e36ce439",
+    "research_area": "learning",
+    "research_kind": "doğrulama"
+  }
+]

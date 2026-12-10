@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-merhaba-ahraz-ikinci-ders-exam",
+  "label": "Orman — Merhaba Ahraz: İkinci Ders + Exam",
+  "report": "orman-merhaba-ahraz-ikinci-ders-exam.json",
+  "steps": 600,
+  "total": 3
+}

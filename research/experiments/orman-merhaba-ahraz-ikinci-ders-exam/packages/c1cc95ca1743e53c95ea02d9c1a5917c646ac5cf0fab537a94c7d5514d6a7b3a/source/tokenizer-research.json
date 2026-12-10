@@ -1,0 +1,156 @@
+{
+  "status": "deferred_candidates_not_independent_evidence",
+  "sources": [
+    {
+      "id": "3f2f2dc5d1551d713eea2745cf1a8fb2",
+      "title": "Quatron_Tokenizer (KOKTEN2S) · Türkçe morfoloji ve 20 nedensel kanallı tokenizer",
+      "sources": [
+        "https://github.com/muhamedsahin/Quatron_Tokenizer"
+      ],
+      "review": {
+        "decision": "keep",
+        "priority": "high",
+        "area": "Türkçe temsil",
+        "assessment": "Ham karakter, BPE, harici morfolojik kanal ve mümkünse öğrenilen morfoloji karşılaştırması. Aynı veri/bütçe, kök ve ek birleşimi ayrımı, kanal sızıntısı denetimi. Harici etiketleri kullanmak kendi başına anlam keşfi değildir; macOS ve lisans ayrıca doğrulanmalı. Bu değerlendirme gönderilen Hipo özetine dayanır; birincil kaynak bağımsız olarak yeniden doğrulanmadı.",
+        "next_step": "Ham karakter/BPE/harici morfoloji/öğrenilmiş morfoloji; kök-ek holdout ve sızıntı kontrolü.",
+        "source_revision": 1,
+        "reviewed_at": "2026-12-08T14:33:38+00:00"
+      }
+    },
+    {
+      "id": "e605c55e1a88d309c229c441d5fee045",
+      "title": "Zemberek-NLP (GitHub:ahmetaa/zemberek-nlp) · Türkçe morfoloji ve normalizasyon kütüphanesi",
+      "sources": [
+        "https://github.com/ahmetaa/zemberek-nlp"
+      ],
+      "review": {
+        "decision": "keep",
+        "priority": "high",
+        "area": "Genelleme",
+        "assessment": "Resmi GitHub deposuna erişildi. Hazır morfoloji çözümlemesi, anlam darboğazının kök/ek ayrımından mı kaynaklandığını sınamak için kontrol olabilir. Çözümleyicinin başarısı modelin bağımsız öğrenmesi sayılmaz; normalizasyon olumsuzluk, özel isim ve dosya adı gibi bilgileri bozabilir. Birincil sayfa/özet düzeyinde kontrol yapıldı; kod, veriler ve deney sonuçları yeniden üretilmedi.",
+        "next_step": "Quatron ve Morpheus ile ortak karşılaştırmada ham karakter, verilen morfoloji ve öğrenilen temsil kollarını ayır; özgün metni koru ve belirsiz analizleri işaretle.",
+        "source_revision": 1,
+        "reviewed_at": "2026-12-08T15:37:17+00:00"
+      }
+    },
+    {
+      "id": "03f4afb9c602849a9fa46cc3bfe36bd5",
+      "title": "Morpheus (arXiv:2606.18717) · Morfoloji-duyarlı kayıpsız Türkçe sinirsel tokenizer ve sözcük gömücü",
+      "sources": [
+        "https://arxiv.org/abs/2606.18717?utm_source=chatgpt.com"
+      ],
+      "review": {
+        "decision": "keep",
+        "priority": "high",
+        "area": "Genelleme",
+        "assessment": "Birincil arXiv v2 özeti açıldı: tersinir morfoloji-duyarlı tokenizasyon ve sözcük gömme yaklaşımı doğrulandı. Önceki Yeni Anlatımı Öğren ve Anlamın Çapaları aktarım açığını incelemek için aday. Kök yakınlığı anlam eşitliği değildir; olumsuzluk ve hâl ekleri korunmalı. Makaledeki sonuçları yeniden üretmedik. Birincil sayfa/özet düzeyinde kontrol yapıldı; kod, veriler ve deney sonuçları yeniden üretilmedi.",
+        "next_step": "Ham karakter, Morpheus, Zemberek/Quatron kontrolü ve öğrenilen temsil karşılaştırması; kök ailesi ayrılmış final, karşıt anlam/rol çiftleri, eşit destek ve temsil maliyeti. Kök bulmayı anlam keşfi sayma.",
+        "source_revision": 1,
+        "reviewed_at": "2026-12-08T15:37:17+00:00"
+      }
+    },
+    {
+      "id": "30fab614d9c7ba61e37d3f506625b7d8",
+      "title": "TurkMorfBench (GitHub:ecloudtechnology/turkmorfbench) · Türkçe morfoloji teşhisi ve ölçüm protokolü",
+      "sources": [
+        "https://github.com/ecloudtechnology/turkmorfbench?utm_source=chatgpt.com"
+      ],
+      "review": {
+        "decision": "keep",
+        "priority": "high",
+        "area": "Genelleme",
+        "assessment": "Birincil depo README açıldı: gerçek/uydurma kökler, 1836 çekirdek madde, 14 kova ve kural üretimli altın cevap yaklaşımı doğrulandı. Çekirdek dengeli, tam kümenin yansız örneği değil. Kural motoru veya uydurma kök kullanımı tek başına gerçek dil anlama kanıtı değil; dış doğrulama ve lisans ayrıntıları ayrıca denetlenmeli. Birincil sayfa/özet düzeyinde kontrol yapıldı; kod, veriler ve deney sonuçları yeniden üretilmedi.",
+        "next_step": "Önce dilbilimciyle küçük tabakalı örnek denetimi; yeni kök/ek aileleri ayrılmış finalde zorunlu seçim ve tam üretim, şık döndürme ve eşleştirilmiş güven aralığı ölç. Eğitim verisi yapma.",
+        "source_revision": 1,
+        "reviewed_at": "2026-12-08T15:37:17+00:00"
+      }
+    },
+    {
+      "id": "ee670f31741913fa61acba9106353d63",
+      "title": "Tokens with Meaning: A Hybrid Tokenization Approach for Turkish · hibrit tokenizer",
+      "sources": [
+        "https://arxiv.org/abs/2508.14292"
+      ],
+      "review": {
+        "decision": "keep",
+        "priority": "high",
+        "area": "tokenizer ve anlam",
+        "assessment": "Birincil arXiv özeti hibrit sözlük, allomorf kimliği ve fallback tasarımını destekliyor; token saflığı anlam öğrenimi kanıtı değil. Tam metin ve kod yeniden üretilmedi.",
+        "next_step": "Karakter, BPE, hazır morfolojik ve öğrenilmiş dönüşüm temsillerini aynı ham metin ve bağımsız köklerde sınayarak anlam/niyet doğruluğunu ölç.",
+        "source_revision": 1,
+        "reviewed_at": "2026-12-09T17:44:38+00:00"
+      }
+    },
+    {
+      "id": "00d98196d76e734d64cfda67d63856ae",
+      "title": "Tokenization Standards for Linguistic Integrity: Turkish as a Benchmark · ölçüm çerçevesi",
+      "sources": [
+        "https://arxiv.org/abs/2502.07057"
+      ],
+      "review": {
+        "decision": "keep",
+        "priority": "normal",
+        "area": "tokenizer ölçümü",
+        "assessment": "TR oranı ve saflık ikincil metrikler; MMLU korelasyonu Orman'da nedensellik veya anlam başarısı göstermez. Birincil kaynak bu değerlendirmede yeniden açılmadı; gönderilen not esas alındı.",
+        "next_step": "Ölçütleri bağımsız davranış doğruluğu, kök sınırı ve maliyet yanında raporla.",
+        "source_revision": 1,
+        "reviewed_at": "2026-12-09T17:44:38+00:00"
+      }
+    },
+    {
+      "id": "5378c05b4f370f07d862f0ee96458567",
+      "title": "Impact of Tokenization on Language Models: An Analysis for Turkish · tokenizer karşılaştırması",
+      "sources": [
+        "https://arxiv.org/abs/2204.08832"
+      ],
+      "review": {
+        "decision": "keep",
+        "priority": "high",
+        "area": "tokenizer karşılaştırması",
+        "assessment": "Birincil arXiv özeti vocab/parametre bütçesinin önemini destekliyor; morfolojik segmentasyonun görev üstünlüğü varsayılmamalı. Tam tablo incelenmedi.",
+        "next_step": "Eşit parametre, ham karakter maruziyeti ve ayrı compute raporuyla karakter/subword/morfoloji kıyasla.",
+        "source_revision": 1,
+        "reviewed_at": "2026-12-09T17:44:38+00:00"
+      }
+    },
+    {
+      "id": "98969e694669540730cf374cc4db184a",
+      "title": "Optimal Turkish Subword Strategies at Scale · veri-vocabulary-morfoloji etkileşimi",
+      "sources": [
+        "https://arxiv.org/abs/2602.06942"
+      ],
+      "review": {
+        "decision": "keep",
+        "priority": "high",
+        "area": "tokenizer karşılaştırması",
+        "assessment": "Birincil arXiv özeti eşit parametreli ve veri-vocab ölçekli karşılaştırma tasarımını doğruluyor; küçük çevrimiçi Orman'a sonuçları doğrudan aktarılmaz.",
+        "next_step": "Yaşayan Türkçe tokenizer Lab'ında küçük ölçekli faktöriyel tasarım; kök ailelerini testten ayır.",
+        "source_revision": 1,
+        "reviewed_at": "2026-12-09T17:44:38+00:00"
+      }
+    },
+    {
+      "id": "ce732a7f1aa8bd6e2273ab4f59ff4231",
+      "title": "Turkish-subwords-research · Türkçe tokenizer deney kodu",
+      "sources": [
+        "https://github.com/turkish-nlp-suite/Turkish-subwords-research"
+      ],
+      "review": {
+        "decision": "keep",
+        "priority": "high",
+        "area": "tokenizer ölçümü",
+        "assessment": "Birincil GitHub sayfası makaleyle ilişkili deney deposunu doğruluyor; kod çalıştırılmadı. Fertility ve maliyet ölçümlerini yeniden kullanmak araştırmayı hızlandırabilir.",
+        "next_step": "Önce küçük morpho-stats reproduksiyonu; ardından aynı ham metin üzerinde anlam doğruluğu ve maliyet ölç.",
+        "source_revision": 1,
+        "reviewed_at": "2026-12-09T17:44:38+00:00"
+      }
+    }
+  ],
+  "protocol": [
+    "Same raw training corpus and frozen whole-dialogue splits",
+    "Compare parameter counts, raw text exposure, compute separately",
+    "Round-trip, characters or bytes per token, bits per UTF-8 reference byte, latency, exact and human semantic evaluation",
+    "Future root-family and unseen root-suffix combination holdouts; causal channel leak checks",
+    "Each checkpoint carries its own tokenizer configuration; do not swap vocabularies on trained weights"
+  ]
+}

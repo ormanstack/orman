@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "transformer_train.py",
+  "id": "orman-ahraz-transformer-01",
+  "label": "Orman — Ahraz: İlk Transformer",
+  "report": "orman-ahraz-transformer-01.json",
+  "steps": 1200,
+  "total": 4
+}

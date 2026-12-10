@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-merhaba-ahraz-ilk-model.json",
+  "kind": "report",
+  "name": "orman-merhaba-ahraz-ilk-model.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-merhaba-ahraz-ilk-model/report_zips/d09a9e19817a46c6c2916983caf4c87b837630a7a564df0be94849cdb349f7b5/part-0001.zip",
+      "sha256": "d09a9e19817a46c6c2916983caf4c87b837630a7a564df0be94849cdb349f7b5",
+      "size": 886777
+    }
+  ],
+  "schema": 1,
+  "sha256": "755bbd554290508ab1cd1e1b79bed9fce927c31ed4addeb7d5a2f4f3a2ee2195",
+  "size": 1182011
+}
