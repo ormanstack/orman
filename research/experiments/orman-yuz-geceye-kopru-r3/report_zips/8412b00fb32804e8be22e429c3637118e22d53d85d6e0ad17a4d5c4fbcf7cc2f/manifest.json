@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-yuz-geceye-kopru-r3.json.zip",
+  "kind": "report_zip",
+  "name": "orman-yuz-geceye-kopru-r3.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-geceye-kopru-r3/report_zips/8412b00fb32804e8be22e429c3637118e22d53d85d6e0ad17a4d5c4fbcf7cc2f/part-0001.zip",
+      "sha256": "8412b00fb32804e8be22e429c3637118e22d53d85d6e0ad17a4d5c4fbcf7cc2f",
+      "size": 2410287
+    }
+  ],
+  "schema": 1,
+  "sha256": "8412b00fb32804e8be22e429c3637118e22d53d85d6e0ad17a4d5c4fbcf7cc2f",
+  "size": 2410287
+}

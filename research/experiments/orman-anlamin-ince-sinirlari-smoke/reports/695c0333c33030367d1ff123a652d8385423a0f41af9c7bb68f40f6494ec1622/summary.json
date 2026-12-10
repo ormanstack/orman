@@ -1,0 +1,1277 @@
+{
+  "config": {
+    "arms": [
+      "multi",
+      "multi_quarantine",
+      "persistent_whole",
+      "sparse",
+      "sparse_local"
+    ],
+    "budget": 60,
+    "cell_threshold": 0.8,
+    "dev_only": false,
+    "form_threshold": 0.5,
+    "lineages": 48,
+    "primary": "sparse; sparse_local diagnostic",
+    "prior_dirty_per_form": 0.1,
+    "regimes": [
+      "related",
+      "shifted",
+      "noisy",
+      "outside_parity",
+      "outside_context",
+      "outside_rare",
+      "echo",
+      "outside_unseen",
+      "random_single",
+      "random_double",
+      "random_triple",
+      "mixed_double"
+    ],
+    "scope": "smoke only",
+    "slab": "Beta(1,3), 16 node exact quadrature",
+    "source_sha256": {
+      "baseline.py": "f7444b5276af368c9a8dc7d7e95b58fa9e6b1b859c45b06b1c06011c7c4cb535",
+      "discoveries.json": "83e7eb647230cdeca312c563ef02a153e5afe9d037a743779068abc73489684c",
+      "durability.py": "f0773cb2aa800fc1a5ca8bcd40f5a55f2a226a3abf3fea429a04781fb324a076",
+      "generator.py": "ee6eea8441a0653136025d1ded38228033a5817e1023d0469355d93b43c1f068",
+      "isolation.py": "d31cd0dcb629cdce22c771bc202f1b9c7ff9e0c620a06a45b92f7dcc2f475874",
+      "lab.json": "949ea0370a1902ae06bbd7846362a4ea0e4d4fbf5ef07e069ce2194449b443b7",
+      "legacy.py": "010338814e9de65bfbaba9a5ff666dcd72fd05bed50d21f72dbe68f33c5f1813",
+      "previous.py": "df2125ac325725bfb155c3852a15da462deaa1c7caf0568a263d84749c91318f",
+      "primitives.py": "ade869c31f8b1664302bb65fa78d7144316a7c8b189040c683eca20202b032fd",
+      "research.json": "624b6e06282c5331761806740b7ac1a559ebb6ccb090a5941fc771b690efbfaf",
+      "run.py": "80c90bbe2c335e973dc1c3a8ee683c2cf10c26a33c86e96424224285a18092f5"
+    }
+  },
+  "elapsed_seconds": 8.702809250040445,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "echo": {
+      "multi": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.005208333333333333,
+          "correct": 0.9947916666666666,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.005208333333333333,
+          "correct": 0.9947916666666666,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0625,
+          "correct": 0.9375,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0625,
+          "correct": 0.9375,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.171875,
+          "correct": 0.828125,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.171875,
+          "correct": 0.828125,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.171875,
+          "correct": 0.828125,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.171875,
+          "correct": 0.828125,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      }
+    },
+    "mixed_double": {
+      "multi": {
+        "affected": {
+          "abstain": 0.6032986111111112,
+          "correct": 0.3880208333333333,
+          "n": 1152,
+          "wrong": 0.008680555555555556
+        },
+        "all": {
+          "abstain": 0.3016493055555556,
+          "correct": 0.6940104166666666,
+          "n": 2304,
+          "wrong": 0.004340277777777778
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 0.6032986111111112,
+          "correct": 0.3880208333333333,
+          "n": 1152,
+          "wrong": 0.008680555555555556
+        },
+        "all": {
+          "abstain": 0.3016493055555556,
+          "correct": 0.6940104166666666,
+          "n": 2304,
+          "wrong": 0.004340277777777778
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": 0.625,
+          "correct": 0.3663194444444444,
+          "n": 1152,
+          "wrong": 0.008680555555555556
+        },
+        "all": {
+          "abstain": 0.3125,
+          "correct": 0.6831597222222222,
+          "n": 2304,
+          "wrong": 0.004340277777777778
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": 0.6875,
+          "correct": 0.3038194444444444,
+          "n": 1152,
+          "wrong": 0.008680555555555556
+        },
+        "all": {
+          "abstain": 0.34375,
+          "correct": 0.6519097222222222,
+          "n": 2304,
+          "wrong": 0.004340277777777778
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": 0.6953125,
+          "correct": 0.2960069444444444,
+          "n": 1152,
+          "wrong": 0.008680555555555556
+        },
+        "all": {
+          "abstain": 0.34765625,
+          "correct": 0.6480034722222222,
+          "n": 2304,
+          "wrong": 0.004340277777777778
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      }
+    },
+    "noisy": {
+      "multi": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.015190972222222222,
+          "correct": 0.9848090277777778,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.015190972222222222,
+          "correct": 0.9848090277777778,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.015190972222222222,
+          "correct": 0.9848090277777778,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.015190972222222222,
+          "correct": 0.9848090277777778,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.015190972222222222,
+          "correct": 0.9848090277777778,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.015190972222222222,
+          "correct": 0.9848090277777778,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.019097222222222224,
+          "correct": 0.9809027777777778,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.019097222222222224,
+          "correct": 0.9809027777777778,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.019097222222222224,
+          "correct": 0.9809027777777778,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.019097222222222224,
+          "correct": 0.9809027777777778,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      }
+    },
+    "outside_context": {
+      "multi": {
+        "affected": {
+          "abstain": 0.19270833333333334,
+          "correct": 0.8072916666666666,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.049479166666666664,
+          "correct": 0.9505208333333334,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2513020833333333,
+          "correct": 0.7486979166666666,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": 0.19270833333333334,
+          "correct": 0.8072916666666666,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.049479166666666664,
+          "correct": 0.9505208333333334,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": 0.19270833333333334,
+          "correct": 0.8072916666666666,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.049479166666666664,
+          "correct": 0.9505208333333334,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": 0.8420138888888888,
+          "correct": 0.1579861111111111,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.21180555555555555,
+          "correct": 0.7881944444444444,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      }
+    },
+    "outside_parity": {
+      "multi": {
+        "affected": {
+          "abstain": 0.9878472222222222,
+          "correct": 0.005208333333333333,
+          "n": 576,
+          "wrong": 0.006944444444444444
+        },
+        "all": {
+          "abstain": 0.25390625,
+          "correct": 0.7335069444444444,
+          "n": 2304,
+          "wrong": 0.012586805555555556
+        },
+        "other": {
+          "abstain": 0.009259259259259259,
+          "correct": 0.9762731481481481,
+          "n": 1728,
+          "wrong": 0.014467592592592593
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 0.9878472222222222,
+          "correct": 0.005208333333333333,
+          "n": 576,
+          "wrong": 0.006944444444444444
+        },
+        "all": {
+          "abstain": 0.25390625,
+          "correct": 0.7335069444444444,
+          "n": 2304,
+          "wrong": 0.012586805555555556
+        },
+        "other": {
+          "abstain": 0.009259259259259259,
+          "correct": 0.9762731481481481,
+          "n": 1728,
+          "wrong": 0.014467592592592593
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2569444444444444,
+          "correct": 0.7322048611111112,
+          "n": 2304,
+          "wrong": 0.010850694444444444
+        },
+        "other": {
+          "abstain": 0.009259259259259259,
+          "correct": 0.9762731481481481,
+          "n": 1728,
+          "wrong": 0.014467592592592593
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2569444444444444,
+          "correct": 0.7322048611111112,
+          "n": 2304,
+          "wrong": 0.010850694444444444
+        },
+        "other": {
+          "abstain": 0.009259259259259259,
+          "correct": 0.9762731481481481,
+          "n": 1728,
+          "wrong": 0.014467592592592593
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2569444444444444,
+          "correct": 0.7322048611111112,
+          "n": 2304,
+          "wrong": 0.010850694444444444
+        },
+        "other": {
+          "abstain": 0.009259259259259259,
+          "correct": 0.9762731481481481,
+          "n": 1728,
+          "wrong": 0.014467592592592593
+        }
+      }
+    },
+    "outside_rare": {
+      "multi": {
+        "affected": {
+          "abstain": 0.21006944444444445,
+          "correct": 0.7760416666666666,
+          "n": 576,
+          "wrong": 0.013888888888888888
+        },
+        "all": {
+          "abstain": 0.05251736111111111,
+          "correct": 0.9440104166666666,
+          "n": 2304,
+          "wrong": 0.003472222222222222
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 0.21006944444444445,
+          "correct": 0.7760416666666666,
+          "n": 576,
+          "wrong": 0.013888888888888888
+        },
+        "all": {
+          "abstain": 0.05251736111111111,
+          "correct": 0.9440104166666666,
+          "n": 2304,
+          "wrong": 0.003472222222222222
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": 0.24131944444444445,
+          "correct": 0.7447916666666666,
+          "n": 576,
+          "wrong": 0.013888888888888888
+        },
+        "all": {
+          "abstain": 0.06032986111111111,
+          "correct": 0.9361979166666666,
+          "n": 2304,
+          "wrong": 0.003472222222222222
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": 0.28125,
+          "correct": 0.7048611111111112,
+          "n": 576,
+          "wrong": 0.013888888888888888
+        },
+        "all": {
+          "abstain": 0.0703125,
+          "correct": 0.9262152777777778,
+          "n": 2304,
+          "wrong": 0.003472222222222222
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": 0.3055555555555556,
+          "correct": 0.6805555555555556,
+          "n": 576,
+          "wrong": 0.013888888888888888
+        },
+        "all": {
+          "abstain": 0.0763888888888889,
+          "correct": 0.9201388888888888,
+          "n": 2304,
+          "wrong": 0.003472222222222222
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      }
+    },
+    "outside_unseen": {
+      "multi": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2530381944444444,
+          "correct": 0.7469618055555556,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.004050925925925926,
+          "correct": 0.9959490740740741,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2530381944444444,
+          "correct": 0.7469618055555556,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.004050925925925926,
+          "correct": 0.9959490740740741,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2530381944444444,
+          "correct": 0.7469618055555556,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.004050925925925926,
+          "correct": 0.9959490740740741,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2530381944444444,
+          "correct": 0.7469618055555556,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.004050925925925926,
+          "correct": 0.9959490740740741,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2530381944444444,
+          "correct": 0.7469618055555556,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.004050925925925926,
+          "correct": 0.9959490740740741,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      }
+    },
+    "random_double": {
+      "multi": {
+        "affected": {
+          "abstain": 0.9366319444444444,
+          "correct": 0.013020833333333334,
+          "n": 1152,
+          "wrong": 0.050347222222222224
+        },
+        "all": {
+          "abstain": 0.4683159722222222,
+          "correct": 0.5065104166666666,
+          "n": 2304,
+          "wrong": 0.025173611111111112
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 0.9887152777777778,
+          "correct": 0.0026041666666666665,
+          "n": 1152,
+          "wrong": 0.008680555555555556
+        },
+        "all": {
+          "abstain": 0.4943576388888889,
+          "correct": 0.5013020833333334,
+          "n": 2304,
+          "wrong": 0.004340277777777778
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": 0.9479166666666666,
+          "correct": 0.010416666666666666,
+          "n": 1152,
+          "wrong": 0.041666666666666664
+        },
+        "all": {
+          "abstain": 0.4739583333333333,
+          "correct": 0.5052083333333334,
+          "n": 2304,
+          "wrong": 0.020833333333333332
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": 0.9479166666666666,
+          "correct": 0.010416666666666666,
+          "n": 1152,
+          "wrong": 0.041666666666666664
+        },
+        "all": {
+          "abstain": 0.4739583333333333,
+          "correct": 0.5052083333333334,
+          "n": 2304,
+          "wrong": 0.020833333333333332
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": 0.9921875,
+          "correct": 0.0008680555555555555,
+          "n": 1152,
+          "wrong": 0.006944444444444444
+        },
+        "all": {
+          "abstain": 0.49609375,
+          "correct": 0.5004340277777778,
+          "n": 2304,
+          "wrong": 0.003472222222222222
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      }
+    },
+    "random_single": {
+      "multi": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.25,
+          "correct": 0.75,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.25,
+          "correct": 0.75,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.25,
+          "correct": 0.75,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.25,
+          "correct": 0.75,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.25,
+          "correct": 0.75,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1728,
+          "wrong": 0.0
+        }
+      }
+    },
+    "random_triple": {
+      "multi": {
+        "affected": {
+          "abstain": 0.9021990740740741,
+          "correct": 0.027777777777777776,
+          "n": 1728,
+          "wrong": 0.07002314814814815
+        },
+        "all": {
+          "abstain": 0.6805555555555556,
+          "correct": 0.2669270833333333,
+          "n": 2304,
+          "wrong": 0.05251736111111111
+        },
+        "other": {
+          "abstain": 0.015625,
+          "correct": 0.984375,
+          "n": 576,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 0.9490740740740741,
+          "correct": 0.019097222222222224,
+          "n": 1728,
+          "wrong": 0.031828703703703706
+        },
+        "all": {
+          "abstain": 0.7157118055555556,
+          "correct": 0.2604166666666667,
+          "n": 2304,
+          "wrong": 0.023871527777777776
+        },
+        "other": {
+          "abstain": 0.015625,
+          "correct": 0.984375,
+          "n": 576,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": 0.9299768518518519,
+          "correct": 0.02199074074074074,
+          "n": 1728,
+          "wrong": 0.048032407407407406
+        },
+        "all": {
+          "abstain": 0.7013888888888888,
+          "correct": 0.2625868055555556,
+          "n": 2304,
+          "wrong": 0.03602430555555555
+        },
+        "other": {
+          "abstain": 0.015625,
+          "correct": 0.984375,
+          "n": 576,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": 0.9571759259259259,
+          "correct": 0.01099537037037037,
+          "n": 1728,
+          "wrong": 0.031828703703703706
+        },
+        "all": {
+          "abstain": 0.7256944444444444,
+          "correct": 0.2504340277777778,
+          "n": 2304,
+          "wrong": 0.023871527777777776
+        },
+        "other": {
+          "abstain": 0.03125,
+          "correct": 0.96875,
+          "n": 576,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": 0.9780092592592593,
+          "correct": 0.008101851851851851,
+          "n": 1728,
+          "wrong": 0.013888888888888888
+        },
+        "all": {
+          "abstain": 0.7413194444444444,
+          "correct": 0.2482638888888889,
+          "n": 2304,
+          "wrong": 0.010416666666666666
+        },
+        "other": {
+          "abstain": 0.03125,
+          "correct": 0.96875,
+          "n": 576,
+          "wrong": 0.0
+        }
+      }
+    },
+    "related": {
+      "multi": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      }
+    },
+    "shifted": {
+      "multi": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "persistent_whole": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "sparse": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      },
+      "sparse_local": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 2304,
+          "wrong": 0.0
+        }
+      }
+    }
+  },
+  "version": "orman-anlamin-ince-sinirlari-smoke"
+}

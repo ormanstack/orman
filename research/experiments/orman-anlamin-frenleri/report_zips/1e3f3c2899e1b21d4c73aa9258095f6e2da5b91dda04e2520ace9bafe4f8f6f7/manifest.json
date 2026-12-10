@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-anlamin-frenleri.json.zip",
+  "kind": "report_zip",
+  "name": "orman-anlamin-frenleri.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-frenleri/report_zips/1e3f3c2899e1b21d4c73aa9258095f6e2da5b91dda04e2520ace9bafe4f8f6f7/part-0001.zip",
+      "sha256": "1e3f3c2899e1b21d4c73aa9258095f6e2da5b91dda04e2520ace9bafe4f8f6f7",
+      "size": 146897
+    }
+  ],
+  "schema": 1,
+  "sha256": "1e3f3c2899e1b21d4c73aa9258095f6e2da5b91dda04e2520ace9bafe4f8f6f7",
+  "size": 146897
+}

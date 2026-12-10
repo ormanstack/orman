@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-ince-sinirlari-smoke.json",
+  "kind": "report",
+  "name": "orman-anlamin-ince-sinirlari-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-ince-sinirlari-smoke/report_zips/f233b4ffb06c8e061ff3429f53f85f5311cc1b2dda9cfb89435008dcec9e176f/part-0001.zip",
+      "sha256": "f233b4ffb06c8e061ff3429f53f85f5311cc1b2dda9cfb89435008dcec9e176f",
+      "size": 803096
+    }
+  ],
+  "schema": 1,
+  "sha256": "695c0333c33030367d1ff123a652d8385423a0f41af9c7bb68f40f6494ec1622",
+  "size": 5354573
+}

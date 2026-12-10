@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-kaynagin-guvenilirligi-smoke.json",
+  "kind": "report",
+  "name": "orman-kaynagin-guvenilirligi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kaynagin-guvenilirligi-smoke/report_zips/389510486da2a20322f23a154b84da7f2472938cbd1520f11442854acad67d1a/part-0001.zip",
+      "sha256": "389510486da2a20322f23a154b84da7f2472938cbd1520f11442854acad67d1a",
+      "size": 1758283
+    }
+  ],
+  "schema": 1,
+  "sha256": "ac2ce47955913fa59dff2bd2ab65de02a38f49e0c44ab46064882eea98bd2c1c",
+  "size": 10958769
+}

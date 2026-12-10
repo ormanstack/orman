@@ -1,0 +1,791 @@
+{
+  "config": {
+    "arms": [
+      "isolated",
+      "multi",
+      "multi_quarantine"
+    ],
+    "budget": 60,
+    "dev_only": false,
+    "lineages": 24,
+    "primary": "multi; quarantine diagnostic",
+    "prior_dirty_per_form": 0.1,
+    "regimes": [
+      "related",
+      "shifted",
+      "noisy",
+      "outside_parity",
+      "outside_context",
+      "outside_rare",
+      "echo",
+      "outside_unseen",
+      "random_single",
+      "random_double",
+      "random_triple",
+      "mixed_double"
+    ],
+    "scope": "smoke, descriptive only",
+    "source_sha256": {
+      "baseline.py": "f7444b5276af368c9a8dc7d7e95b58fa9e6b1b859c45b06b1c06011c7c4cb535",
+      "discoveries.json": "ad2576f57226daa2374c37f0d982118c5502294ae344101267eac08acec2aee1",
+      "generator.py": "ee6eea8441a0653136025d1ded38228033a5817e1023d0469355d93b43c1f068",
+      "isolation.py": "d31cd0dcb629cdce22c771bc202f1b9c7ff9e0c620a06a45b92f7dcc2f475874",
+      "lab.json": "f503216085a7f124c87dc2099a7d78545aed9a268b6f308665180e23cdbfea64",
+      "legacy.py": "010338814e9de65bfbaba9a5ff666dcd72fd05bed50d21f72dbe68f33c5f1813",
+      "previous.py": "df2125ac325725bfb155c3852a15da462deaa1c7caf0568a263d84749c91318f",
+      "primitives.py": "ade869c31f8b1664302bb65fa78d7144316a7c8b189040c683eca20202b032fd",
+      "research.json": "2d32a9d3a5739e4a297ecc7513ea9c68db8617b94289f2db48ce3c592ad11b26",
+      "run.py": "f0773cb2aa800fc1a5ca8bcd40f5a55f2a226a3abf3fea429a04781fb324a076"
+    }
+  },
+  "elapsed_seconds": 3.4898617090075277,
+  "run_count": 2,
+  "state": "complete",
+  "summary": {
+    "echo": {
+      "isolated": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0008680555555555555,
+          "correct": 0.9991319444444444,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0008680555555555555,
+          "correct": 0.9991319444444444,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0008680555555555555,
+          "correct": 0.9991319444444444,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0008680555555555555,
+          "correct": 0.9991319444444444,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.03211805555555555,
+          "correct": 0.9678819444444444,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.03211805555555555,
+          "correct": 0.9678819444444444,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      }
+    },
+    "mixed_double": {
+      "isolated": {
+        "affected": {
+          "abstain": 0.6059027777777778,
+          "correct": 0.3836805555555556,
+          "n": 576,
+          "wrong": 0.010416666666666666
+        },
+        "all": {
+          "abstain": 0.3029513888888889,
+          "correct": 0.6918402777777778,
+          "n": 1152,
+          "wrong": 0.005208333333333333
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 576,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": 0.6059027777777778,
+          "correct": 0.3836805555555556,
+          "n": 576,
+          "wrong": 0.010416666666666666
+        },
+        "all": {
+          "abstain": 0.3029513888888889,
+          "correct": 0.6918402777777778,
+          "n": 1152,
+          "wrong": 0.005208333333333333
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 576,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 0.6059027777777778,
+          "correct": 0.3836805555555556,
+          "n": 576,
+          "wrong": 0.010416666666666666
+        },
+        "all": {
+          "abstain": 0.3029513888888889,
+          "correct": 0.6918402777777778,
+          "n": 1152,
+          "wrong": 0.005208333333333333
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 576,
+          "wrong": 0.0
+        }
+      }
+    },
+    "noisy": {
+      "isolated": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.013020833333333334,
+          "correct": 0.9869791666666666,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.013020833333333334,
+          "correct": 0.9869791666666666,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.013020833333333334,
+          "correct": 0.9869791666666666,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.013020833333333334,
+          "correct": 0.9869791666666666,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.013020833333333334,
+          "correct": 0.9869791666666666,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.013020833333333334,
+          "correct": 0.9869791666666666,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      }
+    },
+    "outside_context": {
+      "isolated": {
+        "affected": {
+          "abstain": 0.1111111111111111,
+          "correct": 0.8888888888888888,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.027777777777777776,
+          "correct": 0.9722222222222222,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 864,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": 0.1111111111111111,
+          "correct": 0.8888888888888888,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.027777777777777776,
+          "correct": 0.9722222222222222,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 864,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.25,
+          "correct": 0.75,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 864,
+          "wrong": 0.0
+        }
+      }
+    },
+    "outside_parity": {
+      "isolated": {
+        "affected": {
+          "abstain": 0.9583333333333334,
+          "correct": 0.010416666666666666,
+          "n": 288,
+          "wrong": 0.03125
+        },
+        "all": {
+          "abstain": 0.23958333333333334,
+          "correct": 0.7526041666666666,
+          "n": 1152,
+          "wrong": 0.0078125
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 864,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": 0.9583333333333334,
+          "correct": 0.010416666666666666,
+          "n": 288,
+          "wrong": 0.03125
+        },
+        "all": {
+          "abstain": 0.23958333333333334,
+          "correct": 0.7526041666666666,
+          "n": 1152,
+          "wrong": 0.0078125
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 864,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.25,
+          "correct": 0.75,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 864,
+          "wrong": 0.0
+        }
+      }
+    },
+    "outside_rare": {
+      "isolated": {
+        "affected": {
+          "abstain": 0.2777777777777778,
+          "correct": 0.7222222222222222,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.06944444444444445,
+          "correct": 0.9305555555555556,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 864,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": 0.2777777777777778,
+          "correct": 0.7222222222222222,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.06944444444444445,
+          "correct": 0.9305555555555556,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 864,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 0.2777777777777778,
+          "correct": 0.7222222222222222,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.06944444444444445,
+          "correct": 0.9305555555555556,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 864,
+          "wrong": 0.0
+        }
+      }
+    },
+    "outside_unseen": {
+      "isolated": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2586805555555556,
+          "correct": 0.7309027777777778,
+          "n": 1152,
+          "wrong": 0.010416666666666666
+        },
+        "other": {
+          "abstain": 0.011574074074074073,
+          "correct": 0.9745370370370371,
+          "n": 864,
+          "wrong": 0.013888888888888888
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2586805555555556,
+          "correct": 0.7309027777777778,
+          "n": 1152,
+          "wrong": 0.010416666666666666
+        },
+        "other": {
+          "abstain": 0.011574074074074073,
+          "correct": 0.9745370370370371,
+          "n": 864,
+          "wrong": 0.013888888888888888
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.2586805555555556,
+          "correct": 0.7309027777777778,
+          "n": 1152,
+          "wrong": 0.010416666666666666
+        },
+        "other": {
+          "abstain": 0.011574074074074073,
+          "correct": 0.9745370370370371,
+          "n": 864,
+          "wrong": 0.013888888888888888
+        }
+      }
+    },
+    "random_double": {
+      "isolated": {
+        "affected": {
+          "abstain": 0.9496527777777778,
+          "correct": 0.020833333333333332,
+          "n": 576,
+          "wrong": 0.029513888888888888
+        },
+        "all": {
+          "abstain": 0.4748263888888889,
+          "correct": 0.5104166666666666,
+          "n": 1152,
+          "wrong": 0.014756944444444444
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 576,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": 0.9652777777777778,
+          "correct": 0.013888888888888888,
+          "n": 576,
+          "wrong": 0.020833333333333332
+        },
+        "all": {
+          "abstain": 0.4826388888888889,
+          "correct": 0.5069444444444444,
+          "n": 1152,
+          "wrong": 0.010416666666666666
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 576,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 576,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.5,
+          "correct": 0.5,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 576,
+          "wrong": 0.0
+        }
+      }
+    },
+    "random_single": {
+      "isolated": {
+        "affected": {
+          "abstain": 0.9583333333333334,
+          "correct": 0.013888888888888888,
+          "n": 288,
+          "wrong": 0.027777777777777776
+        },
+        "all": {
+          "abstain": 0.23958333333333334,
+          "correct": 0.7491319444444444,
+          "n": 1152,
+          "wrong": 0.011284722222222222
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 0.9942129629629629,
+          "n": 864,
+          "wrong": 0.005787037037037037
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": 0.9583333333333334,
+          "correct": 0.013888888888888888,
+          "n": 288,
+          "wrong": 0.027777777777777776
+        },
+        "all": {
+          "abstain": 0.23958333333333334,
+          "correct": 0.7491319444444444,
+          "n": 1152,
+          "wrong": 0.011284722222222222
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 0.9942129629629629,
+          "n": 864,
+          "wrong": 0.005787037037037037
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 1.0,
+          "correct": 0.0,
+          "n": 288,
+          "wrong": 0.0
+        },
+        "all": {
+          "abstain": 0.25,
+          "correct": 0.7456597222222222,
+          "n": 1152,
+          "wrong": 0.004340277777777778
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 0.9942129629629629,
+          "n": 864,
+          "wrong": 0.005787037037037037
+        }
+      }
+    },
+    "random_triple": {
+      "isolated": {
+        "affected": {
+          "abstain": 0.8483796296296297,
+          "correct": 0.034722222222222224,
+          "n": 864,
+          "wrong": 0.11689814814814815
+        },
+        "all": {
+          "abstain": 0.6423611111111112,
+          "correct": 0.2699652777777778,
+          "n": 1152,
+          "wrong": 0.0876736111111111
+        },
+        "other": {
+          "abstain": 0.024305555555555556,
+          "correct": 0.9756944444444444,
+          "n": 288,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": 0.9085648148148148,
+          "correct": 0.018518518518518517,
+          "n": 864,
+          "wrong": 0.07291666666666667
+        },
+        "all": {
+          "abstain": 0.6814236111111112,
+          "correct": 0.2638888888888889,
+          "n": 1152,
+          "wrong": 0.0546875
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 288,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": 0.9722222222222222,
+          "correct": 0.011574074074074073,
+          "n": 864,
+          "wrong": 0.016203703703703703
+        },
+        "all": {
+          "abstain": 0.7291666666666666,
+          "correct": 0.2586805555555556,
+          "n": 1152,
+          "wrong": 0.012152777777777778
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 288,
+          "wrong": 0.0
+        }
+      }
+    },
+    "related": {
+      "isolated": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.0,
+          "correct": 1.0,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      }
+    },
+    "shifted": {
+      "isolated": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      },
+      "multi_quarantine": {
+        "affected": {
+          "abstain": null,
+          "correct": null,
+          "n": 0,
+          "wrong": null
+        },
+        "all": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1152,
+          "wrong": 0.0
+        },
+        "other": {
+          "abstain": 0.001736111111111111,
+          "correct": 0.9982638888888888,
+          "n": 1152,
+          "wrong": 0.0
+        }
+      }
+    }
+  },
+  "version": "orman-anlamin-dayanikliligi-smoke"
+}

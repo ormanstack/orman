@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-ikizleri.json",
+  "kind": "report",
+  "name": "orman-anlamin-ikizleri.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-ikizleri/report_zips/7a254bb039f1fa40ca39b03fc91cbb19d77d24bef3c188838f21ecb609816057/part-0001.zip",
+      "sha256": "7a254bb039f1fa40ca39b03fc91cbb19d77d24bef3c188838f21ecb609816057",
+      "size": 143605
+    }
+  ],
+  "schema": 1,
+  "sha256": "60588037a9770ea4a0d509766f13a7590bc1d38dcd4a1eeb5917d9c998eda419",
+  "size": 2783944
+}

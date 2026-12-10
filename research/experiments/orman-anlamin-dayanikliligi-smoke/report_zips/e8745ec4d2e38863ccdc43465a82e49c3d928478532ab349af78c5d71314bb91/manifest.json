@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-anlamin-dayanikliligi-smoke.json.zip",
+  "kind": "report_zip",
+  "name": "orman-anlamin-dayanikliligi-smoke.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-dayanikliligi-smoke/report_zips/e8745ec4d2e38863ccdc43465a82e49c3d928478532ab349af78c5d71314bb91/part-0001.zip",
+      "sha256": "e8745ec4d2e38863ccdc43465a82e49c3d928478532ab349af78c5d71314bb91",
+      "size": 164960
+    }
+  ],
+  "schema": 1,
+  "sha256": "e8745ec4d2e38863ccdc43465a82e49c3d928478532ab349af78c5d71314bb91",
+  "size": 164960
+}
