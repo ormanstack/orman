@@ -1,0 +1,110 @@
+{
+  "source_report": "orman-kanitin-terazisi-smoke.json.zip",
+  "source_sha256": "f199bef6b90efcafde3f5073b6c01abbf1cf678904dab81f1d24205307eaccbd",
+  "selection": "5 frozen cases and both historically wrong roots (overlap), plus 2 seeded controls per historical confidence region; purposive, not representative",
+  "cases": [
+    {
+      "world": 0,
+      "concept": 4,
+      "posterior": 0.00029643247451654814,
+      "strongest_rival": 0.9648750492104304,
+      "root_correct": true,
+      "frozen": true
+    },
+    {
+      "world": 11,
+      "concept": 7,
+      "posterior": 0.33332758994767203,
+      "strongest_rival": 0.33332758994767203,
+      "root_correct": true,
+      "frozen": true
+    },
+    {
+      "world": 12,
+      "concept": 12,
+      "posterior": 0.11672154137449338,
+      "strongest_rival": 0.24816055151059577,
+      "root_correct": false,
+      "frozen": true
+    },
+    {
+      "world": 13,
+      "concept": 12,
+      "posterior": 0.8817196225298438,
+      "strongest_rival": 0.058732453937702954,
+      "root_correct": false,
+      "frozen": false
+    },
+    {
+      "world": 14,
+      "concept": 7,
+      "posterior": 0.012603024209877219,
+      "strongest_rival": 0.7062456830895173,
+      "root_correct": true,
+      "frozen": true
+    },
+    {
+      "world": 14,
+      "concept": 15,
+      "posterior": 0.9959823798200982,
+      "strongest_rival": 0.0017714663552391894,
+      "root_correct": true,
+      "frozen": true
+    },
+    {
+      "world": 14,
+      "concept": 11,
+      "posterior": 0.0626535303246213,
+      "strongest_rival": 0.4365441864849402,
+      "root_correct": true,
+      "frozen": false
+    },
+    {
+      "world": 7,
+      "concept": 11,
+      "posterior": 0.084554317600385,
+      "strongest_rival": 0.8188207023690898,
+      "root_correct": true,
+      "frozen": false
+    },
+    {
+      "world": 4,
+      "concept": 7,
+      "posterior": 0.326760243175621,
+      "strongest_rival": 0.326760243175621,
+      "root_correct": true,
+      "frozen": false
+    },
+    {
+      "world": 7,
+      "concept": 0,
+      "posterior": 0.4998622723230256,
+      "strongest_rival": 0.4998622723230256,
+      "root_correct": true,
+      "frozen": false
+    },
+    {
+      "world": 6,
+      "concept": 9,
+      "posterior": 0.9791344082223025,
+      "strongest_rival": 0.020864839790266636,
+      "root_correct": true,
+      "frozen": false
+    },
+    {
+      "world": 3,
+      "concept": 10,
+      "posterior": 0.9942382136467912,
+      "strongest_rival": 0.0022185038739480616,
+      "root_correct": true,
+      "frozen": false
+    }
+  ],
+  "visits": [
+    101,
+    102,
+    103
+  ],
+  "ordinary_rights": 16,
+  "teacher_stress_visit": 102
+}

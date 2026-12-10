@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Belirsizliğin Peşinde (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-belirsizligin-pesinde-smoke/packages/e1820eefc8145fe3e03adcb59bd6346e29a42559c4e0e4d65f17f4fbc64b5b9c/part-0001.zip",
+      "sha256": "e1820eefc8145fe3e03adcb59bd6346e29a42559c4e0e4d65f17f4fbc64b5b9c",
+      "size": 491168
+    }
+  ],
+  "schema": 1,
+  "sha256": "e1820eefc8145fe3e03adcb59bd6346e29a42559c4e0e4d65f17f4fbc64b5b9c",
+  "size": 491168
+}

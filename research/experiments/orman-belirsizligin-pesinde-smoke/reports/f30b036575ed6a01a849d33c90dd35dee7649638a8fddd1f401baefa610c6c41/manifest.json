@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-belirsizligin-pesinde-smoke.json",
+  "kind": "report",
+  "name": "orman-belirsizligin-pesinde-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-belirsizligin-pesinde-smoke/report_zips/b0ec810f50ea71acb58c0d086ace7188c2242073d2882ccc7447a6c5d8fcd6c5/part-0001.zip",
+      "sha256": "b0ec810f50ea71acb58c0d086ace7188c2242073d2882ccc7447a6c5d8fcd6c5",
+      "size": 15671
+    }
+  ],
+  "schema": 1,
+  "sha256": "f30b036575ed6a01a849d33c90dd35dee7649638a8fddd1f401baefa610c6c41",
+  "size": 345386
+}
