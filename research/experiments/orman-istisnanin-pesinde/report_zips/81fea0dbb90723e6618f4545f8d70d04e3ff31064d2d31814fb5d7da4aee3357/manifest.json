@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-istisnanin-pesinde.json.zip",
+  "kind": "report_zip",
+  "name": "orman-istisnanin-pesinde.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-istisnanin-pesinde/report_zips/81fea0dbb90723e6618f4545f8d70d04e3ff31064d2d31814fb5d7da4aee3357/part-0001.zip",
+      "sha256": "81fea0dbb90723e6618f4545f8d70d04e3ff31064d2d31814fb5d7da4aee3357",
+      "size": 155614
+    }
+  ],
+  "schema": 1,
+  "sha256": "81fea0dbb90723e6618f4545f8d70d04e3ff31064d2d31814fb5d7da4aee3357",
+  "size": 155614
+}

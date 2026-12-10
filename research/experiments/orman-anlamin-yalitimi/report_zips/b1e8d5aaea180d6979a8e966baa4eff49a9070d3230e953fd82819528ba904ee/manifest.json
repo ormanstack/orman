@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-anlamin-yalitimi.json.zip",
+  "kind": "report_zip",
+  "name": "orman-anlamin-yalitimi.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-yalitimi/report_zips/b1e8d5aaea180d6979a8e966baa4eff49a9070d3230e953fd82819528ba904ee/part-0001.zip",
+      "sha256": "b1e8d5aaea180d6979a8e966baa4eff49a9070d3230e953fd82819528ba904ee",
+      "size": 2179047
+    }
+  ],
+  "schema": 1,
+  "sha256": "b1e8d5aaea180d6979a8e966baa4eff49a9070d3230e953fd82819528ba904ee",
+  "size": 2179047
+}

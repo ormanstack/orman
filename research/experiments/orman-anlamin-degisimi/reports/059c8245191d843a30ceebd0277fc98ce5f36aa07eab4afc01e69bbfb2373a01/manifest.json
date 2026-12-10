@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-degisimi.json",
+  "kind": "report",
+  "name": "orman-anlamin-degisimi.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-degisimi/report_zips/e49ef55f748cff63979791a9c97d8a9784017e92a50ef8cea987dbfc241259da/part-0001.zip",
+      "sha256": "e49ef55f748cff63979791a9c97d8a9784017e92a50ef8cea987dbfc241259da",
+      "size": 67251
+    }
+  ],
+  "schema": 1,
+  "sha256": "059c8245191d843a30ceebd0277fc98ce5f36aa07eab4afc01e69bbfb2373a01",
+  "size": 1610068
+}
