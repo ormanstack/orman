@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-askidan-kurtulus-smoke",
+  "label": "Orman — Askıdan Kurtuluş (Smoke)",
+  "report": "orman-askidan-kurtulus-smoke.json",
+  "steps": 72,
+  "total": 3
+}

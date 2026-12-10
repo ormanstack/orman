@@ -1,0 +1,23 @@
+{
+  "parent": "orman-bilginin-freni-smoke.zip",
+  "r2_report": "orman-yuz-gece-r2.json.zip",
+  "r2_report_sha256": "f73d84147424aa3e7c370a042b03062624540d463ed0087b9e3de808e5c65de1",
+  "fixture_sha256": "a914d832900a28cfdc06ccbffc530b3f9be2fef641be17107a241fbe4c6e815c",
+  "worlds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    14
+  ],
+  "note": "Scientific execution delegated to user Mac. Selected R2 final snapshots, not fresh independent lives.",
+  "technical_revision": "fix1",
+  "technical_fix": "Canonical JSON state normalization immediately after R2 night_step. Original assertion checks retained. No experimental policy or fixture changes. Original reproduced failure: state equality assertion in run.py; secondary isolation assertion in release_policy.py when bypassing first check."
+}

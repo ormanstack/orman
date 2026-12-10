@@ -1,0 +1,8 @@
+{
+  "title": "Askıdan Kurtuluş — Smoke",
+  "question": "Gölge doğrulama ile eski kökü ve istisnaları tek işlemde güvenli etkinleştirebilir miyiz?",
+  "experiment": "İki seçilmiş R2 son durumu × 12 kesit × 3 kol; 8 durum geçişi güvenlik kontrolü.",
+  "next": "Durum geçişi sonucunu denetle; yanlış kök onarımı ve daha sonra tam gece döngüsü entegrasyonu.",
+  "research_kind": "diagnostic",
+  "research_area": "lifelong-learning"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Yüz Gece R2",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-gece-r2/packages/de46ad32d49d4149fc3dfdc00282c29640d3c1e193368701e28527049daeca0c/part-0001.zip",
+      "sha256": "de46ad32d49d4149fc3dfdc00282c29640d3c1e193368701e28527049daeca0c",
+      "size": 147413
+    }
+  ],
+  "schema": 1,
+  "sha256": "de46ad32d49d4149fc3dfdc00282c29640d3c1e193368701e28527049daeca0c",
+  "size": 147413
+}

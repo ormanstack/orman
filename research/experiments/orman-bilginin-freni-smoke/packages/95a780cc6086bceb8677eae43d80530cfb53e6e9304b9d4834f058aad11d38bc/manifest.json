@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Bilginin Freni (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-freni-smoke/packages/95a780cc6086bceb8677eae43d80530cfb53e6e9304b9d4834f058aad11d38bc/part-0001.zip",
+      "sha256": "95a780cc6086bceb8677eae43d80530cfb53e6e9304b9d4834f058aad11d38bc",
+      "size": 224802
+    }
+  ],
+  "schema": 1,
+  "sha256": "95a780cc6086bceb8677eae43d80530cfb53e6e9304b9d4834f058aad11d38bc",
+  "size": 224802
+}

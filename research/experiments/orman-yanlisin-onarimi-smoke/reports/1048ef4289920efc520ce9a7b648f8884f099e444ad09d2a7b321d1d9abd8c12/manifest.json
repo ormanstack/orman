@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-yanlisin-onarimi-smoke.json",
+  "kind": "report",
+  "name": "orman-yanlisin-onarimi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yanlisin-onarimi-smoke/report_zips/f496edf961a2cd6209c95fc3897b493e8dccd0dbc08b92197d309928cfe4cf3d/part-0001.zip",
+      "sha256": "f496edf961a2cd6209c95fc3897b493e8dccd0dbc08b92197d309928cfe4cf3d",
+      "size": 11973
+    }
+  ],
+  "schema": 1,
+  "sha256": "1048ef4289920efc520ce9a7b648f8884f099e444ad09d2a7b321d1d9abd8c12",
+  "size": 90403
+}

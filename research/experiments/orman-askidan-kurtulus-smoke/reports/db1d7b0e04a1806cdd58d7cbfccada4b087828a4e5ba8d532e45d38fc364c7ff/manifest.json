@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-askidan-kurtulus-smoke.json",
+  "kind": "report",
+  "name": "orman-askidan-kurtulus-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-askidan-kurtulus-smoke/report_zips/b03171930522d1547ea14cbab9bfe6a898c03bf92127312ca957bf8d9207d0ce/part-0001.zip",
+      "sha256": "b03171930522d1547ea14cbab9bfe6a898c03bf92127312ca957bf8d9207d0ce",
+      "size": 4816
+    }
+  ],
+  "schema": 1,
+  "sha256": "db1d7b0e04a1806cdd58d7cbfccada4b087828a4e5ba8d532e45d38fc364c7ff",
+  "size": 65082
+}

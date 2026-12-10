@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kanıtın Sabrı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-sabri/packages/12b5393bacdcd6f0c3d9246b111d5b508452d9868cf56c48412797fb11d8ff15/part-0001.zip",
+      "sha256": "12b5393bacdcd6f0c3d9246b111d5b508452d9868cf56c48412797fb11d8ff15",
+      "size": 141371
+    }
+  ],
+  "schema": 1,
+  "sha256": "12b5393bacdcd6f0c3d9246b111d5b508452d9868cf56c48412797fb11d8ff15",
+  "size": 141371
+}

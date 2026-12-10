@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-onarimi-entegrasyon-fix1.json",
+  "kind": "report",
+  "name": "orman-anlamin-onarimi-entegrasyon-fix1.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-onarimi-entegrasyon-fix1/report_zips/e26f0f83fcfc0b9d41780265239730f349e2bc7b8c006aa0f253c75ac5c0d7d9/part-0001.zip",
+      "sha256": "e26f0f83fcfc0b9d41780265239730f349e2bc7b8c006aa0f253c75ac5c0d7d9",
+      "size": 174467
+    }
+  ],
+  "schema": 1,
+  "sha256": "47ba305aca5b4de35bc2e419b3b815d0689d071a4cf52c4623c38160ff2df38e",
+  "size": 6620645
+}

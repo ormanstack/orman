@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Yanlışın Onarımı (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yanlisin-onarimi-smoke/packages/7426ad27d032a79db7a6203e674d69c26a190d61159f1ca2af8af3c4c2803e3b/part-0001.zip",
+      "sha256": "7426ad27d032a79db7a6203e674d69c26a190d61159f1ca2af8af3c4c2803e3b",
+      "size": 216322
+    }
+  ],
+  "schema": 1,
+  "sha256": "7426ad27d032a79db7a6203e674d69c26a190d61159f1ca2af8af3c4c2803e3b",
+  "size": 216322
+}

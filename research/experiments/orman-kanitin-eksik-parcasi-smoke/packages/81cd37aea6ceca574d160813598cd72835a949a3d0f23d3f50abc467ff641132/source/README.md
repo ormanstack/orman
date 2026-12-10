@@ -1,0 +1,6 @@
+# Kanıtın Eksik Parçası — Smoke
+
+Orman Lab API 1. `python run.py --output orman-kanitin-eksik-parcasi-smoke.json`.
+R2 dünya 0/kavram 4 ve dünya 11/kavram 7 son durumlarının kopyaları. 100–111 dünya geceleri ayrı karşıolgusal denemelerdir; state ilerlemez. Üç kol: mevcut generate'in tekil tam L=1 adayları; eksik tek boyutlu aday + iki kaynak; aynı aday + anlaşmazlıkta üçüncü bağımsız kaynak. Aday ve hücre planı yanıt görülmeden sabitlenir. Eksik boyutlu adaylarda iki hücre de görülmemiş katmandandır. Adaylar arasında hücre tekrar kullanılmaz. 16 sorgu tavanı. Üç ayrı sonuç: pass/falsified/inconclusive. Bir denemede kaynak tekrar edilmez. Doğrulama çıktıları aday üretimine verilmez; sınav havuzu sorgulanmaz. Doğru maske denetimi yalnız değerlendiricide. Yedi birim kontrolü sentetik cevaplar kullanır.
+
+Sınırlar: seçilmiş iki arıza, bağımsız dünya sayısı 2; 24 işlem/kol bağımsız yaşam değildir. Tam R2 night_step değil, gölge tanı yolu. Brain değişmez, gerçek unfreeze, kalıcı hücre rezervasyonu, kök onarımı ve yeni dünya güvenliği sınanmaz. Maliyet sayılır ancak eşlenmez. Sonuç Yaşayan Türkçe geçiş kararı değildir. R2 kaynak kodu arşivlenmiş ve değiştirilmemiştir (eski run.py, r2_run.py adıyla). Orijinal lab ve rapor hash'leri provenance.json içindedir.

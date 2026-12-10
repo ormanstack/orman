@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kanıtın Eksik Parçası (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-eksik-parcasi-smoke/packages/81cd37aea6ceca574d160813598cd72835a949a3d0f23d3f50abc467ff641132/part-0001.zip",
+      "sha256": "81cd37aea6ceca574d160813598cd72835a949a3d0f23d3f50abc467ff641132",
+      "size": 157468
+    }
+  ],
+  "schema": 1,
+  "sha256": "81cd37aea6ceca574d160813598cd72835a949a3d0f23d3f50abc467ff641132",
+  "size": 157468
+}

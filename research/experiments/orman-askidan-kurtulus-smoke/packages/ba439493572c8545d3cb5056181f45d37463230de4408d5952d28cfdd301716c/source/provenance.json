@@ -1,0 +1,17 @@
+{
+  "r2_report_zip_sha256": "f73d84147424aa3e7c370a042b03062624540d463ed0087b9e3de808e5c65de1",
+  "r2_lab_zip_sha256": "de46ad32d49d4149fc3dfdc00282c29640d3c1e193368701e28527049daeca0c",
+  "fixtures_sha256": "ea19cf24cc81ab3acbfda707758a1292078f82ccf0aea56c65e99575420677be",
+  "fixtures": [
+    [
+      0,
+      4
+    ],
+    [
+      11,
+      7
+    ]
+  ],
+  "smoke_report_sha256": "cc8f7572f98e34945a9d63b9908e4c35919707378155fe46c5960bc1038203c3",
+  "smoke_lab_sha256": "81cd37aea6ceca574d160813598cd72835a949a3d0f23d3f50abc467ff641132"
+}

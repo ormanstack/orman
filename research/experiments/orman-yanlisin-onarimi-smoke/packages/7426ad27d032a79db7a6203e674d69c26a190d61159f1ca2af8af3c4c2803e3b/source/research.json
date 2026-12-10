@@ -1,0 +1,8 @@
+{
+  "title": "Yanlışın Onarımı — Smoke",
+  "question": "Yanlış temel kökü, gerçek istisnaları yanlış kök sanmadan yeniden doğrulayabilir miyiz?",
+  "experiment": "R2 finalinden iki hatalı kök, 31 doğru kontrol; hatalarda 6 bağımsız zaman kesiti, kontrollerde 1; 3 kol.",
+  "next": "Kök ayrıştırma, kanıt eksikleri ve onarım sonuçlarını danışmana ilet; entegrasyon öncesi denetle.",
+  "research_kind": "diagnostic",
+  "research_area": "lifelong-learning"
+}

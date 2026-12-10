@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-bilginin-freni-smoke",
+  "label": "Orman — Bilginin Freni (Smoke)",
+  "entrypoint": "run.py",
+  "report": "orman-bilginin-freni-smoke.json",
+  "steps": 129,
+  "total": 3
+}

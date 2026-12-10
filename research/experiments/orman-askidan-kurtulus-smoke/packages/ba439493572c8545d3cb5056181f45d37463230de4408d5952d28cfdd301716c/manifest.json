@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Askıdan Kurtuluş (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-askidan-kurtulus-smoke/packages/ba439493572c8545d3cb5056181f45d37463230de4408d5952d28cfdd301716c/part-0001.zip",
+      "sha256": "ba439493572c8545d3cb5056181f45d37463230de4408d5952d28cfdd301716c",
+      "size": 159532
+    }
+  ],
+  "schema": 1,
+  "sha256": "ba439493572c8545d3cb5056181f45d37463230de4408d5952d28cfdd301716c",
+  "size": 159532
+}

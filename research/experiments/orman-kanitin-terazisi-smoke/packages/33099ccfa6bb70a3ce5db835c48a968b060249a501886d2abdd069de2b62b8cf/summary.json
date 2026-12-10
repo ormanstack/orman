@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-kanitin-terazisi-smoke",
+  "label": "Orman — Kanıtın Terazisi (Smoke)",
+  "report": "orman-kanitin-terazisi-smoke.json",
+  "steps": 196,
+  "total": 1
+}

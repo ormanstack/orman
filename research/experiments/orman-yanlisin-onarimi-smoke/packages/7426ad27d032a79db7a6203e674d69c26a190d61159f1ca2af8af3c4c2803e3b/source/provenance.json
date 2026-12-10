@@ -1,0 +1,173 @@
+{
+  "r2_report_zip_sha256": "f73d84147424aa3e7c370a042b03062624540d463ed0087b9e3de808e5c65de1",
+  "r2_lab_zip_sha256": "de46ad32d49d4149fc3dfdc00282c29640d3c1e193368701e28527049daeca0c",
+  "fixtures_sha256": "52c7aa52a26580f6a3b61527f7a2c1a47f18d76b37295c1d044253a1552b1c27",
+  "askidan_kurtulus_report_sha256": "b03171930522d1547ea14cbab9bfe6a898c03bf92127312ca957bf8d9207d0ce",
+  "fixtures": [
+    {
+      "world": 0,
+      "concept": 4,
+      "kind": "control"
+    },
+    {
+      "world": 0,
+      "concept": 9,
+      "kind": "control"
+    },
+    {
+      "world": 0,
+      "concept": 12,
+      "kind": "control"
+    },
+    {
+      "world": 0,
+      "concept": 13,
+      "kind": "control"
+    },
+    {
+      "world": 1,
+      "concept": 4,
+      "kind": "control"
+    },
+    {
+      "world": 1,
+      "concept": 9,
+      "kind": "control"
+    },
+    {
+      "world": 1,
+      "concept": 12,
+      "kind": "control"
+    },
+    {
+      "world": 1,
+      "concept": 13,
+      "kind": "control"
+    },
+    {
+      "world": 2,
+      "concept": 4,
+      "kind": "control"
+    },
+    {
+      "world": 2,
+      "concept": 9,
+      "kind": "control"
+    },
+    {
+      "world": 2,
+      "concept": 12,
+      "kind": "control"
+    },
+    {
+      "world": 2,
+      "concept": 13,
+      "kind": "control"
+    },
+    {
+      "world": 3,
+      "concept": 4,
+      "kind": "control"
+    },
+    {
+      "world": 3,
+      "concept": 9,
+      "kind": "control"
+    },
+    {
+      "world": 3,
+      "concept": 13,
+      "kind": "control"
+    },
+    {
+      "world": 4,
+      "concept": 4,
+      "kind": "control"
+    },
+    {
+      "world": 4,
+      "concept": 9,
+      "kind": "control"
+    },
+    {
+      "world": 4,
+      "concept": 12,
+      "kind": "control"
+    },
+    {
+      "world": 4,
+      "concept": 13,
+      "kind": "control"
+    },
+    {
+      "world": 5,
+      "concept": 4,
+      "kind": "control"
+    },
+    {
+      "world": 5,
+      "concept": 9,
+      "kind": "control"
+    },
+    {
+      "world": 5,
+      "concept": 12,
+      "kind": "control"
+    },
+    {
+      "world": 5,
+      "concept": 13,
+      "kind": "control"
+    },
+    {
+      "world": 6,
+      "concept": 4,
+      "kind": "control"
+    },
+    {
+      "world": 6,
+      "concept": 9,
+      "kind": "control"
+    },
+    {
+      "world": 6,
+      "concept": 12,
+      "kind": "control"
+    },
+    {
+      "world": 6,
+      "concept": 13,
+      "kind": "control"
+    },
+    {
+      "world": 7,
+      "concept": 4,
+      "kind": "control"
+    },
+    {
+      "world": 7,
+      "concept": 9,
+      "kind": "control"
+    },
+    {
+      "world": 7,
+      "concept": 12,
+      "kind": "control"
+    },
+    {
+      "world": 7,
+      "concept": 13,
+      "kind": "control"
+    },
+    {
+      "world": 12,
+      "concept": 12,
+      "kind": "wrong"
+    },
+    {
+      "world": 13,
+      "concept": 12,
+      "kind": "wrong"
+    }
+  ]
+}

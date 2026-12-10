@@ -1,0 +1,7 @@
+{
+  "parent": "orman-yanlisin-onarimi-smoke.zip",
+  "mac_report": "orman-yanlisin-onarimi-smoke.json.zip",
+  "mac_report_sha256": "f496edf961a2cd6209c95fc3897b493e8dccd0dbc08b92197d309928cfe4cf3d",
+  "replayed_observation_sets": 43,
+  "note": "No scientific simulation run in packaging environment."
+}

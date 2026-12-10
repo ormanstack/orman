@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-anlamin-onarimi-entegrasyon-fix1",
+  "label": "Orman — Anlamın Onarımı (Entegrasyon · Fix 1)",
+  "report": "orman-anlamin-onarimi-entegrasyon-fix1.json",
+  "steps": 144,
+  "total": 2
+}

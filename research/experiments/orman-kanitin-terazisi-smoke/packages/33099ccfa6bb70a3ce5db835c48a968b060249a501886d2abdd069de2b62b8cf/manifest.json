@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kanıtın Terazisi (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-terazisi-smoke/packages/33099ccfa6bb70a3ce5db835c48a968b060249a501886d2abdd069de2b62b8cf/part-0001.zip",
+      "sha256": "33099ccfa6bb70a3ce5db835c48a968b060249a501886d2abdd069de2b62b8cf",
+      "size": 478652
+    }
+  ],
+  "schema": 1,
+  "sha256": "33099ccfa6bb70a3ce5db835c48a968b060249a501886d2abdd069de2b62b8cf",
+  "size": 478652
+}

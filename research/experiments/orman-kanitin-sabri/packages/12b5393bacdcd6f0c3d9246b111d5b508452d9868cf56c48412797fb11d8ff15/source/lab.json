@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-kanitin-sabri",
+  "label": "Orman — Kanıtın Sabrı",
+  "entrypoint": "run.py",
+  "report": "orman-kanitin-sabri.json",
+  "steps": 8,
+  "total": 2
+}

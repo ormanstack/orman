@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Onarımı (Entegrasyon)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-onarimi-entegrasyon/packages/3e440a838490eb183c54c09869ab5121be01f48fd8c849008e70f9e458153cb9/part-0001.zip",
+      "sha256": "3e440a838490eb183c54c09869ab5121be01f48fd8c849008e70f9e458153cb9",
+      "size": 478789
+    }
+  ],
+  "schema": 1,
+  "sha256": "3e440a838490eb183c54c09869ab5121be01f48fd8c849008e70f9e458153cb9",
+  "size": 478789
+}
