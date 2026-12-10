@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Değişimi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-degisimi/packages/b8d65ae09fd870f6c413cdb67e9af9b76cfd0822b64d48773721048cbb245b70/part-0001.zip",
+      "sha256": "b8d65ae09fd870f6c413cdb67e9af9b76cfd0822b64d48773721048cbb245b70",
+      "size": 111003
+    }
+  ],
+  "schema": 1,
+  "sha256": "b8d65ae09fd870f6c413cdb67e9af9b76cfd0822b64d48773721048cbb245b70",
+  "size": 111003
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "anlamin-yalitimi-independent",
+    "status": "measured",
+    "title": "Tek biçim varsayımıyla anlam yalıtımı",
+    "experiment": "Anlamın Yalıtımı",
+    "summary": "512 bağımsız zincir; 8/8 betimsel hedef geçti.",
+    "evidence": "Parity birleşik yanlış %2,36 → %0,505; diğer biçimlerde %1,590 → %0,825; normal doğru %99,81 korundu.",
+    "limitation": "Tek kirli biçim önseli, sentetik dünya. Parity birleşik yanlış üst sınırı %3,86; güvenlik sertifikası değil. Kalıcı Brain ve öğretmen yok.",
+    "source": "orman-anlamin-yalitimi.json.zip",
+    "sha256": "b1e8d5aaea180d6979a8e966baa4eff49a9070d3230e953fd82819528ba904ee"
+  },
+  {
+    "id": "anlamin-dayanikliligi-smoke",
+    "status": "measured",
+    "title": "Çoklu bozulma ve seyrek istisna körlüğü",
+    "experiment": "Anlamın Dayanıklılığı (Smoke)",
+    "summary": "24 zincir; çoklu bozulmada sağlam biçimler korundu, seyrek sapmalar bulunamadı.",
+    "evidence": "Nadir istisna 0/24; karışık bozulma 24/48; bağlamsal doğru multi %97,22, katı karantina %75. Üçlü bozulmada 20/24 tam küme.",
+    "limitation": "Biçim düzeyinde bozulma, sentetik dünya, 24 zincir; katı karantina tanı kolu, kalıcı yazım yok.",
+    "source": "orman-anlamin-dayanikliligi-smoke.json.zip",
+    "sha256": "e8745ec4d2e38863ccdc43465a82e49c3d928478532ab349af78c5d71314bb91"
+  },
+  {
+    "id": "anlamin-ince-sinirlari-smoke",
+    "status": "measured",
+    "title": "Seyrek istisnaların tespiti ve Echo yanlış alarmları",
+    "experiment": "Anlamın İnce Sınırları (Smoke)",
+    "summary": "48 zincir, 12 koşul, 5 kol; seyrek karışım nadir ve çoklu bozulma tespitini artırdı, Echo doğru oranını düşürdü.",
+    "evidence": "Nadir tespit 0/48 → 32/48; gerçek istisna gözlenen 36 dünyada 32 tespit; karışık 48/96 → 78/96; üçlü 132/144 → 142/144; Echo doğru %100 → %82,81, yanlış alarm 1 → 33, yanlış cevap 0. 11/11 kaynak hash eşleşti. Echo ortalama bağımsız gözlem 48,33/48 hücre.",
+    "limitation": "Sabit %12 gürültü, sentetik veri, hücreye özgü kaynak kimlikleri, yalnız 1,007 bağımsız gözlem/hücre; nedensel ayrıştırma henüz doğrulanmadı. 6/8 hedef geçti, ana sisteme kabul edilmedi.",
+    "source": "orman-anlamin-ince-sinirlari-smoke.json.zip",
+    "sha256": "f233b4ffb06c8e061ff3429f53f85f5311cc1b2dda9cfb89435008dcec9e176f"
+  },
+  {
+    "id": "kaynagin-guvenilirligi-smoke",
+    "status": "measured",
+    "title": "Kaynak güvenilirliği ve seyrek istisna darboğazı",
+    "experiment": "Kaynağın Güvenilirliği (Smoke)",
+    "summary": "48 zincir, 14 koşul; 9 ölçütün 8’i geçti. Öğrenilen ortak kaynak gürültüsü yararlı, nadir istisna tespiti yetersiz.",
+    "evidence": "Sabit-alt → öğrenilen-alt Echo doğru %99,39 → %99,91; kaynak en gürültülü 45/48, offgrid 48/48. Nadir istisna gözlenen 32 dünyada 14 tespit; 53 gözlenen gerçek istisna hücresinin 16’sı bağımsız tekrar aldı, 7’si tespit edildi (7’si de tekrar alanlarda). Echo+rare 62 hücre, 14 tekrar, 6 tespit.",
+    "limitation": "Yeni pasif gözlem düzeni, sentetik kaynak kimlikleri; eski deney ile doğrudan karşılaştırma değil. 13/13 kaynak hash eşleşmesi. Aktif seçici, insan öğretmeni, kalıcı yazım yok.",
+    "source": "orman-kaynagin-guvenilirligi-smoke.json.zip",
+    "sha256": "389510486da2a20322f23a154b84da7f2472938cbd1520f11442854acad67d1a"
+  },
+  {
+    "id": "kesif-ve-ogretmen-smoke",
+    "status": "measured",
+    "title": "Aktif keşif ve yerel kapsam darboğazı",
+    "experiment": "Keşif ve Öğretmen (Smoke)",
+    "summary": "24 zincir, 11 koşul, 8 kol; 9/9 betimsel ön eleme. Aktif gözlem nadir hücre tespitini güçlendirdi; yerel yama ve öğretmen genelleme kazancı henüz yok.",
+    "evidence": "Eski pasif 4/60, iki ölçekli pasif 12/60, eski ve iki ölçekli aktif 58/60; aktif bağımsız tekrar 60/60, sıfır yanlış hücre alarmı nadir koşullarda. 8 kabul edilen yamanın sınav kapsamı 0 hücre; Dream 98 soru (17 bilmiyorum), zorunlu 1584; teacher_gap 14/28 → 22/28 tespit, doğruluk kazanımı yok. 15/15 kaynak hash eşleşti.",
+    "limitation": "Sentetik 96 hücre, ayrık sınav; eski/yeni aktif eşit tespit, hız ve zor bütçe katkısı belirsiz. Öğretmen simüle, kalıcı Brain yok; güvenlik sertifikası değil.",
+    "source": "orman-kesif-ve-ogretmen-smoke.json(1).zip",
+    "sha256": "3264adc962539d9dc38a5a6ac2ca4e4b173be7dfc9e2665a9a0ce34b53cdb92c"
+  },
+  {
+    "id": "anlamin-kapsami-smoke",
+    "status": "measured",
+    "title": "Bağımsız kapsam doğrulaması ve ilk öğretmen genellemesi",
+    "experiment": "Anlamın Kapsamı (Smoke)",
+    "summary": "24 bağımsız dünya, 6 koşul, 9 kol. 7/7 betimsel ön eleme geçti.",
+    "evidence": "Sleep 30 kabul edilmiş yama, 123 yeni doğru, yama kaynaklı yanlış 0. Teacher_gap 8/124 → 29/124 doğru istisna. Gürültülü Dream kolunda 10 doğru cevap çekimserliğe döndü; tek dünyada gerçekleşti. Aynı öğrenme izleriyle 2×2 yeniden hesaplama: ordinary doğrulama izi ile her iki kol 30 doğru, teacher doğrulama izi ile her iki kol 20 doğru. 16/16 kaynak hash eşleşti.",
+    "limitation": "Sentetik XOR maskeleri; doğrulama teacher_gap erişiminden muaftı; 24 zincir, kalıcı Brain yok. Gürültü farkı tek dünya, 2×2 tanısı aynı dünya ve sabit izler için, genel nedensel iddia değil.",
+    "source": "orman-anlamin-kapsami-smoke.json.zip",
+    "sha256": "8a733c73da5c0436b65396b6a12cbdb7a0437204f0fc5a057ee4e325f27476df"
+  },
+  {
+    "id": "yuz-geceye-kopru-smoke",
+    "status": "measured",
+    "title": "Kalıcı bellekte kullanım izni gerilemesi",
+    "experiment": "Yüz Geceye Köprü",
+    "summary": "24 dünya, 20 gece, 1440 döngü; 5/10 geçit. Kalıcı yamalar güvenli kaldı, temel cevaplarda çekimserlik gerilemesi oluştu.",
+    "evidence": "Birleşik 39 yama, 1119 yama kullanımı, sıfır yama hatası; 4152 değişmemiş eski doğru durumun 538 tanesi çekimserliğe dönüştü. Gürültülü Sleep 2880 sıradan edinim ve 733 doğru; birleşik 2585 sıradan edinim, 295 öğretmen sorusu, 543 doğru; her ikisi 8 yanlış. Öğretmen normal edinim bütçesinden düşülüyor; temel posterior öğretmen yanıtını doğrudan almıyor.",
+    "limitation": "Sentetik 96 hücre, sabit doğrulama kümesi, 6 zincir/senaryo; sıfır yama hatası garanti değildir. Bütçe farkı ile izin penceresinin nedensel katkısı ayrı ölçülmedi.",
+    "source": "orman-yuz-geceye-kopru-smoke.json.zip",
+    "sha256": "d1f86c74861e2e1d5eb94fa96adcb11bfd2989864ad489455cb5c4352204a87e"
+  },
+  {
+    "id": "yuz-geceye-kopru-r2-smoke",
+    "status": "measured",
+    "title": "Kalıcı kullanım izni ve kademeli edinim ihtiyacı",
+    "experiment": "Yüz Geceye Köprü R2",
+    "summary": "24 dünya, 20 gece, 4 kol, 10/12 geçit. Kalıcı izin ve ayrılmış öğretmen bütçesiyle gerileme görülmedi; başlangıç kök kabulü ve sinerji gücü yetersiz.",
+    "evidence": "Birleşik 0/7527 gerileme, 1920/1920 yeniden yükleme, 44 yama ve 0/925 yama hatası. İlk üç erişim sonrası gecede Sleep 20, Dream 13, ek Sleep 20, birleşik 38; Sleep farkı 1/6 zincirde (işaret testi p=0,5). Gürültülü kolda eşit 2443 doğru ve 53 yanlış, öğretmen çağrısı sıfır. 17/17 kaynak hash eşleşti.",
+    "limitation": "Sentetik dünya, tekrar kullanılan doğrulama hücreleri, 6 zincir/senaryo, R1 ile farklı tohumlar. Gürültülü öğretmen sınaması boş; kök ve yama tam revizyonu yok. Sıfır hata güvenlik garantisi değildir.",
+    "source": "orman-yuz-geceye-kopru-r2-smoke.json.zip",
+    "sha256": "34225da2b666433e9a190c820b221ea54b2c382650b9f3402b859fe30e5972aa"
+  }
+]

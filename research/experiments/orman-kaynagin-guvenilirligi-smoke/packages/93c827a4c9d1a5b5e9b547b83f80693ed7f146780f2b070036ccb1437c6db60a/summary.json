@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-kaynagin-guvenilirligi-smoke",
+  "label": "Orman — Kaynağın Güvenilirliği (Smoke)",
+  "report": "orman-kaynagin-guvenilirligi-smoke.json",
+  "steps": 48,
+  "total": 2
+}

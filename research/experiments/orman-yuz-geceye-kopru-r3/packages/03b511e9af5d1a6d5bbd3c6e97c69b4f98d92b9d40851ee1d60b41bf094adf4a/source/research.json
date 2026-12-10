@@ -1,0 +1,8 @@
+{
+  "title": "Yüz Geceye Köprü R3",
+  "question": "Orman doğrulanmış bilgiyi parça parça öğrenip koruyabilir ve gerçekten değiştiğinde güncelleyebilir mi?",
+  "experiment": "24 bağımsız zincir × 5 senaryo × 20 gece × 5 kol; kademeli kök/biçim doğrulaması, eşleştirilmiş R2, gerçek kök değişimi ve gürültülü öğretmen.",
+  "next": "Önceden tanımlı geçitleri, geçiş hatalarını ve bağımsız zincir düzeyinde sinerjiyi ölç; Yüz Gece kararı sonuç denetiminden sonra.",
+  "research_kind": "main",
+  "research_area": "verification"
+}

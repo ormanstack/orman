@@ -1,0 +1,24 @@
+[
+  {
+    "id": "anlamin-yalitimi-independent",
+    "status": "measured",
+    "title": "Tek biçim varsayımıyla anlam yalıtımı",
+    "experiment": "Anlamın Yalıtımı",
+    "summary": "512 bağımsız zincir; 8/8 betimsel hedef geçti.",
+    "evidence": "Parity birleşik yanlış %2,36 → %0,505; diğer biçimlerde %1,590 → %0,825; normal doğru %99,81 korundu.",
+    "limitation": "Tek kirli biçim önseli, sentetik dünya. Parity birleşik yanlış üst sınırı %3,86; güvenlik sertifikası değil. Kalıcı Brain ve öğretmen yok.",
+    "source": "orman-anlamin-yalitimi.json.zip",
+    "sha256": "b1e8d5aaea180d6979a8e966baa4eff49a9070d3230e953fd82819528ba904ee"
+  },
+  {
+    "id": "anlamin-dayanikliligi-smoke",
+    "status": "measured",
+    "title": "Çoklu bozulma ve seyrek istisna körlüğü",
+    "experiment": "Anlamın Dayanıklılığı (Smoke)",
+    "summary": "24 zincir; çoklu bozulmada sağlam biçimler korundu, seyrek sapmalar bulunamadı.",
+    "evidence": "Nadir istisna 0/24; karışık bozulma 24/48; bağlamsal doğru multi %97,22, katı karantina %75. Üçlü bozulmada 20/24 tam küme.",
+    "limitation": "Biçim düzeyinde bozulma, sentetik dünya, 24 zincir; katı karantina tanı kolu, kalıcı yazım yok.",
+    "source": "orman-anlamin-dayanikliligi-smoke.json.zip",
+    "sha256": "e8745ec4d2e38863ccdc43465a82e49c3d928478532ab349af78c5d71314bb91"
+  }
+]

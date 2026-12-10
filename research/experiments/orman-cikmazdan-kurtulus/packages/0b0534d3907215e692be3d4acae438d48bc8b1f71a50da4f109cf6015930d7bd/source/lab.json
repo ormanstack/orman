@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-cikmazdan-kurtulus",
+  "label": "Orman — Çıkmazdan Kurtuluş",
+  "entrypoint": "run.py",
+  "report": "orman-cikmazdan-kurtulus.json",
+  "steps": 21,
+  "total": 2
+}

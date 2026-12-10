@@ -1,0 +1,1 @@
+{"title": "Kaynağın Güvenilirliği", "question": "Bilgi hatası ile kaynak hatasını ayırabilir miyiz?", "experiment": "48 yeni zincir, 14 koşul, 6 kol; 3 ortak kaynak, 60 pasif gözlem, 27 gürültü kombinasyonu.", "next": "Danışman ile sonuç denetimi; sonra aktif gözlem ve yerel anlam yamaları.", "research_kind": "doğrulama", "research_area": "verification"}

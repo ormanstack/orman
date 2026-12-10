@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-ogrenmenin-tamamlanmasi",
+  "label": "Orman — Öğrenmenin Tamamlanması",
+  "report": "orman-ogrenmenin-tamamlanmasi.json",
+  "steps": 26,
+  "total": 2
+}

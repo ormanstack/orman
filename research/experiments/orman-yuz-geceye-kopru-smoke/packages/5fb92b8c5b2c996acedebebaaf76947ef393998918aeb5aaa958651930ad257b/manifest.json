@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Yüz Geceye Köprü (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-geceye-kopru-smoke/packages/5fb92b8c5b2c996acedebebaaf76947ef393998918aeb5aaa958651930ad257b/part-0001.zip",
+      "sha256": "5fb92b8c5b2c996acedebebaaf76947ef393998918aeb5aaa958651930ad257b",
+      "size": 58031
+    }
+  ],
+  "schema": 1,
+  "sha256": "5fb92b8c5b2c996acedebebaaf76947ef393998918aeb5aaa958651930ad257b",
+  "size": 58031
+}

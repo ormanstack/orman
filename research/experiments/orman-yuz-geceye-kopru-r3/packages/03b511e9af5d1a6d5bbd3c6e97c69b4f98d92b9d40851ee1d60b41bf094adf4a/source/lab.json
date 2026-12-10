@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-yuz-geceye-kopru-r3",
+  "label": "Orman — Yüz Geceye Köprü R3",
+  "entrypoint": "run.py",
+  "report": "orman-yuz-geceye-kopru-r3.json",
+  "steps": 24,
+  "total": 2
+}

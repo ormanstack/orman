@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Yüz Geceye Köprü R3",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-geceye-kopru-r3/packages/03b511e9af5d1a6d5bbd3c6e97c69b4f98d92b9d40851ee1d60b41bf094adf4a/part-0001.zip",
+      "sha256": "03b511e9af5d1a6d5bbd3c6e97c69b4f98d92b9d40851ee1d60b41bf094adf4a",
+      "size": 70331
+    }
+  ],
+  "schema": 1,
+  "sha256": "03b511e9af5d1a6d5bbd3c6e97c69b4f98d92b9d40851ee1d60b41bf094adf4a",
+  "size": 70331
+}

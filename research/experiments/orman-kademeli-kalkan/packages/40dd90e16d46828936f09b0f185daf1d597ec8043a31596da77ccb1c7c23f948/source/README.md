@@ -1,0 +1,1 @@
+Kademeli Kalkan: sabit eşik 3, karşılaştırma eski guard, eşik 2 yalnız teşhis. 512 yeni bağımsız zincir, eşit veri. Eski LOCO kabulü değişmez. Öğretmen ve ileriye dönük kural sınaması bu paketin konusu değil. Gözlenen risk hedefleri sertifika değildir.

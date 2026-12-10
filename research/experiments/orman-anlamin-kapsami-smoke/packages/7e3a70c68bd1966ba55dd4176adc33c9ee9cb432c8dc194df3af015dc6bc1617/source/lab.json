@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-anlamin-kapsami-smoke",
+  "label": "Orman — Anlamın Kapsamı (Smoke)",
+  "entrypoint": "run.py",
+  "report": "orman-anlamin-kapsami-smoke.json",
+  "steps": 24,
+  "total": 2
+}

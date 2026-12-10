@@ -1,0 +1,24 @@
+[
+  {
+    "id": "kademeli-kalkan-independent",
+    "status": "measured",
+    "title": "Kademeli Kalkan hatayı azaltıyor ama güvenlik hedefini tam geçmedi",
+    "experiment": "Kademeli Kalkan",
+    "summary": "512 yeni zincir; 3 çelişki eşiği 6 hedefin 4’ünü karşıladı.",
+    "evidence": "Karmaşık birleşik yanlış %9,70 → %3,16, genel %3,58 → %1,92; bilinmeyen birleşik %5,78 → %0,016; nadir doğru %73,39 → %72,62.",
+    "limitation": "Betimsel eşikler risk garantisi değildir; aynı sentetik üreteç, kalıcı Brain yazımı yok.",
+    "source": "orman-kademeli-kalkan.json.zip",
+    "sha256": "9ea919da503eb81c641851720231e3f8e6578b26eb35cf3edf71e8fe36ec0e57"
+  },
+  {
+    "id": "kademeli-kalkan-residual-crossform",
+    "status": "measured",
+    "title": "Kalan hataların çoğu diğer biçimlere sızıyor",
+    "experiment": "Kademeli Kalkan rapor denetimi",
+    "summary": "Karmaşık koşulda 472 kalan yanlışın 278’i sorunlu biçim dışında.",
+    "evidence": "Birleşik biçimde 194 yanlış: 26 kabul edilen yama, 168 yamasız; diğer biçimlerde 278.",
+    "limitation": "Hata dağılımı nedensellik kanıtı değil; tek biçimde bozulma olan sentetik koşul.",
+    "source": "orman-kademeli-kalkan.json.zip",
+    "sha256": "9ea919da503eb81c641851720231e3f8e6578b26eb35cf3edf71e8fe36ec0e57"
+  }
+]

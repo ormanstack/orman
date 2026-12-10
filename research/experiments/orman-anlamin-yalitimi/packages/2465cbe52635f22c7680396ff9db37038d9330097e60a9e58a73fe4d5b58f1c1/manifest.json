@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Yalıtımı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-yalitimi/packages/2465cbe52635f22c7680396ff9db37038d9330097e60a9e58a73fe4d5b58f1c1/part-0001.zip",
+      "sha256": "2465cbe52635f22c7680396ff9db37038d9330097e60a9e58a73fe4d5b58f1c1",
+      "size": 22105
+    }
+  ],
+  "schema": 1,
+  "sha256": "2465cbe52635f22c7680396ff9db37038d9330097e60a9e58a73fe4d5b58f1c1",
+  "size": 22105
+}

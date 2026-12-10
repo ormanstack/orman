@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-yuz-gece",
+  "label": "Orman — Yüz Gece",
+  "entrypoint": "run.py",
+  "report": "orman-yuz-gece.json",
+  "steps": 32,
+  "total": 2
+}

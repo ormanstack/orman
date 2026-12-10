@@ -1,0 +1,35 @@
+[
+  {
+    "id": "istisna-smoke-local-guard",
+    "status": "measured",
+    "title": "Yerel kural bağlamsal istisnayı öğrenebiliyor",
+    "experiment": "İstisnanın Sınırı smoke",
+    "summary": "Denetim, temsil edilemeyen koşullarda aşırı uyumu azaltırken bağlamsal öğrenmeyi kısmen korudu.",
+    "evidence": "128 zincir, 60 girişim; bağlamsal birleşik biçim doğruluğu %15,56 → %79,49; karmaşık yanlış denetimsiz %68,03, denetimli %9,31.",
+    "limitation": "Hazır aday grameri, LOCO bağımsız doğrulama değil; hiçbir kol dört hedefi birlikte geçmedi.",
+    "source": "orman-istisnanin-siniri-smoke.json.zip",
+    "sha256": "4fe6287ac807686f9f35ae03d3c473aedf8b4e1a5df749ab98d8a87abd114863"
+  },
+  {
+    "id": "istisna-smoke-tier-retrospective",
+    "status": "measured",
+    "title": "Üç çelişki eşiği geriye dönük sızıntıyı azalttı",
+    "experiment": "İstisnanın Sınırı smoke kayıtlarının yeniden analizi",
+    "summary": "Kural kabul edilmediyse üç doğrulanmış çelişkide biçim vetosu uygulandı.",
+    "evidence": "128 zincir; karmaşık birleşik yanlış %9,31 → %2,86; bilinmeyen dönüşüm %7,03 → %0; nadir doğru %71,61 → %70,83; bağlamsal doğru %79,49 → %77,08.",
+    "limitation": "Eşik aynı smoke gözlemleri görüldükten sonra önerildi; bağımsız doğrulama değil, sıfır gözlenen hata sıfır risk anlamına gelmez.",
+    "source": "orman-istisnanin-siniri-smoke.json.zip",
+    "sha256": "4fe6287ac807686f9f35ae03d3c473aedf8b4e1a5df749ab98d8a87abd114863"
+  },
+  {
+    "id": "istisna-smoke-teacher-cell",
+    "status": "measured",
+    "title": "Hücre sonucu veren öğretmenin üstünlüğü gösterilmedi",
+    "experiment": "İstisnanın Sınırı smoke",
+    "summary": "Öğretmen örnek sonuç sağladı, yapı veya ilişki öğretmedi.",
+    "evidence": "60 girişim; bağlamsal doğru bağımsız %76,24 öğretmen %74,67; nadir %66,73 ve %67,77.",
+    "limitation": "Simülasyon, yanıt verememe ve hata; eşit girişim fakat eşit yanıt veya hesaplama değil; farklar istatistiksel olarak desteklenmedi.",
+    "source": "orman-istisnanin-siniri-smoke.json.zip",
+    "sha256": "4fe6287ac807686f9f35ae03d3c473aedf8b4e1a5df749ab98d8a87abd114863"
+  }
+]

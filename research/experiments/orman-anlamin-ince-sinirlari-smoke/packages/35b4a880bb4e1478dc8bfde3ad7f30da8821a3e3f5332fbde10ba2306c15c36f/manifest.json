@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın İnce Sınırları (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-ince-sinirlari-smoke/packages/35b4a880bb4e1478dc8bfde3ad7f30da8821a3e3f5332fbde10ba2306c15c36f/part-0001.zip",
+      "sha256": "35b4a880bb4e1478dc8bfde3ad7f30da8821a3e3f5332fbde10ba2306c15c36f",
+      "size": 29267
+    }
+  ],
+  "schema": 1,
+  "sha256": "35b4a880bb4e1478dc8bfde3ad7f30da8821a3e3f5332fbde10ba2306c15c36f",
+  "size": 29267
+}

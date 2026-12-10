@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Keşif ve Öğretmen (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kesif-ve-ogretmen-smoke/packages/045a570a7d6fdb040e067fe7b2567f7d5c41d6a1bf51dfba3e36115328686152/part-0001.zip",
+      "sha256": "045a570a7d6fdb040e067fe7b2567f7d5c41d6a1bf51dfba3e36115328686152",
+      "size": 43327
+    }
+  ],
+  "schema": 1,
+  "sha256": "045a570a7d6fdb040e067fe7b2567f7d5c41d6a1bf51dfba3e36115328686152",
+  "size": 43327
+}

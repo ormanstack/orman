@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kademeli Kalkan",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kademeli-kalkan/packages/40dd90e16d46828936f09b0f185daf1d597ec8043a31596da77ccb1c7c23f948/part-0001.zip",
+      "sha256": "40dd90e16d46828936f09b0f185daf1d597ec8043a31596da77ccb1c7c23f948",
+      "size": 18574
+    }
+  ],
+  "schema": 1,
+  "sha256": "40dd90e16d46828936f09b0f185daf1d597ec8043a31596da77ccb1c7c23f948",
+  "size": 18574
+}

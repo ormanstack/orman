@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın Kapsamı (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-kapsami-smoke/packages/7e3a70c68bd1966ba55dd4176adc33c9ee9cb432c8dc194df3af015dc6bc1617/part-0001.zip",
+      "sha256": "7e3a70c68bd1966ba55dd4176adc33c9ee9cb432c8dc194df3af015dc6bc1617",
+      "size": 49663
+    }
+  ],
+  "schema": 1,
+  "sha256": "7e3a70c68bd1966ba55dd4176adc33c9ee9cb432c8dc194df3af015dc6bc1617",
+  "size": 49663
+}

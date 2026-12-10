@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-gece-vardiyasi-yuz-geceye-dogru",
+  "label": "Orman — Gece Vardiyası: Yüz Geceye Doğru",
+  "entrypoint": "run.py",
+  "report": "orman-gece-vardiyasi-yuz-geceye-dogru.json",
+  "steps": 64,
+  "total": 2
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Öğrenmenin Tamamlanması",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-tamamlanmasi/packages/2a484b574f411b689e08688dc4bdf7c36cf542fa75d406646aa98dcf1033c599/part-0001.zip",
+      "sha256": "2a484b574f411b689e08688dc4bdf7c36cf542fa75d406646aa98dcf1033c599",
+      "size": 106809
+    }
+  ],
+  "schema": 1,
+  "sha256": "2a484b574f411b689e08688dc4bdf7c36cf542fa75d406646aa98dcf1033c599",
+  "size": 106809
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Yüz Geceye Köprü R2",
+  "question": "Orman yirmi gece boyunca kendi öğrendiğini koruyup öğretmen yardımını güvenilir biçimde kullanabilir mi?",
+  "experiment": "6 bağımsız zincir × 4 senaryo × 20 gece × 4 kol; kalıcı kullanım izni, ayrı öğretmen bütçesi, ek sıradan gözlem kontrolü ve erken öğrenme alanı.",
+  "next": "Önceki 5/10 köprü ölçütünü yeni dünyalarda yeniden sınayıp kalıcı izin güvenliğini ve erken sinerjiyi kontrol et.",
+  "research_kind": "smoke",
+  "research_area": "verification"
+}

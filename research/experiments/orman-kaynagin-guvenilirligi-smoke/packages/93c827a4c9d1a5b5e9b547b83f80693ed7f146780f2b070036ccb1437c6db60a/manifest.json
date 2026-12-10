@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kaynağın Güvenilirliği (Smoke)",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kaynagin-guvenilirligi-smoke/packages/93c827a4c9d1a5b5e9b547b83f80693ed7f146780f2b070036ccb1437c6db60a/part-0001.zip",
+      "sha256": "93c827a4c9d1a5b5e9b547b83f80693ed7f146780f2b070036ccb1437c6db60a",
+      "size": 35322
+    }
+  ],
+  "schema": 1,
+  "sha256": "93c827a4c9d1a5b5e9b547b83f80693ed7f146780f2b070036ccb1437c6db60a",
+  "size": 35322
+}

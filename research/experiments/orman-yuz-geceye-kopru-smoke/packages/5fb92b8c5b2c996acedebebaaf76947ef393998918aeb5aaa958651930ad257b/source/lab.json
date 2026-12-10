@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-yuz-geceye-kopru-smoke",
+  "label": "Orman — Yüz Geceye Köprü (Smoke)",
+  "entrypoint": "run.py",
+  "report": "orman-yuz-geceye-kopru-smoke.json",
+  "steps": 6,
+  "total": 2
+}

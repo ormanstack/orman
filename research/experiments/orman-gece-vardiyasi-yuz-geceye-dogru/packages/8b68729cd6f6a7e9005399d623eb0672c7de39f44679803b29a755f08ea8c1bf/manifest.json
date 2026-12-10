@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Gece Vardiyası: Yüz Geceye Doğru",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-yuz-geceye-dogru/packages/8b68729cd6f6a7e9005399d623eb0672c7de39f44679803b29a755f08ea8c1bf/part-0001.zip",
+      "sha256": "8b68729cd6f6a7e9005399d623eb0672c7de39f44679803b29a755f08ea8c1bf",
+      "size": 126716
+    }
+  ],
+  "schema": 1,
+  "sha256": "8b68729cd6f6a7e9005399d623eb0672c7de39f44679803b29a755f08ea8c1bf",
+  "size": 126716
+}

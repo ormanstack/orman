@@ -1,0 +1,8 @@
+{
+  "title": "Çıkmazdan Kurtuluş",
+  "question": "Kök öğrenimindeki çıkmaz kanıt penceresinden mi, araştırma seçicisinden mi kaynaklanıyor?",
+  "experiment": "11 sabit ve 5 drift başarısız dünya; 5 yeni dünya; 4 eşlenmiş kol, 6 gece; drift için ortak 10 gece ön koşu.",
+  "next": "Pencere ve seçici katkısını ayrı değerlendir; tespit edilmiş istisna hatalarını sonraki ayrı kısa sınamada incele.",
+  "research_kind": "smoke",
+  "research_area": "verification"
+}

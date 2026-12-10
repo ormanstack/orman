@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Çıkmazdan Kurtuluş",
+  "parts": [
+    {
+      "path": "research/experiments/orman-cikmazdan-kurtulus/packages/0b0534d3907215e692be3d4acae438d48bc8b1f71a50da4f109cf6015930d7bd/part-0001.zip",
+      "sha256": "0b0534d3907215e692be3d4acae438d48bc8b1f71a50da4f109cf6015930d7bd",
+      "size": 81423
+    }
+  ],
+  "schema": 1,
+  "sha256": "0b0534d3907215e692be3d4acae438d48bc8b1f71a50da4f109cf6015930d7bd",
+  "size": 81423
+}

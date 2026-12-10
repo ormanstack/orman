@@ -1,0 +1,8 @@
+{
+  "title": "Anlamın Kapsamı",
+  "question": "Öğrenilen istisna yeni durumlarda da doğru çalışıyor mu?",
+  "experiment": "24 bağımsız dünya × 6 koşul; Sleep aktif seçim 42/48/60 ve bağımsız kapsam doğrulaması; Dream ayrı başlangıç, eşit soru ve doğrulama bütçesi.",
+  "next": "Kapsam, yeni doğru, yanlış genelleme ve öğretmen katkısını ayrı ölç; Yüz Gece giriş kararını kanıta göre ver.",
+  "research_kind": "smoke",
+  "research_area": "verification"
+}

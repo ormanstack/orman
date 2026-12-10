@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-kademeli-kalkan",
+  "label": "Orman — Kademeli Kalkan",
+  "report": "orman-kademeli-kalkan.json",
+  "steps": 512,
+  "total": 2
+}

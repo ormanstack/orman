@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Anlamın İkizleri",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-ikizleri/packages/9e7aae63f52b23f2e5188693e4b678de31fb8ae4ec3c5b926e261201dc3bbf43/part-0001.zip",
+      "sha256": "9e7aae63f52b23f2e5188693e4b678de31fb8ae4ec3c5b926e261201dc3bbf43",
+      "size": 93280
+    }
+  ],
+  "schema": 1,
+  "sha256": "9e7aae63f52b23f2e5188693e4b678de31fb8ae4ec3c5b926e261201dc3bbf43",
+  "size": 93280
+}
