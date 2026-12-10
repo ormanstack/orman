@@ -1,0 +1,1 @@
+{"goal": "Gerçek Collect ifadelerinden dar kapsamlı işlem türü öğrenimi", "hypothesis": "Daha çok öneri etiketli örnek yeni ifadelerde aktarımı iyileştirebilir; çekimserlik yanlış işlem türü önerilerini azaltabilir.", "limitations": "Etiketler onaysız; hiçbir Brain yazımı veya gerçek araç çağrısı yok."}

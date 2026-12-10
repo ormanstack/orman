@@ -1,0 +1,8 @@
+# Yaşayan Türkçe — İlk Adımlar (Smoke)
+İlk gerçek Collect örnekleriyle, yerel ve bağımsız Lab. Mevcut Collect/Brain/DB'ye erişmez veya yazmaz; gerçek cihaz çağırmaz. Python standart kütüphanesi dışında bağımlılık yok.
+
+- ON/OFF: açıkça ışık açma/kapatma isteği (yalnız işlem türü, cihaz kapsamı çözülmez). STATUS: ışık durumunu sorma. OTHER: dar görev dışında kalan açık ifade. DEFER: bu görevde karar verilmeyecek belirsiz veya desteklenmeyen durum. DEFER bir eğitim etiketi değildir.
+- samples.json: Orijinal metin, kayıt kimliği ve revizyonu korunur. Seçim ve öneri etiketleri ChatGPT tarafından yapılmıştır; insan onayı yoktur. Brain'e aktarılmaz. Aynı yazarın ifadeleri bağımsız kaynak değildir.
+- İlk aşamada 11 örnek, ikinci aşamada 13 ilave örnek (gerçek sayı raporda). Aynı sabit test cümleleri; yak/çalıştır gibi bazı farklı ifade biçimleri testte. Char 2–5 gram TF-IDF benzerliği yalnız eğitimden öğrenilir; ezber kontrolü, zorunlu sınıflandırma, sabit benzerlik/marj ile çekimser sınıflandırma karşılaştırılır. Eşikler keşifsel, güvenlik garantisi değil. Çoklu komut, istisna, renk/parlaklık ve dolaylı istekler ayrı challenge; doğru işlem türü önerilse dahi cihaz çalıştırmaya izin yok. Test etiketleri tahmine verilmez.
+- Rapor: her aşamada doğru/yanlış/çekimser, yanlış aç/kapat önerisi, challenge önerileri, değişim ve inceleme adayları. Etiket doğrulaması, gerçek kullanıcı öğretimi ve ayrı yeni kullanıcı cümleleri sonraki adım. Bu Lab bir dil modeli veya üretim entegrasyonu değildir.
+- Lab > Import > Start. CLI: python3 run.py fresh --output report.json. --quick sadece teknik smoke; sonuç sayılmaz.

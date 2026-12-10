@@ -1,0 +1,14 @@
+{
+  "source": "orman-collect(1).json",
+  "sha256": "a8a452bef4b58681cd9dd4a3f44013bfce58a8676323372d40aa76365994ca1e",
+  "schema": "orman-collect-v1",
+  "inventory": {
+    "total": 389,
+    "sentences": 383,
+    "conversations": 6,
+    "raw": 389,
+    "exact_duplicate_payloads": 1
+  },
+  "selection": "purposeful, lighting plus non-light controls; no source rows edited; all same author; no personal facts intentionally selected; only selected original rows included",
+  "labels": "assistant proposals, not reviewed, never Brain eligible"
+}

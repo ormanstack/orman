@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-yasayan-turkce-ilk-adimlar-smoke.json",
+  "kind": "report",
+  "name": "orman-yasayan-turkce-ilk-adimlar-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yasayan-turkce-ilk-adimlar-smoke/report_zips/96003585ced62afd1b971e9ef2e910c3858a028dde15a9a9e02d60505749f7a4/part-0001.zip",
+      "sha256": "96003585ced62afd1b971e9ef2e910c3858a028dde15a9a9e02d60505749f7a4",
+      "size": 16223
+    }
+  ],
+  "schema": 1,
+  "sha256": "7e6b704bfb127117b2f22fb627e98a956a93b4af54022430e4af7e661223a1fb",
+  "size": 128583
+}
