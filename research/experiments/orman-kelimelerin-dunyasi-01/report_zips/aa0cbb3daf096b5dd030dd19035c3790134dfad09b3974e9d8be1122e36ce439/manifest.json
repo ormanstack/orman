@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-kelimelerin-dunyasi-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-kelimelerin-dunyasi-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kelimelerin-dunyasi-01/report_zips/aa0cbb3daf096b5dd030dd19035c3790134dfad09b3974e9d8be1122e36ce439/part-0001.zip",
+      "sha256": "aa0cbb3daf096b5dd030dd19035c3790134dfad09b3974e9d8be1122e36ce439",
+      "size": 5408430
+    }
+  ],
+  "schema": 1,
+  "sha256": "aa0cbb3daf096b5dd030dd19035c3790134dfad09b3974e9d8be1122e36ce439",
+  "size": 5408430
+}

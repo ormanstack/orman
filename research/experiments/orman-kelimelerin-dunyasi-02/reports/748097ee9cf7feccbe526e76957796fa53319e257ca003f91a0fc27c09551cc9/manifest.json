@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-kelimelerin-dunyasi-02.json",
+  "kind": "report",
+  "name": "orman-kelimelerin-dunyasi-02.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kelimelerin-dunyasi-02/report_zips/fa0173bef0f1fb3fe7317e510d2fdf2190efa0e1e95dac0a8b2de0ded700546e/part-0001.bin",
+      "sha256": "e38e50da9c7ee30cb017a6951bd3899884ba2cd1ff5a423a811096d2ce06b361",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-kelimelerin-dunyasi-02/report_zips/fa0173bef0f1fb3fe7317e510d2fdf2190efa0e1e95dac0a8b2de0ded700546e/part-0002.bin",
+      "sha256": "28815db04d1cb0315debe767bf3592d244db9ae47d4b19db53ae21243242a668",
+      "size": 2489307
+    }
+  ],
+  "schema": 1,
+  "sha256": "748097ee9cf7feccbe526e76957796fa53319e257ca003f91a0fc27c09551cc9",
+  "size": 14944342
+}

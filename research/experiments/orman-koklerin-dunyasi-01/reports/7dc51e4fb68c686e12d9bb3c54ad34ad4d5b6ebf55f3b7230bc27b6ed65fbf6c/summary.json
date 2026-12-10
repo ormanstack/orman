@@ -1,0 +1,92 @@
+{
+  "config": {
+    "batch": 8,
+    "context": 64,
+    "padded_vocab": 174,
+    "parameters": 125486,
+    "seeds": [
+      42,
+      83,
+      121
+    ],
+    "steps": 600
+  },
+  "elapsed_seconds": 62.4569545420818,
+  "run_count": 12,
+  "state": "complete",
+  "summary": {
+    "bpe": {
+      "holdout_contrast": [
+        18,
+        16,
+        16
+      ],
+      "holdout_exact": [
+        14,
+        14,
+        12
+      ],
+      "seeds": 3,
+      "train_exact": [
+        72,
+        72,
+        72
+      ]
+    },
+    "character": {
+      "holdout_contrast": [
+        15,
+        14,
+        13
+      ],
+      "holdout_exact": [
+        12,
+        10,
+        12
+      ],
+      "seeds": 3,
+      "train_exact": [
+        72,
+        72,
+        72
+      ]
+    },
+    "oracle-canonical": {
+      "holdout_contrast": [
+        24,
+        24,
+        24
+      ],
+      "holdout_exact": [
+        24,
+        24,
+        24
+      ],
+      "seeds": 3,
+      "train_exact": [
+        72,
+        72,
+        72
+      ]
+    },
+    "oracle-surface": {
+      "holdout_contrast": [
+        17,
+        14,
+        15
+      ],
+      "holdout_exact": [
+        12,
+        12,
+        12
+      ],
+      "seeds": 3,
+      "train_exact": [
+        72,
+        72,
+        72
+      ]
+    }
+  },
+  "version": "orman-koklerin-dunyasi-01"
+}

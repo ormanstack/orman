@@ -1,0 +1,140 @@
+{
+  "config": {
+    "arms": [
+      [
+        "baseline",
+        false,
+        false
+      ],
+      [
+        "tag",
+        true,
+        false
+      ],
+      [
+        "evidence",
+        false,
+        true
+      ],
+      [
+        "both",
+        true,
+        true
+      ]
+    ],
+    "note": "previous weights not saved; baseline retrained with same seed and minibatches; no planner used (gold plans). Only tag injection, not suffix-first or dropout.",
+    "parameters": 11232,
+    "previous_report_sha256": "48b9f85e6f242a1eb39eb158be26178ca956bd618e588f252e938ff66796254b",
+    "realizer": {
+      "context": 24,
+      "dim": 32,
+      "ff": 64,
+      "heads": 4,
+      "layers": 1,
+      "seed": 43,
+      "vocab": 32
+    },
+    "seeds": [
+      42,
+      83,
+      121
+    ],
+    "steps": 600,
+    "tokens": [
+      "<PAD>",
+      "<BOS>",
+      "<SEP>",
+      "<END>",
+      "<CASE_0>",
+      "<CASE_1>",
+      "<CASE_2>",
+      "<CASE_3>",
+      "<CASE_4>",
+      "<CASE_5>",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "i",
+      "k",
+      "l",
+      "n",
+      "o",
+      "p",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "y",
+      "ç",
+      "ö",
+      "ü",
+      "ğ",
+      "ı"
+    ]
+  },
+  "elapsed_seconds": 17.151624166988768,
+  "run_count": 12,
+  "state": "complete",
+  "summary": {
+    "baseline": {
+      "common": {
+        "exact": 24,
+        "n": 33
+      },
+      "dolap": {
+        "exact": 6,
+        "n": 6
+      },
+      "old_errors": {
+        "exact": 0,
+        "n": 9
+      }
+    },
+    "both": {
+      "common": {
+        "exact": 22,
+        "n": 33
+      },
+      "dolap": {
+        "exact": 4,
+        "n": 6
+      },
+      "old_errors": {
+        "exact": 2,
+        "n": 9
+      }
+    },
+    "evidence": {
+      "common": {
+        "exact": 19,
+        "n": 33
+      },
+      "dolap": {
+        "exact": 4,
+        "n": 6
+      },
+      "old_errors": {
+        "exact": 0,
+        "n": 9
+      }
+    },
+    "tag": {
+      "common": {
+        "exact": 23,
+        "n": 33
+      },
+      "dolap": {
+        "exact": 5,
+        "n": 6
+      },
+      "old_errors": {
+        "exact": 1,
+        "n": 9
+      }
+    }
+  },
+  "version": "orman-koklerin-dunyasi-03"
+}

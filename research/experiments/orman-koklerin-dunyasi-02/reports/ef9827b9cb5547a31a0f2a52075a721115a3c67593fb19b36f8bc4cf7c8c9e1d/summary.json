@@ -1,0 +1,85 @@
+{
+  "config": {
+    "planner": {
+      "context": 64,
+      "dim": 64,
+      "ff": 212,
+      "heads": 4,
+      "layers": 2,
+      "seed": 42,
+      "vocab": 174
+    },
+    "planner_active_vocab": 140,
+    "planner_parameters": 114222,
+    "previous_parameters": 125486,
+    "realizer": {
+      "context": 24,
+      "dim": 32,
+      "ff": 64,
+      "heads": 4,
+      "layers": 1,
+      "seed": 42,
+      "vocab": 32
+    },
+    "realizer_parameters": 11232,
+    "realizer_tokens": [
+      "<PAD>",
+      "<BOS>",
+      "<SEP>",
+      "<END>",
+      "<CASE_0>",
+      "<CASE_1>",
+      "<CASE_2>",
+      "<CASE_3>",
+      "<CASE_4>",
+      "<CASE_5>",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "i",
+      "k",
+      "l",
+      "n",
+      "o",
+      "p",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "y",
+      "ç",
+      "ö",
+      "ü",
+      "ğ",
+      "ı"
+    ],
+    "seeds": [
+      42,
+      83,
+      121
+    ],
+    "steps_per_stage": 600,
+    "total_parameters": 125454
+  },
+  "elapsed_seconds": 18.12884625000879,
+  "run_count": 3,
+  "state": "complete",
+  "summary": {
+    "dolap": {
+      "end_to_end_exact": 12,
+      "gold_plan_exact": 12,
+      "n": 12,
+      "plan_exact": 12,
+      "table_exact": 12
+    },
+    "end_to_end_exact": 54,
+    "gold_plan_exact": 54,
+    "n": 72,
+    "plan_exact": 72,
+    "table_exact": 72
+  },
+  "version": "orman-koklerin-dunyasi-02"
+}

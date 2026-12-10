@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-ahraz-transformer-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-ahraz-transformer-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-transformer-01/report_zips/6944cdfc96c24fc54a7614aba82c06a1492329bbac23ae305ed98d1619329edd/part-0001.zip",
+      "sha256": "6944cdfc96c24fc54a7614aba82c06a1492329bbac23ae305ed98d1619329edd",
+      "size": 2046663
+    }
+  ],
+  "schema": 1,
+  "sha256": "6944cdfc96c24fc54a7614aba82c06a1492329bbac23ae305ed98d1619329edd",
+  "size": 2046663
+}
