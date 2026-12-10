@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-bilginin-freni-smoke.json",
+  "kind": "report",
+  "name": "orman-bilginin-freni-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-freni-smoke/report_zips/52dbce0c266daa2943e20306f5ea8136af9a4ce1c5ebceba3b148f7e013ea5a2/part-0001.zip",
+      "sha256": "52dbce0c266daa2943e20306f5ea8136af9a4ce1c5ebceba3b148f7e013ea5a2",
+      "size": 6442
+    }
+  ],
+  "schema": 1,
+  "sha256": "8bb5df8f0d2a7031d3d5028d807806174d046d04b66906663877a0f494a2199d",
+  "size": 64367
+}

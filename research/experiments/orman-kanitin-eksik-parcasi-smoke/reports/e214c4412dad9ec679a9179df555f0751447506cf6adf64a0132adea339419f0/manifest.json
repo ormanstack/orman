@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-kanitin-eksik-parcasi-smoke.json",
+  "kind": "report",
+  "name": "orman-kanitin-eksik-parcasi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-eksik-parcasi-smoke/report_zips/cc8f7572f98e34945a9d63b9908e4c35919707378155fe46c5960bc1038203c3/part-0001.zip",
+      "sha256": "cc8f7572f98e34945a9d63b9908e4c35919707378155fe46c5960bc1038203c3",
+      "size": 5148
+    }
+  ],
+  "schema": 1,
+  "sha256": "e214c4412dad9ec679a9179df555f0751447506cf6adf64a0132adea339419f0",
+  "size": 76271
+}

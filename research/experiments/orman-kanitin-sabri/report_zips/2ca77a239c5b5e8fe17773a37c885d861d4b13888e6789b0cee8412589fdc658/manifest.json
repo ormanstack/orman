@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-kanitin-sabri.json.zip",
+  "kind": "report_zip",
+  "name": "orman-kanitin-sabri.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-sabri/report_zips/2ca77a239c5b5e8fe17773a37c885d861d4b13888e6789b0cee8412589fdc658/part-0001.zip",
+      "sha256": "2ca77a239c5b5e8fe17773a37c885d861d4b13888e6789b0cee8412589fdc658",
+      "size": 1164264
+    }
+  ],
+  "schema": 1,
+  "sha256": "2ca77a239c5b5e8fe17773a37c885d861d4b13888e6789b0cee8412589fdc658",
+  "size": 1164264
+}

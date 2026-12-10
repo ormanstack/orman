@@ -1,0 +1,161 @@
+{
+  "config": {
+    "arms": [
+      "current_bf",
+      "strongest_rival",
+      "majority",
+      "posterior_90"
+    ],
+    "quick": false,
+    "read_only": true,
+    "source_sha256": {
+      "anchor_policy.py": "82a45959dea856600ffed7bb068e18c5820ce00a6b1923c9af90102ecedcdfd5",
+      "anchor_reference.py": "79f6fc0e724939b28fb8b8de2161fc06930f6841503f9d0f44b4122ba5fb8a1f",
+      "baseline.py": "f7444b5276af368c9a8dc7d7e95b58fa9e6b1b859c45b06b1c06011c7c4cb535",
+      "brake_execution.py": "a90080f0fcb2e3bf18eff77ed93d722ae26444abf36dd006e6ae3db564c748bb",
+      "brake_variant.py": "6ccecd3b986fdc873754d9d1de7a11a7751086f4fc23f49777cbb6227f655d89",
+      "class_inference.py": "82cd0d0a3b697c413a35f1379d11b329d5acdb08cba90dedc131be4ff127761e",
+      "class_variant.py": "c80a91b2675733678246536d3eec05ceec822154d17f380218c1c36c1e6f1619",
+      "discoveries.json": "8ebd835e7a8c7eab420171debce62fbf7fdae8c054990bd9662a42f68703d833",
+      "durability.py": "f0773cb2aa800fc1a5ca8bcd40f5a55f2a226a3abf3fea429a04781fb324a076",
+      "equivalence.py": "16eafc30c2359c0eb84a9e7198d2aa28b8e3181ae6044f8f59b5015af2687da4",
+      "exception_policy.py": "d4531c0e37fa674784755ec359d5ccd6dfbde8c779a7de0f2ffec206b667b083",
+      "gate_policy.py": "48b1267622bf8c9e36ba6c78eaab61d342d0d11b5a5b017eb2f9d1c96e89976d",
+      "generator.py": "ee6eea8441a0653136025d1ded38228033a5817e1023d0469355d93b43c1f068",
+      "integration_fixtures.json": "a914d832900a28cfdc06ccbffc530b3f9be2fef641be17107a241fbe4c6e815c",
+      "integration_policy.py": "f683284361b401c381a173238641c95fd95df827ce9a7d054fba1a28c4a7a7f0",
+      "isolation.py": "d31cd0dcb629cdce22c771bc202f1b9c7ff9e0c620a06a45b92f7dcc2f475874",
+      "lab.json": "615c6d3b7849af0fa19317cf2c20f68969402f907a4e3fccc037d56af5b4d78d",
+      "legacy.py": "010338814e9de65bfbaba9a5ff666dcd72fd05bed50d21f72dbe68f33c5f1813",
+      "life_core.py": "070569c9a1ee31c70cfab0701833644afe34b7da79917454de2d5f32202e2768",
+      "lifetime_policy.py": "3b0d9e4003d6e9a5b77425a5dc5cc7bdb4bda861a37fa6a1e55e97f5d742257f",
+      "model_inference.py": "aff825f5e40b029d6dfadd998c72d73507e00a85e6ce7976323c6f060ff88ab4",
+      "previous.py": "df2125ac325725bfb155c3852a15da462deaa1c7caf0568a263d84749c91318f",
+      "primitives.py": "ade869c31f8b1664302bb65fa78d7144316a7c8b189040c683eca20202b032fd",
+      "prior_run.py": "82e0d3a45e81076f68f1176b3f05e2034d8b8929e43a4453e871f73ad05654de",
+      "provenance.json": "c1c5685b6ad7702f9dfe40250669e1460c17fabb80a079f830fa614275185f6f",
+      "quarantine_policy.py": "96586fe1676c37ba5e383a398ff3a358ec64393eac81e7f7ca723d1d5809f7b2",
+      "queue_policy.py": "610c5d49f75b97d3ed34ae9fd00ad40a494b5bbc9886091234003691af713574",
+      "queue_reference.py": "a5ec2b30d5a3d1d4a250d3d41fa31135b857781820b94092d28e4db92cf8921b",
+      "r2_diagnostics.py": "cc6ef5143202602325884621460bc37849d93b0cb92bdfccedc9528b1923b1bd",
+      "r2_reference.py": "46461f8431500a269ef625bf65be41efe4909a012fde1f3f0fe0c54834598a42",
+      "r2_run.py": "a3c61e78fcd3c5cbb7375dabcea6b312009d6dd1d6d9c362bbd06fe595f7199a",
+      "r3_reference.py": "e131862936724e8a08b7f117091f911a560cb5053ce8ec49dd59ad300ae70392",
+      "release_policy.py": "a3dcbfbc82fea33f70b9425407a1524ac396156cdb322f35a05a734697beb42e",
+      "research.json": "a73791bd8fc8abfd29d8dc619e19ff5a640a627f250245bb8090460368d85cf3",
+      "root_repair.py": "f2c61f5e0100c81be196cf503ed3b4bf310c75fa86aa292534d84f024eb3eb26",
+      "run.py": "65747289046b61f72cd8b3fd149501985bd34d3dde270e9b16cc77729f58ca32",
+      "scope_previous.py": "1bf9c2d57e545c155e4ec8bef6d574e3616d293c31c9d16e4e3c94c1280992c1",
+      "smoke_policy.py": "59428b76d92a3c4c7e8d05f3eebb4ed38f2808d37dedf4d7f7cb8e214dc4d327",
+      "source_model.py": "83cfad896feb669da24a65c6192074b4788a6bad45fd07f07a597c334a58ab1d",
+      "source_previous_run.py": "616980d22be9c5ec240d39e449af1ad70d70aaad4338d368ac0c320f51b28d11",
+      "sparse_previous.py": "80c90bbe2c335e973dc1c3a8ee683c2cf10c26a33c86e96424224285a18092f5",
+      "two_scale.py": "1d24b44bc471a4898d1c8ecc97e650eabdf80cba5faef22361c622db49ad7c94",
+      "variant.py": "f8d9b3cd795c7fd0e1c4468530f643a0508180e21b9cc69bdfde6691d7925af5",
+      "yuz_reference.py": "eff4e2dff371a1d2e2f281c05e0575d43d18a5ce05ac41af763447d43fe5471a"
+    },
+    "worlds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "elapsed_seconds": 7.608678625023458,
+  "run_count": 1,
+  "state": "complete",
+  "summary": {
+    "eligible_for_gate_decision": false,
+    "limitations": "Selected R2 final snapshots, latest retained training visit reconstructed from deduplicated history, not exact historical gate inputs. Current final root and patch scopes used retrospectively. Pooled freeze cases overlap latest-visit cases. Gate evidence predicate only, not full anchor/release eligibility. Structural root truth distinct from patched behavior; no causal impact or new learning measured. Uniform prior kept fixed. No threshold selection from this report alone.",
+    "new_queries": 0,
+    "state_changes": 0,
+    "unit_checks": 3,
+    "windows": {
+      "latest_retained_visit": {
+        "current_bf": {
+          "all_domain_exact_block": 1,
+          "all_domain_exact_pass": 95,
+          "cases": 191,
+          "correct_root_block": 7,
+          "correct_root_pass": 182,
+          "wrong_root_block": 0,
+          "wrong_root_pass": 2
+        },
+        "majority": {
+          "all_domain_exact_block": 19,
+          "all_domain_exact_pass": 77,
+          "cases": 191,
+          "correct_root_block": 68,
+          "correct_root_pass": 121,
+          "wrong_root_block": 1,
+          "wrong_root_pass": 1
+        },
+        "posterior_90": {
+          "all_domain_exact_block": 19,
+          "all_domain_exact_pass": 77,
+          "cases": 191,
+          "correct_root_block": 82,
+          "correct_root_pass": 107,
+          "wrong_root_block": 2,
+          "wrong_root_pass": 0
+        },
+        "strongest_rival": {
+          "all_domain_exact_block": 14,
+          "all_domain_exact_pass": 82,
+          "cases": 191,
+          "correct_root_block": 56,
+          "correct_root_pass": 133,
+          "wrong_root_block": 1,
+          "wrong_root_pass": 1
+        }
+      },
+      "pooled_freeze": {
+        "current_bf": {
+          "all_domain_exact_block": 0,
+          "all_domain_exact_pass": 0,
+          "cases": 5,
+          "correct_root_block": 1,
+          "correct_root_pass": 3,
+          "wrong_root_block": 0,
+          "wrong_root_pass": 1
+        },
+        "majority": {
+          "all_domain_exact_block": 0,
+          "all_domain_exact_pass": 0,
+          "cases": 5,
+          "correct_root_block": 1,
+          "correct_root_pass": 3,
+          "wrong_root_block": 1,
+          "wrong_root_pass": 0
+        },
+        "posterior_90": {
+          "all_domain_exact_block": 0,
+          "all_domain_exact_pass": 0,
+          "cases": 5,
+          "correct_root_block": 1,
+          "correct_root_pass": 3,
+          "wrong_root_block": 1,
+          "wrong_root_pass": 0
+        },
+        "strongest_rival": {
+          "all_domain_exact_block": 0,
+          "all_domain_exact_pass": 0,
+          "cases": 5,
+          "correct_root_block": 1,
+          "correct_root_pass": 3,
+          "wrong_root_block": 1,
+          "wrong_root_pass": 0
+        }
+      }
+    }
+  },
+  "version": "orman-kanitin-terazisi-smoke"
+}

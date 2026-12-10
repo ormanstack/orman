@@ -1,0 +1,26 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-yuz-gece-r2.json",
+  "kind": "report",
+  "name": "orman-yuz-gece-r2.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yuz-gece-r2/report_zips/f73d84147424aa3e7c370a042b03062624540d463ed0087b9e3de808e5c65de1/part-0001.bin",
+      "sha256": "34db545a7779e096f9c17cdb9cbba7a2cc5669fbefd36451ebaa23f73f3b53bd",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-yuz-gece-r2/report_zips/f73d84147424aa3e7c370a042b03062624540d463ed0087b9e3de808e5c65de1/part-0002.bin",
+      "sha256": "1223ea5df73561ab27c6a8ec4ca8a818695493e9f5cddcb321ef96ea69800e8f",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-yuz-gece-r2/report_zips/f73d84147424aa3e7c370a042b03062624540d463ed0087b9e3de808e5c65de1/part-0003.bin",
+      "sha256": "32e5c834657ca81dcc463b66844e6f9a84d25c278ff40ab91254e86faf54f42f",
+      "size": 7484825
+    }
+  ],
+  "schema": 1,
+  "sha256": "fce384f258548dbdd3f2b4ec8d5018f7ee390dd79690433ab5291f7861c90522",
+  "size": 567088635
+}

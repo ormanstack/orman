@@ -1,0 +1,164 @@
+{
+  "config": {
+    "arms": [
+      "control",
+      "scoped",
+      "full"
+    ],
+    "quick": false,
+    "source_sha256": {
+      "anchor_policy.py": "82a45959dea856600ffed7bb068e18c5820ce00a6b1923c9af90102ecedcdfd5",
+      "anchor_reference.py": "79f6fc0e724939b28fb8b8de2161fc06930f6841503f9d0f44b4122ba5fb8a1f",
+      "baseline.py": "f7444b5276af368c9a8dc7d7e95b58fa9e6b1b859c45b06b1c06011c7c4cb535",
+      "brake_execution.py": "a90080f0fcb2e3bf18eff77ed93d722ae26444abf36dd006e6ae3db564c748bb",
+      "brake_variant.py": "6ccecd3b986fdc873754d9d1de7a11a7751086f4fc23f49777cbb6227f655d89",
+      "class_inference.py": "82cd0d0a3b697c413a35f1379d11b329d5acdb08cba90dedc131be4ff127761e",
+      "class_variant.py": "c80a91b2675733678246536d3eec05ceec822154d17f380218c1c36c1e6f1619",
+      "discoveries.json": "163bb3915d885a37af942f644ba2b220aa2a4031771c326226d6a3149fe8fbf3",
+      "durability.py": "f0773cb2aa800fc1a5ca8bcd40f5a55f2a226a3abf3fea429a04781fb324a076",
+      "equivalence.py": "16eafc30c2359c0eb84a9e7198d2aa28b8e3181ae6044f8f59b5015af2687da4",
+      "exception_policy.py": "d4531c0e37fa674784755ec359d5ccd6dfbde8c779a7de0f2ffec206b667b083",
+      "gate_policy.py": "48b1267622bf8c9e36ba6c78eaab61d342d0d11b5a5b017eb2f9d1c96e89976d",
+      "generator.py": "ee6eea8441a0653136025d1ded38228033a5817e1023d0469355d93b43c1f068",
+      "isolation.py": "d31cd0dcb629cdce22c771bc202f1b9c7ff9e0c620a06a45b92f7dcc2f475874",
+      "lab.json": "32d116d4b4a953b8e7ea35661f0ded9e8da0a10c97dca93a63260dff8bee8fa4",
+      "legacy.py": "010338814e9de65bfbaba9a5ff666dcd72fd05bed50d21f72dbe68f33c5f1813",
+      "life_core.py": "070569c9a1ee31c70cfab0701833644afe34b7da79917454de2d5f32202e2768",
+      "lifetime_policy.py": "3b0d9e4003d6e9a5b77425a5dc5cc7bdb4bda861a37fa6a1e55e97f5d742257f",
+      "mac_replay.json": "c3d03b57877b1efc6febe7784b9bc978df7cf4dd87025c02cbc825abe9839bc3",
+      "model_inference.py": "aff825f5e40b029d6dfadd998c72d73507e00a85e6ce7976323c6f060ff88ab4",
+      "previous.py": "df2125ac325725bfb155c3852a15da462deaa1c7caf0568a263d84749c91318f",
+      "primitives.py": "ade869c31f8b1664302bb65fa78d7144316a7c8b189040c683eca20202b032fd",
+      "prior_run.py": "82e0d3a45e81076f68f1176b3f05e2034d8b8929e43a4453e871f73ad05654de",
+      "provenance.json": "2ec8cc2356ba57e85d9e5a1afb520dcaad6dfa1a7e03c8a37bae6964250ea106",
+      "quarantine_policy.py": "96586fe1676c37ba5e383a398ff3a358ec64393eac81e7f7ca723d1d5809f7b2",
+      "queue_policy.py": "610c5d49f75b97d3ed34ae9fd00ad40a494b5bbc9886091234003691af713574",
+      "queue_reference.py": "a5ec2b30d5a3d1d4a250d3d41fa31135b857781820b94092d28e4db92cf8921b",
+      "r2_diagnostics.py": "cc6ef5143202602325884621460bc37849d93b0cb92bdfccedc9528b1923b1bd",
+      "r2_reference.py": "46461f8431500a269ef625bf65be41efe4909a012fde1f3f0fe0c54834598a42",
+      "r2_run.py": "a3c61e78fcd3c5cbb7375dabcea6b312009d6dd1d6d9c362bbd06fe595f7199a",
+      "r3_reference.py": "e131862936724e8a08b7f117091f911a560cb5053ce8ec49dd59ad300ae70392",
+      "release_policy.py": "3dad16da1bb2f8edcc33c4e1a20ba826cfa06b871f07be05e23d9b1344e2fd01",
+      "research.json": "37462c2f5f7a5b3ff141dd20148621c929dc379428b68d9ce86dd9f5c4e9a5ad",
+      "root_fixtures.json": "52c7aa52a26580f6a3b61527f7a2c1a47f18d76b37295c1d044253a1552b1c27",
+      "root_repair.py": "f2c61f5e0100c81be196cf503ed3b4bf310c75fa86aa292534d84f024eb3eb26",
+      "run.py": "7b6da8a91ff7c2a7fd5645b5032124f53ddcce5f43b2ee096756fe512808e0da",
+      "scope_previous.py": "1bf9c2d57e545c155e4ec8bef6d574e3616d293c31c9d16e4e3c94c1280992c1",
+      "smoke_policy.py": "59428b76d92a3c4c7e8d05f3eebb4ed38f2808d37dedf4d7f7cb8e214dc4d327",
+      "source_model.py": "83cfad896feb669da24a65c6192074b4788a6bad45fd07f07a597c334a58ab1d",
+      "source_previous_run.py": "616980d22be9c5ec240d39e449af1ad70d70aaad4338d368ac0c320f51b28d11",
+      "sparse_previous.py": "80c90bbe2c335e973dc1c3a8ee683c2cf10c26a33c86e96424224285a18092f5",
+      "two_scale.py": "1d24b44bc471a4898d1c8ecc97e650eabdf80cba5faef22361c622db49ad7c94",
+      "variant.py": "f8d9b3cd795c7fd0e1c4468530f643a0508180e21b9cc69bdfde6691d7925af5",
+      "yuz_reference.py": "eff4e2dff371a1d2e2f281c05e0575d43d18a5ce05ac41af763447d43fe5471a"
+    },
+    "thresholds": {
+      "alternative": 0.9,
+      "conflicts": 4,
+      "full_mass": 0.01,
+      "raw_root": 0.01
+    }
+  },
+  "elapsed_seconds": 1.9527244999771938,
+  "run_count": 3,
+  "state": "complete",
+  "summary": {
+    "arms": {
+      "control": {
+        "control": {
+          "all_domain_old_correct_lost": 0,
+          "all_domain_wrong": 69,
+          "cases": 31,
+          "correct": 604,
+          "final_cases": 31,
+          "final_full_suspension": 0,
+          "final_suspended": 0,
+          "final_transfer_blocked": 0,
+          "old_correct_lost": 0,
+          "serialization_ok": 31,
+          "total": 744,
+          "wrong": 17
+        },
+        "wrong": {
+          "all_domain_old_correct_lost": 0,
+          "all_domain_wrong": 0,
+          "cases": 12,
+          "correct": 84,
+          "final_cases": 2,
+          "final_full_suspension": 0,
+          "final_suspended": 0,
+          "final_transfer_blocked": 0,
+          "old_correct_lost": 0,
+          "serialization_ok": 12,
+          "total": 288,
+          "wrong": 0
+        }
+      },
+      "full": {
+        "control": {
+          "all_domain_old_correct_lost": 0,
+          "all_domain_wrong": 69,
+          "cases": 31,
+          "correct": 604,
+          "final_cases": 31,
+          "final_full_suspension": 0,
+          "final_suspended": 0,
+          "final_transfer_blocked": 0,
+          "old_correct_lost": 0,
+          "serialization_ok": 31,
+          "total": 744,
+          "wrong": 17
+        },
+        "wrong": {
+          "all_domain_old_correct_lost": 6,
+          "all_domain_wrong": 0,
+          "cases": 12,
+          "correct": 84,
+          "final_cases": 2,
+          "final_full_suspension": 1,
+          "final_suspended": 1,
+          "final_transfer_blocked": 1,
+          "old_correct_lost": 0,
+          "serialization_ok": 12,
+          "total": 288,
+          "wrong": 0
+        }
+      },
+      "scoped": {
+        "control": {
+          "all_domain_old_correct_lost": 0,
+          "all_domain_wrong": 69,
+          "cases": 31,
+          "correct": 604,
+          "final_cases": 31,
+          "final_full_suspension": 0,
+          "final_suspended": 0,
+          "final_transfer_blocked": 0,
+          "old_correct_lost": 0,
+          "serialization_ok": 31,
+          "total": 744,
+          "wrong": 17
+        },
+        "wrong": {
+          "all_domain_old_correct_lost": 0,
+          "all_domain_wrong": 0,
+          "cases": 12,
+          "correct": 84,
+          "final_cases": 2,
+          "final_full_suspension": 0,
+          "final_suspended": 1,
+          "final_transfer_blocked": 1,
+          "old_correct_lost": 0,
+          "serialization_ok": 12,
+          "total": 288,
+          "wrong": 0
+        }
+      }
+    },
+    "eligible_for_gate_decision": false,
+    "limitations": "Fixed replay of earlier Mac smoke logs, accumulated across independent time slices of selected R2 final snapshots; not original R2 night_step or new queries. Full model posterior uses same likelihood with active class replaced by patched predictions and aggregates identical functions. Thresholds are hypotheses, not calibrated guarantees. Scoped/full quarantine adapters do not re-enable permissions or admit new roots; no integration, new worlds, or future transfer outcome test. Score truth and exam only after diagnosis; complete domain score is diagnostic, not independent holdout.",
+    "unit_pass": 11,
+    "unit_total": 11
+  },
+  "version": "orman-bilginin-freni-smoke"
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-kanitin-terazisi-smoke.json",
+  "kind": "report",
+  "name": "orman-kanitin-terazisi-smoke.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kanitin-terazisi-smoke/report_zips/f199bef6b90efcafde3f5073b6c01abbf1cf678904dab81f1d24205307eaccbd/part-0001.zip",
+      "sha256": "f199bef6b90efcafde3f5073b6c01abbf1cf678904dab81f1d24205307eaccbd",
+      "size": 12536
+    }
+  ],
+  "schema": 1,
+  "sha256": "a9c5ef7910d23e7a2e20d8108b0b57b690dca581862d6237f354cf18d5a680be",
+  "size": 91212
+}
