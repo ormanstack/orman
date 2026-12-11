@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-gece-vardiyasi-smoke-01.json",
+  "kind": "report",
+  "name": "orman-gece-vardiyasi-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-smoke-01/report_zips/91a200b186510337dfd317c36f0ff46300162798d183fd2cefa97b1a1cfba5c7/part-0001.zip",
+      "sha256": "91a200b186510337dfd317c36f0ff46300162798d183fd2cefa97b1a1cfba5c7",
+      "size": 20638
+    }
+  ],
+  "schema": 1,
+  "sha256": "a1d962aed938da9db81caac9635f6a11377a3f5d9d86eba16aa860766a158a97",
+  "size": 72086
+}

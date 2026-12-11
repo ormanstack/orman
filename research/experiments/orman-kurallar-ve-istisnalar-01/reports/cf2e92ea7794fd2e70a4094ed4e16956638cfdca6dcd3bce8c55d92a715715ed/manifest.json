@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-kurallar-ve-istisnalar-01.json",
+  "kind": "report",
+  "name": "orman-kurallar-ve-istisnalar-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kurallar-ve-istisnalar-01/report_zips/ad6ebcbd2f46e7c1392a585a14659f76220d3da4ce747f6e112697109fd99780/part-0001.zip",
+      "sha256": "ad6ebcbd2f46e7c1392a585a14659f76220d3da4ce747f6e112697109fd99780",
+      "size": 48318
+    }
+  ],
+  "schema": 1,
+  "sha256": "cf2e92ea7794fd2e70a4094ed4e16956638cfdca6dcd3bce8c55d92a715715ed",
+  "size": 947957
+}

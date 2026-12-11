@@ -1,0 +1,15 @@
+[
+  {
+    "id": "kurallar-ve-istisnalar-01-karsilastirma",
+    "status": "measured",
+    "title": "Dengeli çekim sınavında iki aşamalı sistem BPE karşısında belirgin avantaj sağlamadı",
+    "experiment": "Kurallar ve İstisnalar 01",
+    "summary": "20 kök, 52 eğitim ve 48 sınav birleşimi, üç seed. Karakter 26/288, BPE 77/288, iki aşamalı 78/288. İki aşamalı istisnalarda geride (14/48 vs 23/48); yalın köklerde önde (14/96 vs 6/96).",
+    "evidence": "{\"character\": {\"regular\": {\"n\": 144, \"exact\": 21}, \"exception\": {\"n\": 48, \"exact\": 5}, \"bare_only\": {\"n\": 96, \"exact\": 0}}, \"bpe\": {\"regular\": {\"n\": 144, \"exact\": 48}, \"exception\": {\"n\": 48, \"exact\": 23}, \"bare_only\": {\"n\": 96, \"exact\": 6}}, \"hierarchical\": {\"regular\": {\"n\": 144, \"exact\": 50}, \"exception\": {\"n\": 48, \"exact\": 14}, \"bare_only\": {\"n\": 96, \"exact\": 14}}}",
+    "limitation": "Açık çekim komutları, tekrarlı ölçümler; iki aşamalı ek etiket ve iki kat optimizasyon adımı kullanıyor. Gerçek sohbet ya da genel morfoloji kanıtı değil.",
+    "source": "orman-kurallar-ve-istisnalar-01.json.zip",
+    "sha256": "ad6ebcbd2f46e7c1392a585a14659f76220d3da4ce747f6e112697109fd99780",
+    "research_area": "learning",
+    "research_kind": "doğrulama"
+  }
+]

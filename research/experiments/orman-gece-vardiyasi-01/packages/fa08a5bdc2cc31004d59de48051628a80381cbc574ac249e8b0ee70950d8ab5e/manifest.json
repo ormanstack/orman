@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Gece Vardiyası · Öğrenme ve Unutmama",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-01/packages/fa08a5bdc2cc31004d59de48051628a80381cbc574ac249e8b0ee70950d8ab5e/part-0001.zip",
+      "sha256": "fa08a5bdc2cc31004d59de48051628a80381cbc574ac249e8b0ee70950d8ab5e",
+      "size": 61712
+    }
+  ],
+  "schema": 1,
+  "sha256": "fa08a5bdc2cc31004d59de48051628a80381cbc574ac249e8b0ee70950d8ab5e",
+  "size": 61712
+}

@@ -1,0 +1,37 @@
+{
+  "config": {
+    "seeds": [
+      42,
+      83,
+      121
+    ],
+    "stages": [
+      [
+        "Eğitim rejimi",
+        [
+          "canonical_answer",
+          "answer_only",
+          "weighted_joint",
+          "full_joint",
+          "two_phase"
+        ]
+      ],
+      [
+        "Sürekli öğrenme",
+        [
+          "naive",
+          "replay",
+          "ewc_10",
+          "ewc_100",
+          "ewc_1000",
+          "ewc_5000",
+          "scratch_union"
+        ]
+      ]
+    ]
+  },
+  "elapsed_seconds": 210.56390091695357,
+  "run_count": 36,
+  "state": "complete",
+  "version": "orman-gece-vardiyasi-01"
+}

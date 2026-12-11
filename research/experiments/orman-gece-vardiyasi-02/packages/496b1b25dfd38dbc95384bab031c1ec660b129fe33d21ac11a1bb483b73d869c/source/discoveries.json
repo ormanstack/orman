@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ezberin-siniri-01-degisken-bpe",
+    "status": "measured",
+    "title": "Değişken BPE doğrulama kaybını azalttı",
+    "experiment": "Ezberin Sınırı 01",
+    "summary": "81 eğitim, 20 doğrulama sohbeti; üç eşleştirilmiş seed. Değişken BPE seçilen kontrol noktasında daha düşük doğrulama kaybı verdi.",
+    "evidence": "[{\"variant\": \"bpe\", \"selected_steps\": [100, 100, 100], \"mean_bpc_with_end\": 3.086675893058171, \"mean_content_bpc\": 3.0454660807664697}, {\"variant\": \"bpe-merge-dropout\", \"selected_steps\": [300, 300, 300], \"mean_bpc_with_end\": 2.8509566673515216, \"mean_content_bpc\": 2.786084184220678}]",
+    "limitation": "Seçim metriği END dahil karakter başına bit; içerik BPC ayrı. Basitleştirilmiş dropout; sabit geliştirme sınavı 0/6 exact tüm modellerde. Aynı FLOP değil, semantik başarı kanıtı değil.",
+    "source": "orman-ezberin-siniri-01.json.zip",
+    "sha256": "5d8dfdcfa3cbfb2f035e77743b826a66ad225e575131e3d2b4d36eb0e6a4d307",
+    "research_area": "learning",
+    "research_kind": "doğrulama"
+  },
+  {
+    "id": "gece01-weighted-joint",
+    "status": "measured",
+    "title": "Ağırlıklı sohbet kaybı üç seed’de daha düşük",
+    "experiment": "Gece Vardiyası 01",
+    "summary": "Değişken BPE ile kullanıcı kaybı 0.5, beş rejim arasında en düşük A_val BPC.",
+    "evidence": "A_summary: [{\"name\": \"canonical_answer\", \"mean_score\": 2.8319737370883207, \"seed_scores\": [2.809931872098336, 2.8656126669646977, 2.820376672201929], \"mean_centered_top1\": 0.14035087719298245}, {\"name\": \"answer_only\", \"mean_score\": 2.7625077406188403, \"seed_scores\": [2.7475093226723257, 2.722089836172122, 2.817924063012074], \"mean_centered_top1\": 0.12280701754385964}, {\"name\": \"weighted_joint\", \"mean_score\": 2.7005509644085386, \"seed_scores\": [2.72395539488824, 2.655141152084799, 2.7225563462525764], \"mean_centered_top1\": 0.15789473684210525}, {\"name\": \"full_joint\", \"mean_score\": 2.750894183121135, \"seed_scores\": [2.76573864022152, 2.7220541696809115, 2.7648897394609726], \"mean_centered_top1\": 0.14035087719298245}, {\"name\": \"two_phase\", \"mean_score\": 2.72645591093232, \"seed_scores\": [2.7504382528642752, 2.6876326518274207, 2.741296828105264], \"mean_centered_top1\": 0.10526315789473684}]",
+    "limitation": "81 eski eğitim, 20 eski doğrulama; aynı veri, üç seed. Önceki END dahil metrikle doğrudan kıyaslanmaz; semantik üretim kanıtı değil.",
+    "source": "orman-gece-vardiyasi-01.json.zip",
+    "sha256": "505361afedebe0b20541ab274e5633cb15aa8d79ec62cd8e43204bd7d394330a",
+    "research_area": "learning",
+    "research_kind": "doğrulama"
+  },
+  {
+    "id": "gece01-replay",
+    "status": "measured",
+    "title": "Replay tek döngüde eski doğrulama kaybını sınırladı",
+    "experiment": "Gece Vardiyası 01",
+    "summary": "%25 replay, naive ve EWC kollarından daha iyi dengeli doğrulama; scratch union en düşük ortalama.",
+    "evidence": "B_summary: [{\"name\": \"naive\", \"mean_score\": 3.260271904034745, \"seed_scores\": [3.273768994682505, 3.22662330240182, 3.280423415019911], \"mean_centered_top1\": 0.04545454545454545}, {\"name\": \"replay\", \"mean_score\": 3.1727858821674517, \"seed_scores\": [3.1847773699365534, 3.1438886132175727, 3.1896916633482295], \"mean_centered_top1\": 0.10606060606060606}, {\"name\": \"ewc_10\", \"mean_score\": 3.2594063474898367, \"seed_scores\": [3.273013055825658, 3.2257264990310768, 3.2794794876127753], \"mean_centered_top1\": 0.04545454545454545}, {\"name\": \"ewc_100\", \"mean_score\": 3.2428924932125405, \"seed_scores\": [3.257739900859155, 3.199391716856156, 3.2715458619223092], \"mean_centered_top1\": 0.030303030303030304}, {\"name\": \"ewc_1000\", \"mean_score\": 3.2111430496501683, \"seed_scores\": [3.226866769941643, 3.1679650035715308, 3.238597375437331], \"mean_centered_top1\": 0.07575757575757576}, {\"name\": \"ewc_5000\", \"mean_score\": 3.2233924645376177, \"seed_scores\": [3.236245104678189, 3.1804324633979197, 3.2534998255367453], \"mean_centered_top1\": 0.07575757575757576}, {\"name\": \"scratch_union\", \"mean_score\": 3.160143668462544, \"seed_scores\": [3.163391425805832, 3.174767932376075, 3.1422716472057255], \"mean_centered_top1\": 0.0909090909090909}]",
+    "limitation": "Tek devam döngüsü; gerçek yeni örnek maruziyeti ve compute eşit değil. Çoklu döngü kanıtı değil.",
+    "source": "orman-gece-vardiyasi-01.json.zip",
+    "sha256": "505361afedebe0b20541ab274e5633cb15aa8d79ec62cd8e43204bd7d394330a",
+    "research_area": "learning",
+    "research_kind": "doğrulama"
+  },
+  {
+    "id": "gece01-generation",
+    "status": "measured",
+    "title": "Sohbet üretimi halen yetersiz",
+    "experiment": "Gece Vardiyası 01",
+    "summary": "Seçilen üç scratch adayda exact generation 0/75; perspektif ve ranking kısmi sinyal.",
+    "evidence": "Finalist 3; centered Top1 7/66, Top3 13/66, perspective 15/18, generation 0/75.",
+    "limitation": "Aynı sorular üç seed üzerinde; birden çok geçerli cevap var. Ranking anlama kanıtı değil; serbest üretim insan değerlendirmesi gerektirir.",
+    "source": "orman-gece-vardiyasi-01.json.zip",
+    "sha256": "505361afedebe0b20541ab274e5633cb15aa8d79ec62cd8e43204bd7d394330a",
+    "research_area": "learning",
+    "research_kind": "doğrulama"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "id": "ezberin-siniri-01-degisken-bpe",
+    "status": "measured",
+    "title": "Değişken BPE doğrulama kaybını azalttı",
+    "experiment": "Ezberin Sınırı 01",
+    "summary": "81 eğitim, 20 doğrulama sohbeti; üç eşleştirilmiş seed. Değişken BPE seçilen kontrol noktasında daha düşük doğrulama kaybı verdi.",
+    "evidence": "[{\"variant\": \"bpe\", \"selected_steps\": [100, 100, 100], \"mean_bpc_with_end\": 3.086675893058171, \"mean_content_bpc\": 3.0454660807664697}, {\"variant\": \"bpe-merge-dropout\", \"selected_steps\": [300, 300, 300], \"mean_bpc_with_end\": 2.8509566673515216, \"mean_content_bpc\": 2.786084184220678}]",
+    "limitation": "Seçim metriği END dahil karakter başına bit; içerik BPC ayrı. Basitleştirilmiş dropout; sabit geliştirme sınavı 0/6 exact tüm modellerde. Aynı FLOP değil, semantik başarı kanıtı değil.",
+    "source": "orman-ezberin-siniri-01.json.zip",
+    "sha256": "5d8dfdcfa3cbfb2f035e77743b826a66ad225e575131e3d2b4d36eb0e6a4d307",
+    "research_area": "learning",
+    "research_kind": "doğrulama"
+  }
+]

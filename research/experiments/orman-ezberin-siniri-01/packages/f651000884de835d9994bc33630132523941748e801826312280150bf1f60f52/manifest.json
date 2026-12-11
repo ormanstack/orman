@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Ezberin Sınırı 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ezberin-siniri-01/packages/f651000884de835d9994bc33630132523941748e801826312280150bf1f60f52/part-0001.zip",
+      "sha256": "f651000884de835d9994bc33630132523941748e801826312280150bf1f60f52",
+      "size": 24118
+    }
+  ],
+  "schema": 1,
+  "sha256": "f651000884de835d9994bc33630132523941748e801826312280150bf1f60f52",
+  "size": 24118
+}

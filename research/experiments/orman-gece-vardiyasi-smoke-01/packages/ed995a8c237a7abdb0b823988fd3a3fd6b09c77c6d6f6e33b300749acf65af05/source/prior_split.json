@@ -1,0 +1,176 @@
+{
+  "train": [
+    {
+      "source_id": "ed31afcb2aee4bdeb4245a40db139fe8",
+      "source_revision": 1,
+      "source_hash": "fe25828408cc3a96f13306cbf442a16e76bcd3374b5cfcd270912bd3e3d82020"
+    },
+    {
+      "source_id": "6d53e2c416a34868a758965404409f99",
+      "source_revision": 1,
+      "source_hash": "e9f00d02764f0fa82ff1a9d81eaab089dc688956de6af32b71d69a92c2f5e4aa"
+    },
+    {
+      "source_id": "30936169ece14603bc11f5303992397f",
+      "source_revision": 1,
+      "source_hash": "cf9ac7858247f10fca6e845066dddf1cbfb222c72b5bf87c234249d0a9e98575"
+    },
+    {
+      "source_id": "c9f04e6a340940e48852df90b1cd2d12",
+      "source_revision": 1,
+      "source_hash": "05f5ece29021be8f838b81f7451e2533be1ffeb0972e9455c74ed9a0a80904ad"
+    },
+    {
+      "source_id": "1620ce9ce96f4991a134ae095530c227",
+      "source_revision": 1,
+      "source_hash": "45632ea18e9cecea33c6faf5b670067c41d0f7e36b8cf14d90acac83944db80c"
+    },
+    {
+      "source_id": "e0148b0d132a4fd4a03d81111e92d0b3",
+      "source_revision": 1,
+      "source_hash": "5d835712d0091fcee42add3fe79e3bdb0f7d274d87605fd227e1db1831b71143"
+    },
+    {
+      "source_id": "92175b56e3264148add3e11b4e6730ff",
+      "source_revision": 1,
+      "source_hash": "ae638dfb0f95a28f583b5f1f01fa83dedc8cc6ace846d895c7a547093a62ad86"
+    },
+    {
+      "source_id": "a3ba38b828d242039931c9f908f91cca",
+      "source_revision": 1,
+      "source_hash": "5a398f1a03bfd53f74604c1f599107af05d6fef72c173d4d722257788edc3fb6"
+    },
+    {
+      "source_id": "8af5ca5ead844d9e8825d5fea5512462",
+      "source_revision": 2,
+      "source_hash": "0d7671fb7ecdb2cb1d732c189542a8cf4bd61b67d841e3c4ee1100f5c45bda9e"
+    },
+    {
+      "source_id": "0096bb9441d74b399f4fadbddbf35ce7",
+      "source_revision": 1,
+      "source_hash": "2720a8c254e449989ac1449840eca09d075b042daf5825feaa6292c86c8ca247"
+    },
+    {
+      "source_id": "3036410ad3fc4e20b750eda8790b37de",
+      "source_revision": 1,
+      "source_hash": "3f414b2a2a1c2eb88b51c183be31ccd1f557c4117146fe4b3366ec91d4bf7c20"
+    },
+    {
+      "source_id": "8a0f0516a88b4bbb904718226b1e4b5a",
+      "source_revision": 1,
+      "source_hash": "cca8cc6799d441b80cee0ec40efc33f2d269412af903ed4641662aef9552f16e"
+    },
+    {
+      "source_id": "973ee115a8ba408692119b49d8955af8",
+      "source_revision": 1,
+      "source_hash": "a292cf01d8483ff19612173bd515b5144958a1587469c85772b7bee83d5d3972"
+    },
+    {
+      "source_id": "d94f29a983c6436b95280a72c99251ee",
+      "source_revision": 1,
+      "source_hash": "6cc3064e7d6e186ae31dc8cf50fbfb97bfb93ad53c02d764564131173999b8ca"
+    },
+    {
+      "source_id": "6d5fda0987bd4a4596ce9e0bad46828c",
+      "source_revision": 1,
+      "source_hash": "3e7116e83ffb671a69e3348767c3a8393b0143de5f51a2d18acf3b1cac61afea"
+    },
+    {
+      "source_id": "076ae998626f41a3b9b9042b93333e8c",
+      "source_revision": 1,
+      "source_hash": "f7886443e77c53aa0f50b2867d9cf9a33eb2d77050fbb55f93d2c3aa96527828"
+    }
+  ],
+  "holdout": [
+    {
+      "source_id": "f854f2341b024aa98c9a2f1375e52ad9",
+      "source_revision": 1,
+      "source_hash": "dec8bd163433dfa0db92fd199f1716159b65280672513131517ff4b0f85cb1a0",
+      "messages": [
+        {
+          "role": "user",
+          "text": "hello ahraz"
+        },
+        {
+          "role": "ahraz",
+          "text": "Selam!"
+        }
+      ]
+    },
+    {
+      "source_id": "760fa5d45f554947b7fb541dbbd70e98",
+      "source_revision": 1,
+      "source_hash": "5aec1f85e14acbeba7bb3f8849595572721374af34a1059144248dd8a7763781",
+      "messages": [
+        {
+          "role": "user",
+          "text": "merhaba nasılsın"
+        },
+        {
+          "role": "ahraz",
+          "text": "İyiyim, teşekkür ederim. Sen nasılsın?"
+        },
+        {
+          "role": "user",
+          "text": "fena değilim"
+        },
+        {
+          "role": "ahraz",
+          "text": "Bunu duyduğuma sevindim."
+        }
+      ]
+    },
+    {
+      "source_id": "ef708dbc66d24864a4344accd4f84b9d",
+      "source_revision": 1,
+      "source_hash": "b5eaa18bf34ee4d69f424ef848010bf8def822c0674f35a85919bb3a1d8f4a0a",
+      "messages": [
+        {
+          "role": "user",
+          "text": "çok teşekkür ederim"
+        },
+        {
+          "role": "ahraz",
+          "text": "Ne demek, her zaman."
+        }
+      ]
+    },
+    {
+      "source_id": "26acba6bcb5f45f7885a3acbd3e134c3",
+      "source_revision": 1,
+      "source_hash": "6d01a4463ecda4bb6e27bfb95bfc187d2bd68d2389658a1340bffafab5de6463",
+      "messages": [
+        {
+          "role": "user",
+          "text": "hoşça kal"
+        },
+        {
+          "role": "ahraz",
+          "text": "Hoşça kal!"
+        }
+      ]
+    },
+    {
+      "source_id": "dabe467e018a4470b4ce2e8380fd7993",
+      "source_revision": 1,
+      "source_hash": "b343c2a0e3279e6bbf64385d41dfc34ec10f7938f2326a906cc253cffff79e82",
+      "messages": [
+        {
+          "role": "user",
+          "text": "bugün çok güzel bir gün"
+        },
+        {
+          "role": "ahraz",
+          "text": "Ne güzel! Günün keyifli geçsin."
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "source_id": "fbc3cca816d54944bff820f9c0a5ac2b",
+      "reason": "matematik yeteneği iddiası; mevcut sohbet modeline ait değil"
+    }
+  ],
+  "report_sha256": "755bbd554290508ab1cd1e1b79bed9fce927c31ed4addeb7d5a2f4f3a2ee2195"
+}

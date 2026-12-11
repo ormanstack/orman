@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-gece-vardiyasi-03-smoke",
+  "label": "Orman — Gece Vardiyası 03 · Smoke",
+  "report": "orman-gece-vardiyasi-03-smoke.json",
+  "steps": 12,
+  "total": 12
+}

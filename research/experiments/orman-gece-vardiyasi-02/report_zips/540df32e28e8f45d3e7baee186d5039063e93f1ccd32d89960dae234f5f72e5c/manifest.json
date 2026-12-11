@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-gece-vardiyasi-02.json.zip",
+  "kind": "report_zip",
+  "name": "orman-gece-vardiyasi-02.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-02/report_zips/540df32e28e8f45d3e7baee186d5039063e93f1ccd32d89960dae234f5f72e5c/part-0001.zip",
+      "sha256": "540df32e28e8f45d3e7baee186d5039063e93f1ccd32d89960dae234f5f72e5c",
+      "size": 3594609
+    }
+  ],
+  "schema": 1,
+  "sha256": "540df32e28e8f45d3e7baee186d5039063e93f1ccd32d89960dae234f5f72e5c",
+  "size": 3594609
+}

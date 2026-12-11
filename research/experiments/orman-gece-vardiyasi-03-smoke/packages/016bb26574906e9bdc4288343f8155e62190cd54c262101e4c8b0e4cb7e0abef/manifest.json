@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Gece Vardiyası 03 · Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-03-smoke/packages/016bb26574906e9bdc4288343f8155e62190cd54c262101e4c8b0e4cb7e0abef/part-0001.zip",
+      "sha256": "016bb26574906e9bdc4288343f8155e62190cd54c262101e4c8b0e4cb7e0abef",
+      "size": 10497
+    }
+  ],
+  "schema": 1,
+  "sha256": "016bb26574906e9bdc4288343f8155e62190cd54c262101e4c8b0e4cb7e0abef",
+  "size": 10497
+}

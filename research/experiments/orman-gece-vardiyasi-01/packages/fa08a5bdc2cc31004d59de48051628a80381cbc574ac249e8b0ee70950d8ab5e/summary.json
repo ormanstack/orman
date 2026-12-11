@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-gece-vardiyasi-01",
+  "label": "Orman — Gece Vardiyası · Öğrenme ve Unutmama",
+  "report": "orman-gece-vardiyasi-01.json",
+  "steps": 1200,
+  "total": 36
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Kurallar ve İstisnalar 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kurallar-ve-istisnalar-01/packages/acf3e74b678388b5faae7558dee66e16e9f3a5038dbd7087314b64034dec3207/part-0001.zip",
+      "sha256": "acf3e74b678388b5faae7558dee66e16e9f3a5038dbd7087314b64034dec3207",
+      "size": 12790
+    }
+  ],
+  "schema": 1,
+  "sha256": "acf3e74b678388b5faae7558dee66e16e9f3a5038dbd7087314b64034dec3207",
+  "size": 12790
+}

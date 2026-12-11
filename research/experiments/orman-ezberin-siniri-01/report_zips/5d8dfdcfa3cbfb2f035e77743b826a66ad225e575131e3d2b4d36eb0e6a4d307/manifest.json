@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-ezberin-siniri-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-ezberin-siniri-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ezberin-siniri-01/report_zips/5d8dfdcfa3cbfb2f035e77743b826a66ad225e575131e3d2b4d36eb0e6a4d307/part-0001.zip",
+      "sha256": "5d8dfdcfa3cbfb2f035e77743b826a66ad225e575131e3d2b4d36eb0e6a4d307",
+      "size": 3137740
+    }
+  ],
+  "schema": 1,
+  "sha256": "5d8dfdcfa3cbfb2f035e77743b826a66ad225e575131e3d2b4d36eb0e6a4d307",
+  "size": 3137740
+}

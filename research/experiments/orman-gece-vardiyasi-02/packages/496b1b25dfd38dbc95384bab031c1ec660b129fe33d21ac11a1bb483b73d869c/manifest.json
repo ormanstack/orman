@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Gece Vardiyası 02 · Öğrenmenin Sınırları",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-02/packages/496b1b25dfd38dbc95384bab031c1ec660b129fe33d21ac11a1bb483b73d869c/part-0001.zip",
+      "sha256": "496b1b25dfd38dbc95384bab031c1ec660b129fe33d21ac11a1bb483b73d869c",
+      "size": 72820
+    }
+  ],
+  "schema": 1,
+  "sha256": "496b1b25dfd38dbc95384bab031c1ec660b129fe33d21ac11a1bb483b73d869c",
+  "size": 72820
+}

@@ -1,0 +1,1 @@
+Teknik smoke. Sentetik küçük dünya; onaylı sohbet sayısı salt okunur denetlenir. Gerçek Brain eğitimi yok, final yalnızca sentetik. MLX Metal gerekir. 12 kontrol; rapor tamamlanmadan son sayaç gönderilmez. Gölge SGD, tam AdamW değil. Bilimsel sonuç veya model terfisi yok. Dynamic Spiral/PCGrad/tokenizer aktarımı minimal bağlantı kontrolü; geniş yöntemler henüz uygulanmadı.

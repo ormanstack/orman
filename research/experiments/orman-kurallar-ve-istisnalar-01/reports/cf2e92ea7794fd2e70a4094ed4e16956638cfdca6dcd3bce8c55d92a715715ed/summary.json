@@ -1,0 +1,991 @@
+{
+  "config": {
+    "flat": {
+      "context": 64,
+      "dim": 64,
+      "heads": 4,
+      "layers": 2,
+      "seed": 42,
+      "vocab": 174
+    },
+    "flat_parameters": 125486,
+    "flat_updates": 600,
+    "hierarchical_parameters": 125584,
+    "hierarchical_updates": 1200,
+    "planner": {
+      "context": 64,
+      "dim": 64,
+      "ff": 211,
+      "heads": 4,
+      "layers": 2,
+      "seed": 42,
+      "vocab": 174
+    },
+    "realizer": {
+      "context": 32,
+      "dim": 32,
+      "ff": 64,
+      "heads": 4,
+      "layers": 1,
+      "seed": 42,
+      "vocab": 34
+    },
+    "realizer_parameters": 11618,
+    "realizer_tokens": [
+      "<PAD>",
+      "<BOS>",
+      "<SEP>",
+      "<END>",
+      "<CASE_0>",
+      "<CASE_1>",
+      "<CASE_2>",
+      "<CASE_3>",
+      "<CASE_4>",
+      "a",
+      "b",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "r",
+      "s",
+      "t",
+      "u",
+      "y",
+      "z",
+      "ç",
+      "ö",
+      "ü",
+      "ğ",
+      "ı"
+    ],
+    "seeds": [
+      42,
+      83,
+      121
+    ],
+    "steps_per_stage": 600,
+    "tokenizers": [
+      {
+        "kind": "unicode-char-v1",
+        "tokens": [
+          "<PAD>",
+          "<USER>",
+          "<AHRAZ>",
+          "<END>",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m",
+          "n",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "u",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "!",
+          "\"",
+          "#",
+          "$",
+          "%",
+          "&",
+          "'",
+          "(",
+          ")",
+          "*",
+          "+",
+          ",",
+          "-",
+          ".",
+          "/",
+          ":",
+          ";",
+          "<",
+          "=",
+          ">",
+          "?",
+          "@",
+          "[",
+          "\\",
+          "]",
+          "^",
+          "_",
+          "`",
+          "{",
+          "|",
+          "}",
+          "~",
+          " ",
+          "\n",
+          "\t",
+          "ç",
+          "ğ",
+          "ı",
+          "ö",
+          "ş",
+          "ü",
+          "Ç",
+          "Ğ",
+          "İ",
+          "Ö",
+          "Ş",
+          "Ü",
+          "â",
+          "î",
+          "û",
+          "Â",
+          "Î",
+          "Û",
+          "’",
+          "‘",
+          "“",
+          "”",
+          "–",
+          "—",
+          "…"
+        ]
+      },
+      {
+        "kind": "unicode-bpe-v1",
+        "merges": [
+          [
+            "m",
+            "a"
+          ],
+          [
+            "y",
+            "a"
+          ],
+          [
+            "l",
+            "ı"
+          ],
+          [
+            "lı",
+            "n"
+          ],
+          [
+            "u",
+            "l"
+          ],
+          [
+            "ya",
+            "lın"
+          ],
+          [
+            "e",
+            "l"
+          ],
+          [
+            "m",
+            "e"
+          ],
+          [
+            "ul",
+            "u"
+          ],
+          [
+            "b",
+            "ulu"
+          ],
+          [
+            "k",
+            "a"
+          ],
+          [
+            "k",
+            "ö"
+          ],
+          [
+            "ç",
+            "i"
+          ],
+          [
+            "t",
+            "a"
+          ],
+          [
+            "d",
+            "a"
+          ],
+          [
+            "d",
+            "e"
+          ],
+          [
+            "yalın",
+            ":"
+          ],
+          [
+            "a",
+            "r"
+          ],
+          [
+            "a",
+            "t"
+          ],
+          [
+            "a",
+            "y"
+          ],
+          [
+            "ay",
+            "r"
+          ],
+          [
+            "ayr",
+            "ı"
+          ],
+          [
+            "ayrı",
+            "l"
+          ],
+          [
+            "ayrıl",
+            "ma"
+          ],
+          [
+            "b",
+            "el"
+          ],
+          [
+            "bel",
+            "i"
+          ],
+          [
+            "beli",
+            "r"
+          ],
+          [
+            "belir",
+            "t"
+          ],
+          [
+            "belirt",
+            "me"
+          ],
+          [
+            "bulu",
+            "n"
+          ],
+          [
+            "bulun",
+            "ma"
+          ],
+          [
+            "de",
+            "n"
+          ],
+          [
+            "el",
+            "me"
+          ],
+          [
+            "n",
+            "elme"
+          ],
+          [
+            "y",
+            "ö"
+          ],
+          [
+            "yö",
+            "nelme"
+          ],
+          [
+            "d",
+            "i"
+          ],
+          [
+            "a",
+            "at"
+          ],
+          [
+            "ar",
+            "f"
+          ],
+          [
+            "den",
+            "i"
+          ],
+          [
+            "deni",
+            "z"
+          ],
+          [
+            "e",
+            "di"
+          ],
+          [
+            "e",
+            "çi"
+          ],
+          [
+            "g",
+            "eçi"
+          ],
+          [
+            "h",
+            "arf"
+          ],
+          [
+            "i",
+            "ta"
+          ],
+          [
+            "k",
+            "edi"
+          ],
+          [
+            "k",
+            "ita"
+          ]
+        ],
+        "tokens": [
+          "<PAD>",
+          "<USER>",
+          "<AHRAZ>",
+          "<END>",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m",
+          "n",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "u",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "!",
+          "\"",
+          "#",
+          "$",
+          "%",
+          "&",
+          "'",
+          "(",
+          ")",
+          "*",
+          "+",
+          ",",
+          "-",
+          ".",
+          "/",
+          ":",
+          ";",
+          "<",
+          "=",
+          ">",
+          "?",
+          "@",
+          "[",
+          "\\",
+          "]",
+          "^",
+          "_",
+          "`",
+          "{",
+          "|",
+          "}",
+          "~",
+          " ",
+          "\n",
+          "\t",
+          "ç",
+          "ğ",
+          "ı",
+          "ö",
+          "ş",
+          "ü",
+          "Ç",
+          "Ğ",
+          "İ",
+          "Ö",
+          "Ş",
+          "Ü",
+          "â",
+          "î",
+          "û",
+          "Â",
+          "Î",
+          "Û",
+          "’",
+          "‘",
+          "“",
+          "”",
+          "–",
+          "—",
+          "…",
+          "ma",
+          "ya",
+          "lı",
+          "lın",
+          "ul",
+          "yalın",
+          "el",
+          "me",
+          "ulu",
+          "bulu",
+          "ka",
+          "kö",
+          "çi",
+          "ta",
+          "da",
+          "de",
+          "yalın:",
+          "ar",
+          "at",
+          "ay",
+          "ayr",
+          "ayrı",
+          "ayrıl",
+          "ayrılma",
+          "bel",
+          "beli",
+          "belir",
+          "belirt",
+          "belirtme",
+          "bulun",
+          "bulunma",
+          "den",
+          "elme",
+          "nelme",
+          "yö",
+          "yönelme",
+          "di",
+          "aat",
+          "arf",
+          "deni",
+          "deniz",
+          "edi",
+          "eçi",
+          "geçi",
+          "harf",
+          "ita",
+          "kedi",
+          "kita"
+        ]
+      },
+      {
+        "kind": "oracle-canonical",
+        "tokens": [
+          "<PAD>",
+          "<USER>",
+          "<AHRAZ>",
+          "<END>",
+          "a",
+          "b",
+          "c",
+          "d",
+          "e",
+          "f",
+          "g",
+          "h",
+          "i",
+          "j",
+          "k",
+          "l",
+          "m",
+          "n",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "u",
+          "v",
+          "w",
+          "x",
+          "y",
+          "z",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H",
+          "I",
+          "J",
+          "K",
+          "L",
+          "M",
+          "N",
+          "O",
+          "P",
+          "Q",
+          "R",
+          "S",
+          "T",
+          "U",
+          "V",
+          "W",
+          "X",
+          "Y",
+          "Z",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "!",
+          "\"",
+          "#",
+          "$",
+          "%",
+          "&",
+          "'",
+          "(",
+          ")",
+          "*",
+          "+",
+          ",",
+          "-",
+          ".",
+          "/",
+          ":",
+          ";",
+          "<",
+          "=",
+          ">",
+          "?",
+          "@",
+          "[",
+          "\\",
+          "]",
+          "^",
+          "_",
+          "`",
+          "{",
+          "|",
+          "}",
+          "~",
+          " ",
+          "\n",
+          "\t",
+          "ç",
+          "ğ",
+          "ı",
+          "ö",
+          "ş",
+          "ü",
+          "Ç",
+          "Ğ",
+          "İ",
+          "Ö",
+          "Ş",
+          "Ü",
+          "â",
+          "î",
+          "û",
+          "Â",
+          "Î",
+          "Û",
+          "’",
+          "‘",
+          "“",
+          "”",
+          "–",
+          "—",
+          "…",
+          "<CASE_0>",
+          "<CASE_1>",
+          "<CASE_2>",
+          "<CASE_3>",
+          "<CASE_4>",
+          "araba",
+          "bulut",
+          "deniz",
+          "geçit",
+          "göl",
+          "harf",
+          "kanat",
+          "kapı",
+          "kedi",
+          "kitap",
+          "köprü",
+          "köy",
+          "oda",
+          "okul",
+          "orman",
+          "saat",
+          "sokak",
+          "top",
+          "çiçek",
+          "ütü"
+        ]
+      }
+    ]
+  },
+  "elapsed_seconds": 46.68433787499089,
+  "run_count": 9,
+  "state": "complete",
+  "summary": {
+    "bpe": {
+      "groups": {
+        "bare_only": {
+          "exact": 6,
+          "n": 96
+        },
+        "exception": {
+          "exact": 23,
+          "n": 48
+        },
+        "regular": {
+          "exact": 48,
+          "n": 144
+        }
+      },
+      "overall": {
+        "exact": 77,
+        "n": 288
+      },
+      "per_seed": [
+        {
+          "exact": 25,
+          "groups": {
+            "bare_only": {
+              "exact": 1,
+              "n": 32
+            },
+            "exception": {
+              "exact": 8,
+              "n": 16
+            },
+            "regular": {
+              "exact": 16,
+              "n": 48
+            }
+          },
+          "seed": 42
+        },
+        {
+          "exact": 26,
+          "groups": {
+            "bare_only": {
+              "exact": 2,
+              "n": 32
+            },
+            "exception": {
+              "exact": 8,
+              "n": 16
+            },
+            "regular": {
+              "exact": 16,
+              "n": 48
+            }
+          },
+          "seed": 83
+        },
+        {
+          "exact": 26,
+          "groups": {
+            "bare_only": {
+              "exact": 3,
+              "n": 32
+            },
+            "exception": {
+              "exact": 7,
+              "n": 16
+            },
+            "regular": {
+              "exact": 16,
+              "n": 48
+            }
+          },
+          "seed": 121
+        }
+      ]
+    },
+    "character": {
+      "groups": {
+        "bare_only": {
+          "exact": 0,
+          "n": 96
+        },
+        "exception": {
+          "exact": 5,
+          "n": 48
+        },
+        "regular": {
+          "exact": 21,
+          "n": 144
+        }
+      },
+      "overall": {
+        "exact": 26,
+        "n": 288
+      },
+      "per_seed": [
+        {
+          "exact": 8,
+          "groups": {
+            "bare_only": {
+              "exact": 0,
+              "n": 32
+            },
+            "exception": {
+              "exact": 2,
+              "n": 16
+            },
+            "regular": {
+              "exact": 6,
+              "n": 48
+            }
+          },
+          "seed": 42
+        },
+        {
+          "exact": 6,
+          "groups": {
+            "bare_only": {
+              "exact": 0,
+              "n": 32
+            },
+            "exception": {
+              "exact": 1,
+              "n": 16
+            },
+            "regular": {
+              "exact": 5,
+              "n": 48
+            }
+          },
+          "seed": 83
+        },
+        {
+          "exact": 12,
+          "groups": {
+            "bare_only": {
+              "exact": 0,
+              "n": 32
+            },
+            "exception": {
+              "exact": 2,
+              "n": 16
+            },
+            "regular": {
+              "exact": 10,
+              "n": 48
+            }
+          },
+          "seed": 121
+        }
+      ]
+    },
+    "hierarchical": {
+      "groups": {
+        "bare_only": {
+          "exact": 14,
+          "n": 96
+        },
+        "exception": {
+          "exact": 14,
+          "n": 48
+        },
+        "regular": {
+          "exact": 50,
+          "n": 144
+        }
+      },
+      "overall": {
+        "exact": 78,
+        "n": 288
+      },
+      "per_seed": [
+        {
+          "exact": 26,
+          "groups": {
+            "bare_only": {
+              "exact": 4,
+              "gold_plan_exact": 4,
+              "n": 32,
+              "plan_exact": 32
+            },
+            "exception": {
+              "exact": 6,
+              "gold_plan_exact": 6,
+              "n": 16,
+              "plan_exact": 16
+            },
+            "regular": {
+              "exact": 16,
+              "gold_plan_exact": 16,
+              "n": 48,
+              "plan_exact": 48
+            }
+          },
+          "seed": 42
+        },
+        {
+          "exact": 26,
+          "groups": {
+            "bare_only": {
+              "exact": 6,
+              "gold_plan_exact": 6,
+              "n": 32,
+              "plan_exact": 32
+            },
+            "exception": {
+              "exact": 4,
+              "gold_plan_exact": 4,
+              "n": 16,
+              "plan_exact": 16
+            },
+            "regular": {
+              "exact": 16,
+              "gold_plan_exact": 16,
+              "n": 48,
+              "plan_exact": 48
+            }
+          },
+          "seed": 83
+        },
+        {
+          "exact": 26,
+          "groups": {
+            "bare_only": {
+              "exact": 4,
+              "gold_plan_exact": 4,
+              "n": 32,
+              "plan_exact": 32
+            },
+            "exception": {
+              "exact": 4,
+              "gold_plan_exact": 4,
+              "n": 16,
+              "plan_exact": 16
+            },
+            "regular": {
+              "exact": 18,
+              "gold_plan_exact": 18,
+              "n": 48,
+              "plan_exact": 48
+            }
+          },
+          "seed": 121
+        }
+      ]
+    }
+  },
+  "version": "orman-kurallar-ve-istisnalar-01"
+}
