@@ -1,0 +1,28 @@
+[
+  {
+    "id": "gv02-context-retrospective-v1",
+    "status": "measured",
+    "title": "Soru duyarlılığı: küçük fark",
+    "experiment": "Gece Vardiyası 02 · retrospektif NumPy teşhisi",
+    "summary": "895 tokenlı üç adayın gerçek soru ile karıştırılmış sorudaki cevap BPC farkı küçük.",
+    "evidence": "23 daha önce açılmış soru; seed 42,83,121; üç sabit döngüsel permütasyon; EOS hariç ham cevap karakteri paydası. Gerçek/karışık ortalama 2.750/2.757 BPC; fark yaklaşık +0.007.",
+    "limitation": "Tek retrospektif sınav, tekrar eden sorular/cevaplar; bağımsız nihai kanıt değil, anlamsal negatiflerin tümü doğrulanmadı. NumPy referans çıkarımı; Metal eşliği bu smoke ile kontrol edilecek.",
+    "source": "orman-gece-vardiyasi-02.json.zip",
+    "sha256": "540df32e28e8f45d3e7baee186d5039063e93f1ccd32d89960dae234f5f72e5c",
+    "research_area": "verification",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "gv03-smoke02-technical-v1",
+    "status": "note",
+    "title": "İkinci smoke: 11 teknik kontrol",
+    "experiment": "Gece Vardiyası 03 · Smoke 02",
+    "summary": "Metal üzerinde 11 teknik kontrol geçti; eski ağırlıklar yüklendi, Prefix maskesi, paylaşımlı derinlik, Hinge, kNN, sözlük aktarımı, zorlanmış gradyan çatışması, müfredat kapısı ve bir AdamW gölge eşliği denetlendi.",
+    "evidence": "1.004 saniye; Brain yazma 0; 157→159 token; ortak satırlar birebir; AdamW tek aday için maksimum fark 5.82e-11; 23 eski soru üzerinde Metal gerçek/karışık farkı yaklaşık +0.007 BPC.",
+    "limitation": "Teknik prototip, bilimsel başarı değil. Gradyan çatışması vektör cebri; müfredat zorlanmış durum girdileri; eski sınav retrospektif.",
+    "source": "orman-gece-vardiyasi-03-smoke-02.json.zip",
+    "sha256": "e1f4838d3632af8f5c176a0559020055c2a565b2fa1cc6c709edffd0fcc15eb4",
+    "research_area": "verification",
+    "research_kind": "derinleştirme"
+  }
+]

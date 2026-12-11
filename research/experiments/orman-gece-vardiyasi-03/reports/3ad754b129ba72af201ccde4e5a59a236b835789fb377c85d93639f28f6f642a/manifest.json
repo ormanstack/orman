@@ -1,0 +1,26 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-gece-vardiyasi-03.json",
+  "kind": "report",
+  "name": "orman-gece-vardiyasi-03.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-03/report_zips/75a1f3f630220b1fc36019bb22ed29e7353471159046a8bc588850ca947c0e74/part-0001.bin",
+      "sha256": "f0996397431965ffaa94f521d9b042df92ad322c4e58d502d1f2e5772f0d2a9a",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-03/report_zips/75a1f3f630220b1fc36019bb22ed29e7353471159046a8bc588850ca947c0e74/part-0002.bin",
+      "sha256": "096ecafa8cd9b9a40d3ca65b77d80ccb15e59346d92bf29a6ac7343955f778ef",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-03/report_zips/75a1f3f630220b1fc36019bb22ed29e7353471159046a8bc588850ca947c0e74/part-0003.bin",
+      "sha256": "5c6b2ff362e53722f4cebf7f5b7dc6154f2817659ee2612f46ccc1dedfc9d3d6",
+      "size": 6663108
+    }
+  ],
+  "schema": 1,
+  "sha256": "3ad754b129ba72af201ccde4e5a59a236b835789fb377c85d93639f28f6f642a",
+  "size": 32610816
+}

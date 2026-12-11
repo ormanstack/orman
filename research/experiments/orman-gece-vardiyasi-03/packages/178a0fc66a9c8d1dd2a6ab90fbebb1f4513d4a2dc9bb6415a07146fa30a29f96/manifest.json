@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman — Gece Vardiyası 03 · Öğrenmenin Doğası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-gece-vardiyasi-03/packages/178a0fc66a9c8d1dd2a6ab90fbebb1f4513d4a2dc9bb6415a07146fa30a29f96/part-0001.zip",
+      "sha256": "178a0fc66a9c8d1dd2a6ab90fbebb1f4513d4a2dc9bb6415a07146fa30a29f96",
+      "size": 1785811
+    }
+  ],
+  "schema": 1,
+  "sha256": "178a0fc66a9c8d1dd2a6ab90fbebb1f4513d4a2dc9bb6415a07146fa30a29f96",
+  "size": 1785811
+}
