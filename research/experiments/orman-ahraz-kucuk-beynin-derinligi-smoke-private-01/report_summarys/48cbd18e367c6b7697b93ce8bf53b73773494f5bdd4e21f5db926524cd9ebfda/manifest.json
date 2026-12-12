@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-kucuk-beynin-derinligi-smoke-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-kucuk-beynin-derinligi-smoke-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-kucuk-beynin-derinligi-smoke-private-01/report_summarys/48cbd18e367c6b7697b93ce8bf53b73773494f5bdd4e21f5db926524cd9ebfda/part-0001.gz",
+      "sha256": "897e4a3f14173e92c10a629a702a4a38352b3966f3003457a94215547ed3eeaa",
+      "size": 38847
+    }
+  ],
+  "schema": 1,
+  "sha256": "48cbd18e367c6b7697b93ce8bf53b73773494f5bdd4e21f5db926524cd9ebfda",
+  "size": 578773
+}
