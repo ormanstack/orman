@@ -707,6 +707,12 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Uzun doğal eğitimde geliştirme BPC zirvesi erken geldi** — Aynı Türkçe derslerini çok uzun süre tekrar etmek yeni metinlerde daha iyi sonuç vermedi.
 - **Kolay örnek desteğinin etkisi mimariye ve seed’e bağlı** — Kolay örneklerle başlamak bir öğrenme biçimine yardım etti; her modele aynı faydayı sağlamadı.
 - **GDN doğal dilde en düşük geliştirme BPC değerini korudu** — Bazı modeller Türkçeyi daha iyi tahmin ediyor ama yeni ilişkileri henüz yeterince çözemiyor.
+- **Geniş sabit nesne havuzu dil BPC değerini iyileştirdi, ilişki genellemesini iyileştirmedi** — Daha çok kelime görmek dili iyileştirdi ama ilişkileri çözmeyi tek başına öğretmedi.
+- **WSD ve geniş havuz birleşimi kısa taramada terfi eşiğini geçmedi** — Dersin hızını değiştirmek bu sınavda işe yaramadı; başka yöntemleri sınamak gerekiyor.
+- **Döngülü mimariler kısa taramada terfi eşiğini geçmedi** — Daha çok işlem yapmak bu kısa sınavda anlamayı yeterince geliştirmedi.
+- **Sandwich ters sorgularda ve döngü müdahalesinde zayıf sinyal verdi** — Bir bilginin ters yönünü bulmak daha zor görünüyor; nedenini henüz bilmiyoruz.
+- **Saf sembolik eğitimde karşıolgusal bağlama düşük kaldı** — Kelimeler yerine tek semboller kullanmak sorunu tek başına çözmedi.
+- **Sabit örnek eğitiminde son adımlara dek ilerleme görüldü** — Eğitim bittiğinde model hâlâ gelişiyordu.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
