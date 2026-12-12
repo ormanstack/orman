@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-yeni-bir-baslangic-smoke-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-yeni-bir-baslangic-smoke-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-yeni-bir-baslangic-smoke-private-01/report_summarys/87d86f262ee9523072e5d000059f8935257e1538ccbc649e030b5ed8e2d3125c/part-0001.gz",
+      "sha256": "099ae14dc14088d11bc408deaa144a59c101946254a029d2f33f5ffc2233e263",
+      "size": 6219
+    }
+  ],
+  "schema": 1,
+  "sha256": "87d86f262ee9523072e5d000059f8935257e1538ccbc649e030b5ed8e2d3125c",
+  "size": 94991
+}
