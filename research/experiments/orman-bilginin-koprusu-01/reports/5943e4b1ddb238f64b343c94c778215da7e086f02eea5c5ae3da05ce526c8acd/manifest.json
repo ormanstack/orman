@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-bilginin-koprusu-01.json",
+  "kind": "report",
+  "name": "orman-bilginin-koprusu-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-koprusu-01/report_zips/904f0214147bcb497f08e487b059a792c73d896be955013940d2ad01324ec613/part-0001.zip",
+      "sha256": "904f0214147bcb497f08e487b059a792c73d896be955013940d2ad01324ec613",
+      "size": 6508730
+    }
+  ],
+  "schema": 1,
+  "sha256": "5943e4b1ddb238f64b343c94c778215da7e086f02eea5c5ae3da05ce526c8acd",
+  "size": 9142372
+}

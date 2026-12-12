@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-hatirlamanin-kapsami-smoke-01.json",
+  "kind": "report",
+  "name": "orman-hatirlamanin-kapsami-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-hatirlamanin-kapsami-smoke-01/report_zips/a48607375b2ab7dbb9a1175ab69e52ad3b72514d2d50c95a6b8bd9c29ea2febe/part-0001.zip",
+      "sha256": "a48607375b2ab7dbb9a1175ab69e52ad3b72514d2d50c95a6b8bd9c29ea2febe",
+      "size": 3662676
+    }
+  ],
+  "schema": 1,
+  "sha256": "c93cf5d7307613b7f4818aa0fc03f49a04de6d1b5bf18f5672348792174f9860",
+  "size": 7272509
+}

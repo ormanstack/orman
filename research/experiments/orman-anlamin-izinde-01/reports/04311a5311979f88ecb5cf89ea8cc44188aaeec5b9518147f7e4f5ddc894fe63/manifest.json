@@ -1,0 +1,31 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-anlamin-izinde-01.json",
+  "kind": "report",
+  "name": "orman-anlamin-izinde-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-izinde-01/report_zips/94dc2b9f2fff32b01184955575a4ff7662c6f912f466569ebb5c5ebcc659b315/part-0001.bin",
+      "sha256": "308fe45e11cf5f19a6888303090374371a79f5e2e90b4345a91bfe88d30623ae",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-anlamin-izinde-01/report_zips/94dc2b9f2fff32b01184955575a4ff7662c6f912f466569ebb5c5ebcc659b315/part-0002.bin",
+      "sha256": "36f3bbd2e46cc44c566e816531f79bba8b174fa80555828000491ecfd5b28d2c",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-anlamin-izinde-01/report_zips/94dc2b9f2fff32b01184955575a4ff7662c6f912f466569ebb5c5ebcc659b315/part-0003.bin",
+      "sha256": "3ef5d5b85f5e99409a876e946ad3efb51c29c860be6e4694c993abd29d50bd85",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-anlamin-izinde-01/report_zips/94dc2b9f2fff32b01184955575a4ff7662c6f912f466569ebb5c5ebcc659b315/part-0004.bin",
+      "sha256": "a5c87479df431aaddd3b679d0713bf6dedc1351b689e68ea29f45557259d2777",
+      "size": 3934370
+    }
+  ],
+  "schema": 1,
+  "sha256": "04311a5311979f88ecb5cf89ea8cc44188aaeec5b9518147f7e4f5ddc894fe63",
+  "size": 45156508
+}

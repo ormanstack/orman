@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-ogretmenin-bicimi-smoke-01.json",
+  "kind": "report",
+  "name": "orman-ogretmenin-bicimi-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogretmenin-bicimi-smoke-01/report_zips/8b8ec54a118d957fe3b56ebbcf0bac8304377e3647746d2522771bd0289e1dec/part-0001.zip",
+      "sha256": "8b8ec54a118d957fe3b56ebbcf0bac8304377e3647746d2522771bd0289e1dec",
+      "size": 105083
+    }
+  ],
+  "schema": 1,
+  "sha256": "3007d9ecc975eb146890f9d67ef514f0dfadc71b9681a3017bb95b988c0ccd4c",
+  "size": 534032
+}

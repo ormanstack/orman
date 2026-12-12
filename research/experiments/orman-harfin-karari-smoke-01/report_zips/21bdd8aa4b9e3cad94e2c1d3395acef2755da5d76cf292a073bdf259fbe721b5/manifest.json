@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-harfin-karari-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-harfin-karari-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-harfin-karari-smoke-01/report_zips/21bdd8aa4b9e3cad94e2c1d3395acef2755da5d76cf292a073bdf259fbe721b5/part-0001.zip",
+      "sha256": "21bdd8aa4b9e3cad94e2c1d3395acef2755da5d76cf292a073bdf259fbe721b5",
+      "size": 1220487
+    }
+  ],
+  "schema": 1,
+  "sha256": "21bdd8aa4b9e3cad94e2c1d3395acef2755da5d76cf292a073bdf259fbe721b5",
+  "size": 1220487
+}

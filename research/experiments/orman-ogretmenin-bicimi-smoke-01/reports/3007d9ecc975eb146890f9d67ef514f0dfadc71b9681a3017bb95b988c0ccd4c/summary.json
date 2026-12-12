@@ -1,0 +1,80 @@
+{
+  "elapsed_seconds": 7.325519458972849,
+  "run_count": 3,
+  "state": "complete",
+  "summary": {
+    "diverse": {
+      "after_correct": 3,
+      "before_correction_correct": 13,
+      "free_revised_correct": 71,
+      "free_unrelated_correct": 6,
+      "lost": 12,
+      "lost_to_last": 12,
+      "revised_correct": 72,
+      "revised_n": 72,
+      "support_chars": 8829,
+      "unrelated_n": 72
+    },
+    "diverse_fifth": {
+      "after_correct": 22,
+      "before_correction_correct": 13,
+      "free_revised_correct": 19,
+      "free_unrelated_correct": 19,
+      "lost": 1,
+      "lost_to_last": 1,
+      "revised_correct": 19,
+      "revised_n": 72,
+      "support_chars": 8829,
+      "unrelated_n": 72
+    },
+    "diverse_half": {
+      "after_correct": 12,
+      "before_correction_correct": 13,
+      "free_revised_correct": 55,
+      "free_unrelated_correct": 12,
+      "lost": 10,
+      "lost_to_last": 10,
+      "revised_correct": 62,
+      "revised_n": 72,
+      "support_chars": 8829,
+      "unrelated_n": 72
+    },
+    "repeat_0": {
+      "after_correct": 1,
+      "before_correction_correct": 13,
+      "free_revised_correct": 59,
+      "free_unrelated_correct": 0,
+      "lost": 12,
+      "lost_to_last": 12,
+      "revised_correct": 68,
+      "revised_n": 72,
+      "support_chars": 6237,
+      "unrelated_n": 72
+    },
+    "repeat_1": {
+      "after_correct": 8,
+      "before_correction_correct": 13,
+      "free_revised_correct": 55,
+      "free_unrelated_correct": 10,
+      "lost": 10,
+      "lost_to_last": 7,
+      "revised_correct": 67,
+      "revised_n": 72,
+      "support_chars": 7857,
+      "unrelated_n": 72
+    },
+    "repeat_2": {
+      "after_correct": 15,
+      "before_correction_correct": 13,
+      "free_revised_correct": 52,
+      "free_unrelated_correct": 20,
+      "lost": 8,
+      "lost_to_last": 7,
+      "revised_correct": 61,
+      "revised_n": 72,
+      "support_chars": 12393,
+      "unrelated_n": 72
+    }
+  },
+  "version": "orman-ogretmenin-bicimi-smoke-01"
+}

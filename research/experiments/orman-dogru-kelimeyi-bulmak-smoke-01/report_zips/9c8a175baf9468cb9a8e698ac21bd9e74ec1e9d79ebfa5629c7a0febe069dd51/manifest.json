@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-dogru-kelimeyi-bulmak-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-dogru-kelimeyi-bulmak-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-dogru-kelimeyi-bulmak-smoke-01/report_zips/9c8a175baf9468cb9a8e698ac21bd9e74ec1e9d79ebfa5629c7a0febe069dd51/part-0001.zip",
+      "sha256": "9c8a175baf9468cb9a8e698ac21bd9e74ec1e9d79ebfa5629c7a0febe069dd51",
+      "size": 4428940
+    }
+  ],
+  "schema": 1,
+  "sha256": "9c8a175baf9468cb9a8e698ac21bd9e74ec1e9d79ebfa5629c7a0febe069dd51",
+  "size": 4428940
+}
