@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-buyuk-bulusma-devam-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-buyuk-bulusma-devam-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-buyuk-bulusma-devam-01/report_zips/dc0e1fe312d20495e37180efa3b4a0052a5e22dfb41b67b5612ef17116396fb9/part-0001.zip",
+      "sha256": "dc0e1fe312d20495e37180efa3b4a0052a5e22dfb41b67b5612ef17116396fb9",
+      "size": 4963859
+    }
+  ],
+  "schema": 1,
+  "sha256": "dc0e1fe312d20495e37180efa3b4a0052a5e22dfb41b67b5612ef17116396fb9",
+  "size": 4963859
+}

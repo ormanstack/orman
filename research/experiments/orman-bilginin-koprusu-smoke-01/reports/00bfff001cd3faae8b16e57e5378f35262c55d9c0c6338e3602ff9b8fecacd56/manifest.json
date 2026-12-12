@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-bilginin-koprusu-smoke-01.json",
+  "kind": "report",
+  "name": "orman-bilginin-koprusu-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-koprusu-smoke-01/report_zips/b448f4a12f46e7fd93c17f273c7bc1e85b0185365b6b0185148258cf64ecdfb6/part-0001.zip",
+      "sha256": "b448f4a12f46e7fd93c17f273c7bc1e85b0185365b6b0185148258cf64ecdfb6",
+      "size": 3152
+    }
+  ],
+  "schema": 1,
+  "sha256": "00bfff001cd3faae8b16e57e5378f35262c55d9c0c6338e3602ff9b8fecacd56",
+  "size": 12103
+}

@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-iki-hizli-zihin-01.json",
+  "kind": "report",
+  "name": "orman-iki-hizli-zihin-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-iki-hizli-zihin-01/report_zips/8c7d06d73983032de47ba873c0452674bbd1ded25d3da1ca78f0fd778de143f2/part-0001.bin",
+      "sha256": "08edbe45a82e0a138bced025a9fd58b37c9ea278193e4a7c26e20e4bd07062a7",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-iki-hizli-zihin-01/report_zips/8c7d06d73983032de47ba873c0452674bbd1ded25d3da1ca78f0fd778de143f2/part-0002.bin",
+      "sha256": "9cdba41c614aed63bd6f3bd2afa0c33f96cfe45f1aa327d4ff04f21b642d8069",
+      "size": 1189422
+    }
+  ],
+  "schema": 1,
+  "sha256": "c7745b3a235d786a10a208302767cb57c1a0d47e17def3cba33dc0aed2556be2",
+  "size": 14193929
+}

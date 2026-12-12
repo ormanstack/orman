@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-eklerin-gorevi-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-eklerin-gorevi-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-eklerin-gorevi-smoke-01/report_zips/9b30805d673f3aa89e6ca8b21223dd4583a42102a6b72d9624a16976f66ca98f/part-0001.zip",
+      "sha256": "9b30805d673f3aa89e6ca8b21223dd4583a42102a6b72d9624a16976f66ca98f",
+      "size": 2337598
+    }
+  ],
+  "schema": 1,
+  "sha256": "9b30805d673f3aa89e6ca8b21223dd4583a42102a6b72d9624a16976f66ca98f",
+  "size": 2337598
+}

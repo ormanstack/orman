@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-hatirlamanin-dengesi-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-hatirlamanin-dengesi-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-hatirlamanin-dengesi-smoke-01/report_zips/7b8920d01af417d11d7f06953801c1b4690ea13c61f75e0f317eeff735a57da3/part-0001.zip",
+      "sha256": "7b8920d01af417d11d7f06953801c1b4690ea13c61f75e0f317eeff735a57da3",
+      "size": 224164
+    }
+  ],
+  "schema": 1,
+  "sha256": "7b8920d01af417d11d7f06953801c1b4690ea13c61f75e0f317eeff735a57da3",
+  "size": 224164
+}

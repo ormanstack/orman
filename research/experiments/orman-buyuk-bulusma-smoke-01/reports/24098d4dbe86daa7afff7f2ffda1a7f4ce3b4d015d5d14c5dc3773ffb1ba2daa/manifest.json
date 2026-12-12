@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-buyuk-bulusma-smoke-01.json",
+  "kind": "report",
+  "name": "orman-buyuk-bulusma-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-buyuk-bulusma-smoke-01/report_zips/3e876dd44872bc868a4030b9d9bf284db9b238535e59d8686033646414986dbd/part-0001.zip",
+      "sha256": "3e876dd44872bc868a4030b9d9bf284db9b238535e59d8686033646414986dbd",
+      "size": 3489702
+    }
+  ],
+  "schema": 1,
+  "sha256": "24098d4dbe86daa7afff7f2ffda1a7f4ce3b4d015d5d14c5dc3773ffb1ba2daa",
+  "size": 5850461
+}
