@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-anlamin-neresinde-smoke-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-anlamin-neresinde-smoke-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-anlamin-neresinde-smoke-private-01/report_summarys/55bcd5e2b3c31c05ad2caa2a918cf8d7ba80fbf29ceb92377dff1400d7fe201c/part-0001.gz",
+      "sha256": "41b704bf7b2466a5afc883b158f94807950088c2626e58962f3d795aefdc9be1",
+      "size": 7780
+    }
+  ],
+  "schema": 1,
+  "sha256": "55bcd5e2b3c31c05ad2caa2a918cf8d7ba80fbf29ceb92377dff1400d7fe201c",
+  "size": 134533
+}
