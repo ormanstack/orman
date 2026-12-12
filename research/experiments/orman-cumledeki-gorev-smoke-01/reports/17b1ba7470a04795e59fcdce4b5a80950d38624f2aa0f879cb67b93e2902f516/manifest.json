@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-cumledeki-gorev-smoke-01.json",
+  "kind": "report",
+  "name": "orman-cumledeki-gorev-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-cumledeki-gorev-smoke-01/report_zips/60a943d781620db077c6519c083c52f2c9cf0ce5bf6f7564cd9a80aa1cff1a33/part-0001.zip",
+      "sha256": "60a943d781620db077c6519c083c52f2c9cf0ce5bf6f7564cd9a80aa1cff1a33",
+      "size": 76934
+    }
+  ],
+  "schema": 1,
+  "sha256": "17b1ba7470a04795e59fcdce4b5a80950d38624f2aa0f879cb67b93e2902f516",
+  "size": 1524202
+}

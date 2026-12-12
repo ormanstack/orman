@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-uc-beceri-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-uc-beceri-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-uc-beceri-smoke-01/report_zips/b9a87c0e8703ca856a3c85869717eaa3c6c3dcb3283ed53d7e0c9cf5e7b6efbe/part-0001.zip",
+      "sha256": "b9a87c0e8703ca856a3c85869717eaa3c6c3dcb3283ed53d7e0c9cf5e7b6efbe",
+      "size": 325810
+    }
+  ],
+  "schema": 1,
+  "sha256": "b9a87c0e8703ca856a3c85869717eaa3c6c3dcb3283ed53d7e0c9cf5e7b6efbe",
+  "size": 325810
+}

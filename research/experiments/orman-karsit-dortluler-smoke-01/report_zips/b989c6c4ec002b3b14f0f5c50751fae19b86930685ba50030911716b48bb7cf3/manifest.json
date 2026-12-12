@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-karsit-dortluler-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-karsit-dortluler-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-karsit-dortluler-smoke-01/report_zips/b989c6c4ec002b3b14f0f5c50751fae19b86930685ba50030911716b48bb7cf3/part-0001.zip",
+      "sha256": "b989c6c4ec002b3b14f0f5c50751fae19b86930685ba50030911716b48bb7cf3",
+      "size": 2273715
+    }
+  ],
+  "schema": 1,
+  "sha256": "b989c6c4ec002b3b14f0f5c50751fae19b86930685ba50030911716b48bb7cf3",
+  "size": 2273715
+}

@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-beceri-koruma-smoke-01.json",
+  "kind": "report",
+  "name": "orman-beceri-koruma-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-beceri-koruma-smoke-01/report_zips/60df031e1df2d1c93832a2f7a6a8cb30625cce974651ab883cefafd8246d1531/part-0001.bin",
+      "sha256": "fdd275c3bf9368bba31b40dcaadd45a9a516f10f94b3fdd8854417cf512e9ed2",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-beceri-koruma-smoke-01/report_zips/60df031e1df2d1c93832a2f7a6a8cb30625cce974651ab883cefafd8246d1531/part-0002.bin",
+      "sha256": "509cd7715059d76fe8f98071313ff0483b1c05ad2f4f108585c70b0f5f35cf2c",
+      "size": 2179253
+    }
+  ],
+  "schema": 1,
+  "sha256": "aae0856c5c8f2dcf975e6d8d0ca45468320a0dbc8b6e62e9876ed728a6901bd2",
+  "size": 20104873
+}

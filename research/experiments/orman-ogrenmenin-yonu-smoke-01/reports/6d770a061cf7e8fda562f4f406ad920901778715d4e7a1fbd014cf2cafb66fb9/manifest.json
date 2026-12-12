@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-ogrenmenin-yonu-smoke-01.json",
+  "kind": "report",
+  "name": "orman-ogrenmenin-yonu-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-yonu-smoke-01/report_zips/d18f41820149cae0e2abee70962e09ac7ea6182c43f4ee6c5e56700005e32e18/part-0001.zip",
+      "sha256": "d18f41820149cae0e2abee70962e09ac7ea6182c43f4ee6c5e56700005e32e18",
+      "size": 210619
+    }
+  ],
+  "schema": 1,
+  "sha256": "6d770a061cf7e8fda562f4f406ad920901778715d4e7a1fbd014cf2cafb66fb9",
+  "size": 1165385
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-kokune-donmek-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-kokune-donmek-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kokune-donmek-smoke-01/report_zips/6810776fd2a1a0368ce909790dfb0db950ac821ca4e88eee32df501e1fa38266/part-0001.zip",
+      "sha256": "6810776fd2a1a0368ce909790dfb0db950ac821ca4e88eee32df501e1fa38266",
+      "size": 74044
+    }
+  ],
+  "schema": 1,
+  "sha256": "6810776fd2a1a0368ce909790dfb0db950ac821ca4e88eee32df501e1fa38266",
+  "size": 74044
+}

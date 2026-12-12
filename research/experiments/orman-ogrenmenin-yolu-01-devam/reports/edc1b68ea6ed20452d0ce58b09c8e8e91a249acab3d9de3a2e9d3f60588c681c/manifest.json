@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-ogrenmenin-yolu-01-devam.json",
+  "kind": "report",
+  "name": "orman-ogrenmenin-yolu-01-devam.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-yolu-01-devam/report_zips/20f64df4cd29e9e8bde4ad4a6af80386182d33d530525c63f0c2d62e039c40de/part-0001.bin",
+      "sha256": "37484b51a1070abd76a97170ffcbffe85cda6ba17b0056e64cf0703741e16318",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-ogrenmenin-yolu-01-devam/report_zips/20f64df4cd29e9e8bde4ad4a6af80386182d33d530525c63f0c2d62e039c40de/part-0002.bin",
+      "sha256": "0aa574b79f120fe60933e178de773fd3e57a8f31e1d2b4ff7572a6f7d14b7699",
+      "size": 4024611
+    }
+  ],
+  "schema": 1,
+  "sha256": "edc1b68ea6ed20452d0ce58b09c8e8e91a249acab3d9de3a2e9d3f60588c681c",
+  "size": 20043279
+}

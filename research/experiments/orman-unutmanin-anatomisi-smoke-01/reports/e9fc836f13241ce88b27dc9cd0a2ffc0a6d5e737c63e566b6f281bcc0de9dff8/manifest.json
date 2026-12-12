@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-unutmanin-anatomisi-smoke-01.json",
+  "kind": "report",
+  "name": "orman-unutmanin-anatomisi-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-unutmanin-anatomisi-smoke-01/report_zips/dec8fa644c2a292e70c419c80d680ebd0453b509921ea11cbceebec920673ce1/part-0001.zip",
+      "sha256": "dec8fa644c2a292e70c419c80d680ebd0453b509921ea11cbceebec920673ce1",
+      "size": 70310
+    }
+  ],
+  "schema": 1,
+  "sha256": "e9fc836f13241ce88b27dc9cd0a2ffc0a6d5e737c63e566b6f281bcc0de9dff8",
+  "size": 273270
+}
