@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-ogrenmenin-temeli-smoke-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-ogrenmenin-temeli-smoke-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-ogrenmenin-temeli-smoke-private-01/report_summarys/7889dd0c3d6e2435349f11ba35f0c9ce1ec7ab7b3344883d981de726da0da49c/part-0001.gz",
+      "sha256": "6cd4fbc4c896795651fd68bf858ebf2701ffd77beae2c99f5d1dbb4432d50af5",
+      "size": 26487
+    }
+  ],
+  "schema": 1,
+  "sha256": "7889dd0c3d6e2435349f11ba35f0c9ce1ec7ab7b3344883d981de726da0da49c",
+  "size": 382945
+}
