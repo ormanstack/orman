@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-ogrenmenin-yolu-01-devam",
+  "label": "Orman · Öğrenmenin Yolu — Kaldığı Yerden",
+  "report": "orman-ogrenmenin-yolu-01-devam.json",
+  "steps": 12000,
+  "total": 94
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Büyük Buluşma — Devam 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-buyuk-bulusma-devam-01/packages/359fc9c4d60a90a60cd12aff61d2d23a0754367f8b39ec56245bb0f2f4c6470e/part-0001.zip",
+      "sha256": "359fc9c4d60a90a60cd12aff61d2d23a0754367f8b39ec56245bb0f2f4c6470e",
+      "size": 3294595
+    }
+  ],
+  "schema": 1,
+  "sha256": "359fc9c4d60a90a60cd12aff61d2d23a0754367f8b39ec56245bb0f2f4c6470e",
+  "size": 3294595
+}

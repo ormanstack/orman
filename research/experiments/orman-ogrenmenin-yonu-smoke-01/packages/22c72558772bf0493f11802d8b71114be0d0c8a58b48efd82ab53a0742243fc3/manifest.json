@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Öğrenmenin Yönü — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-yonu-smoke-01/packages/22c72558772bf0493f11802d8b71114be0d0c8a58b48efd82ab53a0742243fc3/part-0001.zip",
+      "sha256": "22c72558772bf0493f11802d8b71114be0d0c8a58b48efd82ab53a0742243fc3",
+      "size": 911810
+    }
+  ],
+  "schema": 1,
+  "sha256": "22c72558772bf0493f11802d8b71114be0d0c8a58b48efd82ab53a0742243fc3",
+  "size": 911810
+}

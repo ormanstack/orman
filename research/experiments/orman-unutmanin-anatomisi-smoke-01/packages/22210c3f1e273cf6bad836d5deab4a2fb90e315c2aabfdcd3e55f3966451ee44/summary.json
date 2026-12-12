@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "diagnose_forget.py",
+  "id": "orman-unutmanin-anatomisi-smoke-01",
+  "label": "Orman · Unutmanın Anatomisi — Smoke 01",
+  "report": "orman-unutmanin-anatomisi-smoke-01.json",
+  "steps": 12,
+  "total": 3
+}

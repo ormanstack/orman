@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Öğretmenin Biçimi — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogretmenin-bicimi-smoke-01/packages/397c254942d5a25047ad469b42306e1e9e6207a43260b5a2e3601b2d321759cb/part-0001.zip",
+      "sha256": "397c254942d5a25047ad469b42306e1e9e6207a43260b5a2e3601b2d321759cb",
+      "size": 910543
+    }
+  ],
+  "schema": 1,
+  "sha256": "397c254942d5a25047ad469b42306e1e9e6207a43260b5a2e3601b2d321759cb",
+  "size": 910543
+}

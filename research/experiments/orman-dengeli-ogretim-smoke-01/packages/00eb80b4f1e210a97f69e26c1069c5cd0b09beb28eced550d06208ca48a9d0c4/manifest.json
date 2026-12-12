@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Dengeli Öğretim — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-dengeli-ogretim-smoke-01/packages/00eb80b4f1e210a97f69e26c1069c5cd0b09beb28eced550d06208ca48a9d0c4/part-0001.zip",
+      "sha256": "00eb80b4f1e210a97f69e26c1069c5cd0b09beb28eced550d06208ca48a9d0c4",
+      "size": 1132373
+    }
+  ],
+  "schema": 1,
+  "sha256": "00eb80b4f1e210a97f69e26c1069c5cd0b09beb28eced550d06208ca48a9d0c4",
+  "size": 1132373
+}

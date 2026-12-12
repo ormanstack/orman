@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Beceri Koruma — Smoke",
+  "parts": [
+    {
+      "path": "research/experiments/orman-beceri-koruma-smoke-01/packages/04582cceeba0139bb34e9eb98c681c09034218a48b0d11a0977782a6fc71b2f0/part-0001.zip",
+      "sha256": "04582cceeba0139bb34e9eb98c681c09034218a48b0d11a0977782a6fc71b2f0",
+      "size": 1110819
+    }
+  ],
+  "schema": 1,
+  "sha256": "04582cceeba0139bb34e9eb98c681c09034218a48b0d11a0977782a6fc71b2f0",
+  "size": 1110819
+}

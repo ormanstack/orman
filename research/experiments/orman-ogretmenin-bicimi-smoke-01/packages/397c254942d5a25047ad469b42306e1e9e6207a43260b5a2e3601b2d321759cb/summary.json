@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "teach.py",
+  "id": "orman-ogretmenin-bicimi-smoke-01",
+  "label": "Orman · Öğretmenin Biçimi — Smoke 01",
+  "report": "orman-ogretmenin-bicimi-smoke-01.json",
+  "steps": 12,
+  "total": 3
+}

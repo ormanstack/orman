@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Harfi Değiştirmek — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-harfi-degistirmek-smoke-01/packages/29945e302038e8a81066cbe447c6a63ae1be0896b5c8b7207bd57c92bb7372fe/part-0001.zip",
+      "sha256": "29945e302038e8a81066cbe447c6a63ae1be0896b5c8b7207bd57c92bb7372fe",
+      "size": 1136828
+    }
+  ],
+  "schema": 1,
+  "sha256": "29945e302038e8a81066cbe447c6a63ae1be0896b5c8b7207bd57c92bb7372fe",
+  "size": 1136828
+}

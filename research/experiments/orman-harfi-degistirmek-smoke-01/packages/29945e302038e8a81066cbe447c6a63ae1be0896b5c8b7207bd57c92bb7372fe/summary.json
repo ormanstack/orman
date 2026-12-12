@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-harfi-degistirmek-smoke-01",
+  "label": "Orman · Harfi Değiştirmek — Smoke 01",
+  "report": "orman-harfi-degistirmek-smoke-01.json",
+  "steps": 400,
+  "total": 16
+}

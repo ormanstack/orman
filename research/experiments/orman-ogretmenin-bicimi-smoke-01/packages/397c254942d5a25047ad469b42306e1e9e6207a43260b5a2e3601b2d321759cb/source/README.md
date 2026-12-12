@@ -1,0 +1,2 @@
+Öğretmenin Biçimi — Smoke 01
+3 seed, 12 eşlenmiş bölüm/seed, 6 düzeltme kolu. Aynı edinim ağırlıklarından dallanma; 3 iç adım, yeni dış eğitim yok. Üç özgün şablon, her tek şablonun tekrarı, özgün çeşitlilikte 0.5 ve 0.2 güncelleme ölçeği. Serbest üretim ve seçenekli ölçüm. Eşit güncelleme sayısı, eşit karakter/FLOP değil. MLX Metal gerekli. CPU ileri geçiş ve veri testleri geçti; MLX ve Import sınanmadı. Brain yok.

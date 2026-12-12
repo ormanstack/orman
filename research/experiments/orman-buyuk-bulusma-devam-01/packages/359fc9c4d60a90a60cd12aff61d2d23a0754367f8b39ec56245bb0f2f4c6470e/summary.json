@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-buyuk-bulusma-devam-01",
+  "label": "Orman · Büyük Buluşma — Devam 01",
+  "report": "orman-buyuk-bulusma-devam-01.json",
+  "steps": 2400,
+  "total": 22
+}

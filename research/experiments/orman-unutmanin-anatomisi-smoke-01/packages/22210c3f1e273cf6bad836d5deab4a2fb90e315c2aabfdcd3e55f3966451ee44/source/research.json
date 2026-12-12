@@ -1,0 +1,1 @@
+{"title": "Unutmanın Anatomisi", "question": "Bilgi siliniyor mu, erişim mi kayboluyor?", "experiment": "3 gerçek Meta-SGD checkpoint, 12 yeni tanı episode/seed, edinim ve düzeltme öncesi/sonrası olasılık izleri ve yazılmamış kontrol.", "next": "İzleri karşılaştır; sonuç nedensel depolama kanıtı sayılmaz."}

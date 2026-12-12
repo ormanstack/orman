@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Unutmanın Anatomisi — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-unutmanin-anatomisi-smoke-01/packages/22210c3f1e273cf6bad836d5deab4a2fb90e315c2aabfdcd3e55f3966451ee44/part-0001.zip",
+      "sha256": "22210c3f1e273cf6bad836d5deab4a2fb90e315c2aabfdcd3e55f3966451ee44",
+      "size": 907721
+    }
+  ],
+  "schema": 1,
+  "sha256": "22210c3f1e273cf6bad836d5deab4a2fb90e315c2aabfdcd3e55f3966451ee44",
+  "size": 907721
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Bilginin Adresi — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-adresi-smoke-01/packages/326b6aaa2b823e17c493672134e43777f6b4203ca10ad949ab4b90f842617641/part-0001.zip",
+      "sha256": "326b6aaa2b823e17c493672134e43777f6b4203ca10ad949ab4b90f842617641",
+      "size": 2994637
+    }
+  ],
+  "schema": 1,
+  "sha256": "326b6aaa2b823e17c493672134e43777f6b4203ca10ad949ab4b90f842617641",
+  "size": 2994637
+}

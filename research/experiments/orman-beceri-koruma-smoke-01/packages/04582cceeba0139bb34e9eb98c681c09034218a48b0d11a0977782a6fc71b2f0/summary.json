@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-beceri-koruma-smoke-01",
+  "label": "Orman · Beceri Koruma — Smoke",
+  "report": "orman-beceri-koruma-smoke-01.json",
+  "steps": 800,
+  "total": 32
+}

@@ -1,0 +1,1 @@
+{"title": "Beceri Koruma — Smoke", "question": "Yeni konum ve ifadeler öğrenirken seçici kopyalama korunabilir mi?", "experiment": "3 parent, 8 kol, 800 güncelleme; saf konum müdahalesi, LR, replay, logit ve pointer damıtımı, kilit ve vekil kök.", "next": "Ayrı bağlama smoke ve konum mimarisi kontrolü; terfi yalnız bağımsız final sonrası."}

@@ -1,0 +1,21 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Öğrenmenin Yolu — Kaldığı Yerden",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-yolu-01-devam/packages/39890f8b4e5577b02e7d0fcec59c29fdc9e27639fb5c9c829855c2c31b251148/part-0001.bin",
+      "sha256": "d15b67b7c481e6b0793a77a5eed16148191b3be38c4503be3516ef78028de91f",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-ogrenmenin-yolu-01-devam/packages/39890f8b4e5577b02e7d0fcec59c29fdc9e27639fb5c9c829855c2c31b251148/part-0002.bin",
+      "sha256": "e560daccbb91ea9f6d2468166fc07bc7a3241f2376277bb6332478947e3c6a5f",
+      "size": 4320460
+    }
+  ],
+  "schema": 1,
+  "sha256": "39890f8b4e5577b02e7d0fcec59c29fdc9e27639fb5c9c829855c2c31b251148",
+  "size": 12709068
+}
