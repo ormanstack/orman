@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-anlamin-izinde-onarim-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-anlamin-izinde-onarim-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-izinde-onarim-smoke-01/report_zips/7de0ed4cebd0f774535348bec323f2fafbe6cdf34e9827b006ab4ca7371095fc/part-0001.zip",
+      "sha256": "7de0ed4cebd0f774535348bec323f2fafbe6cdf34e9827b006ab4ca7371095fc",
+      "size": 5372497
+    }
+  ],
+  "schema": 1,
+  "sha256": "7de0ed4cebd0f774535348bec323f2fafbe6cdf34e9827b006ab4ca7371095fc",
+  "size": 5372497
+}

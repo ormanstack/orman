@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-iki-hizli-zihin-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-iki-hizli-zihin-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-iki-hizli-zihin-smoke-01/report_zips/71d25a5a7ff34284e065dd33f23e672478013fed24681acc6ea6611f35ef2188/part-0001.zip",
+      "sha256": "71d25a5a7ff34284e065dd33f23e672478013fed24681acc6ea6611f35ef2188",
+      "size": 1042
+    }
+  ],
+  "schema": 1,
+  "sha256": "71d25a5a7ff34284e065dd33f23e672478013fed24681acc6ea6611f35ef2188",
+  "size": 1042
+}

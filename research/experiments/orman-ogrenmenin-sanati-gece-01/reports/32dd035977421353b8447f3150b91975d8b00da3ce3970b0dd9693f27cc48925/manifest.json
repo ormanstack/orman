@@ -1,0 +1,26 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-ogrenmenin-sanati-gece-01.json",
+  "kind": "report",
+  "name": "orman-ogrenmenin-sanati-gece-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-sanati-gece-01/report_zips/fcbff2e7e2aaa79ca16a2284520367798cff69b8803829a29bfa1e72f8cd7884/part-0001.bin",
+      "sha256": "81937cd53245f72012ef19c54769b7301422ac028c265d2dfe828b449c150cb1",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-ogrenmenin-sanati-gece-01/report_zips/fcbff2e7e2aaa79ca16a2284520367798cff69b8803829a29bfa1e72f8cd7884/part-0002.bin",
+      "sha256": "38a8f2c0129aa3b86e4ef4ce436ade0e25901d55b441f00073fb35c2cf9c92bb",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-ogrenmenin-sanati-gece-01/report_zips/fcbff2e7e2aaa79ca16a2284520367798cff69b8803829a29bfa1e72f8cd7884/part-0003.bin",
+      "sha256": "829c726a83e809924c6844be3c1e2588e2176c323ddd6c3d9afcad14bd415092",
+      "size": 6866317
+    }
+  ],
+  "schema": 1,
+  "sha256": "32dd035977421353b8447f3150b91975d8b00da3ce3970b0dd9693f27cc48925",
+  "size": 51100038
+}

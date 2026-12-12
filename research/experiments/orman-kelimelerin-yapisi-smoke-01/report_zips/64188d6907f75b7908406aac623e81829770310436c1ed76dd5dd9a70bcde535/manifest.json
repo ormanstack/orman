@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-kelimelerin-yapisi-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-kelimelerin-yapisi-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kelimelerin-yapisi-smoke-01/report_zips/64188d6907f75b7908406aac623e81829770310436c1ed76dd5dd9a70bcde535/part-0001.zip",
+      "sha256": "64188d6907f75b7908406aac623e81829770310436c1ed76dd5dd9a70bcde535",
+      "size": 3297309
+    }
+  ],
+  "schema": 1,
+  "sha256": "64188d6907f75b7908406aac623e81829770310436c1ed76dd5dd9a70bcde535",
+  "size": 3297309
+}
