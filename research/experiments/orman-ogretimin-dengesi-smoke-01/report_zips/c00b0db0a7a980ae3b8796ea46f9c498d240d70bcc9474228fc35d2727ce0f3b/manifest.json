@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-ogretimin-dengesi-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-ogretimin-dengesi-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogretimin-dengesi-smoke-01/report_zips/c00b0db0a7a980ae3b8796ea46f9c498d240d70bcc9474228fc35d2727ce0f3b/part-0001.zip",
+      "sha256": "c00b0db0a7a980ae3b8796ea46f9c498d240d70bcc9474228fc35d2727ce0f3b",
+      "size": 4783991
+    }
+  ],
+  "schema": 1,
+  "sha256": "c00b0db0a7a980ae3b8796ea46f9c498d240d70bcc9474228fc35d2727ce0f3b",
+  "size": 4783991
+}
