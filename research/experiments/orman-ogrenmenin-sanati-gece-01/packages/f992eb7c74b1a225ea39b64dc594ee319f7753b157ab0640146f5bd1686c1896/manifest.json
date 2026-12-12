@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Öğrenmenin Sanatı — Gece Vardiyası",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-sanati-gece-01/packages/f992eb7c74b1a225ea39b64dc594ee319f7753b157ab0640146f5bd1686c1896/part-0001.zip",
+      "sha256": "f992eb7c74b1a225ea39b64dc594ee319f7753b157ab0640146f5bd1686c1896",
+      "size": 1155915
+    }
+  ],
+  "schema": 1,
+  "sha256": "f992eb7c74b1a225ea39b64dc594ee319f7753b157ab0640146f5bd1686c1896",
+  "size": 1155915
+}

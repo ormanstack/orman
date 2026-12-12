@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Anlamın İzinde — Anlama ve Aktarma",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-izinde-01/packages/c1786c38b04c4bb4a57b29f74e86af80c8286db48e6b48d0aed3f4b0d306dcd3/part-0001.zip",
+      "sha256": "c1786c38b04c4bb4a57b29f74e86af80c8286db48e6b48d0aed3f4b0d306dcd3",
+      "size": 18713
+    }
+  ],
+  "schema": 1,
+  "sha256": "c1786c38b04c4bb4a57b29f74e86af80c8286db48e6b48d0aed3f4b0d306dcd3",
+  "size": 18713
+}

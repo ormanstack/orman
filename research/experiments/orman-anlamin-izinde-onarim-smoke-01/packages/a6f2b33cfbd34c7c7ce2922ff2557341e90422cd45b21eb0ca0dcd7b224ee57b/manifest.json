@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Anlamın İzinde — Küçük Onarım",
+  "parts": [
+    {
+      "path": "research/experiments/orman-anlamin-izinde-onarim-smoke-01/packages/a6f2b33cfbd34c7c7ce2922ff2557341e90422cd45b21eb0ca0dcd7b224ee57b/part-0001.zip",
+      "sha256": "a6f2b33cfbd34c7c7ce2922ff2557341e90422cd45b21eb0ca0dcd7b224ee57b",
+      "size": 1107173
+    }
+  ],
+  "schema": 1,
+  "sha256": "a6f2b33cfbd34c7c7ce2922ff2557341e90422cd45b21eb0ca0dcd7b224ee57b",
+  "size": 1107173
+}

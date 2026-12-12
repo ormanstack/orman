@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-tersine-ogrenmek-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-tersine-ogrenmek-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-tersine-ogrenmek-smoke-01/report_zips/dfed213fe2a4cbe511a60c49268eaf2ad8d32aa1bc367e39f572014d86137871/part-0001.zip",
+      "sha256": "dfed213fe2a4cbe511a60c49268eaf2ad8d32aa1bc367e39f572014d86137871",
+      "size": 3336982
+    }
+  ],
+  "schema": 1,
+  "sha256": "dfed213fe2a4cbe511a60c49268eaf2ad8d32aa1bc367e39f572014d86137871",
+  "size": 3336982
+}

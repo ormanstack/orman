@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Eklerin Görevi — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-eklerin-gorevi-smoke-01/packages/dcd629f90997fe3027ea438b35378617fa60d9561807c682b48c3e2da7c47fd1/part-0001.zip",
+      "sha256": "dcd629f90997fe3027ea438b35378617fa60d9561807c682b48c3e2da7c47fd1",
+      "size": 1127833
+    }
+  ],
+  "schema": 1,
+  "sha256": "dcd629f90997fe3027ea438b35378617fa60d9561807c682b48c3e2da7c47fd1",
+  "size": 1127833
+}

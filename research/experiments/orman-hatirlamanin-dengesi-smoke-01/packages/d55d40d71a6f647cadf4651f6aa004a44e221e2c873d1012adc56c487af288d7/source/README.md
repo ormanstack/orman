@@ -1,0 +1,2 @@
+Hatırlamanın Dengesi — Smoke 01
+3 seed × 24 yeni gelişim bölümü × 6 kol. Her adımda hedef ve önceki destek gradyanı ayrı hesaplanır; (g_yeni + w*g_eski)/(1+w), w=0, .25, .5, 1, 2; son kol w=.5 ancak iki eski etiket kasıtlı takaslıdır. Yanlış destek sadece bu kontrol içindir, Brain’e yazılmaz. Aynı iki gradyan çağrısı, adım ve batch şekli; gerçek FLOP/süre ölçümü değildir. Sorgu etiketleri eğitimde kullanılmaz. Bağımsız final değil. MLX ve Import denenmedi.

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Bilginin Köprüsü — Geniş Araştırma",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-koprusu-01/packages/ac9494eda9d1e22cf7ed24bb87d3cf27a88fc1d3f9e675eccb6b578b8cd6555b/part-0001.zip",
+      "sha256": "ac9494eda9d1e22cf7ed24bb87d3cf27a88fc1d3f9e675eccb6b578b8cd6555b",
+      "size": 7199321
+    }
+  ],
+  "schema": 1,
+  "sha256": "ac9494eda9d1e22cf7ed24bb87d3cf27a88fc1d3f9e675eccb6b578b8cd6555b",
+  "size": 7199321
+}

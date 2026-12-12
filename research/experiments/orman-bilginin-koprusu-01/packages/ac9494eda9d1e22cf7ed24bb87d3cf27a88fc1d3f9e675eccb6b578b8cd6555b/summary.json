@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-bilginin-koprusu-01",
+  "label": "Orman · Bilginin Köprüsü — Geniş Araştırma",
+  "report": "orman-bilginin-koprusu-01.json",
+  "steps": 20000,
+  "total": 89
+}

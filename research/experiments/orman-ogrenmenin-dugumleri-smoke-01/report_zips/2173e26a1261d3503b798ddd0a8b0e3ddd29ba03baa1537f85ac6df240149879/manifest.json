@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-ogrenmenin-dugumleri-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-ogrenmenin-dugumleri-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-dugumleri-smoke-01/report_zips/2173e26a1261d3503b798ddd0a8b0e3ddd29ba03baa1537f85ac6df240149879/part-0001.zip",
+      "sha256": "2173e26a1261d3503b798ddd0a8b0e3ddd29ba03baa1537f85ac6df240149879",
+      "size": 3168856
+    }
+  ],
+  "schema": 1,
+  "sha256": "2173e26a1261d3503b798ddd0a8b0e3ddd29ba03baa1537f85ac6df240149879",
+  "size": 3168856
+}

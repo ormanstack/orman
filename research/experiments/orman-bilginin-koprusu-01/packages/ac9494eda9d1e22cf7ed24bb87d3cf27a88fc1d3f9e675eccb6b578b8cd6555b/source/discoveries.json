@@ -1,0 +1,67 @@
+[
+  {
+    "id": "gv03-role-transfer-v1",
+    "status": "measured",
+    "title": "Kontrollü Türkçe rol genellemesi",
+    "experiment": "Gece Vardiyası 03",
+    "summary": "Seçilen üç rol modeli kontrollü son sınavda yüksek başarı gösterdi.",
+    "evidence": "1144/1152 exact (384 örnek x 3 seed); contrast liderleri 1132/1152.",
+    "limitation": "Sentetik şablon ve aynı isim kümesi, ayrık kişi çiftleri; doğal sohbet başarısı değil.",
+    "source": "orman-gece-vardiyasi-03.json.zip",
+    "sha256": "75a1f3f630220b1fc36019bb22ed29e7353471159046a8bc588850ca947c0e74",
+    "research_area": "verification",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "gv03-pioneer-no-new-v1",
+    "status": "measured",
+    "title": "Pioneer: mevcut verinin yeniden seçimi",
+    "experiment": "Gece Vardiyası 03",
+    "summary": "Yedi seçim politikasının üç seed koşularında başlangıçtan daha iyi doğrulama checkpointi bulunamadı.",
+    "evidence": "21/21 koşuda step=0 korunmuş; aynı 147 sohbet tekrar kullanılmış.",
+    "limitation": "Gerçek yeni bilgi edinimi sınanmadı; seçici başarısızlığı diğer durumlara genellenemez.",
+    "source": "orman-gece-vardiyasi-03.json.zip",
+    "sha256": "75a1f3f630220b1fc36019bb22ed29e7353471159046a8bc588850ca947c0e74",
+    "research_area": "verification",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "gv03-morph-v1",
+    "status": "measured",
+    "title": "Kök-ek birleşimlerinde genelleme başarısız",
+    "experiment": "Gece Vardiyası 03",
+    "summary": "Kontrollü ek üretiminde seçilen modeller son sınavı geçmedi.",
+    "evidence": "0/420 exact (140 birleşim x 3 seed).",
+    "limitation": "Kökler tamamen yeni değil, kök/ek kombinasyonları ayrık; serbest üretim ölçütü.",
+    "source": "orman-gece-vardiyasi-03.json.zip",
+    "sha256": "75a1f3f630220b1fc36019bb22ed29e7353471159046a8bc588850ca947c0e74",
+    "research_area": "verification",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "bridge-smoke-transfer-v1",
+    "status": "measured",
+    "title": "Rol aktarımı: yeni ifade biçimlerinde sınırlı başarı",
+    "experiment": "Bilginin Köprüsü Smoke 01",
+    "summary": "60 güncellemeli üç kolda rol aktarımı güçlü avantaj göstermedi.",
+    "evidence": "Ayrık 48 soruda sıfırdan 26, rol aktarımı 24, sohbet aktarımı 24 doğru; 8 örneklik serbest üretimde her kol 0/8.",
+    "limitation": "Tek seed, 60 güncelleme, kişi çifti, fiil ve soru biçimi birlikte değişti.",
+    "source": "orman-bilginin-koprusu-smoke-01.json.zip",
+    "sha256": "b448f4a12f46e7fd93c17f273c7bc1e85b0185365b6b0185148258cf64ecdfb6",
+    "research_area": "transfer",
+    "research_kind": "derinleştirme"
+  },
+  {
+    "id": "bridge-smoke-pioneer-v1",
+    "status": "measured",
+    "title": "Yeni olgularda Lookahead BPC farkı, doğruluk eşit",
+    "experiment": "Bilginin Köprüsü Smoke 01",
+    "summary": "Lookahead kaybı azalttı ancak rastgele seçimi doğrulukta geçemedi.",
+    "evidence": "24 olguda iki kol da 6/24; final BPC rastgele 3.3697, Lookahead 3.0005.",
+    "limitation": "Tek seed; rastgele bağımsız renk atamaları, aynı olguların farklı soru biçimiyle sınanması; genelleme/üstünlük kanıtı değil.",
+    "source": "orman-bilginin-koprusu-smoke-01.json.zip",
+    "sha256": "b448f4a12f46e7fd93c17f273c7bc1e85b0185365b6b0185148258cf64ecdfb6",
+    "research_area": "learning",
+    "research_kind": "derinleştirme"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "orman-bilginin-adresi-smoke-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-bilginin-adresi-smoke-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-adresi-smoke-01/report_zips/d9364f9b3f26f1c778f6c614420b1fa19d6d8fa8ec6188bae3511d44415892c6/part-0001.zip",
+      "sha256": "d9364f9b3f26f1c778f6c614420b1fa19d6d8fa8ec6188bae3511d44415892c6",
+      "size": 813111
+    }
+  ],
+  "schema": 1,
+  "sha256": "d9364f9b3f26f1c778f6c614420b1fa19d6d8fa8ec6188bae3511d44415892c6",
+  "size": 813111
+}

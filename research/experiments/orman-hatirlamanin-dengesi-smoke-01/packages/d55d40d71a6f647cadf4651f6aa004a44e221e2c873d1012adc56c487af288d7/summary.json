@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "balance.py",
+  "id": "orman-hatirlamanin-dengesi-smoke-01",
+  "label": "Orman · Hatırlamanın Dengesi — Smoke 01",
+  "report": "orman-hatirlamanin-dengesi-smoke-01.json",
+  "steps": 24,
+  "total": 3
+}

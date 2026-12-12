@@ -1,0 +1,1 @@
+{"title": "Öğretimin Dengesi", "question": "Tanıdık ve yeni ifadelerle eski derslerin oranını dengelemek genelleme ve korumayı birlikte iyileştirir mi?", "experiment": "Üç seed, 2×2: tanıdık ifade olasılığı %25/%50, eski ders %25/%50. Aynı başlangıç ve iç içe örnek akışları.", "next": "Geliştirme sonuçlarıyla dengeyi değerlendir; bağımsız yeni sınavdan önce terfi yok."}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Öğrenmenin Yolu — Türkçe ve Meta-Öğrenme",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-yolu-01/packages/f346fd213ad27d8bf13747c63e5adff53b981cfd60cf7c95f9f6dff45e8041fa/part-0001.zip",
+      "sha256": "f346fd213ad27d8bf13747c63e5adff53b981cfd60cf7c95f9f6dff45e8041fa",
+      "size": 934805
+    }
+  ],
+  "schema": 1,
+  "sha256": "f346fd213ad27d8bf13747c63e5adff53b981cfd60cf7c95f9f6dff45e8041fa",
+  "size": 934805
+}

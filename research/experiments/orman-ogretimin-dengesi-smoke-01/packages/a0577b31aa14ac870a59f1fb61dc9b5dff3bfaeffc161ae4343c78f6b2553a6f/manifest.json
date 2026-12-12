@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Öğretimin Dengesi — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogretimin-dengesi-smoke-01/packages/a0577b31aa14ac870a59f1fb61dc9b5dff3bfaeffc161ae4343c78f6b2553a6f/part-0001.zip",
+      "sha256": "a0577b31aa14ac870a59f1fb61dc9b5dff3bfaeffc161ae4343c78f6b2553a6f",
+      "size": 1140151
+    }
+  ],
+  "schema": 1,
+  "sha256": "a0577b31aa14ac870a59f1fb61dc9b5dff3bfaeffc161ae4343c78f6b2553a6f",
+  "size": 1140151
+}

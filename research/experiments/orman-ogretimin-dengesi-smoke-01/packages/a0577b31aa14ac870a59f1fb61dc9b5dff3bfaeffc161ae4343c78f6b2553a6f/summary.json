@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-ogretimin-dengesi-smoke-01",
+  "label": "Orman · Öğretimin Dengesi — Smoke 01",
+  "report": "orman-ogretimin-dengesi-smoke-01.json",
+  "steps": 1200,
+  "total": 16
+}

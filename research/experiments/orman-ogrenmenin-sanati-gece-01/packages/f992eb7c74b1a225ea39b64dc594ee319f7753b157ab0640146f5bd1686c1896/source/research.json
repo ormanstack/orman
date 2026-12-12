@@ -1,0 +1,6 @@
+{
+  "title": "Öğrenmenin Sanatı",
+  "question": "Gerçek Türkçe derslerini nasıl öğretirsek yeni bilgi öğrenirken eski becerileri koruyabiliriz?",
+  "experiment": "8 aşamalı koşullu vardiya. 3 seed; 51 aday eğitim, 3 eşlenmiş karışık kontrol. Koruma ve hazır oluş geçitleri, bağımsız geliştirme/son sınav ayrımı.",
+  "next": "Her beceri ve seed ayrı değerlendirilir; geçit başarısızsa son kabul edilmiş araştırma ağırlığı korunur. Hazır olmayan ileri ders yerine temel onarım. Brain veya canlı model terfisi yok."
+}

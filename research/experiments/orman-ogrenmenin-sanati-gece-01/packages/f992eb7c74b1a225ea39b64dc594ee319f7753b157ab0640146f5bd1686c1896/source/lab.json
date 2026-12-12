@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "orman-ogrenmenin-sanati-gece-01",
+  "label": "Orman · Öğrenmenin Sanatı — Gece Vardiyası",
+  "entrypoint": "run.py",
+  "report": "orman-ogrenmenin-sanati-gece-01.json",
+  "steps": 12000,
+  "total": 66
+}

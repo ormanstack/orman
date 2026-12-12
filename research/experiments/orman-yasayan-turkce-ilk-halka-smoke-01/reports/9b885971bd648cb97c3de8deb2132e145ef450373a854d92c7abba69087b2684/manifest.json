@@ -1,0 +1,16 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-yasayan-turkce-ilk-halka-smoke-01.json",
+  "kind": "report",
+  "name": "orman-yasayan-turkce-ilk-halka-smoke-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yasayan-turkce-ilk-halka-smoke-01/report_zips/abf594393ab899f35de15b6de7f82a81882995245e615179fedd5878c48b43b9/part-0001.zip",
+      "sha256": "abf594393ab899f35de15b6de7f82a81882995245e615179fedd5878c48b43b9",
+      "size": 1948
+    }
+  ],
+  "schema": 1,
+  "sha256": "9b885971bd648cb97c3de8deb2132e145ef450373a854d92c7abba69087b2684",
+  "size": 4219
+}

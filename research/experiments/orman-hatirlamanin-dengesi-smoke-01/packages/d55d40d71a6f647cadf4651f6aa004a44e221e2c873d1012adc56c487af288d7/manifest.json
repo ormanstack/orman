@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Hatırlamanın Dengesi — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-hatirlamanin-dengesi-smoke-01/packages/d55d40d71a6f647cadf4651f6aa004a44e221e2c873d1012adc56c487af288d7/part-0001.zip",
+      "sha256": "d55d40d71a6f647cadf4651f6aa004a44e221e2c873d1012adc56c487af288d7",
+      "size": 911996
+    }
+  ],
+  "schema": 1,
+  "sha256": "d55d40d71a6f647cadf4651f6aa004a44e221e2c873d1012adc56c487af288d7",
+  "size": 911996
+}
