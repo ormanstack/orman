@@ -1,0 +1,1002 @@
+<!-- orman:index:start -->
+
+# Araştırma günlüğü
+
+[Orman](../../README.md) · [Deneyler](../experiments/README.md) · [Bulgular](../discoveries/README.md) · [Araştırma günlüğü](../journal/README.md) · [Modeller](../models/README.md) · [Yol haritası](../roadmap/README.md)
+
+Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştırma özeti. Arşiv dizini kronolojik bir günlük değildir; bilinmeyen tarihleri tahmin etmiyoruz.
+
+## Araştırma notları
+
+- **Daha büyük beyin her zaman daha iyi değil** — Bu küçük görevde modeli yaklaşık 47 kat büyütmek yeni birleşimleri daha iyi çözmesini sağlamadı.
+- **Sınavın anlatım biçimi sonucu değiştirebilir** — Aynı anlam ailesinin farklı cümle biçimleri çok farklı sonuçlar verdi.
+- **Dili daha iyi tahmin etmek, anlamı mutlaka daha iyi çözmek değil** — Yardımcı dil hedefi karakter tahminini iyileştirdi; en düşük dil kaybı en iyi aktarımı vermedi.
+- **Basit yöntemler güçlü bir kontrol** — Aynı kelimeleri farklı sıraya koyan çiftlerde kelime torbası başarısız oldu, fakat şablonu bilen özel kural tüm çiftleri çözdü.
+- **Yardımcı dil öğrenimi tek başına çözüm değil** — Yardımcı dil hedefi bazı aktarım türlerinde fayda gösterdi ama en zor yeni anlatım + yeni birleşimde artış olmadı.
+- **Ezber ile genelleme farklı şeyler** — Aynı dersleri daha uzun süre tekrarlamak eğitim bankasını kusursuz öğretti; yeni sorulardaki başarı çok az arttı.
+- **Farklı anlatımlar yeni ifadeleri anlamaya yardım edebilir** — Aynı sayıda dersle daha çeşitli anlatımlar, yeni ifade biçimlerine aktarımı artırdı; bilinen ifadelerde yeni birleşim başarısı düştü.
+- **Parçaları birlikte doğru bağlamak zor** — Öğretilen örnekler neredeyse kusursuz öğrenildi; yeni cümlelerde bütün rollerin birlikte doğruluğu çok düşük kaldı.
+- **Kelimelerin rollerini ayrı öğrenmek yararlı** — BPE ve karışık eğitimde aynı encoder ile paylaşımlı kelime başlığı yeni birleşimleri daha iyi çözdü.
+- **Bilinen kelimeleri birleştirmek yeni köklere aktarmaktan farklı** — En iyi ham metin kolu bilinen köklerin üç aktarım ekseninde kusursuz; yeni köklerde çok zayıf.
+- **Öğretim sırasının etkisi modele bağlı** — Kademeli öğretim BPE kelime kolunda az faydalı, harf kelime kolunda zararlı.
+- **Basit ek öğrenicisi hâlâ güçlü bir kontrol** — Eğitimdeki kelime sonlarını sayan kontrol, sinir ağlarından daha iyi yeni kök aktarımı sağladı.
+- **Kelime içi konum yeni köklere aktarımı güçlendirdi** — Harf tabanlı kelime odaklı model, kelime içi konumla daha iyi genelledi.
+- **Yeni köklerde başarı belirgin biçimde arttı** — Kazanan harf modeli yeni kelime köklerinde de durum eklerinden rol çıkarabildi.
+- **İyi temsil az eğitimle yüksek başarı sağlayabilir** — Kazanan yöntemin geliştirme başarısı 100 adımdan sonra çok az değişti.
+- **Basit ek öğrenicisi hâlâ güçlü** — Eğitim verisinden öğrenilen son-harf kontrolü bu dar görevde sinir ağına üstün.
+- **Aynı kelime farklı görevler taşıdığında bağlam gerekli** — Yalnızca hedef kelimeyi gören kol karşıt grupları çözemedi; bağlama erişen kollar çözdü.
+- **Yerel ve genel dikkat birleşimi umut verici** — Çift Göz Uzak Göz karşısında iki seed kazandı, iki seed berabere kaldı.
+- **Sahiplik ipuçlarını doğru kişiye bağlamak zor** — İki bağlamlı kol da belirsiz örneklerde dinleyiciyi gereksiz yere seçebildi.
+- **Bağlamlı görevde daha uzun tekrar genellemeyi artırmadı** — Çift Göz geliştirme bankasında erken plato yaptı; eğitim grupları eksiksiz çözüldü.
+- **Eski dersleri karıştırmak önceki performansı korudu** — Karışık ve hatırlatan eğitim her iki mimaride ilk üç dersin eğitim gruplarını korudu.
+- **Eski sınavda kusursuzluk yeni yapılara taşınmadı** — Çift Göz karışık eğitimle dört başlangıçta eski bankayı kusursuz çözdü, yeni yapı bankasında zorlandı.
+- **Adaya özel ortak puanlayıcı yeni yapılarda daha başarılı** — Bağ Avcısı karışık ve hatırlatan koşullarda Çift Göz’den daha yüksek yeni yapı puanı aldı.
+- **Hatırlatan sıra saf kademeli sırayı aştı** — Örnek sayısı ve çokluğu eşitken ders sırası öğrenmeyi ve önceki ders performansını değiştirdi.
+- **Donuk ön eğitimli çekirdek yeni sembollerde fayda sağladı** — 3000 adım ön eğitimli donuk çekirdek dört eşleştirilmiş başlangıçta rastgele donuk çekirdeği geçti.
+- **Ön eğitim yeni örneklerden öğrenmeyi hızlandırdı** — Yeni dünyadaki erken geliştirme avantajı, son adımlarda küçüldü.
+- **Kısmi kaynak başarısı aktarımı engellemedi** — 1500 ve 3000 adım ön eğitimden sonra kaynak eğitim grupları tam, kaynak final düşük; yine de donuk kontrolü aştılar.
+- **Daha uzun olay dizilerinde aktarım sınırlı** — Yeni uzun dizilerde üçlü başarı düşük kaldı.
+- **Az veriyle araç çağrısı öğrenilebilir, ancak matematik zor** — İlk öğrenci bağımsız sınavda bazı araçları öğrendi; bu sonuç doğal sohbet yeteneği değildir.
+- **Tekrar, yeni sorulara aktarımı artırmadı** — 240 adımdan 2400 adıma geçerken eğitim hatırlaması kusursuzlaştı; bağımsız sınav aynı kaldı.
+- **Anlam aileleri yeni örneklerde fayda gösterdi** — Çeşitli insan kaynaklı örneklerle yeni sınav iyileşti, eski sınav ve eski derslerde gerileme oldu.
+- **Ders çeşitliliği matematik aktarımını güçlendirdi** — Aynı bütçede eski dersler yerine karma aileler özellikle küçük modellerde daha başarılı.
+- **Kapasiteyi artırmak tek başına yeterli değil** — Karma aileler ile büyük modeller aynı adım bütçesinde küçük modellerin gerisinde kaldı.
+- **Eski deneyimlerin tekrarı unutmayı sınırladı** — Kademeli eğitimde eski derslerin karıştırılması eski becerilerin korunmasına yardım etti.
+- **Tek başına matematik, bağlamlı matematiğe taşınmadı** — Bağlam içinde düzeltme ve önceki sonucu kullanma yeteneği zayıf kaldı.
+- **Durum öğrenimi ezberi aşamadı** — Üç modelin eğitim bankası 1200 adımda tamamen öğrenildi; yeni konuşmalarda yaklaşık %20 başarı korundu.
+- **Güncelleme yeni alanlara taşınmadı** — Üç model de kişi güncellemesi ve sayı kısmi güncellemesi transferinde başarısız oldu.
+- **Bellek yuvaları kullanılıyor olmayabilir** — Bellek okumasını sıfırlamak doğrulama başarısını belirgin değiştirmedi.
+- **Doğru cevap sayısı tek başına yeterli değil** — Doğru sayıda seçim yapmaya zorlamak yalnız küçük iyileşme sağladı.
+- **Dört mimari de aynı ezber sınırına takıldı** — Soruya özel dikkat, dört bellek yuvası ve kapılı bellek belirgin genelleme üstünlüğü göstermedi.
+- **Tekil bağlama başarısı kestirme ile açıklanabilir** — İlk aşamadaki yüksek skor tek başına nesne-değer hizalamasını kanıtlamıyor. İki ilişki olunca başarı düşüyor.
+- **Tekli güncelleme, seçici güncellemeden daha kolay** — Soru odaklı model tekli güncellemede daha yüksek başarı gösterdi, birden çok bağın korunmasında zorlandı.
+- **Öğrenilebilir hizalama ayırma başarısını yükseltti** — Öğrenilebilir içerik hizalaması ve göreli konum ağırlıkları, soru odaklı kontrolü belirgin biçimde geçti.
+- **Yeni sözcüklerde bağlama genellemesi** — C aynı kısa şablonlarda görülmemiş sözcükler ve kurmaca sözcüklerde başarılı oldu.
+- **Seçici güncelleme büyük ölçüde öğrenildi** — Hizalama, güncellenen ile korunan bilgiyi ayırt etmeye katkı sağladı.
+- **Yardımcı etiket zorunlu görünmüyor** — C ek hizalama hedefi olmadan güçlü sonuç verdi; D tekli güncellemede daha iyi, C korumada daha iyi.
+- **Koruma eğitimi öncesi bile kısmi birleşim transferi** — Ayırma ve tekli güncelleme derslerinden sonra koruma aşamasına ilk kez geçmeden önce C ve D önemli başarı gösterdi.
+- **Atomik ön eğitim doğal span seçiminde avantaj sağladı** — P aynı hizalama mimarisinin sıfırdan eğitilen C kolunu iki kontrol noktasında geçti.
+- **Alanlar arası transfer kısmen gerçekleşti** — Ön eğitimli kol özellikle koruma ve gönderim birleşimlerinde daha iyi.
+- **Doğal derslerin tamamını ezberlemek genellemeyi çözmedi** — Üç kol doğal eğitim bankasını tam öğrendi fakat yeni sorularda düşük başarı kaldı.
+- **Çoklu doğal değer seçimi çözülemedi** — Tüm kolların son çoklu değer ve karşıt çift başarısı sıfır.
+- **Doğal eğitim atomik becerileri aşındırdı** — Normal ince ayarda eski yetenekler geriledi.
+- **Dondurma becerileri korudu fakat doğal uyumu sınırladı** — Donmuş atomun hash değeri ve üç atomik sınav skoru değişmedi.
+- **Eski derslerin tekrarı unutmayı azalttı** — Tekrarlı kol atomik becerileri korudu ve doğal teşhis sınavında en yüksek skoru aldı.
+- **Doğal çoklu değer seçimi hâlâ çözülemedi** — Atomik beceri korunsa da doğal çoklu cevap seçimi başarısız.
+- **Eş başlangıç ve eş ders bütçesi doğrulandı** — R ve J her seed için aynı ön eğitim ve doğal başlık snapshotından başladı.
+- **Ek kelime hedefi doğal seçimi sınırlı iyileştirdi** — J küçük avantaj sağladı, uzayan eğitimde iki kol da geriledi.
+- **Çoklu doğal bilgi seçimi çözülmedi** — Her iki model de birden fazla değer seçimi sorularında başarısız.
+- **Atomik yetenekler tekrar ile korundu** — J özellikle bağlama ve seçici güncellemede güçlü sonuç verdi.
+- **Doğal köprü dersleri hatırlanıyor, genelleme sınırlı** — Karışık yeni dersler yüksek eğitim hatırlaması sağladı ancak yeni doğal sorularda eski eğitim kontrolünü belirgin biçimde geçmedi.
+- **Çoklu seçimde küçük ilerleme, büyük açık** — Yeni köprü dersleri ilk küçük doğal çoklu seçim başarısını gösterdi; yanlış değer seçimleri sürüyor.
+- **Kesintisiz blok öğretimi doğal hatırlamayı düşürdü** — Aynı örnek çokluğu ve başlangıçla grup blokları, karışık sıraya göre daha düşük doğal hatırlama ve teşhis üretti.
+- **Atomik replay temel kombinasyonları korudu** — Karışık doğal eğitimde atomik yeni kombinasyon becerileri büyük ölçüde korundu; bazı alt ölçümler değişti.
+- **Ayrı soru odağı eşleşmiş kontrolü geçti** — Q üç seed boyunca M kontrolünden daha iyi; yeni parametre eklenmedi.
+- **Çoklu bilgi birleşimi çözülmedi** — Ayrı odak ve seçim geri beslemesi ağırlıklı olarak tekil bilgide iyileşme gösterdi.
+- **Doğru adet tek başına yeterli değil** — Çoklu sorularda altın adet oracle teşhisi düşük kaldı.
+- **Q ile atomik beceriler korundu** — Replay ile atomik kombinasyonlar yüksek kalırken bazı yeni sözcük ve alan testleri iyileşti.
+- **Tekil öğretim tekil seçimi güçlü biçimde iyileştirdi** — Tekil ve karışık dersler yeni bağlamlarda tekil seçimi büyük ölçüde öğrendi.
+- **Birleşik ders tek başına yeterli değil** — Karışık öğretim en dengeli sonuç verdi, birleşik seçim düşük kaldı.
+- **Soru sırası değişince seçim çoğunlukla değişmedi** — İki sırayı da doğru cevaplama tüm sentetik teşhislerde sıfır.
+- **Doğal dil aktarımı sınırlı kaldı** — Sentetik birleşik öğretim doğal köprü sınavında büyük sıçrama oluşturmadı.
+- **Sıra ve hizalama birleşik seçimi geliştirdi** — PL kontrollü birleşik seçimde Q kontrolünü belirgin geçti.
+- **Göreli sıra tek başına yetersiz** — Seçime özel hizalama tek başına iyileştirdi; göreli sıra ile birleştiğinde daha güçlü sonuç verdi.
+- **Yeni soru kalıpları ve doğal dil açık kaldı** — Kontrollü sıra başarısı doğal sorulara taşınmadı.
+- **PL ile atomik beceriler korundu** — Atomik kombinasyonlar yüksek kaldı; alan aktarımı iyileşti.
+- **Sözcük çeşitliliği yeni sözcüklerde yararlı** — Birleşik soru ve sözcük çeşitliliği yeni kelimelerde kontrolü geçti.
+- **Yeni soru biçimleri hâlâ zayıf** — Soru çeşitliliği bazı yeni kalıplarda fayda gösterdi ancak genelleme zayıf.
+- **Çeşitlilik bilinen biçimlerde maliyet taşıdı** — Kontrol yeni bağlam ve yeni bileşimde en yüksek birleşik başarıyı verdi.
+- **Doğal Türkçede belirgin sıçrama yok** — Doğal köprü teşhisi düşük kaldı.
+- **Soru çeşitliliği yeni kalıplara aktarımı artırdı** — Geniş çeşitlilik, yeni soru kalıplarında birleştirme başarısını artırdı.
+- **Çeşitlilik eski birleştirme başarısını düşürdü** — Geniş soru çeşitliliği eski soru biçimlerinde maliyet yarattı.
+- **Tamamen yeni anlatımlar hâlâ zor** — Yardımcı odak bazı yeni anlatımlarda iyileşme sağladı, ancak sonuç düşük kaldı.
+- **Doğal Türkçe sıçraması gerçekleşmedi** — Doğal teşhis sınavında odak tek başına en yüksek toplamı aldı; çoklu seçim düşük.
+- **Dar anlatım tanıdık biçimlerde güçlü** — Dar kontrol yeni bağlam ve bileşimde karışık öğretimi geçti.
+- **Eşanlam tutarlılığı bazı birleşimlerde iyileşme sağladı** — Aynı karışık veri ile simetrik KL, bazı tanıdık bileşim sınavlarında artış gösterdi.
+- **Tamamen yeni anlatımlar hâlâ zor** — Tutarlılık kaybı yeni söz dizimini çözmedi.
+- **Doğal çoklu bilgi genellemesi düşük kaldı** — Toplam doğal puan hafif artarken çoklu seçim artmadı.
+- **Geniş anlatım kolu farklı anlatımlarda ilerledi** — V daha önce kullanılmayan sentetik soru biçimlerinde M kontrolünü geçti.
+- **Tutarlılık kayıplarının etkisi karışık** — Aynı karışık veriyle tutarlılık bazı yeni anlatımları iyileştirdi, eski bileşimlerde her zaman avantaj sağlamadı.
+- **İkiden üçe aktarım oluşmadı** — Üç cevaplı kısa sentetik sorularda tüm kollar neredeyse sıfır kaldı.
+- **Atomik beceriler korunurken doğal Türkçe sınırlı kaldı** — V eski doğal teşhiste en yüksek toplama ulaştı, temel kombinasyonlar yüksek kaldı.
+- **Üçlü öğretim üçlü seçim becerisini oluşturdu** — Üçlü dersler olmadan üçlü cevaplar neredeyse sıfır; üçlü derslerle ilerleme var.
+- **Üçlü öğretim ikili başarıyı düşürdü** — Üçlü eğitim eklenirken bazı ikili beceriler geriledi.
+- **Geniş anlatım tek başına güçlü bir kontrol** — Yeni anlatım sınavında ek KL kayıpları olmadan geniş dersler daha güçlü sonuç verdi.
+- **Doğal Türkçe aktarımı henüz yükselmedi** — Sentetik ilerlemeye rağmen tekrar kullanılan doğal sınavda hiçbir kol karışık kontrolü geçmedi.
+- **Üçlü ders oranı üçlü seçimi artırdı** — %50 üçlü batch yeni kalıplarda üçlü seçimi artırdı.
+- **İkili ve üçlü beceriler arasında denge sorunu** — En yüksek üçlü başarısı, en yüksek ikili başarıyla aynı kolda değil.
+- **Doğal Türkçe hâlâ düşük** — Soru odağı ve üçlü öğretim doğal dil aktarımını çözmedi.
+- **Atomik kombinasyonlar korundu, yeni kelime aktarımı değişti** — Bütün kollarda temel atomik kombinasyonlar yüksek kaldı; seçici güncelleme yeni kelime başarısı üçlü yoğun kollarında daha düşük.
+- **Dağıtılmış kaynak öğretimi ikili seçimi iyileştirdi** — T ve RT, yeni çok mesajlı sentetik bağlamlarda kontrolü geçti.
+- **Üçlü seçimde fayda daha sınırlı** — Ters sıra ve dağıtılmış kaynak üçlü beceride her koşulda fayda vermedi.
+- **Doğal Türkçe teşhisinde ilerleme görülmedi** — Sentetik çok mesajlı kazanımlar insan sınavına taşınmadı.
+- **Tek mesaj ve yeni anlatım başarısı korunmadı** — Dağıtılmış öğretim çok mesajlı seçimi iyileştirirken bazı tek mesajlı ve yeni anlatımlı sınavlarda gerileme görüldü.
+- **İki insan bankasının karışımı eski dersleri korudu** — Eski insan derslerini tekrar görmek hatırlamayı belirgin artırdı.
+- **Doğal dile aktarım sınırlı kaldı** — İnsan bankalarını karıştırmak bazı sonuçlarda faydalı ancak doğal genelleme düşük.
+- **Dağınık üçlü bilgi seçimi iyileşebiliyor** — Bazı eğitim karışımları farklı mesajlardan üç bilgi seçiminde kontrolü geçti.
+- **Dağıtılmış sentetik öğretim ikili seçime katkı sağladı** — Dağınık bağlamlarda iki bilginin seçimi T ve HT kollarında yükseldi.
+- **Yeni insan dersleri öğrenildi** — Yeni banka gösterimleri kaynak seçimi hatırlamasını artırdı.
+- **Yeni doğal sınav düşük kaldı** — Yeni dersler aktarımda küçük artış sağladı.
+- **Eski değer cezası avantaj göstermedi** — NS50 genel yeni kaynak başarısında N50 ile eşit, eski köprüde daha düşük.
+- **Doğru adayların sıralaması sorunlu** — N25 doğru kaynakları ilk beş adaya daha sık taşıdı ancak tam cevap düşük.
+- **Span sınırı kaybı küçük aktarım artışı sağladı** — B yeni doğal kaynak seçiminde en yüksek toplamı aldı.
+- **Soru adaylarını kaldırmak genel aktarımı artırmadı** — Kaynak alanı kısıtı tek başına veya sınır kaybıyla daha düşük kaldı.
+- **Doğru kaynakla biçim dönüşümü kısmen mümkün** — Örnek tabanlı biçim probu kopyadan daha iyi oracle sonucu verdi.
+- **Biçim dönüşümünden önce kaynak seçimi gerekli** — Doğal biçim tam eşleşmesi düşük kaldı.
+- **Paylaşılan adım tek başına uzunluk genellemesi sağlamadı** — 1–2 değer eğitiminde paylaşılan P/R/C adımları tanıdık renk sorularında başarılı ama 3–10 değerde durma sorunu sürdü.
+- **Ayrı alt sorular uzunluk sorununu izole etti** — Aynı bağlamdaki ayrı tekil sorular doğruyken birleşik soru çözülemiyor.
+- **Geri besleme ve kapsam uzunluğu çözmedi** — Yumuşak önceki okuma ve soru kapsamı tek başına yeterli olmadı.
+- **Atomik beceriler korunurken doğal aktarım düşük kaldı** — Replay ile temel beceriler büyük ölçüde korunurken doğal kaynak seçimi sınırlı kaldı.
+- **Öğrenilen hedeflerle 1–2 isteğin ötesine genelleme** — F/G, tanıdık renk soru kalıplarında 1–2 istekten 3/5/10 isteğe eksiksiz genelledi.
+- **Hedef konumu ve kaynak okuma ayrıştı** — Yeni sözdiziminde doğru hedef konumu verilince kaynak okuyucu güçlü kaldı.
+- **Yeni sözcükler ve uzunluk hâlâ zor** — Tanıdık kalıpta yeni sözcüklerle de uzunluk genellemesi kısmen gerçekleşti, ancak zincirin tamamı zayıfladı.
+- **Sentetik hedef eğitimi doğal dile kendiliğinden taşınmadı** — Doğal dersler ortak döngü kaybına girdi, ancak yeni hedef başlığı doğal hedef denetimi almadı; doğal aktarım zayıf.
+- **Dinamik hedef mekanizması dört ilişki türüne yayıldı** — F tanıdık kontrollü dünyalarda 1–10 hedefi eksiksiz seçti.
+- **Aynı değerin farklı kaynakları ayırt edilebildi** — F tekrarlanan değerlerin farklı kaynaklarını doğru sırada seçti.
+- **Yeni kelimeler ve soru biçimleri genellemeyi sınırlıyor** — J yeni kelimelerde daha iyi, F yeni soru kalıplarında daha iyi; her ikisi birlikte zor.
+- **Doğal kaynak seçiminde dinamik hedef başlığı henüz avantaj sağlamadı** — Doğal zayıf denetim F’ye göre yardımcı olsa da döngü kontrolünü geçmedi.
+- **14 hedefe sıfır-atış bileşim** — Hedef başlığı eğitimde 1–2 hedef görmesine karşın 14 hedefi birlikte seçebildi.
+- **Zayıf insan denetimi yeni sözcüklerde umut verici** — İnsan cevaplarından hedef marjinali, sentetik yeni kelimelerde yardımcı oldu.
+- **Aynı nesnenin iki niteliği için özel öğretim gerekli** — Çoklu özellik eğitimi çift sorguda anlamlı fark yarattı; kaynak eşleme sınırı sürüyor.
+- **Grup kapsamı okuma başlığından ayrı darboğaz** — Örtük grup başlığı çok sayıda doğru okuma yapabiliyor fakat yanlış kapsam seçiyor.
+- **Doğal çoklu dersler henüz doğal genelleme sağlamıyor** — Yeni insan dersleri kelime genellemesine yardımcı olurken doğal ve yeni sözdiziminde güvenilir kazanım göstermedi.
+- **Ek replay ve veri varyasyonlarının sınırları** — Dengeli replay düzeni korunmalı; ek eğitim varyasyonları her beceride yararlı değil.
+- **Gece vardiyası eşleşmiş bağımsız koşular tamamlandı** — 11 blok 66 koşu teknik hata olmadan tamamlandı; aynı seed içindeki karşılaştırmalar ortak başlangıç ve ön eğitim hashlerine sahip.
+- **Soru etkileşimi kapsam seçiciliğini çözmedi** — Q 10 hedefte güçlü, ancak karışık dünyada kapsamı seçemiyor.
+- **Doğru kaynak ankrajı verildiğinde okuma güçlü kaldı** — Küçük toplu isteklerde kapsam başarısızlığı ile okuma ayrışıyor.
+- **Bağımsız BCE ve bağlam tekrarı tek başına kapsamı düzeltmedi** — U per-token BCE ve PAIR ortak dünya eğitimi yeterli değil.
+- **Atomik temel korundu, doğal yeni sınav ilerlemedi** — 12 koşu eksiksiz; doğal yeni linguist tüm kollarda başarısız.
+- **Yerel kaynak ve soru temsillerinin ayrılması kapsam seçimini iyileştirdi** — Eskiden öğrenci fiyatları istediğimizde bütün bilgileri seçiyordu. Şimdi yeni ama tanıdık biçimdeki konuşmalarda 768 sorunun 755’ini doğru cevaplıyor. Bu başarı günlük Türkçe için henüz geçerli değil.
+- **Aynı konuşmada farklı kapsamların seçimi gelişti** — Aynı konuşmada dört farklı isteğin hepsini doğru cevapladığı dünya sayısı 0’dan 89’a çıktı \(192 ölçüm\). İki özellikli nesnelerde de ilk ilerleme var.
+- **Kapsam ve okuma ayrışıyor; yeni kelimeler ve sözdizimi sınırlı** — On bilgi istendiğinde hangi bilgilerin seçileceğini çoğunlukla buluyor ama ancak 123/192 soruda hepsini doğru okuyor. Yeni kelimeler ve farklı söylenişler hâlâ zor.
+- **Karşıt kayıp tek başına genel üstünlük göstermedi** — İki farklı soruyu yan yana öğretmek yeni kelimelerde bazen işe yaradı ama başka sorularda başarı düştü. Tek bir öğretim yönteminin her şeyi çözdüğünü söyleyemiyoruz.
+- **Atomik beceriler korundu; yeni doğal sınav çözülmedi** — Yeni öğrenme sırasında bilgiyi güncelleme ve diğer bilgileri koruma becerileri bozulmadı. Ancak yeni doğal Türkçe sınavında hiçbir yöntemin tam doğru cevabı yok.
+- **Kaynak başına soru dikkati seçicilik ve dışlamayı iyileştirdi** — Bazı sorularda bir nesneyi dahil edip diğerlerini dışarıda bırakabiliyor. Ama beş bilgilik dışlama sorularının yalnızca 41/192’sini doğru çözdü.
+- **A tanıdık toplu kapsamı korudu; yeni anlatımda gerileme** — Yeni yöntem tanıdık sorularda on bilgiyi daha sık doğru seçti, fakat farklı söylenişlerde bazı kazanımlar geriledi.
+- **Yeni kelimelerde hem okuma hem seçim sorunlu** — Yeni kelimelerde A modeli doğru hedef gösterildiğinde 148/192 kez doğru kaynağı buluyor. Tek başına ise yalnızca 49/192 tam doğru cevap veriyor.
+- **Doğal sınav ve karşıt kayıp genel üstünlük göstermedi** — Karşılaştırmalı öğretim bazı sorularda yardımcı olsa da her yerde daha iyi değil. Yeni doğal Türkçe sınavında henüz tam doğru cevap yok.
+- **Yeniden eğitimde hem kapsam hem okuma kaybı** — Öğrenci bazen doğru cevabı biliyor ama seçemiyor; çoğunlukla doğru hedefi ilk sıraya da koyamıyor.
+- **Açık ilişki bankasında hedef sıralaması güçlü** — Fiyat veya renk açıkça yazıldığında model daha sık doğru hedefi ilk sıraya koyuyor, ancak kaynak seçimi hâlâ zor.
+- **Yeni kelimelerde marj daralması ve yanlış kaynak** — Doğru ve yanlış adaylar arasındaki fark küçülüyor; okuma hataları harf hatası değil yanlış kaynak seçimidir.
+- **Sabit eşik tek başına yeterli değil** — Bazı seçicilik sorularında doğru cevap üst sıralarda ama seçim hatalı; yeni kelimelerde sıralama da bozuluyor.
+- **Eğitim sırası tekrarlandı, ağırlıklar birebir değil** — Dokuz koşu tamamlandı; eski modellerin birebir aynısı olmadıklarından sonuçları bağımsız tekrar olarak değerlendiriyoruz.
+- **Harf eğitimi bazı yeni kelimelerde faydalı** — Ek harf dersleriyle bazı yeni kelimelerde daha iyi sonuç aldık, ama hâlâ çok yanılıyoruz.
+- **Sondan hizalama tek başına yeterli değil** — Harfleri sondan saymak bu deneyde bilmediğimiz kelimeleri anlamayı kolaylaştırmadı.
+- **Karakter yeniden oluşturma zayıf** — Harf eğitimi bazı anlam sınavlarına fayda sağladı ama yeni dizileri eksiksiz hatırlayamadı.
+- **Karar eşiği taraması tek başına yeterli değil** — Öğrenci bazı doğru hedefleri ilk sıraya koyamıyor veya yanlış kaynaktan okuyor.
+- **Kontrollü kazanım korunuyor, doğal Türkçe çözülmedi** — Kontrollü soruları iyi cevaplıyoruz ama gerçek Türkçeye aktarım henüz gerçekleşmedi.
+- **Karar eşiği tek hedefte sınırlı fayda sağladı** — Bağlama göre karar eşiğini öğrenmek bazı yeni kelimelerde yardımcı oldu.
+- **Birleşik karar yöntemi çoklu yeni kelimelerde umut verici** — Beş bilgilik sorulardaki kazancın büyük kısmı tek öğrenciden geldi; tekrar gerekiyor.
+- **Okuma ve seçim birlikte sınırlıyor** — Doğru hedef gösterildiğinde bile her zaman doğru kaynak seçilmiyor.
+- **Dışlama için karar kalibrasyonu yeterli değil** — Karar mekanizmasını değiştirmek dışlama sorununu çözmedi.
+- **Kontrollü başarı sürüyor, doğal sınav çözülmedi** — Küçük kontrollü dünyada başarı sürüyor; günlük Türkçeyi çözmüş değiliz.
+- **Yalnızca hedef seçimini ve sıralamasını değiştirdi** — Yalnızca sözcüğü modeli daha az yanlış hedef seçmeye yöneltti, fakat çoğul hedeflerde bunu yapıp yapamadığını bilmiyoruz.
+- **Hedef seçimi ve kaynak okuma ayrışıyor** — Model çoğunlukla doğru kaynağı okuyabiliyor; hangi hedefi seçmesi gerektiğini karıştırıyor.
+- **Aynı kaynak birden çok kez okunabiliyor** — İki ayrı bilgi yerine aynı beyaz kelimesini iki kez okudu.
+- **Dışlanan nesnenin seçilmesi önemli hata** — Model çoğu doğru nesneyi buldu ama hariç tutması gerekeni de ekledi.
+- **Son doğal Türkçe sınavında aktarım görülmedi** — Yapay sınavlarda öğrenilenler bu doğal sorulara henüz taşınmadı.
+- **Küçük dünya ve çift kanal birlikte otomatik iyileşme sağlamadı** — İki ayrı değişikliği birleştirmek beklenen faydayı vermedi.
+- **Çok özellikli eğitim dünyaları önde** — Aynı nesnenin birden fazla özelliğini gösteren derslerde model daha iyi sınav sonucu aldı.
+- **Doğal kaynak dili doğal sınavda avantaj sağladı** — Doğal cümlelerle çalışan model doğal sınavda daha iyi sonuç verdi.
+- **Yeni ad ve değerlere doğal kaynak aktarımı** — Model daha önce görmediği adları bağlam içinde daha iyi seçti.
+- **Değişen bağlamda cevap değişimi güçlendi** — Aynı soru farklı bilgilerle sorulduğunda doğru cevabı bulma oranı yükseldi.
+- **Beş hedefli doğal sınavda ilerleme ama düşük başarı** — Beş cevabı birden seçmek hâlâ zor.
+- **İnsan yazımı sınavlara aktarım düşük** — Küçük yapay dünyadaki başarı henüz gündelik Türkçeye taşınmadı.
+- **Seçim mekanizması gereğinden fazla hedef seçiyor** — Birleşimde 0/576 tam başarı; 458/576 soruda dört hedef çıktı. 683 doğru kaynak bulundu, 1498 yanlış kaynak eklendi.
+- **Hedefi gösterince okuma çalışıyor** — Birleşim oracle okuma 684/684; yalnızca oracle okuma 1260/1260.
+- **Eski dünyalara aktarım çöktü** — Aynı beş eski sınav grubunda önceki deney 4447/9216; yeni deney 15/9216.
+- **Temel atomik okuma büyük ölçüde korunuyor** — Son atomik sınavlar toplam 14692/15096.
+- **Eksik bilgi başarısı boş cevaplarla şişebiliyor** — Eksik bilgi 150/576: 114 doğru boş cevap, 36 doğru dolu cevap; açık olumsuz bilgi 68/576: 66 boş, 2 dolu.
+- **Ev adlarına aktarım henüz yok** — Ev isimli sanal sınav 1/1728; oracle 941/3252.
+- **İleri pencere sınırlı iyileşme sağladı** — Ana sınav A 47/480; B 75/480; C ve D 0/480.
+- **Eğitim örnekleri dahi öğrenilemedi** — Tanıdık 64 soruda A 2, B 3, C 0, D 0 doğru.
+- **Dört adayın tamamını seçme eğilimi** — A 62/64, B 40/64, C ve D 64/64 probda dört çıktı seçti.
+- **Boş cevap grupları başarıyı taşıdı** — A missing 47/48; B missing 30/48, unknown 45/48. Ana sınavda only, exclude, combine bütün kollarda 0/48.
+- **Geniş pencere ve zor negatif birlikte öğrenmeyi açtı** — Uzak renk bilgisinde eski E ve sadece zor negatif F 12/24, sadece geniş pencere G 16/24, birlikte H 24/24 tam cevap.
+- **Yardımcı kayıp olmadan da öğrenebiliyor** — H ve I eğitim 24/24; yeni adlar H 77/144, I 99/144; yeni ad ve renkler H 4/144, I 38/144.
+- **Doğru sıralama doğru seçimi garanti etmiyor** — H yeni ad ve renkler: ortalama aday sıralama başarısı %83,3, tam cevap 4/144 \(%2,8\).
+- **Eğitim ezberi anlam kanıtı değil** — Dengeli ters etiket kontrolü K eğitim 24/24, yeni adlarda 30/144; aday sıralaması %50.
+- **Yeni renkler hâlâ zor** — I eğitim 24/24, yeni adlar 99/144, yeni ad ve renkler 38/144.
+- **Sabit eşik güçlü bir başlangıç** — Sabit Eşik 1331/1920; Akıllı Eşik 1018/1920; Boşluk Eğitimi 1322/1920; Akıllı Eşik + Boşluk 1342/1920.
+- **İki hedeften dokuz hedefe** — Akıllı Eşik + Boşluk: 5 hedef 151/240, 9 hedef 156/240; eğitimde en çok 2 hedef.
+- **Boş hedef eğitimi yardımcı olabilir** — Sabit eşik: boş hedef eğitimi yok 338/480, var 396/480; akıllı eşik: yok 347/480, var 367/480.
+- **Yeni isimler yeni renklerden kolay** — Akıllı Eşik + Boşluk: bilinen 401/480, yeni isim 390/480, yeni renk 274/480, ikisi yeni 277/480.
+- **Akıllı eşik tek başına yeterli değil** — Boş örneksiz sabit eşik 1331/1920, dinamik eşik 1018/1920; boş örnekli kollar 1322/1920 ve 1342/1920.
+- **Sabit pencere bu deneyde önde** — Sınır koymayan yerel pencere diğer üç yöntemi geçti.
+- **Sınırlar eğitim başarısını da düşürdü** — Sınır kullanan yöntemler tanıdık eğitim örneklerinde de geride kaldı.
+- **Kapılar uzak bilgiyi zayıflatabiliyor** — Öğrenilen kapıların çarpımı, nesneden renk sözcüğüne giden yerel sinyali azaltmış.
+- **Hazır sınır tek başına çözüm değil** — İki cümleye bölünen bilginin doğru sınırı verilse bile öğrenme başarısı yükselmedi.
+- **Yeni renkler hâlâ zor** — Sabit pencere, yeni renk adlarına aktarımda da sınırlı kaldı.
+- **Yeni dersler eski bilgiyi silebiliyor** — Sadece yeni ders çalışınca eski renk bilgisini unutabiliyor.
+- **Tekrar eski bilgiyi koruyor** — Eski dersleri de çalışınca yeni bilgiyi öğrenirken eskisini korudu.
+- **Doğrudan bağ tek başına yetersiz** — Yakın kelimelere bakmayı tamamen bırakmak işe yaramadı.
+- **Tekil bilgi birleşik soruya yetmiyor** — İki bilgiyi ayrı ayrı bilmek ikisini beraber kullanmaya yetmedi.
+- **Tekrar yeni kelimelere aktarımı tam korumadı** — Eski örnekleri tekrarlamak yeni kelimeleri anlamayı tam korumadı.
+- **Üç özellikli dünyada seçim yeniden zorlaştı** — Daha çok bilgi eklediğimizde model doğru hedefi seçmekte zorlandı.
+- **Okuma iyi, seçim zayıf** — Doğru nesneyi gösterince adını okuyabiliyor.
+- **Dört nesneyi birden seçme geri döndü** — Model çoğu zaman gereğinden fazla hedef seçti.
+- **Hazır alt sorular tek başına yetmedi** — Her parçayı doğru çözmeden parçaları birleştirmek işe yaramıyor.
+- **Tekil beceri doğrulanmadan birleşim ölçülemez** — Önce tek bir bilgiyi güvenilir biçimde bulmalıyız.
+- **Uzunluk tek başına engel olmadı** — Nötr kelimelerle uzatılan metin daha başarılı oldu.
+- **Üçüncü özellik seçim başarısını düşürdü** — Aynı uzunlukta anlamlı üçüncü özellik nötr uzatmadan daha düşük başarı verdi.
+- **Üç ders dengeli öğrenilmedi** — Konum iyi, renk ve durum zayıf kaldı.
+- **Başlangıç ağırlıkları etkili** — İki Bilgi ve Üç Bilgi yöntemlerinde tohumlar arasında büyük fark var.
+- **Üçlü sorular henüz çözülmedi** — Üç dersli model üç bilgiyi birleştirmede zayıf kaldı.
+- **Ayrı odalar daha iyi seçiyor** — Hazır ders türüyle ayrılmış uyumluluk alanları ortak alana göre daha başarılı.
+- **Renk ve yeni isimlerde ayrım faydalı** — Ayrı odalar renk ve yeni nesne isimlerinde ilerleme sağladı.
+- **Serbest yönlendirme henüz yeterli değil** — Öğrenilen yönlendirme ortalamada ortak odadan az farklı; renk ve durum bazen aynı odaya gidiyor.
+- **Bilgileri birleştirme hâlâ zor** — Ayrım tekil bilgileri iyileştirdi, birleşik sorulardaki başarı sınırlı kaldı.
+- **Okuma değil seçim darboğazı** — Doğru kaynak hazır gösterildiğinde okuma çok güçlü.
+- **Doğru odayı seçmek yetmiyor** — Hazır yönlendirme ortak ve öğretilen yönlendirmeyi geçti.
+- **İki koşuldan üçe** — İkili dersler üç koşula aktarımı artırdı.
+- **Az tekrar bile unutmayı azaltıyor** — Eski dersleri tekrar etmek renk ve konumu korudu.
+- **Eksik odaklı ders seçimi** — Geliştirme sınavındaki eksiklere göre ders seçmek ortalamada üstün.
+- **Gerçek ağırlık aktarımı** — Zincirin aşamalarında aynı model ağırlıklarından devam edildi.
+- **Model çoğunlukla tek koşulu uyguluyor** — Birleşik sorularda 163/192 tahmin tek koşulun hedef kümesine eşit.
+- **Sözcükleri ayrı değerlendirmek öne geçti** — Sözcük Sözcük diğer dört yöntemden daha fazla doğru cevap verdi.
+- **Boş cevap kontrolü olmadan genelleme ölçülmez** — Beş koşulda en iyi yöntem bile sürekli boş cevap veren kontrolü aşamadı.
+- **Yeni doğal kalıplara aktarım hâlâ zayıf** — Sözcük Sözcük doğal kalıp sınavında diğerlerini geçti ancak boş cevap kontrolünü aşamadı.
+- **Doğru dersler kabul edildi** — Beş doğru dersin beşi kabul edildi; boş, eski ve bozucu derslerin hiçbiri kabul edilmedi.
+- **Rastgele etiket performans kapısını geçebilir** — Başarı artışı bir dersin etiketlerinin güvenilir olduğunu tek başına kanıtlamaz.
+- **Zararlı öğrenmede eski model korunabildi** — Bozucu dersler eski becerileri bozdu, reddedilince önceki ağırlıklar korundu.
+- **Sadece en zayıf dersi seçmek verimsiz kaldı** — En düşük başarıya odaklanmak görünür veriden çözülemeyen derslere fazla zaman harcadı.
+- **Merak odaklı seçim yeni derslerde umut verici** — Dengeli Merak ortalama en yüksek başarıyı aldı, ancak eşit dağılıma farkı küçük.
+- **Merak sırasında eski bilgiler büyük ölçüde korundu** — Dengeli Merak eski görevlerde yüksek doğruluğu korudu.
+- **Çözülemeyen dersler de kabul edilebildi** — Başarı eşiği tek başına güvenilir öğrenme kaynağı garantisi vermedi.
+- **Çok turlu model kimliği zinciri tutarlı** — Kabul ve ret sonrasında doğru model kimliği seçildi.
+- **Bağımsız kaynak kontrolü teşhisi iyileştirdi** — Kaynak denetimi, hatalı etiketleri ayırmaya yardım etti.
+- **Kısa denemeler öğrenilebilir dersleri kaçırdı** — Öğrenilebilir 40 görevin 21’i kısa teşhiste ertelendi.
+- **Daha uzun çalışma bazı görevlerde ilerleme sağladı** — Çarpım ve üçlü etkileşim uzun eğitimle kısmen gelişti.
+- **Teşhis denemeleri ana modeli değiştirmedi** — Kısa ve uzun denemeler geçici kopyalarda yapıldı.
+- **Aynı doğruluk farklı hataları gizleyebilir** — Kaynak kontrolü olmayan dört yöntemin genel doğrulukları eşit olsa da bazı yanlış kararları farklıydı.
+- **Bağlamsal tekrar eski bilgiyi daha iyi korudu** — Farklı anlatımlarla tekrar, klasik tekrardan daha iyi sonuç verdi.
+- **İlişkisel tekrar yeni ifadeleri öğretti** — Tekrar sırasında görülen eş anlamlı ifadeler yeni cümlelerde tanındı.
+- **Görülmemiş sözcüklerde genelleme yok** — Yeni öğretilen eş anlamlıları bilmek, hiç gösterilmemiş eş anlamlıları anlamayı sağlamadı.
+- **Çapraz tekrar eski görevde geride kaldı** — Farklı görev biçimleriyle tekrar bu kurulumda klasik tekrarı geçmedi.
+- **Tekrar yeni ders bütçesini değiştiriyor** — Eski dersleri korumak ile yeni derslere ayrılan örnek sayısı birlikte değerlendirilmeli.
+- **Basit ilerleme seçimi önde** — Hipotez defteri daha basit ilerleme yöntemini aşmadı.
+- **Kazanım tahmini henüz güvenilir değil** — Defterin tahmini sıfır değişim varsayımından daha hatalıydı.
+- **Kaynak denetimi rastgele etiketleri engelledi** — Başarı artışı tek başına kaynak doğruluğu değildir.
+- **Gizli bilgi dersleri hâlâ kabul edilebildi** — Sınav kapısı tek başına çözülemez görevleri ayırmadı.
+- **Öğrenme işlem zinciri tutarlı** — Kabul veya ret her turda doğru kayıtlı model kimliğine bağlandı.
+- **Bütünleşik Grow küçük farkla önde** — Bütünleşik Grow ortalamada %80,18; basit yöntemler yakın.
+- **Eski bilgiler korundu** — Bütünleşik Grow eski bilgileri %98,52 doğrulukta korudu.
+- **Yeni kazanımlar korundu** — Bütünleşik Grow 32 kazanımın tamamını altı puan sınırında korudu.
+- **Kaynak denetimi işe yaradı** — Hatalı kaynaklı 702 girişimden hiçbiri kabul edilmedi; gizli bilgi görevlerinden 7 kabul var.
+- **Öğrenme döngüsü tamamlandı** — 32 koşu, üç dalga ve 5.760 girişim tamamlandı.
+- **Ders sırası tek başına yetmedi** — Dört yöntem birbirine çok yakın kaldı.
+- **Daha fazla senaryo tek başına yetmedi** — 5 ile 50 senaryo/aile arasında tutarlı genelleme artışı yok.
+- **Yeni köklerde çiftler zor** — Yeni köklerde tekil doğruluk yaklaşık yarı; iki yönü birden doğru bilmek çok daha düşük.
+- **Uç parçalar yeni anlatımlara yardım etti** — 50 senaryo/aile bütçesinde Uç Parçalar Düz Temsil’i dört başlangıçta da geçti.
+- **Eklerde kazanım sınırlı** — Uç Parçalar alt-üst kavram ve parça-bütünde daha iyi, eklerde küçük fark.
+- **Tekil doğruluk birleşik doğruluğu garanti etmiyor** — Taze ve ters örneklerde dört cevabı birlikte doğru bilmek zor.
+- **Az veride temsil kazanımı sınırlı** — Uç Parçalar taze sınavda küçük bütçede belirgin artış göstermedi.
+- **Eklerin geniş sınaması tamamlandı** — Üç temsil iki model boyutu ve üç bütçede sınandı.
+- **Uç temsili yeni köklere taşınıyor** — Sıralı Uçlar uydurma köklerde Düz Karakter’i geçti.
+- **Daha çok özgün örnek her zaman daha iyi değildi** — Sabit gösterim bütçesinde 32 senaryo 96 senaryoyu geçti.
+- **Yeni gerçek köklerde de kazanım** — Sıralı Uçlar yeni gerçek köklerde Düz Karakter’i geçti.
+- **Kazanım farklı başlangıçlarda tekrarlandı** — 32 senaryo bütçesinde Sıralı Uçlar iki genişlikte Düz Karakter’i geçti.
+- **Eklerin işlevleri bağlama ihtiyaç duyuyor** — Tek Sözcük dengeli sınavda %25; Düz Cümle yeni uydurma köklerde %100.
+- **Yeni kökü tanımak yeni anlatımı tanımak değil** — Düz Cümle yeni kökte %100, uzak anlatımda %67,58.
+- **Neden ilişkisi uzak ifadelerde zayıf** — Düz Cümle uzak uydurma kökte neden %4,69; karşılaştırma %100.
+- **Hedefi işaretlemek her zaman üstün değil** — 96/128 yeni kök sınavında işaretli cümle Düz Cümle’nin gerisinde.
+- **Yeni olaylar kolay, yeni anlatımlar zor** — Model yeni olayları tanıdı ama ilişkiyi yeni ifade biçiminde tanımakta zorlandı.
+- **Anlam bağının kazanımı küçük** — Aynı etiketli anlatımları yakınlaştırmak uzak sınavda sınırlı kazanım sağladı.
+- **Zaman sırası neden ile karışıyor** — Yeni anlatımda zaman sırası ilişkisi özellikle zayıf.
+- **Karşıt bağ tek başına yetmedi** — Aynı olayların farklı ilişkilerini gizli temsilde ayırmak uzak anlatım başarısını artırmadı.
+- **Uzak anlatımda sınırlı genelleme** — Yeni anlatımlarda başarı sınırlı.
+- **Ters anlatımda sıralı temsil geriliyor** — Sözcük sırasını bilmek tek başına yeterli değil.
+- **Kontrollü harf değişimine dayanıklılık** — Küçük yazım hatası kontrollü sınavı az etkiledi.
+- **Kip ve ilişki etiketi karışıyor** — Model fiil kipine bakarak kestirme yapabilir.
+- **Kip probunda şablon örtüşmesi** — Kolay sınavda yüksek puan anlam öğrenme kanıtı değil.
+- **Eşli marj erken sönüyor** — 6 eşli koşunun tamamında 100. adım ve sonraki kayıt noktalarında marj aktifliği 0.
+- **Eski üç kol yeniden üretildi** — 18 referans kontrolü geçti.
+- **Eski kabul kapısı rastgele dersi geçirebiliyor** — Şansın altındaki model şansa dönünce yanlışlıkla öğrenmiş sayılabiliyor.
+- **Hazır kaynak bayrağı gerçek doğrulama değil** — Doğru kaynak etiketi modele hazır verilmişti.
+- **Kanıta dayalı kapı doğru dersi korudu** — Doğru ders eski ve yeni kapıda 60/60 kabul.
+- **Rastgele etiket kabulü azaldı** — Rastgele 19/60 → 0/60; karıştırılmış 31/60 → 3/60.
+- **Eski bilgiyi bozan ders reddedildi** — Bozucu ve ters dersler iki kapıda da 0/60 kabul.
+- **Gürültülü ders öğrenme sağlayabilir** — %30 gürültülü ders yeni kapıda 59/60 kabul.
+- **Bağımsız sentetik denetim kabul kararlarını destekledi** — Kabul edilen adaylarda audit kuralı ihlali 0.
+- **Tanıdık ifadeleri basit referans çözüyor** — Yeni olay / tanıdık ifade ilişki doğruluğu MLP sıralı %98,04; 1-NN sıralı %100.
+- **Yeni ifade aktarımı kanıtlanmadı** — MLP sıralı yeni ifade ilişki doğruluğu %52,16; yeniden eğitim null %95 yüzdelik %54,71.
+- **İlişki ve yön birlikte daha zor** — MLP sıralı yeni ifadede birleşik doğruluk %45,08, yön %67,06, tüm olay varyantları birlikte %0.
+- **Geliştirme ve yeni ifade paneli farklı güçlükte** — MLP sıralı dev\_new ilişki %85,78; audit\_new %52,16.
+- **Sınav sonuçlarını ifade ailesine koşullu yorumla** — Kip/yön dengesi, sahne içi karıştırılmış etiket null ve basit referans mevcut; dış kör sınav yok.
+- **Az örnekten ifade tanıma** — Bir öğretim grubuyla yeni olaylarda ilişki doğruluğu yüksek.
+- **Bağlaç referansı tavan başarısında** — Soyut aktarım bu sınavda kanıtlanmadı.
+- **Yeni ders eski yönlü bilgiyi zayıflatabilir** — Köprü öğrenmesinde eski birleşik ilişki/yön performansı geriledi.
+- **Ön eğitimin küçük avantajı** — k=10 ilişki doğruluğu köprü %100, sıfırdan %97,81.
+- **Yeni giriş satırları eski performansı korudu** — Dondurma kolu eski bilgi doğruluğunu korudu, yeni şablonları tanıdı.
+- **Tam güncelleme eski başarıyı düşürdü** — Tam güncelleme yeni şablonları öğrenirken eski başarıyı düşürdü.
+- **Kabul sınavı eski gerilemeyi her zaman yakalamadı** — Kabul edilen 203 adaydan ikisi son denetimde 3pp sınırını aştı.
+- **Tek yönlü ders ters yöne aktarılmadı** — Doğru eğitilmiş ebeveyn, yeni ifadelerin öğretilmeyen yönünde başarısız oldu.
+- **Yeni özellik eğitimi birleşik beceriyi bastırdı** — Eski satırlar dondurulsa bile yeni bağlamdaki eski yön başarısı kayboldu.
+- **Konum kuralı ters yön sınavını çözdü** — Belirtecin sonda olup olmadığına dayalı referans iki yönü doğru sınıflandırdı.
+- **Eski panel başarısı birleşik genellemeden farklı** — Yeni ağırlıklar eski paneli korurken ters yönde genelleme başarısız; tam güncelleme eski paneli bozdu.
+- **Sentetik zincirde gerçek dosya işlemleri doğrulandı** — Her kabulde disk snapshot değişti, redde korundu.
+- **Uyumlu dersler kabul edildi, bağlamsal çatışmalar öğrenilemedi** — Doğru adayların uyumlu ders kabulü tam/hatırlatma 40/40, dondurma 32/40; üç yöntemde çatışmalı doğru ders kabulü 0/40.
+- **Kabul edilen zincirlerde denetlenen eski bilgiler korundu** — Kabul edilen 112 güncellemenin hiçbirinde ayrı audit eski aile gerilemesi 3 puanı aşmadı.
+- **Zincir kapısı karıştırılmış adayları tamamen dışlamadı** — Karıştırılmış adaylar 3 kez kabul şartını sağladı, hiçbiri seçilmedi.
+- **Eksik ders de faydalı model üretebilir** — Seçilen 112 güncellemenin 44 tanesi tek yön gösteren kısmi derslerden geldi.
+- **Öğrenilen etkileşim yeni çiftlere genellendi** — Dengeli hatırlatmada 20/20 başlangıçta bilinen ve saklı çiftlerde tam başarı.
+- **Hatırlatma etkileşimli modelin başarısını artırdı** — Sıralı öğrenmeye göre dengeli hatırlatma hem eski hem yeni çiftlerde daha güçlü.
+- **Etkileşimli hatırlatmada eski çift kaybı gözlenmedi** — Dengeli hatırlatma kolunda en kötü ölçülen eski bağlam kaybı sıfır.
+- **Hazır çift özelliği tek başına genelleme sağlamadı** — Elle çift özelliği veren doğrusal kol saklı çiftlerde düşük başarı gösterdi.
+- **Üçlü ilişkilerde ikili başarı tekrarlanmadı** — Daha karmaşık dünyada yeni üçlüler düşük başarıda kaldı.
+- **Hazır rol tek başına üçlü öğrenimi çözmedi** — Birlikte eğitimde hazır rol kolu da saklı üçlülerde düşük kaldı.
+- **Yön başarısı hazır girdi işaretine dayanıyor** — Yön puanı bağımsız yapısal yön bağlama kanıtı değildir.
+- **Kural biçimi bilinen referans saklı üçlüleri çözdü** — Önceki ek matematiksel teşhis görevin çözülebilir olduğunu gösterdi.
+- **Öğrenilen rol ipuçları sentetik dünyada işe yaradı** — Öğrenilen rol ipuçları sentetik dünyada işe yaradı
+- **İstisnalar genel kuralı zayıflattı** — İstisnalar genel kuralı zayıflattı
+- **Hatırlatma sıralı unutmayı azalttı** — Hatırlatma sıralı unutmayı azalttı
+- **Ön eğitim yeni bileşimlere katkı verdi** — Ön eğitim yeni bileşimlere katkı verdi
+- **Ampirik null kapısı kaynak güvenini çözmedi** — Ampirik null kapısı kaynak güvenini çözmedi
+- **Rastgele istisnalar genel kuralı bozdu** — Rastgele istisnalar genel kuralı bozdu
+- **Görülen istisnalar öğrenildi** — Görülen istisnalar öğrenildi
+- **Dayanıklı kayıp belirgin çözüm olmadı** — Dayanıklı kayıp belirgin çözüm olmadı
+- **Hücre hafızası saklı bilgiyi geliştirmedi** — Hücre hafızası saklı bilgiyi geliştirmedi
+- **Bağlamsal istisna rastgele sapmadan daha iyi genellendi** — Bağlamsal istisna rastgele sapmadan daha iyi genellendi
+- **Kopya kanıt yanlış bilgiyi destekleyebiliyor** — Kopya kanıt yanlış bilgiyi destekleyebiliyor
+- **Kanıt yokluğunda ve karıştırılmış kanıtta çekimserlik** — Kanıt yokluğunda ve karıştırılmış kanıtta çekimserlik
+- **Eş gözlemler doğruluğu tek başına belirlemiyor** — Eş gözlemler doğruluğu tek başına belirlemiyor
+- **Doğrulanmış köken kopya selini sınırladı** — Doğrulanmış köken kopya selini sınırladı
+- **Ortak hata bağımsız görünen kaynakları yanıltıyor** — Ortak hata bağımsız görünen kaynakları yanıltıyor
+- **Geçmiş güvenilirlik güven kaymasını çözmedi** — Geçmiş güvenilirlik güven kaymasını çözmedi
+- **Kanıt eksikliğinde çekimserlik** — Kanıt eksikliğinde çekimserlik
+- **Alternatif dayanakları koruyan yeniden değerlendirme** — Alternatif dayanakları koruyan yeniden değerlendirme
+- **Zincirleme karantina gereksiz bilgi kaybı oluşturdu** — Zincirleme karantina gereksiz bilgi kaybı oluşturdu
+- **Gizli ortak hata dayanak takibiyle bulunamadı** — Gizli ortak hata dayanak takibiyle bulunamadı
+- **Belirsizlikte geçici doğru bilgi kaybı** — Belirsizlikte geçici doğru bilgi kaybı
+- **Köksüz döngü kanıt sayılmaz** — Köksüz döngü kanıt sayılmaz
+- **Kopya kimlikleri bağımsız kanıt değildir** — Kopya kimlikleri bağımsız kanıt değildir
+- **Katı kabul yanlış kararları azaltmadı** — Katı kabul yanlış kararları azaltmadı
+- **Köken takibi ortak yanılgıyı çözmez** — Köken takibi ortak yanılgıyı çözmez
+- **Dolaylı sorular tek adımlı hedef merakından kaçabilir** — Dolaylı sorular tek adımlı hedef merakından kaçabilir
+- **Hedef merakı soru sayısını azaltır** — Hedef merakı soru sayısını azaltır
+- **Soru seçimi ortak yanılgıyı çözmez** — Soru seçimi ortak yanılgıyı çözmez
+- **Ayırt edilemeyen durumda karar ertelenebilir** — Ayırt edilemeyen durumda karar ertelenebilir
+- **Soru zinciri daha az soruyla daha çok doğru karar verdi** — Soru zinciri daha az soruyla daha çok doğru karar verdi
+- **Dolaylı bilgi için soru zinciri yararlı** — Dolaylı bilgi için soru zinciri yararlı
+- **Uyarlanan zincir doğruluk üstünlüğü göstermedi** — Uyarlanan zincir doğruluk üstünlüğü göstermedi
+- **Zincir ortak yanılgıyı çözmedi** — Zincir ortak yanılgıyı çözmedi
+- **Kelime sırası ve karakter özellikleri gerçek Collect verisinde yararlı** — Kelime sırası ve karakter özellikleri gerçek Collect verisinde yararlı
+- **Basit bağlam tabanı güçlü rakip** — Basit bağlam tabanı güçlü rakip
+- **Kelime sözlüğü kapsamı önemli darboğaz** — Kelime sözlüğü kapsamı önemli darboğaz
+- **Etiket karıştırma kontrolünde performans çöktü** — Etiket karıştırma kontrolünde performans çöktü
+- **Sohbet ve Dream henüz pilot** — Sohbet ve Dream henüz pilot
+- **Kontrollü birleşimde kavramsal eğitim sinyali** — Kavramsal ve Türkçe örneklerin birlikte verilmesi, saklı sıra+olumsuzluk birleşiminde güçlü bir sinyal üretti; aktarımın mekanizması henüz kanıtlanmadı.
+- **Yeni fiiller aktarımı sınırlıyor** — Yeni isimlere aktarım ile yeni fiillere aktarım farklı sonuçlar verdi. Yeni isim+fiil birleşiminde tutarlılık düşük.
+- **Kontrollü bileşimde yüksek aktarım, karıştırılmış kontrol de katkı sağlıyor** — Kavramsal örneklerle ortak çıktı uzayında birlikte eğitim saklı sıra/kutupluluk bileşiminde yüksek başarı sağladı; eşit bütçeli metin ve karıştırılmış etiket kontrollerini geçti.
+- **Çıktı başlığını sıfırlamak kontrollü aktarım avantajını azaltıyor** — Kavramsal ön eğitimden sonra çıktı başlıklarının yeniden başlatılması saklı birleşim performansını keskin biçimde düşürdü; sıfırlanmış doğru ön eğitim yine de sıfırdan eğitimden daha yüksek ortalama verdi.
+- **Kontrollü kazanım dış Türkçe panelinde yeniden üretilmedi** — Doğru kavramsal ön eğitim ve birlikte eğitim, bağımsız yazılmış dar dış panelde yalnız Türkçe veya karıştırılmış kontrolleri ortalamada geçmedi. Yeni fiil ve birleşik isim+fiil testlerinde de düzenli avantaj görülmedi.
+- **Dar dış panelde biçimsel kural tavanı** — Basit biçimsel kural dar rol/kutupluluk testini eksiksiz çözdü; bu panel tek başına derin anlam öğrenmeyi ayırt edemiyor.
+- **İkili geri bildirimle gerçek gözlemler: digits** — Soru seçimi ve öğrenilmiş uzaklık ağırlıkları, gerçek gözlemlerde basit uzaklık ve karıştırılmış kontrol ile karşılaştırıldı.
+- **İkili geri bildirimle gerçek gözlemler: wine** — Soru seçimi ve öğrenilmiş uzaklık ağırlıkları, gerçek gözlemlerde basit uzaklık ve karıştırılmış kontrol ile karşılaştırıldı.
+- **İkili geri bildirim: Mac tekrar doğrulaması \(digits\)** — Yerel smoke sonuçları aynı veri ve seed ile kullanıcı ortamında tekrarlandı; akıllı soru seçimi rastgele kola tutarlı üstünlük göstermedi.
+- **İkili geri bildirim: Mac tekrar doğrulaması \(wine\)** — Yerel smoke sonuçları aynı veri ve seed ile kullanıcı ortamında tekrarlandı; akıllı soru seçimi rastgele kola tutarlı üstünlük göstermedi.
+- **Aynı/farklı ilişkisinin sınıf dışı aktarımı: known** — Yerel smoke: yedi sınıf üzerinden 128 çift sorgusuyla fit; üç sınıf tamamen saklı. Öğrenilmiş fark ağırlıkları ile tek ortalama uzaklık kıyaslandı.
+- **Aynı/farklı ilişkisinin sınıf dışı aktarımı: unseen\_classes** — Yerel smoke: yedi sınıf üzerinden 128 çift sorgusuyla fit; üç sınıf tamamen saklı. Öğrenilmiş fark ağırlıkları ile tek ortalama uzaklık kıyaslandı.
+- **Aynı/farklı aktarımı Mac tekrarı: known** — Önceki yerel smoke Mac üzerinde tekrarlandı; sorgular ve ölçümler eşleşti.
+- **Aynı/farklı aktarımı Mac tekrarı: unseen\_classes** — Önceki yerel smoke Mac üzerinde tekrarlandı; sorgular ve ölçümler eşleşti.
+- **Güvenilir çapa sayısı ve etiketsiz yayılım: digits** — Graf yayılımı dört bütçede de en yakın çapayı betimsel olarak geçti \(+1.12–2.66 puan\).
+- **Güvenilir çapa sayısı ve etiketsiz yayılım: wine** — Graf yayılımı az çapa ile en yakın örnekten zayıf, 8 çapada sınıf merkezinden zayıf; yarar alan ve bütçeye bağlı.
+- **Çapa deneyinin rapor bütünlüğü ve negatif kontrolü** — 96 koşunun tümü tamamlandı; rapor tahminlerinden yeniden hesaplanan confusion matrix ve dengeli doğruluk eşleşti. Yanlış çapa eşlemesi sınıflandırma başarısını düşürdü.
+- **Soru stratejisinin saklı sınıflarda etkisi** — 32 etiket sorgusu sonunda margin digits üzerinde, novelty wine üzerinde en yüksek başlangıçta saklı sınıf makro doğruluğuna ulaştı; iki veri alanında tek bir strateji üstün değil.
+- **Başlangıçta bilinmeyeni reddetme başarısı alana bağlı** — Sabit uzaklık eşiğiyle saklı sınıfları bilinmeyen olarak tanıma duyarlılığı veri alanlarına göre değişiyor; yanlış reddetme de mevcut.
+- **Bilinmeyenin Kapısı rapor ve bölme denetimi** — 40 koşu tamamlandı; rapordaki özet ortalamaları koşu metriklerinden yeniden hesaplanarak eşleşti; pool/test indeksleri kesişmiyor.
+- **Az etiketli öğrenicide mimari üstünlüğü alan bağımlı** — Lineer model digits ve wine makro doğruluğunda; prototip iris makro doğruluğunda en yüksek ortalamaya sahip. MLP hiçbir alanda en yüksek ortalama değil.
+- **Denoising encoder ham özelliği tutarlı biçimde geçmedi** — Denoising encoder rastgele encoder ortalamasını üç alanda geçti; ham özellik kontrolünü yalnız digits alanında geçti.
+- **Etiket hatasını azaltmak doğruluğu garanti etmedi** — Tekrar ve filtreleme, seçili etiketlerde hata sayısını azaltıyor; ancak tekrarın benzersiz örnek maliyeti var. Filtre digits makro skorunu düşürdü, iris üzerinde yakın sonuç verdi.
+- **Sınırlı replay unutmayı üç alanda azalttı** — Eski sınıf makro doğruluğundaki düşüş replay ile digits 36.01→24.07, wine 16.44→9.22, iris 50.00→32.56 yüzde puana indi. Unutma tamamen çözülmedi.
+- **Bilinmeyen sınıfı reddetme yöntemi alan bağımlı** — Distance reject wine ve iris üzerinde, margin reject digits üzerinde daha yüksek bilinmeyen yakalama ortalaması verdi; bilinen sınıflarda yanlış ret oluştu.
+- **Beş araştırma raporunun ham tahmin ve bölme denetimi** — 240 koşu tamamlandı; ana skorların tamamı ham tahminlerden yeniden hesaplandı ve raporla eşleşti. 15 bölmede train/validation/test indeksleri kesişmiyor.
+- **Az etiketin etkisi veri alanına göre değişiyor** — 1→16 çapa/sınıf çoğu alanda artış; iris için 4 çapa sonrası artış yok.
+- **Kapasite artışı evrensel üstünlük sağlamadı** — En iyi ortalama model alanlara göre değişti; lineer model iris ve breast alanında önde.
+- **Ölçekleme veri türüne bağlı** — Standart ölçek wine ve breast için yararlı; ham temsil digits ve iris için daha iyi.
+- **Belirsizliğe göre sorgu dört alanda ortalamada önde** — 24 sorgu sonunda belirsizlik rastgeleyi dört alanda geçti; önceki ilişki sorgusu deneyinden farklı görev.
+- **Bağımsız kaynak tekrarları etiket hata oranını azaltıyor** — Ayrı kaynaklarla tekrar aynı kaynak tekrarına göre daha az hata; benzersiz örnekler dört alanda en iyi makro ortalamayı verdi.
+- **Komşu uyuşmazlığı hatalı etiketleri önceliklendirebiliyor** — 12 doğrulamada rastgeleye göre daha fazla etiket hatası giderildi; test doğruluğu her alanda artmadı.
+- **Replay belleği arttıkça unutma azalıyor** — 16 eski örnek/sınıf, sıfır replay kontrolüne göre dört alanda daha az unutma.
+- **Eski örneğe ağırlık vermek yeni öğrenme ile takas oluşturuyor** — Eski örnek ağırlığı unutmayı azaltır; özellikle iris alanında yeni sınıf başarısı düşer.
+- **Bilinmeyeni tanıma henüz güvenilir değil** — En iyi bilinmeyen yakalama oranı digits %39, wine %94.5, iris %62; ortak kazanan yok.
+- **Sıcaklık kalibrasyonu her alanda genellenmedi** — NLL üç alanda azalırken wine alanında arttı; sınıf tahminleri aynı kaldı.
+- **On araştırma raporunun ham skor denetimi** — 665 koşu ve 20 veri bölmesi doğrulandı. Raporun ana metrikleri yeniden hesaplandı.
+- **Bütünleşik doğrulama sorgu hatalarını azalttı** — Belirsizlik sorgusu ve komşu uyuşmazlığı doğrulaması rastgele yönteme kıyasla daha az kalan hatalı sorgu etiketi üretti.
+- **Bütünleşik adayda eski kayıtların korunması kritik** — Eski örnekler kaldırıldığında eski sınıf başarısı çöktü.
+- **Bilinmeyen sınıf reddi yetersiz ve alana bağımlı** — Belirsizlik sorgusu bilinmeyen reddini artırdı fakat yaklaşık yarısı hâlâ kabul edildi.
+- **Bütünleşik yöntem evrensel üstünlük sağlamadı** — Doğrulama ve belirsizlik bazı alanlarda faydalı, birinde zarar verdi.
+- **Bütünleşme raporu ham sonuç denetimi** — 120 koşu ve 20 veri bölmesi doğrulandı.
+- **Metinde az örnekli prototipler sinir ağı adaylarını geçti** — Karakter ve karma prototip 4/8/16 çapa koşullarında önde.
+- **Metinde bilinmeyen reddi çok düşük** — Bilinen niyetlerdeki ilerleme bilinmeyeni güvenilir tanımaya dönüşmedi.
+- **Metin raporunun ölçüm ve veri bölmesi denetimi** — 90/90 tamamlandı; özetler ve rapor içi ayrımlar doğrulandı.
+- **Ayrı bilinmeyen geliştirme kategorileriyle öğrenilen ret** — Öğrenilmiş ret ve mutlak benzerlik, margin yönteminden daha güçlü bilinmeyen reddi sağladı.
+- **Ret mekanizması bilinen ve bilinmeyen arasındaki maliyet** — Ret iyileşmesine rağmen bilinmeyenlerin çoğu kabul ediliyor.
+- **Ret raporunun ham tahmin ve ayrım denetimi** — 60/60 koşu tamamlandı; temel metrikler ve rapor içi veri ayrımları doğrulandı.
+- **Gece vardiyası ham tahmin ve ayrım denetimi** — 120/120 koşu tamamlandı; rapor içi temel ölçümler ve bölmeler doğrulandı.
+- **Ham karakter temsili yeni kategorilerde güçlü kontrol** — Öğrenilmiş temsil, yeni Türkçe kategorileri tanımada ham karakter kontrolünü geçemedi.
+- **Uzun ön eğitim yeni kategori aktarımını otomatik iyileştirmiyor** — Türkçe denetimli temsilin hedef geliştirme puanı ilerleyen adımlarda düşebiliyor.
+- **Çift benzerliği ve kategori aktarımı farklı sonuçlar veriyor** — Öğrenilmiş temsil çiftleri sıralamada iyileşirken prototip sınıflandırmada zayıflayabiliyor.
+- **Öğrenilmiş temsil bilinmeyen reddini güvenilir hale getirmedi** — Bilinmeyen niyetlerin çoğu kabul edilmeye devam ediyor.
+- **Gece II 120 koşu tamamlandı** — Gece II 120 koşu tamamlandı
+- **Karma temsil küçük bir artış gösterdi** — Karma temsil küçük bir artış gösterdi
+- **Etiket yumuşatma uzun eğitimde düşüşü azalttı** — Etiket yumuşatma uzun eğitimde düşüşü azalttı
+- **Ağırlık adaptasyonu yeni bilgiye yardım etti ancak eskisini korumak zor** — Ağırlık adaptasyonu yeni bilgiye yardım etti ancak eskisini korumak zor
+- **Bilinmeyen reddi hâlâ zayıf** — Bilinmeyen reddi hâlâ zayıf
+- **Gece III kısmi aktarım ölçümleri** — İlk 36 tamamlanan koşuda ham karakter karşılaştırması güçlü kaldı; episodik öğrenme henüz üstünlük göstermedi.
+- **192 koşu ve ana tahmin kayıtları tutarlı** — Rapor tamamlandı; ana tahmin sayıları tekrar sayıldı.
+- **Uzun standart eğitimde temsil daraldı** — Etkin boyut ve doğrusal geri kazanılabilirlik düştü, tanh doyumu yükseldi.
+- **Okuma değişiklikleri seçim kapısını geçmedi** — Donmuş temsilde okuma değişimi sınırlı iyileşme verdi.
+- **Varyans koruma yeni kategori başarısını artırdı fakat eski başarı düştü** — Keşif amaçlı seçilen aday finalde ham temsili geçmedi.
+- **HDC geliştirmede güçlü bir eğitim dışı karşılaştırma** — HDC, eğitilen adayların üzerinde ama ham karakterin altında kaldı.
+- **Özellik damıtma replay ile eski bilgiyi daha iyi korudu** — Eski kategori artışı küçük yeni kategori maliyetiyle birlikte görüldü.
+- **Belirsizliğe dayalı kanıt kullanımı rastgele dağılımı geçti** — Daha az destek örneğiyle sabit 16 desteğe yaklaşıldı.
+- **Şüpheli etiketi seçmek rastgele kontrolden daha verimli** — Yapay yanlış etiketlerde oracle denetimi daha fazla hatayı düzeltti.
+- **Kelime başı güçlü, küçük dil sınavları ayırt edici değil** — İlk dört karakter çoğu niyet sınıflandırma başarısını korudu.
+- **Mahalanobis bilinmeyen reddinde üstünlük göstermedi** — Geliştirme aşamasında üç ret skorundan en yüksek ortalama AUROC benzerlikteydi.
+- **Dört sınav dünyasının kayıtları tutarlı** — 30 koşunun tekil ve karşıt çift sayıları kayıtlı tahminlerden yeniden hesaplandı.
+- **Sırasız temsil olay sırasını ayırt edemiyor** — Aynı olayların farklı sıraları ham karakter ve kelime torbasında çakıştı.
+- **Olumsuzluk ve çoğul sınavlarında yüzey ipuçları sürüyor** — Karakter kontrolü bazı dünyalarda çiftleri çözebiliyor.
+- **Konumlu kodlama karşıt çiftleri daha iyi ayırıyor** — Konumlu yöntemler ham prototipten daha çok karşıt çifti doğru cevapladı.
+- **Küçük sıralı öğreniciler bu sınavı çözemedi** — Bu eğitim bütçesinde ağlar konumlu kontrolleri geçemedi.
+- **Karşıt çift başarısı tekil doğrulukla birlikte okunmalı** — Çift artışına karşın tekil doğru oranları şans düzeyine yakın.
+- **Bağ kapasitesi boyuta ve kod korelasyonuna bağlı** — 128 ilişki aynı toplam vektörde saklandığında yüksek boyut yardımcı oluyor, ilişkili kodlar başarıyı düşürüyor.
+- **Açık rol bağlama sentetik rol terslemeyi çözüyor** — Verilen rol kodlarıyla doğru varlık geri bulunuyor.
+- **Adayı bulmak dönüşümü tam öğrenmek değildir** — Gürültülü tek örnekten doğru adayı bulma çok yüksek olsa da dönüşüm bitleri hatalı kalabiliyor.
+- **Verilen kural ailesinde az örnekle dönüşüm öğreniliyor** — Otomatik aile seçimi temiz dünyalarda 32 destekle üç ailede de %100 tam çıktı üretti; en yakın örnek kontrolü %0.
+- **Öğrenilmiş dönüşümler yeni sıralarda uygulanabiliyor** — Temiz veride seçilen kuralların yeni bileşimleri üç dünyada da %100 tam çıktı verdi.
+- **Örnek olmadan saklanan parametreler tahmini koruyor** — Otomatik seçilmiş dönüşümlerin 2880/2880 yeniden açma işleminde tahminler bit özdeş.
+- **Ayrı kural bölmeleri girişimden koruyor** — Dördüncü dalgada ayrı bölmeler %85,16; FIFO2 %42,50; ortak bütün örnek %1,91; yalnız yeni %21,20.
+- **Tekrarlanan tanık hatası bağımsız kanıt değildir** — Korelasyonlu hatanın hesaba katılması, kör tekrarın yol açtığı doğruluk kaybını azaltıyor.
+- **Benzersiz soru seçimi gürültü düzeyine bağlı olarak faydalı** — Aktif benzersiz sorgu orta hata oranında güçlü, yüksek hata oranında her zaman üstün değil.
+- **Değişim şüphesi eski kanıtı körlemesine biriktirmekten daha faydalı** — Değişim modeli gerçekten değişen kurallarda eski bilgiye takılı kalmayı azaltıyor, fakat değişimi güvenilir biçimde her zaman yakalamıyor.
+- **Yüksek güven eşiğinin kapsaması gürültüde azalıyor** — Yanlış kesin kabul az olsa da yüksek hata oranında çoğu kural kabul edilmiyor.
+- **Susma kararı hatayı azaltıyor ama cevap kapsamı sınırlı** — Robust aktif politika yanlış cevap riskini düşürdü, fakat soruların çoğunu yanıtsız bıraktı.
+- **Eşit sorgu sayısında hedefli bağlam sorusu daha faydalı** — Aktif politika aynı sorgu sayısındaki rastgele dağılımdan daha düşük karar maliyeti elde etti.
+- **Kalibre edilmiş tahmin kümesi yeni kural ailesinde güvenilir değil** — Dağılım kaymasında kapsama azaldı, tek etiketli tahminlerin hatası yükseldi.
+- **Gelecekteki faydayı seçmek rastgele gürültüye harcanan soruları azaltıyor** — EVI, tahmin entropisi ve rastgele politikadan daha az gürültü sorguladı.
+- **Fayda odaklı sorgu rastgele seçime göre yeni birleşimleri daha iyi öğretiyor** — EVI avantajı 32 sorguda rastgeleye karşı pozitif; entropiye karşı belirsiz.
+- **Kural ile kaynak türünü birlikte araştırmak farklı bir bilgi maliyeti yaratıyor** — Joint EIG daha fazla gürültü sorgulasa da EVI ile benzer final doğruluğu aldı.
+- **Kısıttan soru üretimi rastgeleden iyi; hazır havuz üstünlüğü belirsiz** — 16 sorguda kurucu EIG, rastgele seçimi geçti fakat hazır aday EIG karşısında güven aralığı sıfırı içerdi.
+- **Hazır hipotez kütüphanesini genişletmek tahminleri iyileştiriyor** — Sürpriz tetikli genişleme, sabit kütüphaneden daha iyi sonuç verdi; geniş kütüphane başlangıçtan açıkken daha da iyi sonuç görüldü.
+- **Hipotez uzayı dışındaki kuralda yüksek doğruluk gerçek kural keşfi değil** — and4 hedefi her iki hazır kütüphanede de bulunmadığı için yüksek tahmin başarısı tam kural eşleşmesi sağlamadı.
+- **Yapı belirsizliğini bütünleştirmek güncel tahmini iyileştirdi** — Beş değişim ailesini olasılıksal olarak karşılaştıran adaptive yöntem, tek aileye kısıtlı kontrolleri geçti.
+- **Geçmiş koşullara göre tahmin saklama güncel bilgiyi korumayla uyumlu** — Yapı karışımı geçmiş durumların doğruluğunu son gözleme göre yeniden yazma kontrolünden daha iyi korudu.
+- **Değişim ailesini tanıma bilinen gürültü oranında yüksek** — Adaptive MAP aile seçimi 232/240 dünyada doğru; yüksek gürültüde hata görüldü.
+- **İlişkili görevlerde eski yapı yeni öğrenmeyi hızlandırdı** — Özellik çifti posteriorunu aktarmak, ilişkili görevlerde az hedef örneğiyle daha iyi tahmin sağladı.
+- **İlişkisiz görevde güçlü eski prior negatif aktarım oluşturdu** — Kaynak ve hedef özellik çiftleri ayrıkken eski prioru doğrudan kullanmak yeni görevi bozdu.
+- **Yapıya yönelik soru seçimi rastgele seçimi geçti fakat entropiyi geçmedi** — Kaynak görevlerinde ortak özellik çiftine bilgi kazancı odaklı sorgulama aktarımı rastgele sorgudan iyileştirdi; sıradan entropi seçimine karşı üstünlük gösterilmedi.
+- **İlişkili bilgi 8 sorguda aktarımı iyileştirdi** — İlişkili dünyalarda sabit karışım prioru ve zorunlu eski prior, aynı aktif sorgu ve kaynak kestirimi koşulunda fresh prioru geçti.
+- **Sabit karışım negatif aktarımı azalttı, ortadan kaldırmadı** — İlişkisiz kaynakta sabit uniform/aktarılmış prior karışımı zorunlu aktarımı iyileştirdi, fakat erken öğrenmede sıfırdan öğrenmeye göre zarar devam etti.
+- **Aktif sorgu faydası gözlendi, kaynak kestirimi tek başına kesin üstün değil** — Sabit karışım priorunda, diğer koşullar sabitken aktif sorgu 32 etikette rastgele seçimi geçti; kaynak hata oranı kestiriminin etkisi daha belirsiz.
+- **Yeni anlatımlarda dört alanın birlikte çıkarımı düştü** — Bilinen ifade bankasında tam alan çıkarımı başarılı; yeni ifade bankasında ciddi düşüş.
+- **Aktarım faydası anlatım bankasına ve ilişkinliğe bağlı** — Sekiz hedef sorgusunda karışım ve sıfırdan öğrenme arasındaki eşleştirilmiş fark yeni anlatımlarda küçüldü.
+- **İlişkisiz bilgiyi zorunlu kullanmak bilinen ifadelerde bile zarar verdi** — Dil çıkarımı iyi olsa bile ilgisiz prior zarar verebilir; sabit karışım zararı azaltır fakat tamamen çözmez.
+- **Az etiketle aynı yeni ifade bankasında güçlü uyum** — Yeni bankadan geribildirim eski bankadan aynı sayıda etiketten daha faydalı oldu.
+- **Yeni ifade bankasına uyum üçüncü bankaya taşınmadı** — Öğretilmemiş ifadelerde güçlü aktarım gösterilemedi.
+- **Bilinen bankada gözlenen tavan başarı korundu** — Test edilen ridge yöntemlerinde ek eğitimle bilinen bankanın doğruluğu düşmedi.
+- **Karşıt fark denklemleri hedef bankada fayda sağladı** — Aynı karşıt örneklerde fark denklemi eklenmesi hedef ifadelerde daha yüksek doğruluk verdi. Eşleştirme ile serbest örnekleme arasındaki fark ise kesin değil.
+- **Karşıt örnekler görülmemiş ifade bankasına aktarımı çözmedi** — Önceden belirlenen birincil karşılaştırmada karşıt çiftler serbest çiftlere üstünlük göstermedi; başlangıca göre aktarım geriledi.
+- **Bilinen ifade bankasındaki doğruluk korundu** — Karşıt ve sıradan öğrenme kolları eski ifade bankasında tavan başarısını korudu; bu farklı bir dünyada unutmama garantisi değildir.
+- **Ayırt edici gözlem yeni komut birleşimlerini daha hızlı öğretti** — Aktif soru seçimi aynı gözlem sayısıyla görülmemiş kelime çiftlerinde pasif seçimden daha başarılı oldu.
+- **Gözlemden çıkarılan işlemler verilen sıra kuralıyla birleştirilebildi** — Tek komut gözlemlerinden çıkarılan sözlük, iki komutlu sınavlarda kullanıldı; sıralama değiştiğinde başarının ciddi biçimde düştüğü görüldü.
+- **Görülmeyen durumdaki kural hatası daha fazla düşük-durum gözlemiyle kapanmadı** — Hazır kural ailesi dışında olup eğitimde görülen seviyelerde aynı davranan bir işlem, yeni başlangıç durumlarına hatalı taşındı.
+- **Değişen bağlamda eski bilgiye verilen ağırlığın uyarlanması küçük kazanç sağladı** — Eski bilgiye sabit ağırlık vermek yerine gözlemlerle ağırlığı değiştirmek, yeni bağlamda sıfırdan öğrenmeye yakın sonuç verdi.
+- **Geniş hipotez uzayı aile dışındaki işlemleri öğrenmeyi sağladı** — Hazır aileye kapanan öğrenici dış kuralı tam olarak üretemedi; karışım önselli geniş tablo araması bu sınırı büyük ölçüde aştı.
+- **Ayırt edici duruma erişim, gizli istisnaları öğrenmede belirleyici** — İlk üç durum aynı sonucu verdiğinde dördüncü durumu sorgulama imkanı olmayan öğrenici yeni istisnayı çözemez.
+- **Eşit maliyette kural bilgisine yönelik aktif sorgu erken öğrenmeyi hızlandırdı** — Tahmin entropisinin ötesinde kural hakkında bilgi kazancını gözeten seçim, rastgele sorguya göre erken bütçede daha başarılı.
+- **Kademeli ifade genişletme karmaşık kurallara aktarımı artırdı** — Gözlem çelişkisiyle derece sınırını genişleten aktif öğrenici, küçük bankaya sınırlı aktif öğreniciyi geçti.
+- **Gürültü altında çelişkiyle genişleme gecikebiliyor** — Gürültülü karmaşık kuralda baştan geniş aktif banka, kademeli genişlemeyi belirgin biçimde geçti; gürültü çelişkinin yorumunu zorlaştırıyor.
+- **Öğrenilemez cevaplarda kural araması aşırı güven üretti** — Rastgele gözlemlerde genişletilen kural bankası güvenilir bilgi bulmuş gibi davranabiliyor.
+- **Rastgelelik alternatifleri aşırı güveni bastırdı** — Sabit ve her gözlemde değişen rastgelelik hipotezleri eklenince yüksek güvenli yanlış cevaplar ortadan kalktı; temiz kural kapsamı korundu.
+- **Temkinli öğrenici gürültülü kurallarda kapsam kaybediyor** — Rastgelelik alternatifleri gerçek kuralın var olduğu gürültülü dünyada da reddetmeye yol açtı.
+- **Erken tekrarlar rastgele cevap türünü ayırmaya yardım etti** — Aynı bütçede tekrarları erken görmek taze rastgeleliği daha erken teşhis etti.
+- **Doğru kural ailesini genişletmek açıklanamayan bilgiyi kurtardı** — Derece üç kurallar eklenince dar bankanın açıklayamadığı kural dünyasında başarı arttı.
+- **Geniş kural bankası koşullu yapıyı kurtardı** — Derece üç kural dünyasında daha geniş bankalar dar kontrolü geçti.
+- **Rastgele dünyalarda yüksek güvenli cevaplar engellendi** — Rastgelelik alternatifleri hem sabit hem taze rastgele dünyada yüksek güvenli cevapları durdurdu.
+- **Bağlama bağlı istisna modeli sınırlı fayda sağladı** — Aynı geniş banka ve gözlemlerle bağlamlı model, bağlama bağlı istisna dünyasında global istisna modelinden daha iyi sonuç verdi.
+- **İstisna duyarlı model gürültülü kuralda kapsam kaybetti** — Temkinli model doğru cevap verme oranını koruyamadı; kapsam ile risk ayrı ölçülmeli.
+- **Erken aşamada çeşitlilik bilgi kazancını geçti** — İlk gözlemlerde hedefli seçim çok erken tekrar yaptı.
+- **Geç aşamada hedefli merak avantajı küçük** — 64 gözlem sonunda hedefli yöntem çeşitlilikten az farkla önde; üstünlüğün kesinliği sınırlı.
+- **Rastgele dünyalarda güvenli cevap kapsamı sıfır kaldı** — Hiçbir politika rastgele final etiketlerinde yüksek güvenli cevap vermedi; istisnalarda kapsam da azaldı.
+- **Önce çeşitlilik stratejisi yeni komut dünyasında üstün değildi** — Erken çeşitlilik her dünyada hedefli merakı geçmiyor; 32 gözlemde öğrenilebilir senaryolar tavan başarıya ulaştı.
+- **Kural bankası dışında yüksek güvenli yanlışlar devam etti** — Hazır işlem bankası dışında kalan dönüşüm, öğrenicinin güvenini güvenilir biçimde düşürmedi.
+- **Kalıcı kaynak hatalarında erken geçiş yanlış güven üretebildi** — Gürültünün tekrar eden yapısı seçim politikasını etkiliyor; geçiş için tek bir sabit kural yeterli değil.
+- **Etiketsiz roller kontrollü komut dünyasında ayırt edildi** — Rol etiketleri yerine durum geçişleri üzerinden nesne/eylem ayrımı öğrenildi.
+- **Geniş kural uzayında aktif gözlem özellikle faydalıydı** — Aktif seçimin katkısı hazır dar bankada değil, daha geniş olasılık ailesinde ölçüldü.
+- **Yeni kanıtla aktarım seçmek ilgisiz bilgi zararını azalttı** — Reset/rol/tüm bilgi alternatiflerini birlikte değerlendirmek, hatalı önbilginin baskısını giderebildi.
+- **Kalibrasyondan sonra kaynak güveni değişince sabit güven başarısız oldu** — Bir kaynağın geçmiş doğruluğu, gelecekteki doğruluğunu garanti etmez.
+- **Sabit temsilde Delta hızlı ağırlık ridge kontrolünü geçemedi** — Delta örneksiz tahmin yapabiliyor ancak doğruluk ve sayısal hata açısından ridge daha iyi.
+- **Değişen kaynaklar karşısında güncel güven yararlıydı** — Sabit güven yerine geçmiş kanıtlarla kaynak hata oranlarını güncellemek final doğruluğunu artırdı.
+- **Hedefli denetimin ek üstünlüğü gösterilemedi** — Hedefli denetim finalde hatasız olsa da pasif değişim modelinden farkı küçük ve belirsiz.
+- **Temiz denetimle elde edilen tavan daha zor kontrol gerektiriyor** — Finalde birçok yöntem aynı sonucu verdi; hatasız denetim varsayımı kaldırılmadan açık dünya güveni çıkarılamaz.
+- **Az temiz kanıt ve kaynak bağımlılığı yanlış uzlaşmayı azalttı** — Dört kesin etiketle, simetrik hata ve kopya adaylarını modelleyen yöntem yanıltıcı kaynaklarda daha başarılı.
+- **Doğruluk yönü başlangıç kanıtı olmadan tanımlanamayabilir** — Simetrik önsel ve ters kural eşdeğerliği, yön hakkında kesinlik iddiasını önledi.
+- **Rastgele kaynaklar kapalı modelde yanlış güven yaratabiliyor** — Dört temiz etiketle rastgele kaynaklarda bağımlılık modeli aşırı güveni azalttı ama ortadan kaldırmadı.
+- **Rastgele etiket alternatifi yüksek güvenli yanlışları azalttı** — Modelin yapılandırılmış kuralı reddetme alternatifi, rastgele veri veya temsil dışı kurallar karşısında yanlış güveni azalttı.
+- **Hazır etkileşim ailesi öğrenilebilir yeni kuralda işe yaradı** — Üç ikili etkileşim ailesi eklenince o ailedeki gerçek kuralın bulunması kolaylaştı.
+- **Temsil dışı kaynak bağımlılığı doğru kuralı gereksiz reddettirebiliyor** — Kısmi kopya gerçek yapıyı açıklayamadığında model rastgele alternatife yöneliyor.
+- **Tek etkileşimde hedefli genişleme hazır aileye üstün** — Yeni tekli etkileşimleri içeren banka, dar hazır aileye göre yüksek doğruluk sağladı.
+- **Tekli kanıta dayalı kısıtlı arama ikili kuralları kaçırdı** — 96 grupluk hedefli arama 232 grupluk tam aramadan geride kaldı.
+- **Kural genişlemesi temsil dışı dünyada yanlış güveni çözmedi** — Rastgele etiketler ve üçüncü dereceden kurallar karşısında genişleyen aile hâlâ yanlış güven üretti.
+- **Hazır ses sınıflarıyla bileşim yeni köklere taşındı** — Türkçenin sınırlı düzenli ad çekimi dünyasında ses sınıfları hazır verildiğinde öğrenilen ek kuralları yeni yapay köklerde başarılı birleşti.
+- **İkinci işlemi güncellenmiş köke uygulamak kritik** — Ardışık temsil, ikinci ekin ilk ekle değişen yüzeye göre seçilmesini sağladı.
+- **Yapay istisnalar altında düzenli çekim başarısı düştü** — Hazır sınıflı bileşim gürültüye kısmen dayanıklı fakat köke özel istisnaları genelleyemiyor.
+- **Gözlenen eklerden öğrenilen ses grupları genellemeye yardım etti** — Düzenli kontrollü Türkçe çekim dünyasında yardımcı PL/LOC gözlemlerinden ünlü ve son-harf grupları çıkarıldı.
+- **Öğrenilen sınıflar ek bileşimine taşındı** — Öğrenilen ses sınıfları ardışık ek uygulamasında da yarar sağladı.
+- **Hiç görülmemiş ünlüde sınıf öğrenimi genellemedi** — Sınıf üyeliğini gözlemden çıkarma, gözlenmeyen harfin üyeliğini belirlemeye yetmedi.
+- **Keşfedilen sınırlar ve ses sınıfları yeni ek zincirini besledi** — Kökleri ve ses gruplarını öğrenince Orman yeni bir eki önceki bilgileriyle birleştirebildi.
+- **Eksik karşılaştırma zinciri kopardı; görülmemiş seslerde başarı azaldı** — Gerekli örnek verilmediğinde öğrenme zinciri kopuyor. Eksik örneği kendisinin istemesini araştıracağız.
+- **Keşfedilen harf maskesi ham karakter kontrolünü geçti** — Kısıtlı aday özellik ailesinden seçilen harf maskesi yeni yönelme eki ve zincir üretiminde faydalı oldu.
+- **Ağırlıklı sınır adaylarının katkısı gösterilemedi** — Bu ağırlıklandırma, temiz koşulda sert sınır kararından daha düşük sonuç verdi.
+- **Hedefli örnek seçimi eksik karşılaştırma koşullarında avantaj göstermedi** — Sezgisel aktif politika rastgele örnek seçimini geçemedi; karşılaştırma hiç yokken geride kaldı.
+- **Keşfedilen parçaların katkısı koşula bağlı** — Temiz ve bilinen köklerde pratik üstünlük yok; az örnekli dünyada fayda, birleşik zorlukta zarar var.
+- **Öğrenilen parça kanalının kullanıldığı müdahale ile gösterildi** — Parça kanalının testte karıştırılması büyük performans düşüşü yarattı; parça kanalının faydalı temsil olduğu ayrı bir sorudur.
+- **Tek eksen etiketleri ek ham gözlemleri geçmedi** — Temiz dünyada tavan etkisi var; zor koşullarda ek ham sahneler daha faydalı oldu.
+- **Bağlama özgü eşdeğerlik yanlış aktarımı azaltıyor** — Bir ilişkinin nerede geçerli olduğunu korumak yanlış genellemeyi azalttı; zor örneklerde hâlâ çok hata var.
+- **Yapılandırılmış ilişki bilgisi ek gözlemlere üstünlük göstermedi** — İlişki bilgisi işe yarıyor ama doğrudan ek gözlemden daha iyi olduğunu henüz gösteremedik.
+- **Birleşik zorlukta hedefli sorular rastgeleyi geçmedi** — Zorluklar birleştiğinde hedefli sorular rastgele sorulardan daha iyi olmadı.
+- **Anonim bağlam ayrımı aktarımı iyileştiriyor** — Hangi gözlemin önemli olduğunu öğrenmek yeni örneklerde işe yaradı.
+- **Hedefli sorular belirli koşullarda rastgeleyi geçiyor** — Eksik hedef bilgisine yönelik sorular bazı koşullarda daha faydalı.
+- **İstisna ve aday aile dışı dünyalarda bağlam öğrenimi sınırlı** — Doğru kural adaylar arasında olmayınca öğrenici zorlandı.
+- **Öğrenilmiş nesne profilleri geçiş aktarımına katkı sağlıyor** — Benzer nesnelerin gözlemlerini bir araya getirmek az örnekli koşullarda faydalı oldu.
+- **Aynı profil hipotezini zincirde korumak işe yarıyor** — Bir eylemden diğerine geçerken aynı nesne ihtimalini korumak tahmini iyileştirdi.
+- **Yeni nesne tipleri ve soru kazancı sınırlı** — Soru sormak bazen işe yaradı fakat yeni tip ve istisnalar çözülmedi.
+- **Az örnekte geri alma kısayolu yararlı** — Öğrenilmiş ilişki kütüphanesi seyrek gözlemde tersinir eylemleri ayırt etmeyi iyileştirdi.
+- **Hedefli soru seçimi rastgeleyi geçmedi** — Gürültülü dünyada öğrenilmiş güvenilirlikli soru seçimi rastgele yöntemden güvenilir üstünlük göstermedi.
+- **Kaynak güvenilirliği katkı sağladı** — Öğrenilmiş kaynak güveni karıştırılmış güvene karşı daha iyi sonuç verdi.
+- **Mevcut onarım pratik üstünlük göstermedi** — Uyarlanabilir onarım istisnalarda genel güncellemeyi aşmakta yetersiz kaldı.
+- **Dinamik merak sabit yöntemi pratik ölçekte geçmedi** — Dinamik politika rastgeleyi geçti; en iyi sabit politika ve eşit karışım karşısında +3 puanlık önceden belirlenen kazanımı sağlayamadı.
+- **Sınırlı öğretimde kaynak kökeni ve güncellik** — Aynı yanlış bilgiyi tekrar tekrar yeni kanıt saymamak ve yeni gözlemlere yer vermek bu küçük dünyalarda fayda sağladı.
+- **Kontrollü çağrı kalıplarının aktarımı** — Daha önce öğrenilen kalıplar yeni kelimelerde işe yaradı; kapsam hataları hâlâ var.
+- **Yanıltıcı karşıtları ayıklamak zor dünyada kısmi kazanım sağladı** — Bazı yanıltıcı örnekleri eleyince daha az hata yaptı ama çoğu soruya hâlâ cevap veremiyor.
+- **Filtreli yerel onarım gürültülü değişimde havuzlamayı geçti** — Eski bilgiyi tamamen karıştırmak yerine yerel düzeltme bazı dünyalarda yararlı; gerçek öğrenme sorunu çözülmedi.
+- **Ayırt edici gözlem seçimi smoke testinde umut verici** — Rastgele sorular %67,88, çıktı belirsizliğine göre seçilen sorular %83,10 doğru geçiş tahmini.
+- **Gözlenen bağlam imzası güvenilmezken onarım yeterli değil** — Yerel onarım yanıltıcı imzada %68,10, bağımsız imzada %52,86 doğru tahmin; yanlış tahmin tüm girdilerde sırasıyla %26,69 ve %30,66.
+- **Belirsizlik odaklı sorular rastgele soruları geçti** — Sekiz eşit bütçeli sorudan sonra doğru tahmin %82,63; rastgele %66,92.
+- **Nesne dengeli karışım daha çok çekimser kaldı** — Yerel onarım %89,10 doğru ve %8,34 yanlış; karışımlı yerel onarım %73,89 doğru ve %2,32 yanlış.
+- **Özellik yararlılığı ilk smoke testinde ilerleme sağladı** — Nesne dışı doğrulamayla ağırlıklandırma %21,23 doğru; bağlamsız %13,93 doğru.
+- **Öğrenilen soru seçici sabit entropiyi geçemedi** — 80 sınav dünyasının tamamında entropi seçildi; sabit en iyi yöntemle sonuç birebir aynı.
+- **Ortak olasılıksal öğrenici daha çok doğru tahmin üretti** — Eski özellik-ağırlıklı model %19,53; yeni ortak model %49,40 doğru.
+- **Öğrenilmiş soru stratejisi sabit entropiyi geçemedi** — Altı soru sonrası öğrenilmiş %58,31, sabit entropi %58,33, rastgele %51,89 doğru.
+- **Nesneye özgü anlamlar gözlemlenmeyen nesnelere taşınamadı** — Entropi soruları sonrası küresel anlam %97,48, nesneye özgü anlam %0,82 doğru; karıştırılmış özellik %22,76.
+- **Gözlem ucuz ve erişilebilirken en güçlü sabit yöntem oldu** — Tamamen yeni nesnelerde yalnız gözlem %61,95; soru %53,85; bekleme %54,61 doğru.
+- **Öğrenilmiş kanal seçimi sabit gözlemi aşamadı** — Öğrenilmiş %61,96, sabit gözlem %61,95 doğru. 894 gözlem ve 1 soru; bekleme yok.
+- **Öğrenilmiş araştırma politikası basit uyarlanan rakibi geçemedi** — Yeni nesne doğruluğu öğrenilmiş %57,68, uyarlanan %58,02. Dünya başına soru 1,15 ve 0,89.
+- **Kanal seçimi değişen ortamlara göre farklılaştı** — Öğrenilmiş politika gözlem kolay ortamda 12538 gözlem, insan bilgisi değerli ortamda 5373 soru ve pasif veri ortamında 7945 bekleme seçti.
+- **Taze doğrulama tekrarlanan yanlış iddiaları engelledi** — Bağımlı yanlış iddia koşulunda çoğunluk değişmeyen kurallarda %77,11 hata, karantina %0 hata.
+- **Pasif karantina gerçek istisnalarda öğrenmeyi engelledi** — Tekil istisna doğruluğu çoğunluk %80,73, karantina %4,69; yeni bağlam %95,33 ve %68,97.
+- **Hedefli gözlem pasif karantinayı geçti** — Tekil istisna doğruluğu %6,02 → %75,81; yeni bağlam %73,58 → %95,85. Tekil istisna koşulunda değişmeyen eski kurallar %0 gözlenen hata.
+- **Yeni kaynak kopyalarını sınırlamak istisnaları kurtardı** — Yeni kaynak yankısı + gerçek istisna koşulunda hedefli birikimli yöntem %1,56, bilinmeyen kaynak grubu ağırlık sınırı eklenince %66,36 değişmiş kural doğruluğu; eski bilgi hata oranı %0,03.
+- **Turlar arası doğrulama birikimi ek üstünlük göstermedi** — Hedefli aynı-tur ve hedefli birikimli doğrulama tekil istisnada %75,81; yeni bağlamda %95,85 ve %95,86.
+- **Gerçek dünya ve strateji belleği ayrıştırılabildi** — 12 yaşam × 5 kol × 100 gece; 6.000 kol-gece. Üç meta ikizi 75. geceye kadar özdeş; göçte dünya belleği boş.
+- **İlk strateji aktarımı üstünlük göstermedi** — Göç sonrası meta %68,72; sıfırlama %70,23; karıştırılmış %69,62; sabit risk %73,77.
+- **Değişim döneminde hata birikimi** — Meta ikizlerinin 51–75. gecelerde %15,55 yanlış tahmini, %84,45 doğruluğu ve %100 kapsaması var.
+- **İki zaman ölçeği değişen davranışlarda daha iyi betimsel sonuç verdi** — Değişim döneminde doğruluk %85,76→%90,21; değişen durumlarda %50,57→%66,40.
+- **Çok yaşamlı meta politika güçlü sabit rakibi geçmedi** — Göç sonrası meta %70,12, sıfırlama %69,26, başlangıç stratejisi %70,63, sabit risk %71,32.
+- **Genişletilmiş anlam adayları bileşik koşullarda yararlı oldu** — Son turda AND %95,31, XOR %100, iç içe koşul %98,44.
+- **Gürültü genişletilmiş adaylarla sahte temsil üretebiliyor** — Gürültü koşulunda 8 dünyadan 3 tanesinde gereksiz bileşik aday kabul edildi.
+- **Görülmemiş birleşimlerde doğrulama kapılı temsil** — Üç bileşik koşulda ortalama +18,88 puan; gürültüde gereksiz bileşim 9/16 yerine 0/16.
+- **Olay tetiklemeli onarım maliyeti azalttı ancak hedefi geçmedi** — İki hızlı yöntemle aynı sonuç, %40,66 daha az sayılan işlem; basit yönteme göre +%20,34 iş.
+- **Öğrenilmiş soyutlama ilişkili kavramlarda yararlı** — 53/64 zincirde kütüphane; ilişkili hedeflerde ortalama +4,25 puan, 24 keşif +16 doğrulama örneğinde %75,29 yerine %81,35.
+- **Farklı kavramlarda negatif aktarım** — Farklı motiflerde öğrenilmiş kütüphane ortalama -3,69 puan; gürültü +0,07, gramer dışı -0,24.
+- **Soyut kütüphane ana sınavda sıfırdan öğrenmeyi geçmedi** — İlişkili hedeflerde öğrenilmiş kapı %68,29, sıfırdan %69,33; fark -1,04 puan, eşzamanlı yaklaşık güven aralığı \[-1,87,-0,21\].
+- **Aktarım kapısı farklı yapıda negatif aktarımı engellemedi** — Farklı motiflerde kapılı kütüphane %66,11, sıfırdan %68,92; fark -2,82 puan, eşzamanlı yaklaşık aralık \[-3,59,-2,04\].
+- **Geçmiş kayıtların yeniden araştırılmasında kütüphane üstünlüğü gösterilemedi** — İlişkili hedeflerde öğrenilmiş tekrar %69,14, kütüphanesiz tekrar %69,24; gürültülü hedeflerde ilk %83,50, öğrenilmiş tekrar %80,57.
+- **Öğrenilmiş dönüşüm önseli az keşif örneğiyle aktarım kazancı sağladı** — Dört keşif kaydında ilişkili hedef doğruluğu %75,11 → %91,32; gürültülü hedeflerde %56,63 → %79,02.
+- **Sert kabul kapısı olumsuz aktarımı azaltırken faydalı aktarımı da sınırlandırdı** — Dört keşif kaydında değişmiş anlamlarda kütüphane %66,65, soğuk ve kapılı yöntem %75,14; ilişkili hedeflerde kapılı %83,54, düz kütüphane %91,32.
+- **Eşit hedef kanıtıyla öğrenilmiş dönüşüm aktarımı** — İlişkili iki örnekte açık karışım %54,73, açık soğuk %36,32; dört örnekte %86,27 ve %73,98.
+- **Düzenli gramer dışı davranışta yanlış güven sürüyor** — Açık karışım yanlış tahmin oranı 4 hedef örnekte %14,44, 12 örnekte %18,76. Değişmiş anlamda 2 örnekte soğuk %36,66, karışım %31,19.
+- **Gizli kök biçiminde anlam aktarımı** — İlişkili dört örnekte karışım %85,79; soğuk %72,97. Ek tuzağında aktarım 36/128 doğru kök, 0/128 yanlış; otomatik kesme 128/128 yanlış.
+- **Düzenli gramer dışı yanlış güven artışı** — Karışım yanlış oranı 4 örnekte %15,68, 12 örnekte %19,49.
+- **Gizli kökte aktarım yeniden doğrulandı** — Dört örnekte tablo kanallı aktarım %85,67, aynı kanallı sıfırdan %72,79.
+- **Tablo ve veto güven sorununu çözmedi** — 48 gözlemde görülmemiş hücrelerde yanlış oranı düzgün kanal %23,11, tablo %19,09, yapısal tablo+veto %12,87.
+- **Ortak kök kabulü düşük ve eşdeğer çiftler ayrışmıyor** — 12 örnekte gerçek tersinir çiftlerde 53/1024, sahte eşdeğer çiftlerde 48/1024 kabul; farklı davranışlı sahte çiftlerde 0/1024.
+- **Yerel karşı kanıt yanlış güveni düşürdü** — 48 gözlemde dengeli kapsama ile karmaşık gramer dışı yanlış %19,97→%0,94; bağlamsal %11,95→%0,96. İlişkili doğruluk %100 korundu.
+- **Komşuluk kalkanı doğru bilgiyi kısmen koruyor** — 48 gözlemde eski biçim vetosu yerine geniş tarama ve Hamming kalkanı nadir biçim doğruluğunu artırdı, yanlışları azalttı.
+- **Kalibrasyon bütün cevapları susturdu** — Ayrı kalibrasyon zincirlerinde risk kontrolü tüm bütçelerde 1,01 güven eşiğini seçti.
+- **Yerel kural bağlamsal istisnayı öğrenebiliyor** — Denetim, temsil edilemeyen koşullarda aşırı uyumu azaltırken bağlamsal öğrenmeyi kısmen korudu.
+- **Üç çelişki eşiği geriye dönük sızıntıyı azalttı** — Kural kabul edilmediyse üç doğrulanmış çelişkide biçim vetosu uygulandı.
+- **Hücre sonucu veren öğretmenin üstünlüğü gösterilmedi** — Öğretmen örnek sonuç sağladı, yapı veya ilişki öğretmedi.
+- **Kademeli Kalkan hatayı azaltıyor ama güvenlik hedefini tam geçmedi** — 512 yeni zincir; 3 çelişki eşiği 6 hedefin 4’ünü karşıladı.
+- **Kalan hataların çoğu diğer biçimlere sızıyor** — Karmaşık koşulda 472 kalan yanlışın 278’i sorunlu biçim dışında.
+- **Tek biçim varsayımıyla anlam yalıtımı** — 512 bağımsız zincir; 8/8 betimsel hedef geçti.
+- **Çoklu bozulma ve seyrek istisna körlüğü** — 24 zincir; çoklu bozulmada sağlam biçimler korundu, seyrek sapmalar bulunamadı.
+- **Seyrek istisnaların tespiti ve Echo yanlış alarmları** — 48 zincir, 12 koşul, 5 kol; seyrek karışım nadir ve çoklu bozulma tespitini artırdı, Echo doğru oranını düşürdü.
+- **Kaynak güvenilirliği ve seyrek istisna darboğazı** — 48 zincir, 14 koşul; 9 ölçütün 8’i geçti. Öğrenilen ortak kaynak gürültüsü yararlı, nadir istisna tespiti yetersiz.
+- **Aktif keşif ve yerel kapsam darboğazı** — 24 zincir, 11 koşul, 8 kol; 9/9 betimsel ön eleme. Aktif gözlem nadir hücre tespitini güçlendirdi; yerel yama ve öğretmen genelleme kazancı henüz yok.
+- **Bağımsız kapsam doğrulaması ve ilk öğretmen genellemesi** — 24 bağımsız dünya, 6 koşul, 9 kol. 7/7 betimsel ön eleme geçti.
+- **Kalıcı bellekte kullanım izni gerilemesi** — 24 dünya, 20 gece, 1440 döngü; 5/10 geçit. Kalıcı yamalar güvenli kaldı, temel cevaplarda çekimserlik gerilemesi oluştu.
+- **Kalıcı kullanım izni ve kademeli edinim ihtiyacı** — 24 dünya, 20 gece, 4 kol, 10/12 geçit. Kalıcı izin ve ayrılmış öğretmen bütçesiyle gerileme görülmedi; başlangıç kök kabulü ve sinerji gücü yetersiz.
+- **Kademeli kök kilidi ve öğrenilmemiş istisna hataları** — 120 dünya, 20 gece, 12000 döngü, 12/16 geçit. Sabit dünyalarda 0/34543 gerileme, 204 yama, 0/3777 yama hatası.
+- **İşlevsel eşdeğer hipotezlerin güven tavanı** — Birikimli kanıt ve kök odaklı seçici 11 sabit ve 5 drift çıkmazını çözmedi. 48 hipotez, 96 hücre üzerinde 34 farklı davranış sınıfına ayrılır.
+- **Eşdeğer sınıflarla kök edinimi** — 11/11 takılı sabit ve 4/5 takılı drift dünyasında iki sınıf yöntemi de kök kurtardı.
+- **Geçiş askısı ve kapsam freninin ayrılması** — Geçiş freni tutuldu; pozitif komşuluk freni reddedildi.
+- **İstisna avcısı ve dar yama tuzağı** — Geçici kalkan sınırlı koruma sağladı; edinim önceliği daha dar yamalar ve geçiş hatası üretti.
+- **Geniş yama sırası ve genel askı çakışması** — 26 dünya, dört kol; yeni kuyrukta 7/7 tek koşullu yama; birleşik 165 yanlış, kontrol 197 yanlış.
+- **Yerel istisna ve kök değişimini ayırmak** — Seçilmiş 11 dünyada çapa ve olasılıksal askı çıkışı iki yanlış askıyı çözdü.
+- **Çok kavramlı yaşamda bütünleşik öğrenme** — 64 yaşam, 40 gece, 9 kol; 11/14 geçit geçti. Tam çekirdek genel doğrulukta en yüksek sonucu verdi; aktarım ve ek bütçeli Sleep karşısında Dream üstünlüğü doğrulanmadı.
+- **Yüz Gece: erken aktarım ve kalıcı kabul darboğazı** — 32 yaşam, 100 gece, 16 kavram, 9 kol; 9/16 geçit. Gerçek aktarım erken sonsal güveni artırdı, aktif öğrenici pasifin gerisinde kaldı.
+- **Doğrulama önceliği kıt gözlem darboğazını açtı** — 8 yaşam, 32 gece, 12 kavram, 5 yöntem. Tamamlama 8/8 yaşamda kontrolü ve pasifi geçti.
+- **Tamamlama ile eşit bütçede aktif öğrenme üstünlüğü** — 32 yaşam × 100 gece; aktif öğrenme ve aktarım/öğretmen ile mühendislik geçitleri geçti, epistemik ve uyum geçitleri geçmedi.
+- **Eksik çeşitlilik ve bağımsız kaynak hakemliği** — İki seçilmiş R2 askı son durumunda eksik çeşitlilik araştırması ve üçüncü kaynak hakemliği doğrulanabilir aday sayısını artırdı.
+- **Gölge doğrulama ve atomik askıdan çıkış** — İki seçilmiş R2 son durumunda gölge doğrulama ve atomik aktarım birlikte çalıştı.
+- **Yanlış kök yeniden yeterlilik kapısına ulaşamadı** — İki seçilmiş yanlış kök altışar kesitte yeniden yeterlilik kazanmadı; yeni kök yazılmadı.
+- **Bölgesel karantina doğru davranışı korudu** — Seçili Mac gözlemlerinin yeniden oynatılmasında bölgesel askı tam askıdan daha az bilgi kaybı üretti.
+- **Gölge doğrulama ve karantina birlikte sınandı** — Seçilmiş R2 son durumlarında birleşik kol kontrolün üzerinde 153 ek doğru ve 18 daha az yanlış üretti.
+- **Kanıtın Terazisi: katı eşik ve belirsizlik** — 191 son kayıt: BF 182 doğru/2 yanlış, rakip 133/1, çoğunluk 121/1, %90 107/0. 5 birikmiş askı kaydında üç alternatif 3 doğru/0 yanlış geçirdi; BF 3/1.
+- **Hedefli kanıt güveni değiştirdi, ek doğru kullanım göstermedi** — 12 seçilmiş durum × 3 ziyaret × 6 kol; 216 ziyaret, 6 teknik kontrol. Hedefli sorguların güven çözümü rastgele sorgudan daha yüksek; katı kapıya ek doğru kullanım yok.
+- **BPE daha kısa temsil sağladı; sınav üstünlüğü kanıtlanmadı** — 53 sohbet / 75 hedef cevapla BPE temsil uzunluğunu %33,5 azalttı. Üç karakter ve üç BPE modelinin sabit günlük sohbet sınavında birebir başarısı sıfırdı.
+- **Sabit eğitim bütçesinde büyüyen Brain daha zor öğrenildi** — 53 eğitim sohbetinden 109 sohbete çıkıldığında sabit 600 adımda eğitim birebir başarısı belirgin düştü.
+- **İlk Transformer eğitim örneklerini öğrendi, bağımsız birebir sınavda başarılı olmadı** — 109 sohbet ve 131 hedef cevapla dört MLX Transformer eğitildi. Eğitimde yüksek birebir eşleşme, sabit geliştirme sınavına taşınmadı.
+- **Kanonik plan açık çekim görevinde genelleşti; yüzey üretimi ayrı problem** — 36 eğitim ve 12 ayrılmış kök/çekim birleşiminde kanonik oracle planı üstün geldi. Karakter kolu görülmemiş dolab gövdesinde doğal üretimde avantaj gösterdi.
+- **Öğrenilmiş karakter çözücü kanonik planı yüzeye çevirebildi** — 36 ayrı eğitim çiftiyle eğitilen 11.232 parametreli çözücü, doğru kanonik plan verildiğinde 12 ayrılmış birleşimin 9’unu her seed için doğru gerçekleştirdi.
+- **Ek enjeksiyonu ve kök ikamesi genel başarıyı artırmadı** — Dört koşulda 36 eğitim çiftiyle çözücü karşılaştırıldı. Ortak sınavda müdahaleler temel yöntemin üzerine çıkmadı.
+- **Dengeli çekim sınavında iki aşamalı sistem BPE karşısında belirgin avantaj sağlamadı** — 20 kök, 52 eğitim ve 48 sınav birleşimi, üç seed. Karakter 26/288, BPE 77/288, iki aşamalı 78/288. İki aşamalı istisnalarda geride \(14/48 vs 23/48\); yalın köklerde önde \(14/96 vs 6/96\).
+- **Değişken BPE doğrulama kaybını azalttı** — 81 eğitim, 20 doğrulama sohbeti; üç eşleştirilmiş seed. Değişken BPE seçilen kontrol noktasında daha düşük doğrulama kaybı verdi.
+- **Ağırlıklı sohbet kaybı üç seed’de daha düşük** — Değişken BPE ile kullanıcı kaybı 0.5, beş rejim arasında en düşük A\_val BPC.
+- **Replay tek döngüde eski doğrulama kaybını sınırladı** — %25 replay, naive ve EWC kollarından daha iyi dengeli doğrulama; scratch union en düşük ortalama.
+- **Sohbet üretimi halen yetersiz** — Seçilen üç scratch adayda exact generation 0/75; perspektif ve ranking kısmi sinyal.
+- **Soru duyarlılığı: küçük fark** — 895 tokenlı üç adayın gerçek soru ile karıştırılmış sorudaki cevap BPC farkı küçük.
+- **Kontrollü Türkçe rol genellemesi** — Seçilen üç rol modeli kontrollü son sınavda yüksek başarı gösterdi.
+- **Pioneer: mevcut verinin yeniden seçimi** — Yedi seçim politikasının üç seed koşularında başlangıçtan daha iyi doğrulama checkpointi bulunamadı.
+- **Kök-ek birleşimlerinde genelleme başarısız** — Kontrollü ek üretiminde seçilen modeller son sınavı geçmedi.
+- **Rol aktarımı: yeni ifade biçimlerinde sınırlı başarı** — 60 güncellemeli üç kolda rol aktarımı güçlü avantaj göstermedi.
+- **Yeni olgularda Lookahead BPC farkı, doğruluk eşit** — Lookahead kaybı azalttı ancak rastgele seçimi doğrulukta geçemedi.
+- **Yeni köklerde tanıma ve üretim ayrışıyor** — Kısa BPE tanıdık köklerin yeni çekimlerinde 183/216; yeni köklerde tüm kolların serbest üretimi sıfır.
+- **Aynı olguyu farklı ifadelerle öğretme** — Renk olgularında farklı ifadelerle öğretim tekrardan üstün.
+- **Yeni kökte ilk doğru üretimler ve kopyalama açığı** — Karakter AR, önceki yeni kök sınavında 10/48 doğru üretti.
+- **Öğrenilebilir hızlar vektör görevlerinde küçük olumlu sinyal** — Meta-SGD 1 adım %55,30; AdamW 10 adım %54,61.
+- **Anywhere-BLK mevcut uygulamada üstünlük göstermedi** — 0/156 karşısında karakter AR 58/156.
+- **Dil üretiminde çapraz genelleme başarısız** — 18 dil ve 21 sıra kolu bağımsız 102 soruluk dil finalinde 0 doğru verdi.
+- **Öğrenilmiş tensör hızları renk edinimini iyileştirdi** — Language-first 120/144 serbest üretim; aynı ağırlıklarda sabit SGD 58/144.
+- **Soru kalıbı ve kök uzaklığı ayrı darboğazlar** — Temel model tanıdık kalıpta yakın yeni köklerde 144/144, farklı kalıpta 0/144.
+- **Son değer yayılması readout kilidiyle durmadı** — Model yeni renk bilgisini ilgisiz varlıklara da yayıyor.
+- **Seçici kopyalama uzak köklerde üretimi iyileştirdi** — Seçilen 6/surface/address kolu uzak kök tanıdık kalıp çekimi 38/48; eş kalıp çeşitliliği kontrolü 6/48. Uzak köklü yeni soru rolü 18/48 vs 3/48.
+- **Başlangıç sözcüğü değişimi seçici kopyalamayı bozuyor** — Aynı 48 olay × 3 parent: tanıdık kök biçimi sorusu 134/144; başına Şimdi eklenince 0/144; sonuna Lütfen eklenince 113/144; biçiminde→şeklinde 60/144.
+- **Yeni ifade onarımı eski kopyalama başarısını düşürdü** — Parent normal çekim 195/216, uzak kök 51/72; offset 150/216 ve 16/72; both 115/216 ve 3/72. Offset yeni ön ifade 31/216, parent 0/216. Hiçbir model terfi etmedi.
+- **Saf konum indeksi müdahalesi çekim üretimini bozuyor** — 3 parent, aynı 48 olay/seed: taban 128/144; metin değişmeden PE indeks +15: 2/144, +25: 3/144. Sözcük öneki 15 karakter, ana cümle PE sıfır: 73/144; normal PE: 2/144.
+- **Düşük hızlı kanonik eğitim kopyalamayı korudu; ifade onarımı korumadı** — Kanonik düşük hız normal çekim 201/216, uzak kök 57/72; parent 195/216 ve 51/72. Yeni ön ifade 0/216. Replay uzak kök 15/72; pointer KL 1/72; kilit+pointer 2/72.
+- **Saf indeks kaydırmasına dayanıklı yeni mimari** — RoPE gated seçilen modellerde +127 dahil saf konum müdahalesinde maksimum ölçülen olasılık farkı sıfır.
+- **Geçici bellek başlıklarında serbest değer üretimi başarısız** — Beş başlıkta edinim, düzeltme ve ilgisiz değer koruma doğruluğu sıfır.
+- **Bellek adresi ve cevap üretimi ayrışıyor** — Product kolu gerçek 418/2880, oracle key 2093/2880, oracle value 686/2880, ikisi 2880/2880; gerçek ve oracle key koşullarında özgün başlık exact 0/2880.
+- **Son öğrenilen renk baskınlaşıyor; bazı eski cevaplar geri geliyor** — 36 gelişim bölümü, 3 gerçek Meta-SGD modeli; 13/72 ilgisiz doğru cevaptan 12 bozuldu, hepsi son öğretilen renk oldu. Son renk seçeneklerden çıkarılınca 8/12 geri geldi.
+- **Düzeltme gücü ile ilgisiz doğruluk arasında ödünleşim** — Serbest düzeltme/ilgisiz doğruluk: üç farklı ifade 71/72 ve 6/72; üçüncü kalıp tekrar 52/72 ve 20/72; yarım 55/72 ve 12/72; beşte bir 19/72 ve 19/72.
+- **Replay eski cevapları korudu; yerel gradyan izdüşümü etkisiz kaldı** — 432 düzeltme; serbest hedef/ilgisiz doğruluk normal 141/144 ve 14/144, replay 117/144 ve 53/144. Önceden doğru 37 ilgisiz cevaptan normal 6, replay 21 korundu.
+- **Doğru eski destek, aynı gradyan bütçesinde seçici düzeltmeyi iyileştirdi** — 432 kısa deney; serbest hedef/ilgisiz doğruluk ağırlık 0: 140/144 ve 11/144; .25: 136/144 ve 27/144; .5: 123/144 ve 44/144; 1: 107/144 ve 61/144; 2: 71/144 ve 81/144; takaslı .5: 119/144 ve 24/144.
+- **Aynı başlangıç harflerinden yeni kökler üretmek uzak kök genellemesini iyileştirmedi** — 9 eğitim, 3 seed. Başlangıç/normal/karakter/alt dizi genel 252/648, 280/648, 278/648, 283/648; uzak kök normal çekim 1/36, 0/36, 0/36, 0/36.
+- **Başlangıç harfi kapsamı, yeni köklerde adresleme başarısını artırdı** — 3 seed, 12 eğitim. Genel baseline/near CE/near anchor/wide CE/wide anchor: 346/972, 382/972, 378/972, 488/972, 485/972. Expanded normal morphology 6/36 → 35/36 wide CE ve wide anchor; held-out onset 0/36 → 1/36.
+- **Kelime sınırı genel başarıyı, maskeleme uzak başlangıçları iyileştirdi** — Sınır 595/972, kontrol 561/972. Birleşik uzak başlangıç çekimi 34/36, kontrol 23/36. Birleşik genel 512/972.
+- **Rol seçimi ve sözcük üretimi ayrışıyor** — Birleşik model ayrılmış başlangıçlı rol sorularında 79/144, iki adayla 97/144, hedef aralıkla 104/144, tam adresle 143/144.
+- **Karşıt dörtlü gruplama küçük ek fark** — Başlangıç 1103/1944; karışık 1470/1944; dörtlü 1484/1944.
+- **Doğrudan belirtme ekleri ve kök geri üretimi** — Normal kol 1712/4104, ekli karışık kol 1804/4104; yumuşamasız rol 325→458/1296, yumuşamalı 226→298/1296; eski kalıp 957→845/1296.
+- **Ünsüzü değişmiş kökte adres yardımı yetmiyor** — Suffix\_mix nesne soruları: yalın 188→216/216; sert 78→214/216; yumuşamış 0→0/216.
+- **Ters çekimde görev aktarımı ve ünsüz değişimi açığı** — İzole ters eğitimde yumuşamasız yalın kök 26/108→106/108, yumuşamış 0→12/108. Cümle eğitimi nesne 36→108/108, özne 43→0/108 \(yumuşamasız\).
+- **Dengeli rol öğretimi genel başarıyı artırdı; yerel ek kayıp üstünlük sağlamadı** — Üç seed toplamında başlangıç 619/1188, dengesiz 592, dengeli 695, dengesiz+edit 577, dengeli+edit 680.
+- **Yerel harf değiştirme kolu öğrenmiş olsa da karışımda kullanılamadı** — 12 model × 216 soru × 5 harf. Dengeli ve dengeli+edit soft son harf serbest olmayan tahmin 56/324; tam hizalı yerel karışım 0/324 ikisinde de.
+- **Birleşik eğitimde özel mimari avantajı ve gerileme** — Eşit 95.136 parametre ve aynı 1200 yeni eğitim adımıyla özel model 359/1317, sade model 99/1317. Deneyimli model 156→297/1317, eski sınav 236→181/396.
+- **Birleşik eğitimde eski derslerin tekrarı korumayı artırdı** — Aynı deneyimli parent ve LR: %25 replay eski sınavda 255/396, yeni-only 202/396; yeni sınav 371/1317 ve 384/1317.
+- **Eşlenmiş olaylarda soru biçimine duyarlılık** — Sıfırdan özel model devamında tanıdık ifade 299/432, yeni ifade 92/432; sade 68/432 ve 38/432.
+- **Gerçek Türkçe soru çeşitliliği yeni ifadelerde faydalı, koruma kapısı geçilmedi** — Tek ifade 125/432 yeni, 232/432 tanıdık, 231/396 eski; çeşitli ifade 176/432, 201/432, 206/396. Başlangıç 63/432,81/432,255/396.
+- **Tekrar oranı yeni ifadeler ve eski beceriler arasında ödünleşim yaratıyor** — %25 tekrar/25 tanıdık: 201/432 tanıdık,176/432 yeni,206/396 eski; %25/50:206,173,202; %50/25:202,154,225; %50/50:203,158,231. Başlangıç 81,63,255.
+- **Tekrarın kapsamı: karma yaklaşım** — Sabit %50 eski örnek bütçesinde karma tekrar, dar tekrara göre Büyük Buluşma başarısını 379/1317 → 427/1317 yükseltti; dar eski sınavda 231/396 → 220/396 ve yeni ifadede 158/432 → 152/432. Önceden tanımlı göreli geçidi yalnızca karma geçti.
+- **Karışık öğretim temel becerileri güçlendirdi** — Başlangıç %29,6; blok %43,1; spiral %60,3; karışık %63,8.
+- **İlişkisel kavram öğretimi** — Kavram doğruluğu doğrudan %6,9; ilişkisel %58,3.
+- **Tekrarın yeni ve eski bilgi dengesi** — Yeni ifadeler: dengeli %25 tekrar %61,4; dengeli %50 %38,9; seçici %25 %62,3.
+- **İlk Ahraz: BPE doğrulama hatasını azalttı, konuşma henüz gelişmedi** — Sekiz küçük Transformer adayı 600 güncelleme boyunca eğitildi. En iyi doğrulama noktaları 300–450 adımdaydı; daha büyük kapasite tek başına yeterli olmadı.
+- **Geniş BPE küçük kümede daha iyi tekrar** — BPE 256, küçük eğitim kümesindeki cevapları karakter tokenizerından daha sık eksiksiz üretti.
+- **Karşıt soru eğitimi geliştirme sıralamasını iyileştirdi** — Aynı başlangıçlardan karşıt soru eğitimi, cevap sıralamasında ön bulgu sağladı.
+- **Serbest cevapların tekrarı azaldı** — Seçilen karşıt eğitim adayları daha sık sona ulaştı.
+- **Gündelik müfredat yeni metin tahminini iyileştirdi** — Gündelik hayatı anlatan yeni cümleleri ve konuşmanın tamamını görmek, Ahraz’ın yeni metni tahmin etmesine yardımcı oldu.
+- **Doğru seçenek tercihi bağlama çok az bağlı** — Ahraz doğru cevabı bazen konuşmayı anlamadan da seçebiliyor. Önce bu farkı ölçmeyi iyileştirmeliyiz.
+- **Aşırı tekrar yeni konuşma kaybını artırdı** — Aynı dersleri fazla tekrar ettiğinde Ahraz yeni konuşmalarda daha çok zorlandı.
+- **Geçmiş konuşma doğru cevabı seçtirmiyor** — Ahraz geçmiş konuşmadan etkileniyor ama doğru cevabı bulmak için henüz yeterince kullanamıyor.
+- **Karşıt durum ezberi yeni ilişkilere taşınmadı** — Ahraz aynı soruya iki farklı cevap vermeyi ezberledi ama bunu yeni durumlara taşıyamadı.
+- **Çeşitlilik artışı eşit kapsama olmadan ilişki genellemesi sağlamadı** — 44 eğitimde geniş ve çeşitli örnekler düşük çift başarısı verdi; kısmi dondurma doğal dil kaybındaki bozulmayı azalttı.
+- **Tekrar eğitim probunu yükseltti; aktarım sınırlı kaldı** — Aynı örnekleri tekrar etmek yardımcı oldu ama Ahraz yeni örneklerde hâlâ zorlandı.
+- **Açık karar sinyali cevap tercihine zayıf yönlü etki yaptı** — Cevabı açıkça söylemek bile çoğu zaman yeterli olmadı; nedenini henüz bilmiyoruz.
+- **Sol PAD kâhin karar sinyalini zayıflattı** — Sol PAD kaldırıldığında açık karar koşulunda karşıt çift başarısı yaklaşık ikiye katlandı; doğal konuşma başarısında benzer iyileşme yok.
+- **Eğitim içi karar temsilinin nedensel etkisi görüldü** — Covered son katmanında karşıt bağlamın son rol token temsili yerleştirildiğinde doğru eğitim çiftlerinin çoğu tersine döndü. Yeni nesne ve ifadelerde aynı aktarım gözlenmedi.
+- **Kısa ilişkisel eğitim doğal dil kaybını yükseltti** — Ahraz yeni dersini çalışırken eski dersindeki başarısı düştü.
+- **Kısa epizodik eğitim genellemeyi iyileştirmedi** — Ahraz yeni sorulara henüz alışamadı.
+- **Kalibrasyon geçidi ortak güvenli ayar bulamadı** — Ahraz eski dersini koruduğu ayarlarda yeni dersi öğrenemedi.
+- **İlişkisel öğrenme ile doğal dil kaybı arasında ödünleşim gözlendi** — Ahraz yeni soruları daha iyi çözdüğünde eski dil dersinin başarısı düştü.
+- **Sıfırdan ortak eğitimde doğal dil kaybı sınır içinde kaldı** — Yeni öğrenciler Türkçe dersini bozmadan ilişki soruları çalıştı.
+- **Kısa ortak eğitimde ilişkisel genelleme oluşmadı** — Üç öğrenci de yeni soru biçimlerini henüz çözemedi.
+- **Simetrik marj eğitim başarısını artırdı** — Doğru ve yanlış cevabı karşılaştırmak çalışılan sorulara yardımcı oldu.
+- **Uzun doğal eğitimde geliştirme BPC zirvesi erken geldi** — Aynı Türkçe derslerini çok uzun süre tekrar etmek yeni metinlerde daha iyi sonuç vermedi.
+
+[Bütün bulgular ve sınırlamalar](../discoveries/README.md)
+
+## Deneyler
+
+- [Ahraz — Sayıyı Gören](../experiments/README.md#exp-1d095427e46fad62daef5a69)
+- [Ahraz — Canlı Söz](../experiments/README.md#exp-49371c910624749f81e1dea6)
+- [Ahraz — İlk Söz \(Smoke\)](../experiments/README.md#exp-c6675ed303504656c7803af0)
+- [Orman — Ahraz: İlk Transformer](../experiments/README.md#exp-c3bd62f719557142c4446980)
+- [Anahtarların Dansı II — İkinci Şans / Ana](../experiments/README.md#exp-3c74ca7ec62cd89b86ade018)
+- [Anahtarların Dansı II — İkinci Şans / Smoke](../experiments/README.md#exp-6b35e3b6b32b9386af3a5a55)
+- [Anahtarların Dansı — Sembol Köprüsü / Ana](../experiments/README.md#exp-f618374de83f83d3265b33b0)
+- [Anahtarların Dansı — Sembol Köprüsü / Smoke](../experiments/README.md#exp-97ae5393915216896a101ba7)
+- [Anlamın Kanıtı · Smoke](../experiments/README.md#exp-00a279c1f675b6671776c05a)
+- [Orman — Anlamdan Çağrıya](../experiments/README.md#exp-5047a608e71ac32a6a3fa42d)
+- [Orman — Anlamın Akrabalığı](../experiments/README.md#exp-ca6bfb8e1bba5e2c87a251a1)
+- [Orman — Anlamın Akrabalığı \(Smoke\)](../experiments/README.md#exp-4da69b1681e6524e8a4ec1d5)
+- [Anlamın Bağları Vardiyası](../experiments/README.md#exp-66be9ed836f18bf89bd6755b)
+- [Anlamın Çapaları](../experiments/README.md#exp-2947c4c8e3f9736898b163e0)
+- [Orman — Anlamın Davranışı / Ana Vardiya](../experiments/README.md#exp-8f3720da89245a50b928ad8a)
+- [Orman — Anlamın Davranışı \(Smoke\)](../experiments/README.md#exp-c9f4c3fcdc2802758fcfabd6)
+- [Orman — Anlamın Dayanıklılığı \(Smoke\)](../experiments/README.md#exp-c38d9af7eb4d6ab347633aeb)
+- [Orman — Anlamın Değişimi](../experiments/README.md#exp-3388e9c7102d560681a8a62e)
+- [Orman — Anlamın Dönüşümleri / Ana Lab](../experiments/README.md#exp-617436c8581211770e8e398a)
+- [Orman — Anlamın Dönüşümleri / Köprü Smoke](../experiments/README.md#exp-ae438616a53c75104205284f)
+- [Orman — Anlamın Frenleri](../experiments/README.md#exp-9f3ae63d858383ec0b7daa17)
+- [Orman — Anlamın İkizleri](../experiments/README.md#exp-daf4e5c74c944561ca9a0ff1)
+- [Orman — Anlamın İnce Sınırları \(Smoke\)](../experiments/README.md#exp-f10008f7532063b7944ca918)
+- [Orman · Anlamın İzinde — Anlama ve Aktarma](../experiments/README.md#exp-19b161c0bea19f7c1db8756f)
+- [Orman · Anlamın İzinde — Küçük Onarım](../experiments/README.md#exp-b995553d2d6323f051bc3d22)
+- [Orman — Anlamın Kapsamı \(Smoke\)](../experiments/README.md#exp-7955623853552fe3e7b8c066)
+- [Orman — Anlamın Mirası / Ana Lab](../experiments/README.md#exp-dfdba005ca7a8ebbac540ed5)
+- [Orman — Anlamın Mirası / Smoke](../experiments/README.md#exp-aacc7f500f7ad6f32b0a90fe)
+- [Orman — Anlamın Onarımı \(Entegrasyon\)](../experiments/README.md#exp-567a5295358e173461f37368)
+- [orman anlamin onarimi entegrasyon 20261210 191740 c123c31c](../experiments/README.md#exp-70b09c02ca2e5bcd0031a454)
+- [Orman — Anlamın Onarımı \(Entegrasyon · Fix 1\)](../experiments/README.md#exp-2f6ff854a37dc0340ac4f5cc)
+- [Orman — Anlamın Yalıtımı](../experiments/README.md#exp-2f121ef1b9eb3e2038ffe7cc)
+- [Orman — Askıdan Kurtuluş \(Smoke\)](../experiments/README.md#exp-7c0930aeae26f810597f2420)
+- [Ayırt Edici Deney](../experiments/README.md#exp-42085be10de162c0a409648e)
+- [Bağ Okulu — Hatırlayan Öğrenci](../experiments/README.md#exp-85b4a74e202e0cc4b3881e14)
+- [Bağ Okulu — Kısa Kontrol](../experiments/README.md#exp-1ecd8d6e9851dc9889768aab)
+- [Orman — Bağımsız Araştırma](../experiments/README.md#exp-abbed8f76433058a90ece1bb)
+- [Orman — Bağımsız Araştırma / Smoke](../experiments/README.md#exp-6c1656b7da17e3bff6c7bac5)
+- [Bağlamın Keşfi Vardiyası](../experiments/README.md#exp-efe3fabb708b8630bc6ec875)
+- [Orman · Beceri Koruma — Smoke](../experiments/README.md#exp-e03d5542279564f6449f65c0)
+- [Orman — Belirsizliğin Peşinde \(Smoke\)](../experiments/README.md#exp-9b0b8b6764ff1c71e0acf144)
+- [Biçimden Anlama Vardiyası](../experiments/README.md#exp-7b9f4ccf290dae85c46b28e1)
+- [Orman · Bilginin Adresi — Smoke 01](../experiments/README.md#exp-de2e931d55380c33b0206548)
+- [Orman — Bilginin Dayanıklılığı / Ana Lab](../experiments/README.md#exp-be8f4aa1126249351cb3d6ee)
+- [Orman — Bilginin Dayanıklılığı / Smoke](../experiments/README.md#exp-866ca602da82a1c449bd61de)
+- [Orman — Bilginin Freni \(Smoke\)](../experiments/README.md#exp-be900237083df58112b7c34b)
+- [Orman · Bilginin Köprüsü — Geniş Araştırma](../experiments/README.md#exp-5753d77902374f49f6683974)
+- [Orman · Bilginin Köprüsü — Smoke 01](../experiments/README.md#exp-ccb5912fb6fc1b4022e83286)
+- [Bilginin Mahkemesi — Kusurlu Tanıklar](../experiments/README.md#exp-556c173041361ed9efb5db3b)
+- [Bilginin Pusulası — Ne Bildiğimi Biliyor muyum?](../experiments/README.md#exp-9448dd387002b73690537389)
+- [Bilginin Sınırı](../experiments/README.md#exp-1a2ac36c474efdfd37d5070b)
+- [Orman — Bilinmeyenin İzi / Ana Araştırma](../experiments/README.md#exp-5e9ba1ae917f8532e2d7763a)
+- [Orman — Bilinmeyenin İzi / Smoke](../experiments/README.md#exp-fda98914d92d7590948277be)
+- [Binbir Anlatım Operasyonu](../experiments/README.md#exp-dccdb02cfaa6809b9475e3e8)
+- [orman binbir anlatim 20261205 002018 d4347904](../experiments/README.md#exp-2a25107b70ceafb9848f0305)
+- [Birleştiren Beyin — Birlikte Hatırla](../experiments/README.md#exp-04ec5c45c0c0e8f527589c12)
+- [Birleştiren Beyin — İki İş Bir Arada](../experiments/README.md#exp-d2e446b134e423565f362c03)
+- [Orman · Büyük Buluşma — Devam 01](../experiments/README.md#exp-f6f60ebfdbb8fd0a1415db3c)
+- [Orman · Büyük Buluşma — Smoke 01](../experiments/README.md#exp-13349aa3fa7af1a5dbecb8df)
+- [Büyük Gece Vardiyası — Dilin Doğuşu](../experiments/README.md#exp-7613aa46647a08a7d5b65fa6)
+- [Büyük Gece Vardiyası — Yerel Smoke](../experiments/README.md#exp-b14470df7f6bb3eb5bdd6484)
+- [Orman · Çift Hat — Dil ve Bilgi](../experiments/README.md#exp-7808fa9f6f4d41c775f77e67)
+- [Orman — Çıkmazdan Kurtuluş](../experiments/README.md#exp-2bc44514064bac6e4fc3665a)
+- [Bilgileri Birleştirme Çalıştayı · Smoke](../experiments/README.md#exp-1183874ff2391268f6978bec)
+- [Anlamın Atomları — Bağın Peşinde](../experiments/README.md#exp-ff2351a04289dd2110dcb03f)
+- [Anlamın Atomları — Köprüye Hazırlık](../experiments/README.md#exp-2827fe8b1d2ea76e3b034249)
+- [Anlamın Atomları — Türkçeye Dönüş](../experiments/README.md#exp-250835d0b837c0a7fc1130a4)
+- [Anlamın Atomları — Öğrenileni Koru](../experiments/README.md#exp-e67aad43e5cb3dfda735b574)
+- [Birleşimin Anatomisi](../experiments/README.md#exp-e2f22400793ab2a354e584d1)
+- [Konuşmanın Anatomisi](../experiments/README.md#exp-2b4465958c05af6915e6dd69)
+- [Bağlamın Anatomisi II — Canlı Bağlar / Ana Araştırma](../experiments/README.md#exp-1907d4efc1a5bc8ee4e52b94)
+- [Bağlamın Anatomisi II — Canlı Bağlar / Smoke](../experiments/README.md#exp-3980b1c55156b7e56a154c17)
+- [Bağlamın Anatomisi I — Canlı Bilgi / Ana araştırma](../experiments/README.md#exp-1a9027bf9bc70e5245394014)
+- [Bağlamın Anatomisi I — Canlı Bilgi / Smoke](../experiments/README.md#exp-3cec55db5d70303d83e28534)
+- [Bağlamın Anatomisi I — Canlı Bilgi / Smoke v2](../experiments/README.md#exp-446754eaf551d51ed955e4c0)
+- [Yaşayan Anlam](../experiments/README.md#exp-6953c63ddd18847a3562aea8)
+- [Yaşayan Türkçe · Kelimenin İzinde](../experiments/README.md#exp-b0b0e620372c7aef266286eb)
+- [Yaşayan Türkçe · Hazırlık](../experiments/README.md#exp-137e810306c818109733c0b1)
+- [Yaşayan Türkçe · Anlamın Kaynağı](../experiments/README.md#exp-ba0a40d703d9258a8f66b314)
+- [Anlamın Alternatifleri](../experiments/README.md#exp-f6fa01174266652fdc34ccd9)
+- [Bağlamın Anatomisi III — Anlamın Atomları / Pilot](../experiments/README.md#exp-3cb12b0175923a2989baf40e)
+- [Anlamın Dengesi](../experiments/README.md#exp-14d1e3a79c396b023bff613c)
+- [Anlamın Sınırları](../experiments/README.md#exp-a9b4660cd8cbe3c00f4f24a1)
+- [Anlam Köprüsü](../experiments/README.md#exp-865880381eb7352bd5330747)
+- [Anlamın Karşıtları](../experiments/README.md#exp-14b982496de77489740d3cb9)
+- [Kararın Anatomisi](../experiments/README.md#exp-3a2fcd8c3b2d8ffd0679f882)
+- [Anlamın Boyutları](../experiments/README.md#exp-0d67235f29b9f137700f5cc4)
+- [Anlamın Alanları](../experiments/README.md#exp-d334a514eebbedd5ccb3da0d)
+- [Anlamın Eşleri](../experiments/README.md#exp-9979565775b54e4ea2f78c2a)
+- [Hatanın Anatomisi](../experiments/README.md#exp-e6b85e439cce4ba8bb7f1a3d)
+- [Anlamın Hedefleri](../experiments/README.md#exp-7a6ea1d59a9f6e08305e8226)
+- [Anlamın Döngüsü](../experiments/README.md#exp-58def455c59b76f68f0c7ceb)
+- [orman context meaning loop 20261206 014452 f96a2e13](../experiments/README.md#exp-5d2fa3a9f4e20019c301a671)
+- [Gece Vardiyası · Anlamın On Bir Yolu](../experiments/README.md#exp-1d92058be4f651282f8b5369)
+- [Anlamın Kapsamı](../experiments/README.md#exp-623f7f517a138ec1334c2982)
+- [Anlamın Birliği](../experiments/README.md#exp-6cd41664da76d923b93533c4)
+- [Anlamın Katmanları](../experiments/README.md#exp-7a9e3e03f1d9fbb93c7cdcd6)
+- [Kelimenin Anatomisi](../experiments/README.md#exp-f35938fb0644563f40f3ef09)
+- [Anlamın Dünyası](../experiments/README.md#exp-52e866ef23b91fbe62b40f96)
+- [Sıranın Anatomisi](../experiments/README.md#exp-a05186833d674869bbe55cd9)
+- [Seçimin Anatomisi](../experiments/README.md#exp-b8eab9784451fbb800651dac)
+- [Sorunun Anatomisi](../experiments/README.md#exp-5e84d17eeb8afba73b5588e5)
+- [Orman · Cümledeki Görev — Smoke 01](../experiments/README.md#exp-04c4885c876d6796a3081795)
+- [Orman · Dengeli Öğretim — Smoke 01](../experiments/README.md#exp-bff4a27d39d6fc7e5fbb0333)
+- [Bilginin Çekirdeği](../experiments/README.md#exp-4e2fcb243ad12b4e3ad6c93e)
+- [Orman · Doğru Kelimeyi Bulmak — Smoke 01](../experiments/README.md#exp-9a11731c082b98e4a4de824a)
+- [Yaşayan Türkçe · Merakın Zinciri](../experiments/README.md#exp-9fc5c2b3effc8c74cca820b9)
+- [Yaşayan Türkçe · Doğru Sorunun Peşinde](../experiments/README.md#exp-93542e1492dd67a2cb34ce0a)
+- [Orman · Eklerin Görevi — Smoke 01](../experiments/README.md#exp-0c062f82bd71d5c783efa826)
+- [Eklerin Sırrı — Yerini Unut](../experiments/README.md#exp-82f3d813d664dde4087f4dfc)
+- [Eklerin Sırrı — Yerini Unut · Kısa kontrol](../experiments/README.md#exp-41e987e517410c22e5ecb25c)
+- [Bütünleşme — Bilginin Yolculuğu](../experiments/README.md#exp-87cb54cf6a53e44e9f252308)
+- [Yaşayan Türkçe · Kanıtın Kökeni](../experiments/README.md#exp-7230440f0c3042270422890a)
+- [Merakın İlk Adımı](../experiments/README.md#exp-7c53a2364402c0e53207b03c)
+- [Eylemlerin Anlamı Vardiyası](../experiments/README.md#exp-7108f3a726d63a88adf859e3)
+- [Orman — Ezberin Sınırı 01](../experiments/README.md#exp-73b00c8c120f51d969a01b65)
+- [Öğrenmenin Beş Yolu](../experiments/README.md#exp-d64ad1ae7dbd26e51b6ee171)
+- [Gece Vardiyası: Öğrenmeyi Öğrenmek II](../experiments/README.md#exp-f5c04c716127765527167881)
+- [Orman — Gece Vardiyası · Öğrenme ve Unutmama](../experiments/README.md#exp-cea22f7a0041b729f0a70d2b)
+- [Gece Vardiyası I — Türkçenin Şifresi](../experiments/README.md#exp-83f3e97869a3a29797e38c41)
+- [Gece Vardiyası I — Türkçenin Şifresi · Kısa Kontrol](../experiments/README.md#exp-79d0e3c52e021184a1fd8482)
+- [Orman — Gece Vardiyası 02 · Öğrenmenin Sınırları](../experiments/README.md#exp-fef7be3a7488a4b05d5369c0)
+- [Orman — Gece Vardiyası 03 · Öğrenmenin Doğası](../experiments/README.md#exp-2a5945ece1ed8559d880ae1a)
+- [Orman — Gece Vardiyası 03 · Smoke](../experiments/README.md#exp-c07df7b93c936ca8899096cd)
+- [Orman — Gece Vardiyası 03 · Smoke 02](../experiments/README.md#exp-43562d58d77ce0841b368fd4)
+- [Orman — Gece Vardiyası · Smoke](../experiments/README.md#exp-27c7801c442145962f2ec009)
+- [Orman — Gece Vardiyası: Yüz Geceye Doğru](../experiments/README.md#exp-d59703b1a4522f9105051ad3)
+- [Orman — Geçmişin Aydınlanması / Smoke](../experiments/README.md#exp-d4cc0b43c56bc2c35f007604)
+- [Geleceğe Yatırım — Merakın Mirası](../experiments/README.md#exp-3adac380c3d645651b4c5541)
+- [Grow — Anlam Aileleri \(Smoke\)](../experiments/README.md#exp-8dcf7424b4834b4407c467e6)
+- [Grow — Anlam Kardeşleri \(Smoke\)](../experiments/README.md#exp-5f447496a91804cfb72fd3fb)
+- [Merak Operasyonu · Grow Smoke](../experiments/README.md#exp-35a96e8a2accc1587a7ef65e)
+- [Teşhis Operasyonu · Grow Smoke](../experiments/README.md#exp-3419b4eb3abfdbeb0ec31724)
+- [Grow · Öğrenmenin Kanıtı](../experiments/README.md#exp-9ab9798f05311602e7775bbd)
+- [Grow Temelleri · Gece Vardiyası](../experiments/README.md#exp-95037c51b00683d151c359cb)
+- [Grow — Gece Vardiyası I](../experiments/README.md#exp-31a7386aec0ed2e86a24145a)
+- [Grow — Gece Vardiyası / Sınırsız](../experiments/README.md#exp-53c6535466f0a61a2bda1da0)
+- [Grow — Gece Vardiyası \(Teknik Smoke\)](../experiments/README.md#exp-db93d95537774358ce71720c)
+- [Hipotez Operasyonu · Grow Smoke](../experiments/README.md#exp-1ef7601497e7529d6dcc1fb8)
+- [Grow — İlk Öğrenci \(Smoke\)](../experiments/README.md#exp-d7a22a68402136ebfa7fb477)
+- [Grow Bütünleşme Operasyonu · Uzun Lab](../experiments/README.md#exp-70a0efe25564421006e748ef)
+- [Grow · Öğrenmenin Zinciri](../experiments/README.md#exp-add6b3bf7906143fc1a4415e)
+- [orman grow learning chain 20261207 175212 ba9cdcd8](../experiments/README.md#exp-49b7042f351fb6b5a810f9f7)
+- [Grow — Yeni Mimari / Hızlı Smoke](../experiments/README.md#exp-c2d6afe919571dc24d3fa986)
+- [Hatırlama Operasyonu · Grow Smoke](../experiments/README.md#exp-0af95b09fb1e7c2c94cb8ca4)
+- [Grow — Sabırlı Öğrenci \(Smoke\)](../experiments/README.md#exp-98cc1b788aceb57eee7e4869)
+- [Güven Operasyonu · Grow Smoke](../experiments/README.md#exp-02357c62ea9594c7eb3fc6f8)
+- [Gündüz Vardiyası · Anlamın Dayanağı](../experiments/README.md#exp-a74b4e288bcea56a5d2a9390)
+- [Orman · Harfi Değiştirmek — Smoke 01](../experiments/README.md#exp-c10dfa086ee57cf8b8146c15)
+- [Orman · Harfin Kararı — Smoke 01](../experiments/README.md#exp-d1c8f3c338097b8fed5a8de9)
+- [Orman · Hatırlamanın Dengesi — Smoke 01](../experiments/README.md#exp-1a758f0daab7b5680cd2448f)
+- [Orman · Hatırlamanın Kapsamı — Smoke 01](../experiments/README.md#exp-e11edccb6d98d2c2daef7c79)
+- [Orman · İki Hızlı Zihin — Bağımsız Araştırmalar](../experiments/README.md#exp-f834c6ef111b1f5400710c2d)
+- [Orman · İki Hızlı Zihin — Smoke 01](../experiments/README.md#exp-23c9790fea2c698c1a027e6b)
+- [İlişkilerin Doğuşu Vardiyası](../experiments/README.md#exp-1b47350661a61c34bab2f687)
+- [İlişkilerin Matematiği](../experiments/README.md#exp-f40c44a17c2943d71a3231fb)
+- [Orman — İlk Öğrenicinin Sağlaması](../experiments/README.md#exp-40f3f906f0dc19feea714732)
+- [Öğrenmenin Bütünleşmesi](../experiments/README.md#exp-614af76eed512d7c9cdd4d07)
+- [İş Başında — Binbir Komut](../experiments/README.md#exp-b105e9ab1a77aa7e33c1c68f)
+- [İş Başında — İlk Alet Çantası / Smoke](../experiments/README.md#exp-55690994206415766f4682e4)
+- [Orman — İstisnanın Peşinde](../experiments/README.md#exp-81baeb2b9d0a9a85b851f1b2)
+- [Orman — İstisnanın Sınırı / Smoke](../experiments/README.md#exp-4720f8828517d42edbfca815)
+- [Orman — Kademeli Kalkan](../experiments/README.md#exp-cf5edd50efc568893594bd38)
+- [Öğrenmenin Kalıcılığı — Kuralların Vardiyası](../experiments/README.md#exp-6b433d46bfd80824fd2ca331)
+- [Orman — Kanıtın Eksik Parçası \(Smoke\)](../experiments/README.md#exp-98b2793c969c32dc6a0fd1d9)
+- [Kanıtın Kanıtı](../experiments/README.md#exp-47423ea1e3375baf37f17e67)
+- [Orman — Kanıtın Sabrı](../experiments/README.md#exp-e17bad7d44a26116a66304ae)
+- [Orman — Kanıtın Terazisi \(Smoke\)](../experiments/README.md#exp-7d7255a8854be7da51b2d6e9)
+- [Kanıtın Uyumu](../experiments/README.md#exp-6a350ca6476dd5b23027b9ef)
+- [Orman · Karşıt Dörtlüler — Smoke 01](../experiments/README.md#exp-21de800a24ef36abda3343ab)
+- [Kaynağın Değişen Güveni](../experiments/README.md#exp-fee1612feead0a9d9cb9e5bc)
+- [Orman — Kaynağın Güvenilirliği \(Smoke\)](../experiments/README.md#exp-7d5fa59d8ab9c2e3bcc6cbbe)
+- [Orman — Kelimelerin Dünyası: İlk Tokenizer](../experiments/README.md#exp-0967fe2e982c018810ec4be9)
+- [Orman — Kelimelerin Dünyası: Büyüyen Brain](../experiments/README.md#exp-94c436f3c3def59fbb23d2bc)
+- [Orman · Kelimelerin Yapısı — Smoke 01](../experiments/README.md#exp-172cf8b52b5e07da22cf5df0)
+- [Orman · Kelimenin Sınırı — Smoke 01](../experiments/README.md#exp-7a4c738b7794c43e8bbdf0cc)
+- [Kendi Sorusunu Kur — Rakip Kurallar](../experiments/README.md#exp-990aa7fe941244ec8cb7259a)
+- [Orman — Keşif ve Öğretmen \(Smoke\)](../experiments/README.md#exp-2003335ad0a035daf56c5f76)
+- [Kim Kırdı? — Bilgi Köprüsü / Smoke](../experiments/README.md#exp-46f16a0ade07758fe76e4ccc)
+- [Kimin Nesi? — Bağ Avcısı \(Kısa Kontrol\)](../experiments/README.md#exp-5857c39ebbf3a51aef33a893)
+- [Kimin Nesi? — Bağ Avcısı II \(Kısa Kontrol\)](../experiments/README.md#exp-02a15d1356095b72812d8f9e)
+- [Kimin Nesi? — Bağ Avcısı III \(Kısa Kontrol\)](../experiments/README.md#exp-6e336a95c315e4abca263954)
+- [Yaşayan Türkçe · Bilginin Ömrü](../experiments/README.md#exp-aa1dfe7999d1fb1f3e2c7f7b)
+- [Yaşayan Türkçe · Bilginin Soy Ağacı](../experiments/README.md#exp-a6ed2fff1d22485ae90f1419)
+- [Orman — Köklerin Dünyası 01](../experiments/README.md#exp-f19dfcb659bdfafe33892375)
+- [Orman — Köklerin Dünyası 02](../experiments/README.md#exp-59f6017e2ae1a2950b89420c)
+- [Orman — Köklerin Dünyası 03](../experiments/README.md#exp-76347b78c051de2a8f9244e4)
+- [Orman — Kökün Sınırı / Ana Lab](../experiments/README.md#exp-faac8a6c7630f7ee17890693)
+- [Orman — Kökün Sınırı / Smoke](../experiments/README.md#exp-f5804aa232a8b66e8a4afd7c)
+- [Orman · Köküne Dönmek — Smoke 01](../experiments/README.md#exp-cc3a9facf361ef614dbe8c8a)
+- [Kural ve İstisna](../experiments/README.md#exp-7498a8f4ea4990f8d4fd74f2)
+- [Kuralın Doğuşu](../experiments/README.md#exp-6dd26a8d6bfa5f403620e25a)
+- [Kuralın Keşfi](../experiments/README.md#exp-c26c84c5c54815e13f10c8a9)
+- [Orman — Kurallar ve İstisnalar 01](../experiments/README.md#exp-66b1d9a5db26021dfa863e71)
+- [Yaşayan Türkçe · Öğrenmenin Basamakları](../experiments/README.md#exp-f84e2d31d8c3221e32e3b0b5)
+- [Micro 03 · Öğrenme süresi teşhisi](../experiments/README.md#exp-544500d1c282a60e120fff5b)
+- [Micro 03 v2 · Öğrenme araştırması](../experiments/README.md#exp-b86b8ca358551711eeb06d23)
+- [Micro 03 v2 · GPU Smoke](../experiments/README.md#exp-3682e95e09319ef0aebe1786)
+- [Lego Çalıştayı](../experiments/README.md#exp-7388a0d38077b6cb3310cbe1)
+- [Yaşayan Türkçe · Öğrenmenin Kaynağı](../experiments/README.md#exp-8d71d4bccf6816084d36a345)
+- [orman living asymmetric transfer 20261207 173930 0278469a](../experiments/README.md#exp-f6148ded76835db541cb5855)
+- [Yaşayan Türkçe · Anlamın Esnekliği](../experiments/README.md#exp-a27a43864c0c557006c9688f)
+- [Yaşayan Türkçe · Öğrenmenin Sürekliliği](../experiments/README.md#exp-e066042da2b80779e01c4991)
+- [Yaşayan Türkçe · Anlamın İstisnaları](../experiments/README.md#exp-424cb770a08a97925000924e)
+- [Yaşayan Türkçe · Etkileşimin Kanıtı](../experiments/README.md#exp-39cb26250395876111192cb8)
+- [Yaşayan Türkçe · Bilginin Ayrımı](../experiments/README.md#exp-e9765bfc13291ec3fdc64168)
+- [Yaşayan Türkçe · Anlamın Teşhisi](../experiments/README.md#exp-f64cf8085dd1a909e322f1e4)
+- [Yaşayan Türkçe · Anlamın Farkı · Geniş Lab](../experiments/README.md#exp-33531900a198cdc0151f5da9)
+- [Yaşayan Türkçe · Anlamın Özü · Geniş Lab](../experiments/README.md#exp-3c2bd8cb5f97bf4d6be05f1e)
+- [Yaşayan Türkçe · Anlamın Kanıtı](../experiments/README.md#exp-0da4b633db79f49734745f66)
+- [Yaşayan Türkçe · Anlamın Dayanıklılığı · Ana Deney](../experiments/README.md#exp-31c4d5009d164a3229f9567f)
+- [Yaşayan Türkçe · Anlamın Temsili · Smoke](../experiments/README.md#exp-641d67ea0201e913f8440671)
+- [Yaşayan Türkçe · Eklerin Dünyası · Geniş Lab](../experiments/README.md#exp-69332b5ede6c33bc9b5c0b2a)
+- [Yaşayan Türkçe · Eklerin Sınırları · Geniş Lab](../experiments/README.md#exp-e3d528096fab6b47867a0e69)
+- [Yaşayan Türkçe · Aktarımın Kanıtı](../experiments/README.md#exp-acb1bc9c0c8a267df8cb0637)
+- [Yaşayan Türkçe · Varlıkların Dünyası · Smoke](../experiments/README.md#exp-6a869a800d559deb395173e2)
+- [orman living world 20261207 144910 dc72c23f](../experiments/README.md#exp-6859ea136752537f2b6227d2)
+- [Anlamın Dengesi Operasyonu · Smoke](../experiments/README.md#exp-0ccf1f2dbfcf88dd456675d4)
+- [Anlam Köprüsü · İlk Geçiş \(Smoke\)](../experiments/README.md#exp-0c563b701f7cdcb7cef3e8d2)
+- [Anlamın Bileşimi · Smoke](../experiments/README.md#exp-67b947ce18327b1f9ac83239)
+- [Anlam Sınırlarını Keşfetmek · Smoke](../experiments/README.md#exp-8dad9d93df4c22df008511f2)
+- [Anlamın Odaları Çalıştayı · Smoke](../experiments/README.md#exp-b425fe9d9275680f57796801)
+- [Anlamın Taşınması Operasyonu](../experiments/README.md#exp-a7ac88e28096b166596e2359)
+- [Merak ve Onarım Zinciri](../experiments/README.md#exp-21af034ec2c7397837b7add3)
+- [Merakın Dengesi](../experiments/README.md#exp-937dac4013e16d15f4eb4b67)
+- [Merakın Tuzakları — Öğrenmeye Değer mi?](../experiments/README.md#exp-12de966e6fc456f6fe75a3c9)
+- [Merakın Zamanı](../experiments/README.md#exp-5b0fde91b9939a1d61a71e7a)
+- [Orman — Merakın Zekâsı](../experiments/README.md#exp-c7210343db493bdbd72bb04c)
+- [Orman — Merakın Zekâsı / Smoke](../experiments/README.md#exp-963c0c234fd2dd1ceb15cce6)
+- [Orman — Merhaba Ahraz: İkinci Ders](../experiments/README.md#exp-49ffd68ad14a90658141b1e9)
+- [Orman — Merhaba Ahraz: İkinci Ders + Exam](../experiments/README.md#exp-c6e9aa963dfeb57e1a01ddd9)
+- [Orman — Merhaba Ahraz: İlk Model](../experiments/README.md#exp-01951e1f4d8b5d8f98830121)
+- [Gece Vardiyası · İlk Mini Öğrenici](../experiments/README.md#exp-23a7198e47b542b413c0ac9f)
+- [Gece Vardiyası II · Öğrenmenin Sınırları](../experiments/README.md#exp-2a4a571943d1ff688eaa5fe3)
+- [Gece Vardiyası III · Öğrenmenin Dayanıklılığı](../experiments/README.md#exp-9ebb63c7fa3661ef73db8ca8)
+- [Öğrenicilerin Karşılaşması](../experiments/README.md#exp-ceb18cc69cc2fabfad69a021)
+- [Orman · Öğrenmenin Düğümleri — Tanı](../experiments/README.md#exp-d47690713ef3af1c449bdd49)
+- [Geniş Vardiya · Öğrenmenin Mimarisi](../experiments/README.md#exp-ab7b80126ba545236c66de27)
+- [Orman · Öğrenmenin Sanatı — Gece Vardiyası](../experiments/README.md#exp-61f7ceea2c329325fee63e20)
+- [Orman — Öğrenmenin Tamamlanması](../experiments/README.md#exp-a4a4858bca9ff32755faddb6)
+- [Orman · Öğrenmenin Yolu — Türkçe ve Meta-Öğrenme](../experiments/README.md#exp-99197955ec670c9554e3cd08)
+- [Orman · Öğrenmenin Yolu — Kaldığı Yerden](../experiments/README.md#exp-5da9e3acdf0da296d40d11db)
+- [Orman · Öğrenmenin Yönü — Smoke 01](../experiments/README.md#exp-79d52485bd04245bb44f77fa)
+- [Orman · Öğretimin Dengesi — Smoke 01](../experiments/README.md#exp-37cf251ffd7ebd24e301096e)
+- [Orman · Öğretmenin Biçimi — Smoke 01](../experiments/README.md#exp-1f2296c2717c3c452d847603)
+- [Bilinmeyenin Kapısı](../experiments/README.md#exp-0a0551889663e6dfaca4168d)
+- [Anlam Bağları · Gece Vardiyası](../experiments/README.md#exp-b83529994c3e29e87ff122a3)
+- [Öğrenmenin Yolculuğu](../experiments/README.md#exp-beec7a01c37f61206d6d6574)
+- [Sabah Vardiyası · Öğrenmenin Anatomisi \(Süre sınırı yok\)](../experiments/README.md#exp-084ae4a183e0fcd98a8079e7)
+- [Orman'ın Sağlaması — Smoke](../experiments/README.md#exp-ed007ac6210c74094d73dee9)
+- [Seçim Operasyonu · Smoke](../experiments/README.md#exp-13adf6195c6b310d4b739395)
+- [Seçimin Temeli · Smoke](../experiments/README.md#exp-c190bcec373a54bc65244587)
+- [orman selection foundation 20261206 202937 f9f412f4](../experiments/README.md#exp-eeac86405da1100a5317076d)
+- [Seçimin Ölçeği · Smoke](../experiments/README.md#exp-31f3613c8be72b5994950830)
+- [Orman — Temsil ve Onarım Geçidi](../experiments/README.md#exp-a069e2d15a8da7d81cdc3d13)
+- [Orman — Temsilin Keşfi / Smoke](../experiments/README.md#exp-a8db439228269dbd3aa265cf)
+- [Öğrenmenin On Adımı](../experiments/README.md#exp-4fb9e67f413badf05b7d5ff5)
+- [Orman · Tersine Öğrenmek — Smoke 01](../experiments/README.md#exp-6558f694a1f6ea4638072776)
+- [Bilginin Sınırı](../experiments/README.md#exp-5a1581e4f19e0bebae51194f)
+- [Metne İlk Adım](../experiments/README.md#exp-50fad5cf1d22f7ecc6a2cbd1)
+- [Türkçenin Ekleri](../experiments/README.md#exp-0254b1cf3374f0e799d9a5e3)
+- [Türkçenin Keşif Zinciri](../experiments/README.md#exp-5944b96a964dc2f641682dc0)
+- [Türkçenin Öğrenme Zinciri](../experiments/README.md#exp-d798582a075d684c657f5368)
+- [Türkçenin Sınıfları](../experiments/README.md#exp-65d998d8d2a434d78c89a5eb)
+- [Türkçeye Köprü — Bağlamın Sınavı](../experiments/README.md#exp-3e4b44bd308f868c90b7b544)
+- [Orman · Üç Beceri — Smoke 01](../experiments/README.md#exp-78816afb21ffc1ec67a62397)
+- [Orman · Unutmanın Anatomisi — Smoke 01](../experiments/README.md#exp-13371ba6d35ab5484df22499)
+- [Unutmayan Beyin — Hatırlayan Ahraz](../experiments/README.md#exp-c113fb7b208dc40789e74ce3)
+- [Unutmayan Beyin — İkinci Alet](../experiments/README.md#exp-1569e12b9d036be07034829e)
+- [Yakın Bak, Uzak Bak Çalıştayı](../experiments/README.md#exp-248e6285696336f5bd7be8b0)
+- [Yakın Bak, Uzak Bak Çalıştayı — Kısa Kontrol](../experiments/README.md#exp-33002cd5870140f6e5fe1703)
+- [Orman — Yanlışın Onarımı \(Smoke\)](../experiments/README.md#exp-a07e828a08e952213aad35b9)
+- [Yanlışını Düzelt — Bilgi Ne Zaman Değişir?](../experiments/README.md#exp-51af24e91ba01c1c4f1a2fb7)
+- [Yaşayan Türkçe — Karma Öğretmen](../experiments/README.md#exp-8b27a2edf4eeeb23c57a4f74)
+- [Orman — Yaşayan Türkçe: İlk Adımlar \(Smoke\)](../experiments/README.md#exp-765e83697742d4f7749a3517)
+- [orman yasayan turkce ilk adimlar smoke 20261210 211011 4a21f1f0](../experiments/README.md#exp-9798f595da53f8403ea1aa1a)
+- [Orman · Yaşayan Türkçe — İlk Halka Smoke 01](../experiments/README.md#exp-1b70543c09ac150dbb6f9247)
+- [Orman · Yaşayan Türkçe — İlk Halka Smoke 01 · Onarım r2](../experiments/README.md#exp-70fa7d5fa9dd3ccb80e9d626)
+- [Yaşayan Türkçe — Üç Öğretmen](../experiments/README.md#exp-83210098a7b2faf7ddfe8061)
+- [Yaşayan Türkçe — Dört Öğretmen](../experiments/README.md#exp-a0c199fdbc6888a3ff1ca913)
+- [Yeni Anlatımı Öğren](../experiments/README.md#exp-3f42deecd355b7445c58ce0b)
+- [Orman — Yüz Gece](../experiments/README.md#exp-d2439b85d093c0e3660504f8)
+- [Orman — Yüz Gece R2](../experiments/README.md#exp-808c7c970dbe81a70dc63424)
+- [Orman — Yüz Gece / Zincir Smoke](../experiments/README.md#exp-5a27b853e34d35336f369369)
+- [Orman — Yüz Gece / İkinci Zincir](../experiments/README.md#exp-e4d5b0310c6e5e4baa6220e1)
+- [Orman — Yüz Geceye Köprü R2 \(Smoke\)](../experiments/README.md#exp-621c5c0c7ddf69f5cb9133d0)
+- [Orman — Yüz Geceye Köprü R3](../experiments/README.md#exp-c95f7664eb324c0ccbfc1da1)
+- [Orman — Yüz Geceye Köprü \(Smoke\)](../experiments/README.md#exp-4cbd3e5856454beb10768ef7)
+
+<!-- orman:index:end -->
