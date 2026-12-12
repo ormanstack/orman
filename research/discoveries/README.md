@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/b0940a41b2bc732a5cd7af52b63a00e505e5317610e1f47a89fc82f7fdd01cfd/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/154cb86d928b0af175a67437e54b025d1d81551e247c1e939d468dcadae3f128/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -7727,6 +7727,26 @@ Saf doğal kontrollerde ara adımlardan sonra ayrılmış doğal metin hatası y
 **Sınırlama:** Aynı sınırlı veri ve iki seed. Logit ölçeği, aşırı uyum ve diğer olası nedenler ayrıştırılmadı.
 
 **Deney:** Ahraz Tekrar ve Anlama — Vardiya 01
+
+## Kolay örnek desteğinin etkisi mimariye ve seed’e bağlı
+
+Delta’da kolay örnek desteği seçili checkpoint yeni nesne çift başarısını artırdı; Transformer’da aynı yönde değişim yok.
+
+**Kanıt:** 4 seed, 384 çift/kol: Transformer C0/C1/C2=37/31/27; Delta=9/33/34; GDN=10/19/21. Delta C2 seed sonuçları 4,3,8,19/96.
+
+**Sınırlama:** Eski test dünyaları, farklı seçim adımları ve tam eşit MAC yok. Eyer, rank veya nedensel devre açıklaması doğrulanmadı.
+
+**Deney:** Ahraz — Öğrenmenin Kıvılcımı / Vardiya 02
+
+## GDN doğal dilde en düşük geliştirme BPC değerini korudu
+
+Seçili checkpoint ortalamalarında GDN dört öğretim koşulunun tamamında daha düşük doğal dil BPC verdi; hiçbir model terfi etmedi.
+
+**Kanıt:** Dil kontrolü Transformer 3,1655; Delta 3,1418; GDN 3,0495. C2 sırasıyla 3,2216; 3,1992; 3,1113. Dokuz karar inconclusive.
+
+**Sınırlama:** Aynı küçük doğal snapshot, dört seed. Delta/GDN burada ilk Attention katmanını içeren hibritlerdir; saf mimari üstünlüğü sonucu çıkarılamaz.
+
+**Deney:** Ahraz — Öğrenmenin Kıvılcımı / Vardiya 02
 
 
 <!-- orman:index:end -->
