@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/154cb86d928b0af175a67437e54b025d1d81551e247c1e939d468dcadae3f128/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/d5f922ce13a073ce1a2f32e3040da125f269ce8941b3adae2d22761c94e2b892/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -7747,6 +7747,66 @@ Seçili checkpoint ortalamalarında GDN dört öğretim koşulunun tamamında da
 **Sınırlama:** Aynı küçük doğal snapshot, dört seed. Delta/GDN burada ilk Attention katmanını içeren hibritlerdir; saf mimari üstünlüğü sonucu çıkarılamaz.
 
 **Deney:** Ahraz — Öğrenmenin Kıvılcımı / Vardiya 02
+
+## Geniş sabit nesne havuzu dil BPC değerini iyileştirdi, ilişki genellemesini iyileştirmedi
+
+184 nesneli cosine kolunda doğal dil geliştirme BPC değeri üç tohumda da daha düşük; yeni gerçek ve Wug nesnelerde çift başarısı geriledi.
+
+**Kanıt:** Kontrol 39/576 ve 3,1853 BPC; çeşitlilik 22/576 ve 3,1556 BPC. Gerçek nesneler 27/288 → 10/288; Wug 12/288 → 12/288.
+
+**Sınırlama:** 256 sabit çift ve eşit adım; çeşitlilik ile nesne başına maruziyet ve Wug karışımı birlikte değişti. Rank veya derinlik hipotezini kesin yanlışlamaz.
+
+**Deney:** Ahraz — Öğrenmenin Temeli / Smoke 01
+
+## WSD ve geniş havuz birleşimi kısa taramada terfi eşiğini geçmedi
+
+WSD tek başına veya geniş havuz ile genelleme artışı sağlamadı.
+
+**Kanıt:** WSD 23/576 ve 3,2249 BPC; birleşim 22/576 ve 3,1972 BPC; kontrol 39/576 ve 3,1853 BPC. Üç karşılaştırma da inconclusive, terfi yok.
+
+**Sınırlama:** 3072 adım, üç seed, farklı warmup ve entegre LR. WSD genel olarak zararlı veya iki katman yetersiz sonucu çıkarılamaz.
+
+**Deney:** Ahraz — Öğrenmenin Temeli / Smoke 01
+
+## Döngülü mimariler kısa taramada terfi eşiğini geçmedi
+
+Sandwich yeni nesne çiftlerinde en yüksek ham sayıya sahip, ancak bütün kollar düşük başarıda.
+
+**Kanıt:** Bridge 8/576, shallow 9/576, shared 6/576, sandwich 19/576, unrolled 12/576.
+
+**Sınırlama:** Üç seed, 3072 adım, ortak doğal dil eğitimi, farklı parametre ve işlem bütçesi; mimari üstünlük ya da derinlik yetersizliği kesinleşmedi.
+
+**Deney:** Ahraz — Küçük Beynin Derinliği / Smoke 01
+
+## Sandwich ters sorgularda ve döngü müdahalesinde zayıf sinyal verdi
+
+İleri sorgular ters sorgulardan daha başarılı; döngü sayısına göre sonuç monoton değil.
+
+**Kanıt:** İleri 17/288, ters 2/288. k=0..4: 14,12,15,12,19/576; paralel 14/576.
+
+**Sınırlama:** Müdahaleler eğitim dağılımını değiştirir; düşük taban ve üç seed; mekanik neden henüz izole değil.
+
+**Deney:** Ahraz — Küçük Beynin Derinliği / Smoke 01
+
+## Saf sembolik eğitimde karşıolgusal bağlama düşük kaldı
+
+Doğal dil ve alt-kelime parçalanması olmadan da bağlama zorluğu gözlendi.
+
+**Kanıt:** Değişken Transformer ileri 40/384, ters 5/384; değişken Sandwich ileri 25/384, ters 4/384. Sabit Transformer ileri 67/96, ters 53/96.
+
+**Sınırlama:** Bilinen semboller, görülmemiş kenarlar; 4096 adım, üç seed. Doğal dil girişiminin ayrıca var olması dışlanmaz.
+
+**Deney:** Ahraz — Anlamın Atomu / Smoke 01
+
+## Sabit örnek eğitiminde son adımlara dek ilerleme görüldü
+
+En başarılı sabit Transformer tohumu eğitim sonunda daha yüksek başarıya ulaştı; yakınsama doğrulanmadı.
+
+**Kanıt:** Seed 42, 2048 adım ileri 11/32, ters 4/32; 4096 adım ileri 29/32, ters 22/32.
+
+**Sınırlama:** Tek tohumun eğitim eğrisi; daha uzun eğitim veya sabit LR başarısı henüz ölçülmedi. Grokking kanıtı değildir.
+
+**Deney:** Ahraz — Anlamın Atomu / Smoke 01
 
 
 <!-- orman:index:end -->
