@@ -10,12 +10,15 @@ Deney kodları, raporlar ve doğrulanmış dosya kopyaları. Başarısız deneyl
 
 ## Deney dizini
 
+- [orman ahraz anlamin atomu smoke private 01](#exp-a296bdf10126b307290bd8f4)
+- [orman ahraz anlamin atomu smoke private 02](#exp-2700a82dbbda605bf76da8c5)
 - [orman ahraz anlamin neresinde smoke private 01](#exp-fde3f3896485df185ff49e93)
 - [Ahraz — Sayıyı Gören](#exp-1d095427e46fad62daef5a69)
 - [Ahraz — Canlı Söz](#exp-49371c910624749f81e1dea6)
 - [orman ahraz ezberden anlamaya smoke private 01](#exp-a68f6bd3e856831f30317e77)
 - [orman ahraz icine bakmak smoke private 01](#exp-12070fb07fa5c4b940f6fc56)
 - [Ahraz — İlk Söz \(Smoke\)](#exp-c6675ed303504656c7803af0)
+- [orman ahraz kucuk beynin derinligi smoke private 01](#exp-c4721db220501b08965e502f)
 - [orman ahraz ogrenmenin dengesi private 01](#exp-3b07e207891f9eaff2967d9e)
 - [orman ahraz ogrenmenin temeli smoke private 01](#exp-6cce26d2f5afeec8211cb5be)
 - [orman ahraz tekrar ve anlama private 01](#exp-15519328dfef4972c6515801)
@@ -307,6 +310,20 @@ Deney kodları, raporlar ve doğrulanmış dosya kopyaları. Başarısız deneyl
 - [Orman — Yüz Geceye Köprü R3](#exp-c95f7664eb324c0ccbfc1da1)
 - [Orman — Yüz Geceye Köprü \(Smoke\)](#exp-4cbd3e5856454beb10768ef7)
 
+<a name="exp-a296bdf10126b307290bd8f4"></a>
+## orman ahraz anlamin atomu smoke private 01
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-anlamin-atomu-smoke-private-01 — sayısal rapor | Sayısal rapor | 234135 | [Manifest](../../research/experiments/orman-ahraz-anlamin-atomu-smoke-private-01/report_summarys/c317a9a46f6a001ea5eaa411983fb8651a28833078f882a6ff72880010647c29/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-anlamin-atomu-smoke-private-01/report_summarys/c317a9a46f6a001ea5eaa411983fb8651a28833078f882a6ff72880010647c29/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-anlamin-atomu-smoke-private-01/report_summarys/c317a9a46f6a001ea5eaa411983fb8651a28833078f882a6ff72880010647c29/part-0001.gz) |
+
+<a name="exp-2700a82dbbda605bf76da8c5"></a>
+## orman ahraz anlamin atomu smoke private 02
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-anlamin-atomu-smoke-private-02 — sayısal rapor | Sayısal rapor | 340389 | [Manifest](../../research/experiments/orman-ahraz-anlamin-atomu-smoke-private-02/report_summarys/757da62929155aa29175fcf293d3ea4cc5b84c9699d3478130d1cddbe2f506db/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-anlamin-atomu-smoke-private-02/report_summarys/757da62929155aa29175fcf293d3ea4cc5b84c9699d3478130d1cddbe2f506db/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-anlamin-atomu-smoke-private-02/report_summarys/757da62929155aa29175fcf293d3ea4cc5b84c9699d3478130d1cddbe2f506db/part-0001.gz) |
+
 <a name="exp-fde3f3896485df185ff49e93"></a>
 ## orman ahraz anlamin neresinde smoke private 01
 
@@ -351,6 +368,13 @@ Deney kodları, raporlar ve doğrulanmış dosya kopyaları. Başarısız deneyl
 | --- | --- | ---: | --- |
 | Ahraz — İlk Söz \(Smoke\) | Lab paketi | 21428 | [Manifest](../../research/experiments/orman-ahraz-ilk-soz-smoke/packages/28156ed5bad0539801497d84174e372d273b3cd1a0bcf58b6a1887ac2e1913e1/manifest.json) · [Parça 1](../../research/experiments/orman-ahraz-ilk-soz-smoke/packages/28156ed5bad0539801497d84174e372d273b3cd1a0bcf58b6a1887ac2e1913e1/part-0001.zip) |
 | orman-ahraz-ilk-soz-smoke.json | Ham JSON | 87534 | [Manifest](../../research/experiments/orman-ahraz-ilk-soz-smoke/reports/82d6a3cbe8f2a218b674d26a187f8abb61700a6d6c88e266a3d8b1d36edc0143/manifest.json) · [Parça 1](../../research/experiments/orman-ahraz-ilk-soz-smoke/reports/82d6a3cbe8f2a218b674d26a187f8abb61700a6d6c88e266a3d8b1d36edc0143/part-0001.gz) |
+
+<a name="exp-c4721db220501b08965e502f"></a>
+## orman ahraz kucuk beynin derinligi smoke private 01
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-kucuk-beynin-derinligi-smoke-private-01 — sayısal rapor | Sayısal rapor | 578773 | [Manifest](../../research/experiments/orman-ahraz-kucuk-beynin-derinligi-smoke-private-01/report_summarys/48cbd18e367c6b7697b93ce8bf53b73773494f5bdd4e21f5db926524cd9ebfda/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-kucuk-beynin-derinligi-smoke-private-01/report_summarys/48cbd18e367c6b7697b93ce8bf53b73773494f5bdd4e21f5db926524cd9ebfda/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-kucuk-beynin-derinligi-smoke-private-01/report_summarys/48cbd18e367c6b7697b93ce8bf53b73773494f5bdd4e21f5db926524cd9ebfda/part-0001.gz) |
 
 <a name="exp-3b07e207891f9eaff2967d9e"></a>
 ## orman ahraz ogrenmenin dengesi private 01
