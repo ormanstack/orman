@@ -26,6 +26,8 @@ Temel öğrenme ve aktarım → bağımsız yapı ve anlam keşfi → öğrenmey
 
 ## Açık araştırma arşivi
 
+[Deney dizini](research/experiments/README.md) · [Bulgu dizini](research/discoveries/README.md)
+
 - [Lab paketleri ve deney raporları](research/experiments/) — kaynak kodları, yapılandırmalar ve sonuçlar.
 - [Discoveries](research/discoveries/) — kanıtlar, sınırlamalar ve rapor kayıtları.
 - [Arşiv biçimi ve geri yükleme](research/FORMAT.md) — manifest, parça sırası, sıkıştırma ve SHA-256 doğrulaması.
@@ -41,9 +43,9 @@ Collect, Pool, Brain, kişisel veriler, erişim anahtarları ve özel çalışma
 | Benzersiz Lab paket arşivi | 281 |
 | Benzersiz ham JSON rapor arşivi | 290 |
 | Benzersiz rapor ZIP arşivi | 115 |
-| Son Discoveries kaydındaki ölçülmüş bulgu | 691 |
+| Son Discoveries kaydındaki ölçülmüş bulgu | 695 |
 
-[Son yayınlanan Discoveries kaydı](research/discoveries/d20167ea55cfa061a1f60dd8cca26161ac944d366e960d14d2a34b32bbbf137d/discoveries.json)
+[Son yayınlanan Discoveries kaydı](research/discoveries/d040c257b25751e0742909736b12651d093f35e115e976b1fa62a46e6cb753c6/discoveries.json)
 
 Bu sayılar son offload sırasında doğrulanmış arşiv indeksinden hesaplanır. JSON ve ZIP aynı deneyin iki ayrı biçimi olabilir; tablo deney veya başarı sayısı değildir. Yereldeki aktif ve yayınlanmamış deneyler dahil edilmez. Ölçülmüş bulgular olumlu veya olumsuz sonuç içerebilir; hepsi başarılı hipotez değildir.
 
