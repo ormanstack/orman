@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-dogru-kelimeyi-bulmak-smoke-01",
+  "label": "Orman · Doğru Kelimeyi Bulmak — Smoke 01",
+  "report": "orman-dogru-kelimeyi-bulmak-smoke-01.json",
+  "steps": 600,
+  "total": 16
+}

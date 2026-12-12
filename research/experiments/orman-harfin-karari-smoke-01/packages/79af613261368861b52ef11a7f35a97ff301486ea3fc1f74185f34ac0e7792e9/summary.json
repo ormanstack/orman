@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-harfin-karari-smoke-01",
+  "label": "Orman · Harfin Kararı — Smoke 01",
+  "report": "orman-harfin-karari-smoke-01.json",
+  "steps": 1,
+  "total": 13
+}

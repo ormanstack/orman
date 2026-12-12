@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Doğru Kelimeyi Bulmak — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-dogru-kelimeyi-bulmak-smoke-01/packages/7568ac5dc80c610b75826db9ba11479c150590e3f44b264071437bcf9eb1a60f/part-0001.zip",
+      "sha256": "7568ac5dc80c610b75826db9ba11479c150590e3f44b264071437bcf9eb1a60f",
+      "size": 1122739
+    }
+  ],
+  "schema": 1,
+  "sha256": "7568ac5dc80c610b75826db9ba11479c150590e3f44b264071437bcf9eb1a60f",
+  "size": 1122739
+}

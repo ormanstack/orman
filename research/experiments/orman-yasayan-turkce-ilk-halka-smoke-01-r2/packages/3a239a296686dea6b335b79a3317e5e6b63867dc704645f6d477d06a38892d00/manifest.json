@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Yaşayan Türkçe — İlk Halka Smoke 01 · Onarım r2",
+  "parts": [
+    {
+      "path": "research/experiments/orman-yasayan-turkce-ilk-halka-smoke-01-r2/packages/3a239a296686dea6b335b79a3317e5e6b63867dc704645f6d477d06a38892d00/part-0001.zip",
+      "sha256": "3a239a296686dea6b335b79a3317e5e6b63867dc704645f6d477d06a38892d00",
+      "size": 1139602
+    }
+  ],
+  "schema": 1,
+  "sha256": "3a239a296686dea6b335b79a3317e5e6b63867dc704645f6d477d06a38892d00",
+  "size": 1139602
+}

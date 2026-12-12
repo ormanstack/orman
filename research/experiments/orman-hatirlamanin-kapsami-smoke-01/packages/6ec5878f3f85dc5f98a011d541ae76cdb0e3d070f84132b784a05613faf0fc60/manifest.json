@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Hatırlamanın Kapsamı — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-hatirlamanin-kapsami-smoke-01/packages/6ec5878f3f85dc5f98a011d541ae76cdb0e3d070f84132b784a05613faf0fc60/part-0001.zip",
+      "sha256": "6ec5878f3f85dc5f98a011d541ae76cdb0e3d070f84132b784a05613faf0fc60",
+      "size": 1141741
+    }
+  ],
+  "schema": 1,
+  "sha256": "6ec5878f3f85dc5f98a011d541ae76cdb0e3d070f84132b784a05613faf0fc60",
+  "size": 1141741
+}

@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-iki-hizli-zihin-smoke-01",
+  "label": "Orman · İki Hızlı Zihin — Smoke 01",
+  "report": "orman-iki-hizli-zihin-smoke-01.json",
+  "steps": 200,
+  "total": 6
+}

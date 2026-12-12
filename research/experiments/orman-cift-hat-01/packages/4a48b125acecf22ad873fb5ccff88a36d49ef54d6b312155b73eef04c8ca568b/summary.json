@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-cift-hat-01",
+  "label": "Orman · Çift Hat — Dil ve Bilgi",
+  "report": "orman-cift-hat-01.json",
+  "steps": 4500,
+  "total": 58
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · İki Hızlı Zihin — Bağımsız Araştırmalar",
+  "parts": [
+    {
+      "path": "research/experiments/orman-iki-hizli-zihin-01/packages/6dd09fd186bd4dee7f9b19bbc2926452295effa9ea76d9f2dbf52818d79a7b0d/part-0001.zip",
+      "sha256": "6dd09fd186bd4dee7f9b19bbc2926452295effa9ea76d9f2dbf52818d79a7b0d",
+      "size": 1015864
+    }
+  ],
+  "schema": 1,
+  "sha256": "6dd09fd186bd4dee7f9b19bbc2926452295effa9ea76d9f2dbf52818d79a7b0d",
+  "size": 1015864
+}

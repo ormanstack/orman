@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-iki-hizli-zihin-01",
+  "label": "Orman · İki Hızlı Zihin — Bağımsız Araştırmalar",
+  "report": "orman-iki-hizli-zihin-01.json",
+  "steps": 6000,
+  "total": 150
+}

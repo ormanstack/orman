@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · İki Hızlı Zihin — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-iki-hizli-zihin-smoke-01/packages/4848801abd4c859985e4c9d3971b3adefbbb3be2060f7e8c2478c74a049fc4ae/part-0001.zip",
+      "sha256": "4848801abd4c859985e4c9d3971b3adefbbb3be2060f7e8c2478c74a049fc4ae",
+      "size": 6767
+    }
+  ],
+  "schema": 1,
+  "sha256": "4848801abd4c859985e4c9d3971b3adefbbb3be2060f7e8c2478c74a049fc4ae",
+  "size": 6767
+}

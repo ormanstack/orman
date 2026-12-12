@@ -1,0 +1,35 @@
+[
+  {
+    "id": "bridge-morph-generation-gap-v1",
+    "status": "measured",
+    "title": "Yeni köklerde tanıma ve üretim ayrışıyor",
+    "experiment": "Bilginin Köprüsü 01",
+    "summary": "Kısa BPE tanıdık köklerin yeni çekimlerinde 183/216; yeni köklerde tüm kolların serbest üretimi sıfır.",
+    "evidence": "Üç döngülü karakter kolu yeni köklerde %69,8 seçim doğruluğuna ulaştı.",
+    "limitation": "Kontrollü düzenli biçimler, üç seed; doğal Türkçe veya yeni köklerin tümüne genellenemez.",
+    "source": "orman-bilginin-koprusu-01.json.zip",
+    "sha256": "904f0214147bcb497f08e487b059a792c73d896be955013940d2ad01324ec613"
+  },
+  {
+    "id": "bridge-varied-teaching-v1",
+    "status": "measured",
+    "title": "Aynı olguyu farklı ifadelerle öğretme",
+    "experiment": "Bilginin Köprüsü 01",
+    "summary": "Renk olgularında farklı ifadelerle öğretim tekrardan üstün.",
+    "evidence": "542/864 karşısında 433/864 top1; üç seed aynı yönde.",
+    "limitation": "Tek renk ilişkisi ve farklı soru kalıpları; on iki ayrı beceriye aktarım değil.",
+    "source": "orman-bilginin-koprusu-01.json.zip",
+    "sha256": "904f0214147bcb497f08e487b059a792c73d896be955013940d2ad01324ec613"
+  },
+  {
+    "id": "two-minds-smoke-technical-v1",
+    "status": "note",
+    "title": "Meta-türev ve maske altyapısı Mac üzerinde doğrulandı",
+    "experiment": "İki Hızlı Zihin Smoke 01",
+    "summary": "6/6 teknik kontrol tamamlandı; full türev 0,28, FO 0,40; 2000 geçici güncellemede ağırlıklar bit düzeyinde aynı.",
+    "evidence": "Rapor complete, all_technical_pass=true; alpha grad norm 0,44857; 10 ve 200. bölümlerde aktif bellek 255152 bayt.",
+    "limitation": "Eğitimsiz küçük model; öğrenme ve doğal üretim başarısı kanıtı değil.",
+    "source": "orman-iki-hizli-zihin-smoke-01.json.zip",
+    "sha256": "71d25a5a7ff34284e065dd33f23e672478013fed24681acc6ea6611f35ef2188"
+  }
+]

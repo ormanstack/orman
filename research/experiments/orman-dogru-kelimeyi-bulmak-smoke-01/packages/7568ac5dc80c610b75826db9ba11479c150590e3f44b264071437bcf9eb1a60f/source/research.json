@@ -1,0 +1,1 @@
+{"title": "Doğru Kelimeyi Bulmak", "question": "Başlangıç harfi kapsamı ve yardımcı adresleme kaybı yeni kök genellemesini ayrı ayrı iyileştiriyor mu?", "experiment": "3 kanonik RoPE parent × 4 kol × 600 adım; yakın, genişletilmiş ve eğitimde kök başlangıcı olarak görülmemiş harfler.", "next": "Serbest üretim ve ilk işaretçi doğruluğunu ayrı ölç; terfi yok."}

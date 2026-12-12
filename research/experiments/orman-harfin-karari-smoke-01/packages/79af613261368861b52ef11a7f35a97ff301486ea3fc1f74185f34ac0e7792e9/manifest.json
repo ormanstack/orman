@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Harfin Kararı — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-harfin-karari-smoke-01/packages/79af613261368861b52ef11a7f35a97ff301486ea3fc1f74185f34ac0e7792e9/part-0001.zip",
+      "sha256": "79af613261368861b52ef11a7f35a97ff301486ea3fc1f74185f34ac0e7792e9",
+      "size": 4373714
+    }
+  ],
+  "schema": 1,
+  "sha256": "79af613261368861b52ef11a7f35a97ff301486ea3fc1f74185f34ac0e7792e9",
+  "size": 4373714
+}

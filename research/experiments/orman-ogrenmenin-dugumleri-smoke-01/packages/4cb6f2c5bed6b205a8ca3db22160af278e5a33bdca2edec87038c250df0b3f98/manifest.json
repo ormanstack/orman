@@ -1,0 +1,21 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Öğrenmenin Düğümleri — Tanı",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-dugumleri-smoke-01/packages/4cb6f2c5bed6b205a8ca3db22160af278e5a33bdca2edec87038c250df0b3f98/part-0001.bin",
+      "sha256": "5ec68c171afaca487630af296249a17e6514356dd1539ddcfee795cb3aea9f48",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-ogrenmenin-dugumleri-smoke-01/packages/4cb6f2c5bed6b205a8ca3db22160af278e5a33bdca2edec87038c250df0b3f98/part-0002.bin",
+      "sha256": "402dd857d8df58c64585587af83141c806189b09fae9a779e7624df038cfbe5d",
+      "size": 4017223
+    }
+  ],
+  "schema": 1,
+  "sha256": "4cb6f2c5bed6b205a8ca3db22160af278e5a33bdca2edec87038c250df0b3f98",
+  "size": 12405831
+}

@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Köküne Dönmek — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kokune-donmek-smoke-01/packages/5132b23a00b972ee68bc7654299a87ced8c643efc54327212a6fca4b1d8ec50b/part-0001.zip",
+      "sha256": "5132b23a00b972ee68bc7654299a87ced8c643efc54327212a6fca4b1d8ec50b",
+      "size": 2208608
+    }
+  ],
+  "schema": 1,
+  "sha256": "5132b23a00b972ee68bc7654299a87ced8c643efc54327212a6fca4b1d8ec50b",
+  "size": 2208608
+}

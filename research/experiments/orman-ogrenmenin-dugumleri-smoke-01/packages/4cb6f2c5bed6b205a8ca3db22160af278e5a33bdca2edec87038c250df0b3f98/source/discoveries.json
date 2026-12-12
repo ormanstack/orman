@@ -1,0 +1,57 @@
+[
+  {
+    "id": "two-minds-char-ar-novel-root-v1",
+    "status": "measured",
+    "title": "Yeni kökte ilk doğru üretimler ve kopyalama açığı",
+    "experiment": "İki Hızlı Zihin 01",
+    "summary": "Karakter AR, önceki yeni kök sınavında 10/48 doğru üretti.",
+    "evidence": "Retrospektif metin kontrolü: 16/48 kök gövdesi öneki, 32/48 beklenen ek soneki. Ölçütler örtüşebilir.",
+    "limitation": "Basit string ölçütleri, nedensel mekanizma kanıtı değil; önceki sınav artık açık.",
+    "source": "orman-iki-hizli-zihin-01.json.zip",
+    "sha256": "8c7d06d73983032de47ba873c0452674bbd1ded25d3da1ca78f0fd778de143f2"
+  },
+  {
+    "id": "two-minds-fo-meta-signal-v1",
+    "status": "measured",
+    "title": "Öğrenilebilir hızlar vektör görevlerinde küçük olumlu sinyal",
+    "experiment": "İki Hızlı Zihin 01",
+    "summary": "Meta-SGD 1 adım %55,30; AdamW 10 adım %54,61.",
+    "evidence": "Önceki raporun üç seed, farklı shot ve gate/radial görev aileleri üzerinden toplulaştırılmış sonucu.",
+    "limitation": "İkili vektör sınıflandırma, %50 şans düzeyi; gerçek Türkçe öğrenme kanıtı değil.",
+    "source": "orman-iki-hizli-zihin-01.json.zip",
+    "sha256": "8c7d06d73983032de47ba873c0452674bbd1ded25d3da1ca78f0fd778de143f2"
+  },
+  {
+    "id": "two-minds-blk-failure-v1",
+    "status": "measured",
+    "title": "Anywhere-BLK mevcut uygulamada üstünlük göstermedi",
+    "experiment": "İki Hızlı Zihin 01",
+    "summary": "0/156 karşısında karakter AR 58/156.",
+    "evidence": "Önceki raporda bağımsız fonksiyonel sınav.",
+    "limitation": "Tek uygulama, hizalama çökmesi neden olarak doğrulanmadı; farklı hizalama veya düzenleyici ile tekrar sınanabilir.",
+    "source": "orman-iki-hizli-zihin-01.json.zip",
+    "sha256": "8c7d06d73983032de47ba873c0452674bbd1ded25d3da1ca78f0fd778de143f2"
+  },
+  {
+    "id": "learning-road-zero-language-v1",
+    "status": "measured",
+    "title": "Dil üretiminde çapraz genelleme başarısız",
+    "experiment": "Öğrenmenin Yolu 01",
+    "summary": "18 dil ve 21 sıra kolu bağımsız 102 soruluk dil finalinde 0 doğru verdi.",
+    "evidence": "39 kolun çapasız greedy exact-match sonuçları 0/102; eski final artık açık.",
+    "limitation": "Kök, soru kalıbı ve bazı görevlerde fiil beraber değişti; neden ayrıştırılmadı.",
+    "source": "orman-ogrenmenin-yolu-01-devam.json.zip",
+    "sha256": "20f64df4cd29e9e8bde4ad4a6af80386182d33d530525c63f0c2d62e039c40de"
+  },
+  {
+    "id": "learning-road-meta-acquisition-v1",
+    "status": "measured",
+    "title": "Öğrenilmiş tensör hızları renk edinimini iyileştirdi",
+    "experiment": "Öğrenmenin Yolu 01",
+    "summary": "Language-first 120/144 serbest üretim; aynı ağırlıklarda sabit SGD 58/144.",
+    "evidence": "Üç seed, tekrar ve çeşitli destek; düzeltme seçimi 141/144, ghost 1/144; ilgisiz seçim 36/144 → 10/144.",
+    "limitation": "Renk görevi; hızlar tensör başına skaler; unutma nedeni ve diğer bilgi türlerine aktarım doğrulanmadı.",
+    "source": "orman-ogrenmenin-yolu-01-devam.json.zip",
+    "sha256": "20f64df4cd29e9e8bde4ad4a6af80386182d33d530525c63f0c2d62e039c40de"
+  }
+]

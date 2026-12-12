@@ -1,0 +1,1 @@
+{"title": "Çift Hat — Dil ve Bilgi", "question": "Konum bağımsız kopyalama ve seçici olgu öğrenimi ayrı ayrı öğrenilebilir mi?", "experiment": "3 seed; 6 dil mimarisi × kanonik/çeşitli eğitim, 5 hızlı bağlama kolu × 3 seed, doğrulama geçitleri, koşullu 2 birleşim kolu, bağımsız final.", "next": "Ölçüm ve danışman denetimi; otomatik terfi yok."}

@@ -1,0 +1,2 @@
+# Köküne Dönmek — Smoke 01
+Yeni eğitim yok. Eklerin Görevi geliştirme sınavının base alt kümesi; 432 soru/model, altı gerçek checkpoint, iki koşul. Tam adres müdahalesi başlangıç dağılımını one-hot yapar ve sink etkisini kaldırır; sözlük dalı açık kalır. Bu nedenle saf kopyalayıcı testi değildir. Hedef rol etiketleri sadece tanı için kullanılır. Brain erişimi, terfi, ağ bağlantısı yok. MLX/Metal gerektirir. Import → Start.

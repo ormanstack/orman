@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Çift Hat — Dil ve Bilgi",
+  "parts": [
+    {
+      "path": "research/experiments/orman-cift-hat-01/packages/4a48b125acecf22ad873fb5ccff88a36d49ef54d6b312155b73eef04c8ca568b/part-0001.zip",
+      "sha256": "4a48b125acecf22ad873fb5ccff88a36d49ef54d6b312155b73eef04c8ca568b",
+      "size": 1120058
+    }
+  ],
+  "schema": 1,
+  "sha256": "4a48b125acecf22ad873fb5ccff88a36d49ef54d6b312155b73eef04c8ca568b",
+  "size": 1120058
+}
