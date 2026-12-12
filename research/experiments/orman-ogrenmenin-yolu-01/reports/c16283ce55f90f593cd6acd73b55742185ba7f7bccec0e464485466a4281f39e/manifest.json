@@ -1,0 +1,21 @@
+{
+  "encoding": "zip-member",
+  "filename": "orman-ogrenmenin-yolu-01.json",
+  "kind": "report",
+  "name": "orman-ogrenmenin-yolu-01.json",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ogrenmenin-yolu-01/report_zips/01e246afdd2c1273d40e0a58158e8b7d704fbf531be98f2dbee17f9adb32a9b2/part-0001.bin",
+      "sha256": "3e26c2cf66c2cef179ce30215702e3850cef59e16846895b69a6dddef206052e",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-ogrenmenin-yolu-01/report_zips/01e246afdd2c1273d40e0a58158e8b7d704fbf531be98f2dbee17f9adb32a9b2/part-0002.bin",
+      "sha256": "7c914031cac9f068d0023c3f183ee0da8b3b7f1578c4ac8038e91c83083cc100",
+      "size": 3383612
+    }
+  ],
+  "schema": 1,
+  "sha256": "c16283ce55f90f593cd6acd73b55742185ba7f7bccec0e464485466a4281f39e",
+  "size": 15826143
+}

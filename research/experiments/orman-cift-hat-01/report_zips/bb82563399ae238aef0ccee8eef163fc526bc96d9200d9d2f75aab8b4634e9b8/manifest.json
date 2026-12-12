@@ -1,0 +1,31 @@
+{
+  "encoding": "identity",
+  "filename": "orman-cift-hat-01.json.zip",
+  "kind": "report_zip",
+  "name": "orman-cift-hat-01.json.zip",
+  "parts": [
+    {
+      "path": "research/experiments/orman-cift-hat-01/report_zips/bb82563399ae238aef0ccee8eef163fc526bc96d9200d9d2f75aab8b4634e9b8/part-0001.bin",
+      "sha256": "74bd3df8f6e6a1e288615a334f934dd66452294ad9587a945de8f6c633fce736",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-cift-hat-01/report_zips/bb82563399ae238aef0ccee8eef163fc526bc96d9200d9d2f75aab8b4634e9b8/part-0002.bin",
+      "sha256": "8a71235038d96ecef4c688478b7766dcb205c67d8f134de2163408595d653369",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-cift-hat-01/report_zips/bb82563399ae238aef0ccee8eef163fc526bc96d9200d9d2f75aab8b4634e9b8/part-0003.bin",
+      "sha256": "54b9d0847319c7c84d8673b79876fe4f619b863bc49e0155141c7a3f2d4a2642",
+      "size": 8388608
+    },
+    {
+      "path": "research/experiments/orman-cift-hat-01/report_zips/bb82563399ae238aef0ccee8eef163fc526bc96d9200d9d2f75aab8b4634e9b8/part-0004.bin",
+      "sha256": "9b0eb2168e70a1947c6471d185dcfbe00aed54032f49561dffc3f2306a5dc72a",
+      "size": 6345795
+    }
+  ],
+  "schema": 1,
+  "sha256": "bb82563399ae238aef0ccee8eef163fc526bc96d9200d9d2f75aab8b4634e9b8",
+  "size": 31511619
+}
