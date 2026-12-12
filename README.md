@@ -11,15 +11,15 @@ Orman, yapay zekânın bağımsız öğrenme, kavram keşfetme, genelleme, anlam
 | --- | ---: |
 | Deney arşivi grubu | 296 |
 | Rapor içeren deney grubu | 295 |
-| Arşivlenen orijinal dosya boyutu (MiB) | 7084.81 |
+| Arşivlenen orijinal dosya boyutu (MiB) | 7085.78 |
 | Benzersiz Lab paket arşivi | 281 |
 | Benzersiz ham JSON rapor arşivi | 290 |
 | Benzersiz rapor ZIP arşivi | 115 |
 | Temiz sayısal rapor | 8 |
-| Son Discoveries kaydındaki ölçülmüş bulgu | 699 |
+| Son Discoveries kaydındaki ölçülmüş bulgu | 705 |
 | Ayrı arşivlenen benzersiz model | 0 |
 
-[Son yayınlanan Discoveries kaydı](research/discoveries/154cb86d928b0af175a67437e54b025d1d81551e247c1e939d468dcadae3f128/discoveries.json)
+[Son yayınlanan Discoveries kaydı](research/discoveries/d5f922ce13a073ce1a2f32e3040da125f269ce8941b3adae2d22761c94e2b892/discoveries.json)
 
 Yalnızca doğrulanmış yayınlar; canlı Lab durumu değildir.
 
