@@ -705,15 +705,25 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Kısa ortak eğitimde ilişkisel genelleme oluşmadı** — Üç öğrenci de yeni soru biçimlerini henüz çözemedi.
 - **Simetrik marj eğitim başarısını artırdı** — Doğru ve yanlış cevabı karşılaştırmak çalışılan sorulara yardımcı oldu.
 - **Uzun doğal eğitimde geliştirme BPC zirvesi erken geldi** — Aynı Türkçe derslerini çok uzun süre tekrar etmek yeni metinlerde daha iyi sonuç vermedi.
+- **Kolay örnek desteğinin etkisi mimariye ve seed’e bağlı** — Kolay örneklerle başlamak bir öğrenme biçimine yardım etti; her modele aynı faydayı sağlamadı.
+- **GDN doğal dilde en düşük geliştirme BPC değerini korudu** — Bazı modeller Türkçeyi daha iyi tahmin ediyor ama yeni ilişkileri henüz yeterince çözemiyor.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
 ## Deneyler
 
+- [orman ahraz anlamin neresinde smoke private 01](../experiments/README.md#exp-fde3f3896485df185ff49e93)
 - [Ahraz — Sayıyı Gören](../experiments/README.md#exp-1d095427e46fad62daef5a69)
 - [Ahraz — Canlı Söz](../experiments/README.md#exp-49371c910624749f81e1dea6)
+- [orman ahraz ezberden anlamaya smoke private 01](../experiments/README.md#exp-a68f6bd3e856831f30317e77)
+- [orman ahraz icine bakmak smoke private 01](../experiments/README.md#exp-12070fb07fa5c4b940f6fc56)
 - [Ahraz — İlk Söz \(Smoke\)](../experiments/README.md#exp-c6675ed303504656c7803af0)
+- [orman ahraz ogrenmenin dengesi private 01](../experiments/README.md#exp-3b07e207891f9eaff2967d9e)
+- [orman ahraz ogrenmenin temeli smoke private 01](../experiments/README.md#exp-6cce26d2f5afeec8211cb5be)
+- [orman ahraz tekrar ve anlama private 01](../experiments/README.md#exp-15519328dfef4972c6515801)
+- [orman ahraz tekrar ve anlama private 02](../experiments/README.md#exp-2ca3c2b025846261f93e1434)
 - [Orman — Ahraz: İlk Transformer](../experiments/README.md#exp-c3bd62f719557142c4446980)
+- [orman ahraz yeni bir baslangic smoke private 01](../experiments/README.md#exp-265f8e3d38e991ec089200d7)
 - [Anahtarların Dansı II — İkinci Şans / Ana](../experiments/README.md#exp-3c74ca7ec62cd89b86ade018)
 - [Anahtarların Dansı II — İkinci Şans / Smoke](../experiments/README.md#exp-6b35e3b6b32b9386af3a5a55)
 - [Anahtarların Dansı — Sembol Köprüsü / Ana](../experiments/README.md#exp-f618374de83f83d3265b33b0)
