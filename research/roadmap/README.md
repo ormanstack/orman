@@ -15,6 +15,6 @@ Bu sayfa araştırma sorularını tanımlar; tamamlanma oranı veya kesin sonuç
 [Ölçülmüş bulgular](../discoveries/README.md) · [Deneyler](../experiments/README.md)
 
 ## Yayın kapsamı
-Mevcut arşivleme kuralları araştırma paketlerini, raporları ve uygun Discoveries kayıtlarını kapsar. Brain/dataset, Personal, ham çalışma logları, bağlantı anahtarları ve ayrı model kayıtları bu sürümde yeni yayın türleri olarak açılmamıştır.
+Mevcut arşivleme kuralları araştırma paketlerini, raporları ve uygun Discoveries kayıtlarını kapsar. Ayrı model paketleri yalnızca yayın izni doğrulanmışsa listelenir. Brain/dataset, Personal, ham çalışma logları ve bağlantı anahtarları bu akışta yayınlanmaz.
 
 <!-- orman:index:end -->
