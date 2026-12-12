@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-ezberden-anlamaya-smoke-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-ezberden-anlamaya-smoke-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-ezberden-anlamaya-smoke-private-01/report_summarys/44ecc0e38fc2355d2809d169a63341e0f8257a8c9e45fcb2c3a08f65de1e7d9f/part-0001.gz",
+      "sha256": "b97da57c257690766f673d0769dfe7ffadf7042a4a10187988fe23881f10e39d",
+      "size": 6458
+    }
+  ],
+  "schema": 1,
+  "sha256": "44ecc0e38fc2355d2809d169a63341e0f8257a8c9e45fcb2c3a08f65de1e7d9f",
+  "size": 150434
+}
