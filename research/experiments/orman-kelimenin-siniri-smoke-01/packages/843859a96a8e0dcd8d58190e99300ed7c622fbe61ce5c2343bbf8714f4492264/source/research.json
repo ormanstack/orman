@@ -1,0 +1,1 @@
+{"title": "Kelimenin Sınırı", "question": "Başlangıç harfine bağımlılığı, adres anahtarını maskeleyerek veya kelime sınırı adaylarıyla azaltabilir miyiz?", "experiment": "3 wide_ce parent × 4 kol × 400 adım; maskeli anahtar, sınır adayları, birleşik, kontrol.", "next": "Eğitimde başlangıç olarak görülmeyen harfleri ve normal becerileri ayrı ölç."}

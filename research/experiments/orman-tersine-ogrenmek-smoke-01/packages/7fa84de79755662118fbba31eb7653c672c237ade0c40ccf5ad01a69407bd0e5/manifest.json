@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Tersine Öğrenmek — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-tersine-ogrenmek-smoke-01/packages/7fa84de79755662118fbba31eb7653c672c237ade0c40ccf5ad01a69407bd0e5/part-0001.zip",
+      "sha256": "7fa84de79755662118fbba31eb7653c672c237ade0c40ccf5ad01a69407bd0e5",
+      "size": 1130246
+    }
+  ],
+  "schema": 1,
+  "sha256": "7fa84de79755662118fbba31eb7653c672c237ade0c40ccf5ad01a69407bd0e5",
+  "size": 1130246
+}

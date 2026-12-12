@@ -1,0 +1,1 @@
+{"title": "Cümledeki Görev", "question": "Aynı kelimelerin rolleri veya sıraları değiştiğinde model doğru kişiyi izliyor mu?", "experiment": "12 gerçek checkpoint, eşlenmiş rol ve sıra müdahaleleri, sıfır eğitim.", "next": "Sınır ve maskelemenin etkisini rol değişimi ve ön ifade altında ayrıştır."}

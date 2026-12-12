@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-kelimenin-siniri-smoke-01",
+  "label": "Orman · Kelimenin Sınırı — Smoke 01",
+  "report": "orman-kelimenin-siniri-smoke-01.json",
+  "steps": 400,
+  "total": 16
+}

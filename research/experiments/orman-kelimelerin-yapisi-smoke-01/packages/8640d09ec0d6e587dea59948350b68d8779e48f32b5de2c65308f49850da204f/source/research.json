@@ -1,0 +1,1 @@
+{"title": "Kelimelerin Yapısı", "question": "Aynı bütçede alt dizi örneklemesi yeni kökleri seçmeyi ve çekimlemeyi iyileştiriyor mu?", "experiment": "3 kanonik RoPE parent × 3 veri kolu × 600 güncelleme; yeni gelişim kökleri; konum denetimi.", "next": "Serbest uzak kök, önek ve yeni ifade skorlarını karşılaştır; terfi yok."}

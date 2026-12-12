@@ -1,0 +1,1 @@
+{"title": "Tersine Öğrenmek", "question": "İleri çekimden tersine kök üretimi kendiliğinden çıkıyor mu?", "experiment": "3 seed × 3 kol × 400 adım; ileri çekim, yalnız sözcükte ters çekim, cümlede ters çekim. 8 ortak örnek, 4 müdahale örneği.", "next": "Yeni köklerde serbest cevap, adres yardımı, ileri çekim ve eski rol becerilerini ayrı ölç."}

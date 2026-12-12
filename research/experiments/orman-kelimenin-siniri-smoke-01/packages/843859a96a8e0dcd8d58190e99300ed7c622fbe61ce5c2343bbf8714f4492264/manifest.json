@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Kelimenin Sınırı — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kelimenin-siniri-smoke-01/packages/843859a96a8e0dcd8d58190e99300ed7c622fbe61ce5c2343bbf8714f4492264/part-0001.zip",
+      "sha256": "843859a96a8e0dcd8d58190e99300ed7c622fbe61ce5c2343bbf8714f4492264",
+      "size": 1124013
+    }
+  ],
+  "schema": 1,
+  "sha256": "843859a96a8e0dcd8d58190e99300ed7c622fbe61ce5c2343bbf8714f4492264",
+  "size": 1124013
+}

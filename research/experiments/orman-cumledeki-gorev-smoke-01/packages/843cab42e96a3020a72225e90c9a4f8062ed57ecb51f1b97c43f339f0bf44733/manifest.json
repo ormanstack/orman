@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Cümledeki Görev — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-cumledeki-gorev-smoke-01/packages/843cab42e96a3020a72225e90c9a4f8062ed57ecb51f1b97c43f339f0bf44733/part-0001.zip",
+      "sha256": "843cab42e96a3020a72225e90c9a4f8062ed57ecb51f1b97c43f339f0bf44733",
+      "size": 4368746
+    }
+  ],
+  "schema": 1,
+  "sha256": "843cab42e96a3020a72225e90c9a4f8062ed57ecb51f1b97c43f339f0bf44733",
+  "size": 4368746
+}

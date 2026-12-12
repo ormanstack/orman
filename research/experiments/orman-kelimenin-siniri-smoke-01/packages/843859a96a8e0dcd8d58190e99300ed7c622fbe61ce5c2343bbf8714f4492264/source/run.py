@@ -1,0 +1,55 @@
+import argparse,collections,hashlib,json,os,random,time,traceback
+from pathlib import Path
+import numpy as np
+import data as d, relative as a, address_data as w, parent_run as pr
+from dual_run import evaluate, cells, audit_position
+from meta import adam,state,realize
+ID='orman-kelimenin-siniri-smoke-01';STEPS=400;BATCH=12;ARM='rope_gated';JOBS=[('preflight',None)]+[('baseline',s) for s in d.SEEDS]+[('train',[m,s]) for m in w.ARMS for s in d.SEEDS]
+
+def load(seed,x):
+ obj=json.loads(Path(__file__).with_name('parents.json').read_text());ck=obj['parents'][str(seed)];p=pr.unpack(ck,x);return p,ck['sha256']
+def score(p,x):
+ r=evaluate(p,w.exam(),x,ARM)
+ for i in range(0,len(r),24):
+  rr=r[i:i+24];q,_=d.encode([(v['q'],'') for v in rr]);y=np.full((len(rr),1),d.TOK.ahraz,np.int32);_,_,ptr,_=a.forward(p,x.array(q),x.array(y),x,ARM,trace=True);pv=np.asarray(ptr[:,0,:]);ids=pv.argmax(-1)
+  for j,v in enumerate(rr):v['anchor_pred']=int(ids[j]);v['anchor_correct']=None if v['anchor']<0 else bool(ids[j]==v['anchor'])
+ return {'records':r,'cells':cells(r)}
+def objective(p,q,y,idx,x,mode):
+ z,_,ptr,_=a.forward(p,q,y[:,:-1],x,ARM,trace=True);labels=y[:,1:];mask=labels!=0;ce=-x.take_along_axis(z,labels[:,:,None],axis=-1)[:,:,0];ce=(ce*mask).sum()/x.maximum(mask.sum(),1)
+ selected=x.take_along_axis(ptr[:,0,:],x.maximum(idx,0)[:,None],axis=-1)[:,0];active=idx>=0;aux=-(x.log(selected+1e-9)*active).sum()/x.maximum(active.sum(),1)
+ return ce
+def fit(mx,mode,seed,steps,progress):
+ a.ADDRESS_MODE=mode;p,sha=load(seed,mx);opt=state(p,mx);rng=random.Random(seed+23901);grad=mx.value_and_grad(lambda pp,q,y,idx:objective(pp,q,y,idx,mx,mode));hist=[];chars=0
+ for i in range(1,steps+1):
+  rows=w.train(rng,BATCH,mode);q,y=d.encode([(v[0],v[1]) for v in rows]);idx=mx.array(np.array([v[2] for v in rows],np.int32));chars+=int((q!=0).sum()+(y!=0).sum());l,g=grad(p,mx.array(q),mx.array(y),idx);p,opt=adam(p,g,opt,mx,.0001*min(i/50,1));realize(mx,p,opt)
+  if i==1 or i%50==0 or i==steps:
+   v=float(l.item());assert np.isfinite(v);hist.append([i,v]);progress(i)
+ return {'source_sha256':sha,'checkpoint':pr.pack(p),'test':score(p,mx),'position_audit':audit_position(p,mx,ARM),'loss':hist,'train_chars':chars,'steps':steps}
+def main(output,steps,technical=False,resume=False):
+ import mlx.core as mx
+ if not mx.metal.is_available():raise RuntimeError('Apple Silicon Metal gerekli')
+ mx.set_default_device(mx.gpu);out=Path(output);ts=time.monotonic();src=json.loads(Path(__file__).with_name('parents.json').read_text());r={'version':ID,'state':'running','plan':JOBS,'runs':[],'steps_per_train':steps,'source_sha256':src['source_sha256'],'dataset':w.audit(),'brain_reads':0,'brain_writes':0,'limitations':['2x2 address key masking of every word onset and alphabetic word-start candidate restriction. No target labels at inference. Decoder query and raw copy remain unmasked. Boundary constraint is structural prior, not learned segmentation; synthetic tasks always start at word boundary. Conditional pointer mass does not measure sink. Fresh development roots, reused templates; no independent final. Masking adds encoder compute, so equal updates/characters but not FLOPs. Optimizer restarted; no promotion.']}
+ if resume and out.exists():
+  old=json.loads(out.read_text());assert old['version']==ID and old['steps_per_train']==steps and old['dataset']==r['dataset'] and old['plan']==json.loads(json.dumps(JOBS)) and old['source_sha256']==r['source_sha256'];r=old;r['state']='running';r.pop('error',None)
+ prev=float(r.get('elapsed_seconds',0))
+ def save():
+  r['elapsed_seconds']=prev+time.monotonic()-ts;out.parent.mkdir(parents=True,exist_ok=True);tmp=out.with_suffix('.tmp');tmp.write_text(json.dumps(r,ensure_ascii=False,allow_nan=False));os.replace(tmp,out)
+ try:
+  for i,(kind,spec) in enumerate(JOBS):
+   if i<len(r['runs']):assert r['runs'][i]['kind']==kind and r['runs'][i]['spec']==spec;continue
+   cap=steps if kind=='train' else 1
+   def prog(n):pr.emit('LAB_PROGRESS',{'step':n,'steps':cap,'overall_completed':i,'overall_planned':len(JOBS),'overall_unit':'Araştırma'})
+   pr.emit('LAB_RUN',{'index':i+1,'total':len(JOBS),'arm':str(spec) if spec is not None else kind});prog(0)
+   if kind=='preflight':
+    result={}
+    for mode in w.ARMS:
+     a.ADDRESS_MODE=mode;p,_=load(42,mx);rows=w.train(random.Random(91),12,mode);q,y=d.encode([(v[0],v[1]) for v in rows]);idx=mx.array(np.array([v[2] for v in rows],np.int32));l,g=mx.value_and_grad(lambda pp:objective(pp,mx.array(q),mx.array(y),idx,mx,mode))(p);mx.eval(l,g);assert np.isfinite(float(l.item())) and all(np.isfinite(np.asarray(v)).all() for v in g.values());result[mode]=float(l.item())
+   elif kind=='baseline':
+    a.ADDRESS_MODE='control';p,sha=load(spec,mx);result={'source_sha256':sha,'test':score(p,mx),'position_audit':audit_position(p,mx,ARM)}
+   else:result=fit(mx,*spec,steps,prog)
+   r['runs'].append({'kind':kind,'spec':spec,'result':result});save();pr.emit('LAB_PROGRESS',{'step':cap,'steps':cap,'overall_completed':i+1,'overall_planned':len(JOBS),'overall_unit':'Araştırma'})
+   if technical:r['state']='technical_only';save();return
+  r['state']='complete';save()
+ except BaseException:r['state']='error';r['error']=traceback.format_exc();save();raise
+if __name__=='__main__':
+ ap=argparse.ArgumentParser();ap.add_argument('mode',nargs='?',default='fresh');ap.add_argument('--steps',type=int,default=STEPS);ap.add_argument('--output',required=True);ap.add_argument('--technical',action='store_true');ar=ap.parse_args();main(ar.output,ar.steps,ar.technical,ar.mode=='resume')

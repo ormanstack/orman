@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-cumledeki-gorev-smoke-01",
+  "label": "Orman · Cümledeki Görev — Smoke 01",
+  "report": "orman-cumledeki-gorev-smoke-01.json",
+  "steps": 1,
+  "total": 13
+}

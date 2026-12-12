@@ -1,0 +1,233 @@
+[
+  {
+    "id": "two-minds-char-ar-novel-root-v1",
+    "status": "measured",
+    "title": "Yeni kökte ilk doğru üretimler ve kopyalama açığı",
+    "experiment": "İki Hızlı Zihin 01",
+    "summary": "Karakter AR, önceki yeni kök sınavında 10/48 doğru üretti.",
+    "evidence": "Retrospektif metin kontrolü: 16/48 kök gövdesi öneki, 32/48 beklenen ek soneki. Ölçütler örtüşebilir.",
+    "limitation": "Basit string ölçütleri, nedensel mekanizma kanıtı değil; önceki sınav artık açık.",
+    "source": "orman-iki-hizli-zihin-01.json.zip",
+    "sha256": "8c7d06d73983032de47ba873c0452674bbd1ded25d3da1ca78f0fd778de143f2"
+  },
+  {
+    "id": "two-minds-fo-meta-signal-v1",
+    "status": "measured",
+    "title": "Öğrenilebilir hızlar vektör görevlerinde küçük olumlu sinyal",
+    "experiment": "İki Hızlı Zihin 01",
+    "summary": "Meta-SGD 1 adım %55,30; AdamW 10 adım %54,61.",
+    "evidence": "Önceki raporun üç seed, farklı shot ve gate/radial görev aileleri üzerinden toplulaştırılmış sonucu.",
+    "limitation": "İkili vektör sınıflandırma, %50 şans düzeyi; gerçek Türkçe öğrenme kanıtı değil.",
+    "source": "orman-iki-hizli-zihin-01.json.zip",
+    "sha256": "8c7d06d73983032de47ba873c0452674bbd1ded25d3da1ca78f0fd778de143f2"
+  },
+  {
+    "id": "two-minds-blk-failure-v1",
+    "status": "measured",
+    "title": "Anywhere-BLK mevcut uygulamada üstünlük göstermedi",
+    "experiment": "İki Hızlı Zihin 01",
+    "summary": "0/156 karşısında karakter AR 58/156.",
+    "evidence": "Önceki raporda bağımsız fonksiyonel sınav.",
+    "limitation": "Tek uygulama, hizalama çökmesi neden olarak doğrulanmadı; farklı hizalama veya düzenleyici ile tekrar sınanabilir.",
+    "source": "orman-iki-hizli-zihin-01.json.zip",
+    "sha256": "8c7d06d73983032de47ba873c0452674bbd1ded25d3da1ca78f0fd778de143f2"
+  },
+  {
+    "id": "learning-road-zero-language-v1",
+    "status": "measured",
+    "title": "Dil üretiminde çapraz genelleme başarısız",
+    "experiment": "Öğrenmenin Yolu 01",
+    "summary": "18 dil ve 21 sıra kolu bağımsız 102 soruluk dil finalinde 0 doğru verdi.",
+    "evidence": "39 kolun çapasız greedy exact-match sonuçları 0/102; eski final artık açık.",
+    "limitation": "Kök, soru kalıbı ve bazı görevlerde fiil beraber değişti; neden ayrıştırılmadı.",
+    "source": "orman-ogrenmenin-yolu-01-devam.json.zip",
+    "sha256": "20f64df4cd29e9e8bde4ad4a6af80386182d33d530525c63f0c2d62e039c40de"
+  },
+  {
+    "id": "learning-road-meta-acquisition-v1",
+    "status": "measured",
+    "title": "Öğrenilmiş tensör hızları renk edinimini iyileştirdi",
+    "experiment": "Öğrenmenin Yolu 01",
+    "summary": "Language-first 120/144 serbest üretim; aynı ağırlıklarda sabit SGD 58/144.",
+    "evidence": "Üç seed, tekrar ve çeşitli destek; düzeltme seçimi 141/144, ghost 1/144; ilgisiz seçim 36/144 → 10/144.",
+    "limitation": "Renk görevi; hızlar tensör başına skaler; unutma nedeni ve diğer bilgi türlerine aktarım doğrulanmadı.",
+    "source": "orman-ogrenmenin-yolu-01-devam.json.zip",
+    "sha256": "20f64df4cd29e9e8bde4ad4a6af80386182d33d530525c63f0c2d62e039c40de"
+  },
+  {
+    "id": "knots-template-and-root-v1",
+    "status": "measured",
+    "title": "Soru kalıbı ve kök uzaklığı ayrı darboğazlar",
+    "experiment": "Öğrenmenin Düğümleri — Tanı",
+    "summary": "Temel model tanıdık kalıpta yakın yeni köklerde 144/144, farklı kalıpta 0/144.",
+    "evidence": "Uzak başlangıçta temel 31/144, copy 73/144. Üç seed; 42 checkpoint tanısı.",
+    "limitation": "Tanı final değildir; sentetik düzenli kökler, ata maruziyeti tam dışlanamadı.",
+    "source": "orman-ogrenmenin-dugumleri-smoke-01.json.zip",
+    "sha256": "2173e26a1261d3503b798ddd0a8b0e3ddd29ba03baa1537f85ac6df240149879"
+  },
+  {
+    "id": "knots-readout-ablation-v1",
+    "status": "measured",
+    "title": "Son değer yayılması readout kilidiyle durmadı",
+    "experiment": "Öğrenmenin Düğümleri — Tanı",
+    "summary": "Model yeni renk bilgisini ilgisiz varlıklara da yayıyor.",
+    "evidence": "Normal ve readout locked: ilgisiz 36→10; normal yeni bozulan 27/27 son renk. Bias locked 36→10; down only 8→4.",
+    "limitation": "Seçenekli koruma, aynı bölüm, eğitim sonrası maske; alttaki mekanizma nedensel olarak belirlenmedi.",
+    "source": "orman-ogrenmenin-dugumleri-smoke-01.json.zip",
+    "sha256": "2173e26a1261d3503b798ddd0a8b0e3ddd29ba03baa1537f85ac6df240149879"
+  },
+  {
+    "id": "meaning-trail-address-copy-v1",
+    "status": "measured",
+    "title": "Seçici kopyalama uzak köklerde üretimi iyileştirdi",
+    "experiment": "Anlamın İzinde 01",
+    "summary": "Seçilen 6/surface/address kolu uzak kök tanıdık kalıp çekimi 38/48; eş kalıp çeşitliliği kontrolü 6/48. Uzak köklü yeni soru rolü 18/48 vs 3/48.",
+    "evidence": "3 seed, 72 eğitim, doğrulama ile seçim, ayrı final. Gate 1/4 geçti.",
+    "limitation": "Sentetik düzenli kökler, parametre/FLOP eşit değil; address ve shift birlikte; genel anlam veya sohbet kanıtı değil.",
+    "source": "orman-anlamin-izinde-01.json.zip",
+    "sha256": "94dc2b9f2fff32b01184955575a4ff7662c6f912f466569ebb5c5ebcc659b315"
+  },
+  {
+    "id": "meaning-trail-prefix-fragility-v1",
+    "status": "measured",
+    "title": "Başlangıç sözcüğü değişimi seçici kopyalamayı bozuyor",
+    "experiment": "Anlamın İzinde 01 — NumPy ek tanı",
+    "summary": "Aynı 48 olay × 3 parent: tanıdık kök biçimi sorusu 134/144; başına Şimdi eklenince 0/144; sonuna Lütfen eklenince 113/144; biçiminde→şeklinde 60/144.",
+    "evidence": "Rapor ağırlıkları NumPy ile yeniden üretim; random seed 91508, eski final uzak kök havuzu, aynı olaylar.",
+    "limitation": "Yeni test değil, tanı; sözcük ve konum etkisi birlikte. NumPy ek koşu, MLX yeniden ölçülmedi.",
+    "source": "orman-anlamin-izinde-01.json.zip",
+    "sha256": "94dc2b9f2fff32b01184955575a4ff7662c6f912f466569ebb5c5ebcc659b315"
+  },
+  {
+    "id": "meaning-trail-repair-retention-loss-v1",
+    "status": "measured",
+    "title": "Yeni ifade onarımı eski kopyalama başarısını düşürdü",
+    "experiment": "Küçük Onarım Smoke 01",
+    "summary": "Parent normal çekim 195/216, uzak kök 51/72; offset 150/216 ve 16/72; both 115/216 ve 3/72. Offset yeni ön ifade 31/216, parent 0/216. Hiçbir model terfi etmedi.",
+    "evidence": "12 koşu, üç seed, aynı 744 tanı örneği; 800 Adam adımı/kol.",
+    "limitation": "Tanı seti bağımsız final değil; bütün parametreler güncellendi. Konum ve sözcük değişimi birlikte; optimizer şoku ölçülmedi.",
+    "source": "orman-anlamin-izinde-onarim-smoke-01.json.zip",
+    "sha256": "7de0ed4cebd0f774535348bec323f2fafbe6cdf34e9827b006ab4ca7371095fc"
+  },
+  {
+    "id": "meaning-trail-absolute-position-intervention-v1",
+    "status": "measured",
+    "title": "Saf konum indeksi müdahalesi çekim üretimini bozuyor",
+    "experiment": "Beceri Koruma — NumPy ön tanısı",
+    "summary": "3 parent, aynı 48 olay/seed: taban 128/144; metin değişmeden PE indeks +15: 2/144, +25: 3/144. Sözcük öneki 15 karakter, ana cümle PE sıfır: 73/144; normal PE: 2/144.",
+    "evidence": "diagnosis.py cases seed 18267; gerçek parent checkpointleri, greedy üretim.",
+    "limitation": "NumPy tanısı, MLX yeniden sınanacak; yapay regular çekim, aynı tanı kök havuzu, bağımsız final değil; PE müdahalesi konum hassasiyetini gösterir, diğer arızaları açıklamaz.",
+    "source": "orman-anlamin-izinde-01.json.zip",
+    "sha256": "94dc2b9f2fff32b01184955575a4ff7662c6f912f466569ebb5c5ebcc659b315"
+  },
+  {
+    "id": "skill-retention-canonical-low-v1",
+    "status": "measured",
+    "title": "Düşük hızlı kanonik eğitim kopyalamayı korudu; ifade onarımı korumadı",
+    "experiment": "Beceri Koruma Smoke 01",
+    "summary": "Kanonik düşük hız normal çekim 201/216, uzak kök 57/72; parent 195/216 ve 51/72. Yeni ön ifade 0/216. Replay uzak kök 15/72; pointer KL 1/72; kilit+pointer 2/72.",
+    "evidence": "24 koşu, 3 seed, 800 adım; kanonik düşük hız üç seed de uzak kökte arttı. 24 checkpoint hash doğrulandı.",
+    "limitation": "Tanı seti; Adam momentleri yok; eğitim bütçesi tam FLOP eşit değil; genel unutma mekanizması kanıtlanmadı.",
+    "source": "orman-beceri-koruma-smoke-01.json.zip",
+    "sha256": "60df031e1df2d1c93832a2f7a6a8cb30625cce974651ab883cefafd8246d1531"
+  },
+  {
+    "id": "dual-track-position-v1",
+    "status": "measured",
+    "title": "Saf indeks kaydırmasına dayanıklı yeni mimari",
+    "experiment": "Çift Hat 01",
+    "summary": "RoPE gated seçilen modellerde +127 dahil saf konum müdahalesinde maksimum ölçülen olasılık farkı sıfır.",
+    "evidence": "Final abs_old 353/1620, rope_gated 685/1620; uzak kök normal 11/54 → 3/54.",
+    "limitation": "Saf indeks değişmezliği yeni sözcüksel önek veya genel dil başarısı garantisi değil.",
+    "source": "orman-cift-hat-01.json.zip",
+    "sha256": "bb82563399ae238aef0ccee8eef163fc526bc96d9200d9d2f75aab8b4634e9b8"
+  },
+  {
+    "id": "dual-track-binding-failure-v1",
+    "status": "measured",
+    "title": "Geçici bellek başlıklarında serbest değer üretimi başarısız",
+    "experiment": "Çift Hat 01",
+    "summary": "Beş başlıkta edinim, düzeltme ve ilgisiz değer koruma doğruluğu sıfır.",
+    "evidence": "Doğrulama kapıları geçilmedi ve birleşim yapılmadı.",
+    "limitation": "Donuk gövde üzerindeki geçici başlıklar; önceki Meta-SGD veya genel öğrenme mekanizmaları hakkında hüküm değil.",
+    "source": "orman-cift-hat-01.json.zip",
+    "sha256": "bb82563399ae238aef0ccee8eef163fc526bc96d9200d9d2f75aab8b4634e9b8"
+  },
+  {
+    "id": "binding-oracle-diagnosis-v1",
+    "status": "measured",
+    "title": "Bellek adresi ve cevap üretimi ayrışıyor",
+    "experiment": "Bilginin Adresi Smoke 01",
+    "summary": "Product kolu gerçek 418/2880, oracle key 2093/2880, oracle value 686/2880, ikisi 2880/2880; gerçek ve oracle key koşullarında özgün başlık exact 0/2880.",
+    "evidence": "15 koşu, 3 seed; kaynak checkpoint hash bağlantıları ve özet read_correct/value_probe sayımları doğrulandı.",
+    "limitation": "Oracle key dolgu yazımını da engelliyor; ridge probe altın özellik ile 8 seçenek, serbest üretim değil; iki oracle koşulunda özgün başlık değerlendirilmiyor. Development, final değil.",
+    "source": "orman-bilginin-adresi-smoke-01.json.zip",
+    "sha256": "d9364f9b3f26f1c778f6c614420b1fa19d6d8fa8ec6188bae3511d44415892c6"
+  },
+  {
+    "id": "forgetting-anatomy-rank-recovery-v1",
+    "status": "measured",
+    "title": "Son öğrenilen renk baskınlaşıyor; bazı eski cevaplar geri geliyor",
+    "experiment": "Unutmanın Anatomisi Smoke 01",
+    "summary": "36 gelişim bölümü, 3 gerçek Meta-SGD modeli; 13/72 ilgisiz doğru cevaptan 12 bozuldu, hepsi son öğretilen renk oldu. Son renk seçeneklerden çıkarılınca 8/12 geri geldi.",
+    "evidence": "Bozulan 12 ilgisiz cevapta nötr adaylara göre bağıl log-olasılık kazancı koruma oranı medyan 0.814; ilk kazanç >0.1 filtresi, 12/12 uygun. Yazılmamış kontrollerde de benzer kaymalar var.",
+    "limitation": "Seçenekli tanı, gelişim kökleri, son aday oracle olarak çıkarıldı; depolama korunması veya nedensel erişim kanıtı değil.",
+    "source": "orman-unutmanin-anatomisi-smoke-01.json.zip",
+    "sha256": "dec8fa644c2a292e70c419c80d680ebd0453b509921ea11cbceebec920673ce1"
+  },
+  {
+    "id": "teaching-form-strength-tradeoff-v1",
+    "status": "measured",
+    "title": "Düzeltme gücü ile ilgisiz doğruluk arasında ödünleşim",
+    "experiment": "Öğretmenin Biçimi Smoke 01",
+    "summary": "Serbest düzeltme/ilgisiz doğruluk: üç farklı ifade 71/72 ve 6/72; üçüncü kalıp tekrar 52/72 ve 20/72; yarım 55/72 ve 12/72; beşte bir 19/72 ve 19/72.",
+    "evidence": "216 eşlenmiş düzeltme, 3 seed; kaynak rapor SHA-256 eşleşti. Seçenekli ölçümde üç ifade kolu 13 eski doğrudan 12 kaybetti; beşte bir kolu 1 kaybetti ama yeni değeri yalnızca 19/72 seçti.",
+    "limitation": "Geliştirme bölümleri, eşit adım ama eşit karakter/FLOP değil; ham ilgisiz doğruluk kazanım ve kaybı birlikte içerir; bağımsız final yok.",
+    "source": "orman-ogretmenin-bicimi-smoke-01.json.zip",
+    "sha256": "8b8ec54a118d957fe3b56ebbcf0bac8304377e3647746d2522771bd0289e1dec"
+  },
+  {
+    "id": "direction-replay-retention-v1",
+    "status": "measured",
+    "title": "Replay eski cevapları korudu; yerel gradyan izdüşümü etkisiz kaldı",
+    "experiment": "Öğrenmenin Yönü Smoke 01",
+    "summary": "432 düzeltme; serbest hedef/ilgisiz doğruluk normal 141/144 ve 14/144, replay 117/144 ve 53/144. Önceden doğru 37 ilgisiz cevaptan normal 6, replay 21 korundu.",
+    "evidence": "Her üç seed ve iki gelişim örnekleminde replay ilgisiz doğruluğu artırdı. Joint/each ortalama adım norm oranları 0.999415/0.999133; serbest hedef 141/144, ilgisiz 14/144 ve 15/144. Ham serbest cevap ve kaynak hash denetimleri başarılı.",
+    "limitation": "Replay ek destek ve hesap kullanıyor; koruma desteği soru biçiminden farklı. Gelişim kökleri, bağımsız final değil. Otonom öğrenme veya genel gradyan yöntemleri hakkında hüküm değil.",
+    "source": "orman-ogrenmenin-yonu-smoke-01.json.zip",
+    "sha256": "d18f41820149cae0e2abee70962e09ac7ea6182c43f4ee6c5e56700005e32e18"
+  },
+  {
+    "id": "balance-replay-label-control-v1",
+    "status": "measured",
+    "title": "Doğru eski destek, aynı gradyan bütçesinde seçici düzeltmeyi iyileştirdi",
+    "experiment": "Hatırlamanın Dengesi Smoke 01",
+    "summary": "432 kısa deney; serbest hedef/ilgisiz doğruluk ağırlık 0: 140/144 ve 11/144; .25: 136/144 ve 27/144; .5: 123/144 ve 44/144; 1: 107/144 ve 61/144; 2: 71/144 ve 81/144; takaslı .5: 119/144 ve 24/144.",
+    "evidence": "Her kol 72 eşlenmiş deney, 144 hedef ve 144 ilgisiz sorgu; ham cevaplar yeniden sayıldı. Önceden doğru 47 ilgisiz cevaptan 0/.25/.5/1/2/takaslı .5 kolları sırasıyla 7/15/22/30/35/13 korudu. Her kolda 25614 destek karakteri, kaynak rapor hash eşleşti.",
+    "limitation": "Gelişim verisi, bağımsız final değil; destek etiketleri dışarıdan veriliyor. Eşit gradyan çağrısı/şekli gerçek FLOP eşitliği değil. Öğrenme gücü ve yönü birlikte değişiyor; otonom öğrenme kanıtı değil.",
+    "source": "orman-hatirlamanin-dengesi-smoke-01.json.zip",
+    "sha256": "7b8920d01af417d11d7f06953801c1b4690ea13c61f75e0f317eeff735a57da3"
+  },
+  {
+    "id": "wug-prefix-coverage-smoke-v1",
+    "status": "measured",
+    "title": "Aynı başlangıç harflerinden yeni kökler üretmek uzak kök genellemesini iyileştirmedi",
+    "experiment": "Kelimelerin Yapısı Smoke 01",
+    "summary": "9 eğitim, 3 seed. Başlangıç/normal/karakter/alt dizi genel 252/648, 280/648, 278/648, 283/648; uzak kök normal çekim 1/36, 0/36, 0/36, 0/36.",
+    "evidence": "9 çocuk hash ve 12 parent kaynak bağlantısı doğrulandı. Tüm kollar aynı karakter sayısını işledi (seed başına 367622,365938,365502); +7..+127 saf indeks farkı tüm çocuklarda 0.0. Eğitim başlangıç harfleri bcdglmnr, uzak test fhtvzşçy; artırımlar başlangıç kümesini genişletmedi.",
+    "limitation": "Gelişim kökleri, yeniden kullanılan doğrulama şablonları; Wug makalesinin birebir tekrarı değil. Sentetik alt diziler ve yapay biçimbilim. Gerçek FLOP eşitliği ölçülmedi; bağımsız final ve gerçek Türkçe doğrulaması yok.",
+    "source": "orman-kelimelerin-yapisi-smoke-01.json.zip",
+    "sha256": "64188d6907f75b7908406aac623e81829770310436c1ed76dd5dd9a70bcde535"
+  },
+  {
+    "id": "onset-coverage-address-smoke-v1",
+    "status": "measured",
+    "title": "Başlangıç harfi kapsamı, yeni köklerde adresleme başarısını artırdı",
+    "experiment": "Doğru Kelimeyi Bulmak Smoke 01",
+    "summary": "3 seed, 12 eğitim. Genel baseline/near CE/near anchor/wide CE/wide anchor: 346/972, 382/972, 378/972, 488/972, 485/972. Expanded normal morphology 6/36 → 35/36 wide CE ve wide anchor; held-out onset 0/36 → 1/36.",
+    "evidence": "12 çocuk hash doğrulandı; 15 parent referansı paketle eşleşti; Çift Hat kaynak ZIP hash eşleşti. Her seed içinde eşit karakter sayısı. Saf indeks +127 farkı 0.0. Yardımcı adres kaybı genel başarısı CE üstüne çıkmadı.",
+    "limitation": "Gelişim verisi, yeniden kullanılan şablonlar; görülmemiş kök ile görülmemiş başlangıç ayrımı. Sentetik gold; bağımsız final yok. Koşullu pointer doğruluğu sink ölçümü değil.",
+    "source": "orman-dogru-kelimeyi-bulmak-smoke-01.json.zip",
+    "sha256": "9c8a175baf9468cb9a8e698ac21bd9e74ec1e9d79ebfa5629c7a0febe069dd51"
+  }
+]

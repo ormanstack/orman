@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Bilginin Köprüsü — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-bilginin-koprusu-smoke-01/packages/7ba7b1f191019cc314ff9407df860319016c2c5d6cac4d47837897b36c04a701/part-0001.zip",
+      "sha256": "7ba7b1f191019cc314ff9407df860319016c2c5d6cac4d47837897b36c04a701",
+      "size": 936888
+    }
+  ],
+  "schema": 1,
+  "sha256": "7ba7b1f191019cc314ff9407df860319016c2c5d6cac4d47837897b36c04a701",
+  "size": 936888
+}

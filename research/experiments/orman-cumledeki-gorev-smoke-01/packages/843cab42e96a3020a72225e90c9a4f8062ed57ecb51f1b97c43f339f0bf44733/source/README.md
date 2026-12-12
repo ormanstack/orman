@@ -1,0 +1,3 @@
+Cümledeki Görev — Smoke 01
+
+Import → Start. 12 actual checkpoints from Kelimenin Sınırı, original inference mode retained. 432 paired probes per checkpoint, no training. For same two names reverse semantic roles, change sentence order, ask agent/patient, and add neutral or distractor prefixes. Report exact generation and conditional anchor argmax, paired all-correct. Prefix comparisons confound wording/length; conditional anchor excludes sink. New development roots relative to available pools, familiar role verbs and templates; not independent final. No Brain access, no promotion. NumPy preflight 24 probes for each of 4 modes passed; MLX and Import not tested here.

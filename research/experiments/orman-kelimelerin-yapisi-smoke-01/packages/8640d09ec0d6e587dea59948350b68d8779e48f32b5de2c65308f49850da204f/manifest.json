@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Kelimelerin Yapısı — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kelimelerin-yapisi-smoke-01/packages/8640d09ec0d6e587dea59948350b68d8779e48f32b5de2c65308f49850da204f/part-0001.zip",
+      "sha256": "8640d09ec0d6e587dea59948350b68d8779e48f32b5de2c65308f49850da204f",
+      "size": 1120910
+    }
+  ],
+  "schema": 1,
+  "sha256": "8640d09ec0d6e587dea59948350b68d8779e48f32b5de2c65308f49850da204f",
+  "size": 1120910
+}

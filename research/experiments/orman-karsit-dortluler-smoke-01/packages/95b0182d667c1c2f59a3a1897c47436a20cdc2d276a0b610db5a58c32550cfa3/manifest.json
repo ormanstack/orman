@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Karşıt Dörtlüler — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-karsit-dortluler-smoke-01/packages/95b0182d667c1c2f59a3a1897c47436a20cdc2d276a0b610db5a58c32550cfa3/part-0001.zip",
+      "sha256": "95b0182d667c1c2f59a3a1897c47436a20cdc2d276a0b610db5a58c32550cfa3",
+      "size": 1126388
+    }
+  ],
+  "schema": 1,
+  "sha256": "95b0182d667c1c2f59a3a1897c47436a20cdc2d276a0b610db5a58c32550cfa3",
+  "size": 1126388
+}

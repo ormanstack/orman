@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-bilginin-koprusu-smoke-01",
+  "label": "Orman · Bilginin Köprüsü — Smoke 01",
+  "report": "orman-bilginin-koprusu-smoke-01.json",
+  "steps": 60,
+  "total": 7
+}

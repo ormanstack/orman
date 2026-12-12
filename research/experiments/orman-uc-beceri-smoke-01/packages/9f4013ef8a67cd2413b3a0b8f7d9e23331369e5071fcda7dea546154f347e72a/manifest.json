@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Üç Beceri — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-uc-beceri-smoke-01/packages/9f4013ef8a67cd2413b3a0b8f7d9e23331369e5071fcda7dea546154f347e72a/part-0001.zip",
+      "sha256": "9f4013ef8a67cd2413b3a0b8f7d9e23331369e5071fcda7dea546154f347e72a",
+      "size": 4366380
+    }
+  ],
+  "schema": 1,
+  "sha256": "9f4013ef8a67cd2413b3a0b8f7d9e23331369e5071fcda7dea546154f347e72a",
+  "size": 4366380
+}

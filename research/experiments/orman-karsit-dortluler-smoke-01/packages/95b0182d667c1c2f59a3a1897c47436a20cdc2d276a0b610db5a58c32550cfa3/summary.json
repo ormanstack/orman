@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "entrypoint": "run.py",
+  "id": "orman-karsit-dortluler-smoke-01",
+  "label": "Orman · Karşıt Dörtlüler — Smoke 01",
+  "report": "orman-karsit-dortluler-smoke-01.json",
+  "steps": 300,
+  "total": 10
+}

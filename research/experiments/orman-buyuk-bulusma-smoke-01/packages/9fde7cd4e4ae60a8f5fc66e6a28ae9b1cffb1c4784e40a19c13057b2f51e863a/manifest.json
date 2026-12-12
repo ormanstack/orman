@@ -1,0 +1,16 @@
+{
+  "encoding": "identity",
+  "filename": "package.zip",
+  "kind": "package",
+  "name": "Orman · Büyük Buluşma — Smoke 01",
+  "parts": [
+    {
+      "path": "research/experiments/orman-buyuk-bulusma-smoke-01/packages/9fde7cd4e4ae60a8f5fc66e6a28ae9b1cffb1c4784e40a19c13057b2f51e863a/part-0001.zip",
+      "sha256": "9fde7cd4e4ae60a8f5fc66e6a28ae9b1cffb1c4784e40a19c13057b2f51e863a",
+      "size": 1134486
+    }
+  ],
+  "schema": 1,
+  "sha256": "9fde7cd4e4ae60a8f5fc66e6a28ae9b1cffb1c4784e40a19c13057b2f51e863a",
+  "size": 1134486
+}
