@@ -4,14 +4,22 @@
 
 [Orman](../../README.md) · [Deneyler](../experiments/README.md) · [Bulgular](../discoveries/README.md) · [Araştırma günlüğü](../journal/README.md) · [Modeller](../models/README.md) · [Yol haritası](../roadmap/README.md)
 
-Yayınlanmış araştırma raporlarına dayanan model erişim dizini. Her rapor ağırlık içermeyebilir. Model kimliği, soy ağacı ve ayrı ağırlık kaydı henüz otomatik çıkarılmamaktadır; rapor sayısı model sayısı değildir.
+Yayınlanmış araştırma raporlarına dayanan model erişim dizini. Her rapor ağırlık içermeyebilir. Ayrı doğrulanmış model paketleri aşağıda listelenir; rapor sayısı model sayısı değildir.
 
 | Deney | Araştırma raporları |
 | --- | --- |
+| [orman ahraz anlamin neresinde smoke private 01](../experiments/README.md#exp-fde3f3896485df185ff49e93) | [Rapor 1](../../research/experiments/orman-ahraz-anlamin-neresinde-smoke-private-01/report_summarys/55bcd5e2b3c31c05ad2caa2a918cf8d7ba80fbf29ceb92377dff1400d7fe201c/manifest.json) |
 | [Ahraz — Sayıyı Gören](../experiments/README.md#exp-1d095427e46fad62daef5a69) | [Rapor 1](../../research/experiments/orman-ahraz-canli-soz-ana/reports/ab1b53c1f525a7295b4a63efeb50bac5c2098f1abd810fb17dae2e616bad0238/manifest.json) |
 | [Ahraz — Canlı Söz](../experiments/README.md#exp-49371c910624749f81e1dea6) | [Rapor 1](../../research/experiments/orman-ahraz-canli-soz-smoke/reports/a85d448db05a93e601a51a3889568f4be3f702af33faaa1209a9cd3d61e1bafa/manifest.json) |
+| [orman ahraz ezberden anlamaya smoke private 01](../experiments/README.md#exp-a68f6bd3e856831f30317e77) | [Rapor 1](../../research/experiments/orman-ahraz-ezberden-anlamaya-smoke-private-01/report_summarys/44ecc0e38fc2355d2809d169a63341e0f8257a8c9e45fcb2c3a08f65de1e7d9f/manifest.json) |
+| [orman ahraz icine bakmak smoke private 01](../experiments/README.md#exp-12070fb07fa5c4b940f6fc56) | [Rapor 1](../../research/experiments/orman-ahraz-icine-bakmak-smoke-private-01/report_summarys/dcb0c52680ef136a68abe84557b1dff8e3f938c826f8a15b99313eb6bf3f41ba/manifest.json) |
 | [Ahraz — İlk Söz \(Smoke\)](../experiments/README.md#exp-c6675ed303504656c7803af0) | [Rapor 1](../../research/experiments/orman-ahraz-ilk-soz-smoke/reports/82d6a3cbe8f2a218b674d26a187f8abb61700a6d6c88e266a3d8b1d36edc0143/manifest.json) |
+| [orman ahraz ogrenmenin dengesi private 01](../experiments/README.md#exp-3b07e207891f9eaff2967d9e) | [Rapor 1](../../research/experiments/orman-ahraz-ogrenmenin-dengesi-private-01/report_summarys/bec863309c7dab31dc4fffbfa4a7a270cb1e5b5ef5a2cfd62f80ff1902157890/manifest.json) |
+| [orman ahraz ogrenmenin temeli smoke private 01](../experiments/README.md#exp-6cce26d2f5afeec8211cb5be) | [Rapor 1](../../research/experiments/orman-ahraz-ogrenmenin-temeli-smoke-private-01/report_summarys/7889dd0c3d6e2435349f11ba35f0c9ce1ec7ab7b3344883d981de726da0da49c/manifest.json) |
+| [orman ahraz tekrar ve anlama private 01](../experiments/README.md#exp-15519328dfef4972c6515801) | [Rapor 1](../../research/experiments/orman-ahraz-tekrar-ve-anlama-private-01/report_summarys/2c5c060d0ec3f5f7c202859f65dc6e10b9225f72d1c74bdaa02a5e9c69d234e3/manifest.json) |
+| [orman ahraz tekrar ve anlama private 02](../experiments/README.md#exp-2ca3c2b025846261f93e1434) | [Rapor 1](../../research/experiments/orman-ahraz-tekrar-ve-anlama-private-02/report_summarys/461a7cb517251031e1dc82c6072133c491aed7d3dc3026f68238e2a1150d18cb/manifest.json) |
 | [Orman — Ahraz: İlk Transformer](../experiments/README.md#exp-c3bd62f719557142c4446980) | [Rapor 1](../../research/experiments/orman-ahraz-transformer-01/report_zips/6944cdfc96c24fc54a7614aba82c06a1492329bbac23ae305ed98d1619329edd/manifest.json) · [Rapor 2](../../research/experiments/orman-ahraz-transformer-01/reports/7e30a59b272fe9918d55e2ea78eefcbd1f501eb32357df01263be76473818432/manifest.json) |
+| [orman ahraz yeni bir baslangic smoke private 01](../experiments/README.md#exp-265f8e3d38e991ec089200d7) | [Rapor 1](../../research/experiments/orman-ahraz-yeni-bir-baslangic-smoke-private-01/report_summarys/87d86f262ee9523072e5d000059f8935257e1538ccbc649e030b5ed8e2d3125c/manifest.json) |
 | [Anahtarların Dansı II — İkinci Şans / Ana](../experiments/README.md#exp-3c74ca7ec62cd89b86ade018) | [Rapor 1](../../research/experiments/orman-anahtarlarin-dansi-2-ana/reports/2e0b8f324eda19362ddf4057bfdeb826071753543c708fa6688ebd0d7cd5627e/manifest.json) |
 | [Anahtarların Dansı II — İkinci Şans / Smoke](../experiments/README.md#exp-6b35e3b6b32b9386af3a5a55) | [Rapor 1](../../research/experiments/orman-anahtarlarin-dansi-2-smoke/reports/f9c6fe32dfb2ca8ab02837fcdd205d2938d59316fb2a0bfd2fea8201a70bf48c/manifest.json) |
 | [Anahtarların Dansı — Sembol Köprüsü / Ana](../experiments/README.md#exp-f618374de83f83d3265b33b0) | [Rapor 1](../../research/experiments/orman-anahtarlarin-dansi-ana/reports/392c3b878ee2db7e66d37a518fe9307d4338d665bb320b5462d0a04558533741/manifest.json) |
@@ -295,6 +303,11 @@ Yayınlanmış araştırma raporlarına dayanan model erişim dizini. Her rapor 
 | [Orman — Yüz Geceye Köprü R2 \(Smoke\)](../experiments/README.md#exp-621c5c0c7ddf69f5cb9133d0) | [Rapor 1](../../research/experiments/orman-yuz-geceye-kopru-r2-smoke/report_zips/34225da2b666433e9a190c820b221ea54b2c382650b9f3402b859fe30e5972aa/manifest.json) · [Rapor 2](../../research/experiments/orman-yuz-geceye-kopru-r2-smoke/reports/1e2659023cf710cf5dc3b815030e1a31e6b36a2dfbe6618045c842e15bf7220a/manifest.json) |
 | [Orman — Yüz Geceye Köprü R3](../experiments/README.md#exp-c95f7664eb324c0ccbfc1da1) | [Rapor 1](../../research/experiments/orman-yuz-geceye-kopru-r3/report_zips/8412b00fb32804e8be22e429c3637118e22d53d85d6e0ad17a4d5c4fbcf7cc2f/manifest.json) · [Rapor 2](../../research/experiments/orman-yuz-geceye-kopru-r3/reports/3e1cff70d1f1878a6c98dedfcf5689fe4bb376293afda1366d91ad104bc2bd96/manifest.json) |
 | [Orman — Yüz Geceye Köprü \(Smoke\)](../experiments/README.md#exp-4cbd3e5856454beb10768ef7) | [Rapor 1](../../research/experiments/orman-yuz-geceye-kopru-smoke/report_zips/d1f86c74861e2e1d5eb94fa96adcb11bfd2989864ad489455cb5c4352204a87e/manifest.json) · [Rapor 2](../../research/experiments/orman-yuz-geceye-kopru-smoke/reports/1e4189209d83018efbb52f66db53630ecefe8e141a4351c3a5897735bdce01bb/manifest.json) |
+
+## Ayrı model arşivleri
+
+| Model | Mimari | Parametre | Ağırlık paketi |
+| --- | --- | ---: | --- |
 
 Ağırlıklar mevcutsa ilgili rapor arşivinin orijinal içeriğinden çıkarılır. [Arşiv biçimi](../FORMAT.md).
 
