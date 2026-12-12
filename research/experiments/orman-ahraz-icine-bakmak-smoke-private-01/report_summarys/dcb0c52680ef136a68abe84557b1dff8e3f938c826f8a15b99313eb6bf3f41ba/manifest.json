@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-icine-bakmak-smoke-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-icine-bakmak-smoke-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-icine-bakmak-smoke-private-01/report_summarys/dcb0c52680ef136a68abe84557b1dff8e3f938c826f8a15b99313eb6bf3f41ba/part-0001.gz",
+      "sha256": "a1355c842cced94116fabfcc0d6dcd794f29063528ae02f037d3da31b645b4c9",
+      "size": 36939
+    }
+  ],
+  "schema": 1,
+  "sha256": "dcb0c52680ef136a68abe84557b1dff8e3f938c826f8a15b99313eb6bf3f41ba",
+  "size": 1261268
+}
