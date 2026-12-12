@@ -718,12 +718,15 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 
 ## Deneyler
 
+- [orman ahraz anlamin atomu smoke private 01](../experiments/README.md#exp-a296bdf10126b307290bd8f4)
+- [orman ahraz anlamin atomu smoke private 02](../experiments/README.md#exp-2700a82dbbda605bf76da8c5)
 - [orman ahraz anlamin neresinde smoke private 01](../experiments/README.md#exp-fde3f3896485df185ff49e93)
 - [Ahraz — Sayıyı Gören](../experiments/README.md#exp-1d095427e46fad62daef5a69)
 - [Ahraz — Canlı Söz](../experiments/README.md#exp-49371c910624749f81e1dea6)
 - [orman ahraz ezberden anlamaya smoke private 01](../experiments/README.md#exp-a68f6bd3e856831f30317e77)
 - [orman ahraz icine bakmak smoke private 01](../experiments/README.md#exp-12070fb07fa5c4b940f6fc56)
 - [Ahraz — İlk Söz \(Smoke\)](../experiments/README.md#exp-c6675ed303504656c7803af0)
+- [orman ahraz kucuk beynin derinligi smoke private 01](../experiments/README.md#exp-c4721db220501b08965e502f)
 - [orman ahraz ogrenmenin dengesi private 01](../experiments/README.md#exp-3b07e207891f9eaff2967d9e)
 - [orman ahraz ogrenmenin temeli smoke private 01](../experiments/README.md#exp-6cce26d2f5afeec8211cb5be)
 - [orman ahraz tekrar ve anlama private 01](../experiments/README.md#exp-15519328dfef4972c6515801)
