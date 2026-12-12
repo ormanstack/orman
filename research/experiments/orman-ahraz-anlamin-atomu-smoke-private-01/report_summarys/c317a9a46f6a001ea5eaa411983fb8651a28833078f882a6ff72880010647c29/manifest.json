@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-anlamin-atomu-smoke-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-anlamin-atomu-smoke-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-anlamin-atomu-smoke-private-01/report_summarys/c317a9a46f6a001ea5eaa411983fb8651a28833078f882a6ff72880010647c29/part-0001.gz",
+      "sha256": "9abc886000db947fca46141fa4753545ca0da996657d41e79c5bdb6ceba79104",
+      "size": 20061
+    }
+  ],
+  "schema": 1,
+  "sha256": "c317a9a46f6a001ea5eaa411983fb8651a28833078f882a6ff72880010647c29",
+  "size": 234135
+}
