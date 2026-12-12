@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-tekrar-ve-anlama-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-tekrar-ve-anlama-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-tekrar-ve-anlama-private-01/report_summarys/2c5c060d0ec3f5f7c202859f65dc6e10b9225f72d1c74bdaa02a5e9c69d234e3/part-0001.gz",
+      "sha256": "316b799322e5ea0b1647d170544311e3ca2aba0f8bcd1f112fec32e5ff2ef7f6",
+      "size": 58659
+    }
+  ],
+  "schema": 1,
+  "sha256": "2c5c060d0ec3f5f7c202859f65dc6e10b9225f72d1c74bdaa02a5e9c69d234e3",
+  "size": 794607
+}
