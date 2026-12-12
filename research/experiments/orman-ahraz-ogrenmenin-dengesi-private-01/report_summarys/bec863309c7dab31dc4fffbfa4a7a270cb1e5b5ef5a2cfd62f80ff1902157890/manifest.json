@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-ogrenmenin-dengesi-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-ogrenmenin-dengesi-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-ogrenmenin-dengesi-private-01/report_summarys/bec863309c7dab31dc4fffbfa4a7a270cb1e5b5ef5a2cfd62f80ff1902157890/part-0001.gz",
+      "sha256": "cc13a5c89ff708aeed30dcfbaa4fe7edc81bb641c51b1679f4f39d22492b9aef",
+      "size": 15374
+    }
+  ],
+  "schema": 1,
+  "sha256": "bec863309c7dab31dc4fffbfa4a7a270cb1e5b5ef5a2cfd62f80ff1902157890",
+  "size": 325976
+}
