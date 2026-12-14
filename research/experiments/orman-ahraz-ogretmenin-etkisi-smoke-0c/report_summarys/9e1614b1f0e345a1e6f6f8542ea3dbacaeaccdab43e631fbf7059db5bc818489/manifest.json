@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-ogretmenin-etkisi-smoke-0c.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-ogretmenin-etkisi-smoke-0c — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0c/report_summarys/9e1614b1f0e345a1e6f6f8542ea3dbacaeaccdab43e631fbf7059db5bc818489/part-0001.gz",
+      "sha256": "53d336b182a0f53d9b5437a77ccc18e6311e06b3ef5d2f1af8c9ca543b37948c",
+      "size": 599
+    }
+  ],
+  "schema": 1,
+  "sha256": "9e1614b1f0e345a1e6f6f8542ea3dbacaeaccdab43e631fbf7059db5bc818489",
+  "size": 1767
+}
