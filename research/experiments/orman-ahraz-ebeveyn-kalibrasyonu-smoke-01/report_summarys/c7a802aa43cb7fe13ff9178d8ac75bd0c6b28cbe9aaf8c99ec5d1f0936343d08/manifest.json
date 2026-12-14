@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-ebeveyn-kalibrasyonu-smoke-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-ebeveyn-kalibrasyonu-smoke-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-ebeveyn-kalibrasyonu-smoke-01/report_summarys/c7a802aa43cb7fe13ff9178d8ac75bd0c6b28cbe9aaf8c99ec5d1f0936343d08/part-0001.gz",
+      "sha256": "05ea8d5585598a9fb4ce15d90e82ea8300a0111c68c7be0b477850b16de66b2f",
+      "size": 2483
+    }
+  ],
+  "schema": 1,
+  "sha256": "c7a802aa43cb7fe13ff9178d8ac75bd0c6b28cbe9aaf8c99ec5d1f0936343d08",
+  "size": 12437
+}
