@@ -754,6 +754,8 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Güçlü öğretim altı karşıt çifti birlikte edindirdi** — O-dev 6/8 T0 çiftini iki tohumda edindi ve 128 replay boyunca korudu. İki rol-bağlama ailesi çözülmedi.
 - **Karşıt marj öğretimi daha düşük sapmayla altı çifti edindirdi** — Eşit adım ve LR altında karşıt marj 6/8, pozitif CE 0/8. İki rol-bağlama ailesi ve T1 aktarımı çözülmedi.
 - **Yeni doğal sohbetlerde BPB iyileşti, bağlam ve üretim kapıları geçilmedi** — K2 güvenli sayısal dağılım güncellemesi gösterdi; yaşayan modele terfi edilmedi.
+- **BPB iyileşmesi güçlü bağlam kullanımını doğrulamadı** — Shore ve K2 donmuş modelleri üzerinde 40 geliştirme diyaloğu; eşit uzunluklu negatif bağlamda doğru bağlam tercihi gösterilemedi.
+- **Yoğun karşıt öğretim görülen ailelerde öğrenilebilirlik sinyali verdi** — S1/S2/S3 üç seed ile tamamlandı; Dev-16 üzerinde 288. adımda üç kolda da simetrik başarı sıfır. S4 ilk seed eğitimde 41/48 doğru eşleşme sağladı, eski bilgi koruma sınırlarını aştı.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
