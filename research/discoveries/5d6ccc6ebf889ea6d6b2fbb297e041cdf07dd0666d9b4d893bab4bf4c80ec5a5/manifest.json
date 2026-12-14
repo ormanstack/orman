@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "discoveries-public",
+  "kind": "discoveries",
+  "name": "Discoveries (ölçülmüş bulgular ve rapor kayıtları)",
+  "parts": [
+    {
+      "path": "research/discoveries/5d6ccc6ebf889ea6d6b2fbb297e041cdf07dd0666d9b4d893bab4bf4c80ec5a5/part-0001.gz",
+      "sha256": "19c11beaa53c8cbddd04bd5a5cc8f304b1c59bdc4306322cb0fc933015ab3777",
+      "size": 175505
+    }
+  ],
+  "schema": 1,
+  "sha256": "5d6ccc6ebf889ea6d6b2fbb297e041cdf07dd0666d9b4d893bab4bf4c80ec5a5",
+  "size": 847462
+}
