@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/cb16dcd51277de9dde18c09efdd1a0660e1a4ddcb001800c67dcb1e25cba297e/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/61b5b58360a3186d0a99ac7fe2a83c9de6713e0037d76a1e0d2ed1e7ee6b5d51/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -8237,6 +8237,56 @@ S1/S2/S3 üç seed ile tamamlandı; Dev-16 üzerinde 288. adımda üç kolda da 
 **Sınırlama:** S4 eğitimde görülen aileler, tek seed; genelleme, serbest üretim anlam doğruluğu ve kapasite tavanı gösterilmedi. Deney tamamlanmadı, sayısal farkın nedeni kanıtlanmadı. Geliştirme ölçümleri doğrulayıcı değil.
 
 **Deney:** Anlamın Bağlamı / Smoke 01 \(kısmi\)
+
+## Karşıtlıklar ezberlenebildi, genelleme ve korunum birlikte sağlanamadı
+
+22 koşu, 5768/5768 adım. S4 iki seed 41/48 train; S5 iki seed 16/16 train. S2/S3 Dev-16 @288 0/16, korunum geçildi; üretim ve öğrenme kapıları geçilmedi.
+
+**Kanıt:** S2-S1 delta I=.0317194, p=.0019073; S3-S1=.0288211, p=.0011597; S3-S2=-.0028983. S4 old BPB 2.8172/2.8188; S5 3.2973/3.2994; Shore 2.616276. S5 greedy EOS=1, rep2=.00917/.00952 on train. No S5b triggered.
+
+**Sınırlama:** Dev reused, exploratory unadjusted tests; S4/S5 contrast scores are train-only, not generalization. Hygiene not semantic production. No capacity ceiling conclusion. Persistence gate conditional on learning gate, not evidence of total forgetting.
+
+**Deney:** Anlamın Bağlamı / Smoke 01 R1
+
+## Öğretim yoğunluğu genelleme ve korunum sorununu çözmedi
+
+12 koşu, 6912/6912 adım; H4R @576 train acc 0.854167, dev acc 0. H4 @72 dev acc 0.1875 ancak korunum başarısız. Hiçbir kol @576 tüm koruma eşiklerini iki seed birlikte karşılamadı.
+
+**Kanıt:** H4R @576 dev I 0.077666, H4 0.076643; fark 0.001023; eşleştirilmiş keşifsel p=0.458633; H4R max eski/metin KL 0.5879388/0.3459673. Shore dev acc 1/16. L2 @432 korunum geçti, dev acc 0.0625.
+
+**Sınırlama:** Tekrar kullanılan Dev-16, iki seed; rank karşılaştırması compute eşli değil, üretim anlamı insan tarafından değerlendirilmedi; kapasite sınırı, aktarım yokluğu veya kalıcılık hakkında kesin kanıt değil.
+
+**Deney:** Anlamın Bağlamı / Smoke 02
+
+## Sieve: ret temizliği kaynak bilgisini koparıyor
+
+782 orijinal karar: 656 onay, 126 ret. HF alt grubunda 217 onay, 0 ret; 52 ret unknown grubunda. HF değerlendirmesi geçersiz/eksik; sınıflandırıcı dağıtıma uygun değil.
+
+**Kanıt:** Brain Audit: HF 217 onay / 52 ret. Smoke 01: HF 217/0, unknown 0/52; HF split insufficient\_split\_support. v12.56 hf\_rejection\_cleanup.py HF retlerinde kaynak metadata ve hf\_sources siler, hf\_rejection\_tombstones bırakır. Karma test AUC 0.6994; doğrulama AUC 0.4638; Brier 0.27649 vs sabit 0.27501; güvenli yönlendirme eşiği yok.
+
+**Sınırlama:** Kayıt düzeyindeki eşleşme R1 ile doğrulanacak. Sayısal özellikler anlam veya öğrenme değeri kanıtı değil. Gölge mod; hiçbir otomatik karar yok.
+
+**Deney:** Sieve Learning Smoke 01
+
+## Sieve: Hugging Face kararlarını sıralama sinyali
+
+782 değişmemiş karar: 656 onay, 126 ret. HF: 217 onay, 52 ret. HF-only test AUC 0.86917; otomatik yönlendirme eşiği bulunmadı.
+
+**Kanıt:** HF eğitim 161 \(7 ret\), doğrulama 54 \(26 ret\), test 54 \(19 ret\). Doğrulama AUC 0.70192; Brier 0.43964. Test Brier 0.31300, sabit 0.32315; test accuracy 0.64815, sabit ile aynı. 52 HF tombstone kaynak kurtarma.
+
+**Sınırlama:** Küçük ve değişen ret oranlı kronolojik örneklem; semantik bağımsızlık yok. AUC doğruluk değildir. Karma ve HF ayrı split, doğrudan nedensel karşılaştırma değil. Gölge mod.
+
+**Deney:** Sieve Learning Smoke 01 R1
+
+## Yaklaşık üç kat genişlik tek başına genellemeyi çözmedi
+
+İki seed, beş kol, 5760 optimizer adımı. Eşleştirilmiş reset Adam kontrollerinde genişlik etkisi tutarlı değil; tüm kollar son adımda koruma kapısını geçemedi.
+
+**Kanıt:** Warm48-H eğitim doğruluğu 85.42%, dev 0%; Wide96-H eğitim 89.58%, dev 6.25%. Reset48-H dev 9.375% vs Wide96-H 6.25%; Reset48-L 12.5% vs Wide96-L 6.25%. 576. adım, iki seed ortalaması.
+
+**Sınırlama:** Dev-16 tekrar kullanıldı, genişlik ve head sayısı birlikte değişti, eşit FLOP değil; kapasite tavanı veya doğal cevap doğruluğu kanıtlanmadı.
+
+**Deney:** Kapasitenin Sınırları / Smoke 01
 
 
 <!-- orman:index:end -->
