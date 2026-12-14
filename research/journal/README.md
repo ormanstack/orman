@@ -756,6 +756,11 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Yeni doğal sohbetlerde BPB iyileşti, bağlam ve üretim kapıları geçilmedi** — K2 güvenli sayısal dağılım güncellemesi gösterdi; yaşayan modele terfi edilmedi.
 - **BPB iyileşmesi güçlü bağlam kullanımını doğrulamadı** — Shore ve K2 donmuş modelleri üzerinde 40 geliştirme diyaloğu; eşit uzunluklu negatif bağlamda doğru bağlam tercihi gösterilemedi.
 - **Yoğun karşıt öğretim görülen ailelerde öğrenilebilirlik sinyali verdi** — S1/S2/S3 üç seed ile tamamlandı; Dev-16 üzerinde 288. adımda üç kolda da simetrik başarı sıfır. S4 ilk seed eğitimde 41/48 doğru eşleşme sağladı, eski bilgi koruma sınırlarını aştı.
+- **Karşıtlıklar ezberlenebildi, genelleme ve korunum birlikte sağlanamadı** — 22 koşu, 5768/5768 adım. S4 iki seed 41/48 train; S5 iki seed 16/16 train. S2/S3 Dev-16 @288 0/16, korunum geçildi; üretim ve öğrenme kapıları geçilmedi.
+- **Öğretim yoğunluğu genelleme ve korunum sorununu çözmedi** — 12 koşu, 6912/6912 adım; H4R @576 train acc 0.854167, dev acc 0. H4 @72 dev acc 0.1875 ancak korunum başarısız. Hiçbir kol @576 tüm koruma eşiklerini iki seed birlikte karşılamadı.
+- **Sieve: ret temizliği kaynak bilgisini koparıyor** — 782 orijinal karar: 656 onay, 126 ret. HF alt grubunda 217 onay, 0 ret; 52 ret unknown grubunda. HF değerlendirmesi geçersiz/eksik; sınıflandırıcı dağıtıma uygun değil.
+- **Sieve: Hugging Face kararlarını sıralama sinyali** — 782 değişmemiş karar: 656 onay, 126 ret. HF: 217 onay, 52 ret. HF-only test AUC 0.86917; otomatik yönlendirme eşiği bulunmadı.
+- **Yaklaşık üç kat genişlik tek başına genellemeyi çözmedi** — İki seed, beş kol, 5760 optimizer adımı. Eşleştirilmiş reset Adam kontrollerinde genişlik etkisi tutarlı değil; tüm kollar son adımda koruma kapısını geçemedi.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
