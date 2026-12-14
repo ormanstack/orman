@@ -761,6 +761,7 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Sieve: ret temizliği kaynak bilgisini koparıyor** — 782 orijinal karar: 656 onay, 126 ret. HF alt grubunda 217 onay, 0 ret; 52 ret unknown grubunda. HF değerlendirmesi geçersiz/eksik; sınıflandırıcı dağıtıma uygun değil.
 - **Sieve: Hugging Face kararlarını sıralama sinyali** — 782 değişmemiş karar: 656 onay, 126 ret. HF: 217 onay, 52 ret. HF-only test AUC 0.86917; otomatik yönlendirme eşiği bulunmadı.
 - **Yaklaşık üç kat genişlik tek başına genellemeyi çözmedi** — İki seed, beş kol, 5760 optimizer adımı. Eşleştirilmiş reset Adam kontrollerinde genişlik etkisi tutarlı değil; tüm kollar son adımda koruma kapısını geçemedi.
+- **Doğal dil tahmini iyileşti, anlam genellemesi sınırlı kaldı** — 42/42 koşu, 64.512 adım. CESonrasi ortalama new BPB 2.335835 \(Shore 2.649512\). Aralikli train strict both .472222 vs Bloklu .375; dev strict both .0625 vs .041667.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
