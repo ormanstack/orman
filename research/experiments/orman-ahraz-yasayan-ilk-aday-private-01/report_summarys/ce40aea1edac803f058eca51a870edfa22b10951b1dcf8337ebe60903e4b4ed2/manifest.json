@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-yasayan-ilk-aday-private-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-yasayan-ilk-aday-private-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-yasayan-ilk-aday-private-01/report_summarys/ce40aea1edac803f058eca51a870edfa22b10951b1dcf8337ebe60903e4b4ed2/part-0001.gz",
+      "sha256": "ef9c399027d4ecb18aa7fc5ec95c7fc0704806b6b964335583034b02ee559e75",
+      "size": 482
+    }
+  ],
+  "schema": 1,
+  "sha256": "ce40aea1edac803f058eca51a870edfa22b10951b1dcf8337ebe60903e4b4ed2",
+  "size": 941
+}
