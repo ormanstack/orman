@@ -713,6 +713,46 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Sandwich ters sorgularda ve döngü müdahalesinde zayıf sinyal verdi** — Bir bilginin ters yönünü bulmak daha zor görünüyor; nedenini henüz bilmiyoruz.
 - **Saf sembolik eğitimde karşıolgusal bağlama düşük kaldı** — Kelimeler yerine tek semboller kullanmak sorunu tek başına çözmedi.
 - **Sabit örnek eğitiminde son adımlara dek ilerleme görüldü** — Eğitim bittiğinde model hâlâ gelişiyordu.
+- **Mevcut Transformer sabit ilişkileri öğrenebiliyor** — Küçük beyin sabit dünyaları öğrenebiliyor.
+- **Uzun sabit-LR eğitimde tam overfit gözlendi** — Daha uzun ve farklı öğretimle tam eğitim başarısı mümkün oldu.
+- **Yapısal öğretim çekirdek Dev BPB’yi düşürdü** — Farklı öğretim biçimi dil ölçümünü iyileştirdi, ancak konuşma henüz güvenilir değil.
+- **Mevcut ağırlıklardan devam Dev uyumunu iyileştirdi** — Önceki ağırlıklardan devam etmek umut verici, fakat yeni bir bilgiyi gerçekten öğrendiği henüz kanıtlanmadı.
+- **Mac üzerinde son teknik geçit doğrulandı** — 6/6 teknik kontrol başarılı; 34,04 saniye, MLX Metal. Gerçek Try okuyucusu izole katalogda sınandı ve SIGINT sonrasında rapor korundu.
+- **Geniş sözlükte seyrek hedef tokenları** — 457, 616, 768 tokenlık eklemeli sözlüklerde yeni tokenların hedef yanıt sıklığı ayrıştı.
+- **Karşılaştırmalı hedef seçici bağlama kazandırdı** — Doğru cevabı daha olası yapmak tek başına yetmedi. Yanlış seçeneklerle de karşılaştırınca Ahraz 24 sorunun tamamında doğru konumu seçti.
+- **Düşük öğrenme hızı ve güçlü KL kısa süreli stabilizasyon sağladı** — Daha dikkatli güncellemeler, yeni bilgi öğretirken eski dilin bozulmasını sınırladı.
+- **Seçici bağlama ve serbest üretim ayrıştı** — Karşılaştırmalı öğretim kontrollü seçim sınavında güçlü, serbest üretimde yetersiz.
+- **Epizodik tekrar korumayı artırdı ama dil aşındı** — Geçmiş paketlerin tekrarı kısa vadeli korumayı artırdı.
+- **Modüler ifade üretimi kontrollü dünyada gelişti** — Ayrı sinirsel planlayıcı ve çözücü kontrollü serbest üretimi açtı.
+- **İlk ayrışma kaybı tek başına çözüm olmadı** — Tam karşılaştırma standart CE’ye göre kelime devamını zorlaştırdı; ilk token onarımı üretimi açmadı.
+- **Bileşim dünyasında etiket bağımlılığı saptandı** — Tarihsel renk-konum ataması bağımsız değildi.
+- **Çoklu anlam yuvaları serbest üretimde olumlu sinyal verdi** — Anlamın birden fazla yuvada taşınması doğru cevabı söylemeyi kolaylaştırmış olabilir.
+- **Ortak eğitim bilgi koruma ile dil kaybı arasında ödünleşim gösterdi** — İki bölümü birlikte eğitmek bilgiyi korumayı artırdı ama Türkçe ölçümünü kötüleştirdi.
+- **Uzun eğitimde doğrulama hatasının yükselmesi** — 210.304 parametreli modelde 12/12 koşunun ölçülen en iyi Dev BPB noktası 2048 adım; 4096 adımda hata artıyor.
+- **Azalan hız geç bozulmayı azaltıyor** — 210304 parametre, 12 koşu: en iyi Dev noktası 7/12 1536, 5/12 2048. Azalan hız 3/3 tohumda güçlü ilişki referansına göre son Dev BPB düşürdü.
+- **Kalibrasyon geç bozulmanın bir bölümünü açıklıyor** — 3 tohumda 2048→4096 ham BPB artışının sıcaklık kalibrasyonu ile giderilen oranı %61.4, %55.1, %56.8. 12 ebeveyn durumundan 11’inde yalnız kalibre BPB açısından sıfır adımlı durma tüm dallardan iyi.
+- **Karşılaştırma bağlama marjını artırıyor fakat edinim eşiğine ulaşmıyor** — 6 ebeveyn × 5 dal, 256 adım; gerçek Türkçe karşılaştırma kolunda 6/6 merkezli marj artışı, hiçbir model 14/16 edinim eşiğini geçmedi.
+- **Öğretim başarısı yüksek, yeni biçim aktarımı sınırlı** — 210K modelde 3 tohum, uzun doz ve dengeli doz kollarında 1024 adımda görülen üç kalıbın tamamı 16/16.
+- **EOS ve bilgi ifadesi** — Eşleşmiş tek tohumda yardımcı hedef EOS kaybı serbest doğru+EOS üretimini artırdı.
+- **Pasif tekrarda KL dil kaymasını azalttı** — Edinim sonrası çapa ile KL=2, 256 adımda eski dil kaymasını sınırladı.
+- **Öğretim biçimi kıyasında maruziyet karışıklığı** — Eşit hedef baytı kavram başına eşit örnek sayısı veya eşit kayıp maskesi sağlamadı.
+- **Saf cevap eğitimi sohbet için yetersiz kaldı** — Dört koşunun en iyi asistan doğrulama BPB noktası 1024. adım; doğal üretim insan kullanımına hazır değil.
+- **Dil kaybı iyileşti, bağlamsal anlama doğrulanmadı** — Dört katmanlı mimari paketi en düşük asistan BPB ve daha az greedy tekrar verdi; bağlam duyarlılığı artmadı.
+- **Bilgi sensörünün çelişki sınırı** — Nötr maruziyet ayrımı olumlu; çelişki ve yanlış ezber ayrımı yetersiz.
+- **Küçük modelin mikro ezberleme kapasitesi doğrulandı** — 48 boyutlu iki koşu 32/32 tam cevap ve EOS üretti; 128 boyutlu iki koşu 29/32 ve 25/32. Dört koşuda 16/16 ham karşıt cevap sıralaması.
+- **Saf doğal cevap eğitiminde bağlam duyarlılığı sinyali** — 2048 adım sonunda 48 boyutlu modelde karışık-gerçek girdi BPB farkı +0.30734, 128 boyutlu modelde +0.21001.
+- **Kök ve temsil: bağlam duyarlılığı tek başına tutarlı anlama değil** — 24 koşu, 196608 adım. Yeni 12 karşıt birimde en iyi ham veya bayt-normalize çift doğruluk 3/12. Ek ailesi + MMI en yüksek gerçek/karışık bağlam farkını verdi, fakat serbest cevap kalitesi yetersiz.
+- **Yüksek maske zayıf bağlamsal sinyal verdi; konuşmayı çözmedi** — 12 koşu, 49152 adım; en iyi bayt-normalize çift seçim yüksek ve tam maske kollarında 3/12.
+- **Karşıt kayıp küçük kontrollü pilotta anlamayı artırmadı** — Tek yönlü ve simetrik karşıt kayıp ile standart CE aynı başlangıçtan 512 adım sonunda benzer tutarlı seçim başarısı verdi. Eğitim öncesi model bu final bankında 3/16, üç kolun her biri ortalama 1,33/16 aldı.
+- **Güdümlü cevap seçimi sözlüksel kontrolü geçmedi** — İki donmuş modelle kontrollü seçimde BM25 daha başarılı; doğal cevap havuzunun referans kapsamı çok düşük.
+- **Kararlı hata ve korunum çapaları sınırlı** — 48 adayın 8’i kararlı hata filtresini geçti; anlam çapası bulunmadı.
+- **Genel dil kaybı azalırken korunum marjları aşındı** — İki saf replay kolu ön-kayıtlı birleşik dev kapısını geçemedi; M0\* seçilmedi.
+- **Düşük adım ölçeği kalibrasyon kapısını geçti** — K4, BC=True LR=1e-5, iki sayısal kararlılık kapısını geçti; 240. adım geçici ebeveyn.
+- **Dilbilimsel düzeltmeler aday seçimini değiştirdi** — Düzeltme sonrası 26/33 öğretim adayı geçti; 28 yapısal kümenin 22 tanesinde güvenli örnek var, kanonik 8.
+- **Öğretim bankası teknik hedefe ulaştı, semantik kilit bekliyor** — 35 aday I filtresini geçti; seçilen 32 aile T0/T1/T2 teknik kontrollerini geçti. 30 güvenli yapı etiketi.
+- **İlk kontrollü öğretim sinyali kalıcı fakat edinim eşiği altında** — Öğretim C2, eşleşmiş replay kontrolünden daha yüksek T0 bağlam etkileşimi üretti; T0 tam çift yok, T1 ilişkisel artış yok.
+- **Güçlü öğretim altı karşıt çifti birlikte edindirdi** — O-dev 6/8 T0 çiftini iki tohumda edindi ve 128 replay boyunca korudu. İki rol-bağlama ailesi çözülmedi.
+- **Karşıt marj öğretimi daha düşük sapmayla altı çifti edindirdi** — Eşit adım ve LR altında karşıt marj 6/8, pozitif CE 0/8. İki rol-bağlama ailesi ve T1 aktarımı çözülmedi.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
@@ -723,15 +763,28 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - [orman ahraz anlamin neresinde smoke private 01](../experiments/README.md#exp-fde3f3896485df185ff49e93)
 - [Ahraz — Sayıyı Gören](../experiments/README.md#exp-1d095427e46fad62daef5a69)
 - [Ahraz — Canlı Söz](../experiments/README.md#exp-49371c910624749f81e1dea6)
+- [orman ahraz ebeveyn kalibrasyonu smoke 01](../experiments/README.md#exp-73ada83b1eea92739534954e)
+- [orman ahraz ebeveyn kalibrasyonu smoke 02](../experiments/README.md#exp-212beea8a616308e6d987bb0)
 - [orman ahraz ezberden anlamaya smoke private 01](../experiments/README.md#exp-a68f6bd3e856831f30317e77)
+- [orman ahraz gudumlu konusma smoke 01](../experiments/README.md#exp-0608c0febfdf012339ff0aae)
 - [orman ahraz icine bakmak smoke private 01](../experiments/README.md#exp-12070fb07fa5c4b940f6fc56)
 - [Ahraz — İlk Söz \(Smoke\)](../experiments/README.md#exp-c6675ed303504656c7803af0)
 - [orman ahraz kucuk beynin derinligi smoke private 01](../experiments/README.md#exp-c4721db220501b08965e502f)
 - [orman ahraz ogrenmenin dengesi private 01](../experiments/README.md#exp-3b07e207891f9eaff2967d9e)
 - [orman ahraz ogrenmenin temeli smoke private 01](../experiments/README.md#exp-6cce26d2f5afeec8211cb5be)
+- [orman ahraz ogretmenin etkisi smoke 00](../experiments/README.md#exp-24d752c4729f59853f73e81a)
+- [orman ahraz ogretmenin etkisi smoke 0b](../experiments/README.md#exp-5a3c160a62747a4da33993ee)
+- [orman ahraz ogretmenin etkisi smoke 0c](../experiments/README.md#exp-a519dff73f3110c5ff550298)
+- [orman ahraz ogretmenin etkisi smoke 0d](../experiments/README.md#exp-7d1264fb127a087ee793c54c)
+- [orman ahraz ogretmenin etkisi smoke 0e](../experiments/README.md#exp-7cb665c9c50040b370ddacf5)
+- [orman ahraz ogretmenin etkisi smoke p01](../experiments/README.md#exp-6348a088fb05b65a3851b438)
+- [orman ahraz ogretmenin etkisi smoke p02](../experiments/README.md#exp-e6679c51ee4b3b92ee560269)
+- [orman ahraz ogretmenin etkisi smoke p03](../experiments/README.md#exp-8a0b6773956cfe9760207ff2)
+- [orman ahraz ogretmenin etkisi smoke p04](../experiments/README.md#exp-3ac6b14487f12869546e2a60)
 - [orman ahraz tekrar ve anlama private 01](../experiments/README.md#exp-15519328dfef4972c6515801)
 - [orman ahraz tekrar ve anlama private 02](../experiments/README.md#exp-2ca3c2b025846261f93e1434)
 - [Orman — Ahraz: İlk Transformer](../experiments/README.md#exp-c3bd62f719557142c4446980)
+- [orman ahraz yasayan ilk aday private 01](../experiments/README.md#exp-1d6297107670e5bb00426da0)
 - [orman ahraz yeni bir baslangic smoke private 01](../experiments/README.md#exp-265f8e3d38e991ec089200d7)
 - [Anahtarların Dansı II — İkinci Şans / Ana](../experiments/README.md#exp-3c74ca7ec62cd89b86ade018)
 - [Anahtarların Dansı II — İkinci Şans / Smoke](../experiments/README.md#exp-6b35e3b6b32b9386af3a5a55)
