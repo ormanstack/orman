@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/7c1252a568fc2943f83a7cc57ebe4c56eade40d018d024ced5ba55e3d52190c3/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/4c8eda053de30b400362a5c840ca31fc91044b325a5240a960f17e6c081cd1f8/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
