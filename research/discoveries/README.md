@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/5d6ccc6ebf889ea6d6b2fbb297e041cdf07dd0666d9b4d893bab4bf4c80ec5a5/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/cb16dcd51277de9dde18c09efdd1a0660e1a4ddcb001800c67dcb1e25cba297e/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -8217,6 +8217,26 @@ K2 güvenli sayısal dağılım güncellemesi gösterdi; yaşayan modele terfi e
 **Sınırlama:** BPB semantik öğrenme ölçüsü değildir. Çevrimsel negatif bağlam kontrolü uzunluk/semantik uyumu eşlemiyor. Kapalı sınav açıldı ve sonraki bağımsız değerlendirme değildir. Model kapasitesi ve tokenizer etkisi ayrıştırılmadı.
 
 **Deney:** Yaşayan Ahraz / İkinci nesil ana deney 01
+
+## BPB iyileşmesi güçlü bağlam kullanımını doğrulamadı
+
+Shore ve K2 donmuş modelleri üzerinde 40 geliştirme diyaloğu; eşit uzunluklu negatif bağlamda doğru bağlam tercihi gösterilemedi.
+
+**Kanıt:** 0 optimizer adımı; BPB 2.649512 → 2.453188. Tam uzunluk eşlemeli 27 örnekte doğru bağlam lehine marj Shore 8/27, K2 10/27. Teknik kontroller sıfır fark.
+
+**Sınırlama:** Rastgele negatifler insan tarafından semantik açıdan onaylanmadı. Pozisyon etkisi, ölçüm seyreltmesi ve kapasite ayrıştırılmadı; geliştirme verisi, bağımsız final değil.
+
+**Deney:** Anlamın Bağlamı / Teşhis 01
+
+## Yoğun karşıt öğretim görülen ailelerde öğrenilebilirlik sinyali verdi
+
+S1/S2/S3 üç seed ile tamamlandı; Dev-16 üzerinde 288. adımda üç kolda da simetrik başarı sıfır. S4 ilk seed eğitimde 41/48 doğru eşleşme sağladı, eski bilgi koruma sınırlarını aştı.
+
+**Kanıt:** 4680/5768 adım; S4 seed 612 I=0.583088, acc=0.854167, eski BPB 2.817219 \(Shore 2.616276\), eski KL=0.579859, metin KL=0.345967. S4 seed 733 ilk optimizer denetiminde W farkı 1.1920928955078125e-7, m/v=0; run failed. S5 çalışmadı.
+
+**Sınırlama:** S4 eğitimde görülen aileler, tek seed; genelleme, serbest üretim anlam doğruluğu ve kapasite tavanı gösterilmedi. Deney tamamlanmadı, sayısal farkın nedeni kanıtlanmadı. Geliştirme ölçümleri doğrulayıcı değil.
+
+**Deney:** Anlamın Bağlamı / Smoke 01 \(kısmi\)
 
 
 <!-- orman:index:end -->
