@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-ahraz-gudumlu-konusma-smoke-01.json",
+  "kind": "report_summary",
+  "name": "orman-ahraz-gudumlu-konusma-smoke-01 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-ahraz-gudumlu-konusma-smoke-01/report_summarys/5e3f806b751a12c399ebaca1047f8abea1edeedbab2752226424e1d3c49da53f/part-0001.gz",
+      "sha256": "c001049c58461431ca12060ad3c737cc755fad7bd91ec5a2f380aea25e96b637",
+      "size": 824
+    }
+  ],
+  "schema": 1,
+  "sha256": "5e3f806b751a12c399ebaca1047f8abea1edeedbab2752226424e1d3c49da53f",
+  "size": 4589
+}
