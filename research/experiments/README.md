@@ -15,15 +15,28 @@ Deney kodları, raporlar ve doğrulanmış dosya kopyaları. Başarısız deneyl
 - [orman ahraz anlamin neresinde smoke private 01](#exp-fde3f3896485df185ff49e93)
 - [Ahraz — Sayıyı Gören](#exp-1d095427e46fad62daef5a69)
 - [Ahraz — Canlı Söz](#exp-49371c910624749f81e1dea6)
+- [orman ahraz ebeveyn kalibrasyonu smoke 01](#exp-73ada83b1eea92739534954e)
+- [orman ahraz ebeveyn kalibrasyonu smoke 02](#exp-212beea8a616308e6d987bb0)
 - [orman ahraz ezberden anlamaya smoke private 01](#exp-a68f6bd3e856831f30317e77)
+- [orman ahraz gudumlu konusma smoke 01](#exp-0608c0febfdf012339ff0aae)
 - [orman ahraz icine bakmak smoke private 01](#exp-12070fb07fa5c4b940f6fc56)
 - [Ahraz — İlk Söz \(Smoke\)](#exp-c6675ed303504656c7803af0)
 - [orman ahraz kucuk beynin derinligi smoke private 01](#exp-c4721db220501b08965e502f)
 - [orman ahraz ogrenmenin dengesi private 01](#exp-3b07e207891f9eaff2967d9e)
 - [orman ahraz ogrenmenin temeli smoke private 01](#exp-6cce26d2f5afeec8211cb5be)
+- [orman ahraz ogretmenin etkisi smoke 00](#exp-24d752c4729f59853f73e81a)
+- [orman ahraz ogretmenin etkisi smoke 0b](#exp-5a3c160a62747a4da33993ee)
+- [orman ahraz ogretmenin etkisi smoke 0c](#exp-a519dff73f3110c5ff550298)
+- [orman ahraz ogretmenin etkisi smoke 0d](#exp-7d1264fb127a087ee793c54c)
+- [orman ahraz ogretmenin etkisi smoke 0e](#exp-7cb665c9c50040b370ddacf5)
+- [orman ahraz ogretmenin etkisi smoke p01](#exp-6348a088fb05b65a3851b438)
+- [orman ahraz ogretmenin etkisi smoke p02](#exp-e6679c51ee4b3b92ee560269)
+- [orman ahraz ogretmenin etkisi smoke p03](#exp-8a0b6773956cfe9760207ff2)
+- [orman ahraz ogretmenin etkisi smoke p04](#exp-3ac6b14487f12869546e2a60)
 - [orman ahraz tekrar ve anlama private 01](#exp-15519328dfef4972c6515801)
 - [orman ahraz tekrar ve anlama private 02](#exp-2ca3c2b025846261f93e1434)
 - [Orman — Ahraz: İlk Transformer](#exp-c3bd62f719557142c4446980)
+- [orman ahraz yasayan ilk aday private 01](#exp-1d6297107670e5bb00426da0)
 - [orman ahraz yeni bir baslangic smoke private 01](#exp-265f8e3d38e991ec089200d7)
 - [Anahtarların Dansı II — İkinci Şans / Ana](#exp-3c74ca7ec62cd89b86ade018)
 - [Anahtarların Dansı II — İkinci Şans / Smoke](#exp-6b35e3b6b32b9386af3a5a55)
@@ -347,12 +360,33 @@ Deney kodları, raporlar ve doğrulanmış dosya kopyaları. Başarısız deneyl
 | Ahraz — Canlı Söz | Lab paketi | 16188 | [Manifest](../../research/experiments/orman-ahraz-canli-soz-smoke/packages/7593f5ac872c8cddffb41add846928806afbf1f59c52a8d3d142f49e3a6d3c8f/manifest.json) · [Parça 1](../../research/experiments/orman-ahraz-canli-soz-smoke/packages/7593f5ac872c8cddffb41add846928806afbf1f59c52a8d3d142f49e3a6d3c8f/part-0001.zip) |
 | orman-ahraz-canli-soz-smoke.json | Ham JSON | 33165 | [Manifest](../../research/experiments/orman-ahraz-canli-soz-smoke/reports/a85d448db05a93e601a51a3889568f4be3f702af33faaa1209a9cd3d61e1bafa/manifest.json) · [Parça 1](../../research/experiments/orman-ahraz-canli-soz-smoke/reports/a85d448db05a93e601a51a3889568f4be3f702af33faaa1209a9cd3d61e1bafa/part-0001.gz) |
 
+<a name="exp-73ada83b1eea92739534954e"></a>
+## orman ahraz ebeveyn kalibrasyonu smoke 01
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ebeveyn-kalibrasyonu-smoke-01 — sayısal rapor | Sayısal rapor | 12437 | [Manifest](../../research/experiments/orman-ahraz-ebeveyn-kalibrasyonu-smoke-01/report_summarys/c7a802aa43cb7fe13ff9178d8ac75bd0c6b28cbe9aaf8c99ec5d1f0936343d08/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ebeveyn-kalibrasyonu-smoke-01/report_summarys/c7a802aa43cb7fe13ff9178d8ac75bd0c6b28cbe9aaf8c99ec5d1f0936343d08/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ebeveyn-kalibrasyonu-smoke-01/report_summarys/c7a802aa43cb7fe13ff9178d8ac75bd0c6b28cbe9aaf8c99ec5d1f0936343d08/part-0001.gz) |
+
+<a name="exp-212beea8a616308e6d987bb0"></a>
+## orman ahraz ebeveyn kalibrasyonu smoke 02
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ebeveyn-kalibrasyonu-smoke-02 — sayısal rapor | Sayısal rapor | 29340 | [Manifest](../../research/experiments/orman-ahraz-ebeveyn-kalibrasyonu-smoke-02/report_summarys/4948c46805129c11432b55f69b6701e44bba98367ee348fe93fd1df9c09860d1/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ebeveyn-kalibrasyonu-smoke-02/report_summarys/4948c46805129c11432b55f69b6701e44bba98367ee348fe93fd1df9c09860d1/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ebeveyn-kalibrasyonu-smoke-02/report_summarys/4948c46805129c11432b55f69b6701e44bba98367ee348fe93fd1df9c09860d1/part-0001.gz) |
+
 <a name="exp-a68f6bd3e856831f30317e77"></a>
 ## orman ahraz ezberden anlamaya smoke private 01
 
 | Arşiv | Tür | Boyut (byte) | Dosyalar |
 | --- | --- | ---: | --- |
 | orman-ahraz-ezberden-anlamaya-smoke-private-01 — sayısal rapor | Sayısal rapor | 150434 | [Manifest](../../research/experiments/orman-ahraz-ezberden-anlamaya-smoke-private-01/report_summarys/44ecc0e38fc2355d2809d169a63341e0f8257a8c9e45fcb2c3a08f65de1e7d9f/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ezberden-anlamaya-smoke-private-01/report_summarys/44ecc0e38fc2355d2809d169a63341e0f8257a8c9e45fcb2c3a08f65de1e7d9f/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ezberden-anlamaya-smoke-private-01/report_summarys/44ecc0e38fc2355d2809d169a63341e0f8257a8c9e45fcb2c3a08f65de1e7d9f/part-0001.gz) |
+
+<a name="exp-0608c0febfdf012339ff0aae"></a>
+## orman ahraz gudumlu konusma smoke 01
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-gudumlu-konusma-smoke-01 — sayısal rapor | Sayısal rapor | 4589 | [Manifest](../../research/experiments/orman-ahraz-gudumlu-konusma-smoke-01/report_summarys/5e3f806b751a12c399ebaca1047f8abea1edeedbab2752226424e1d3c49da53f/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-gudumlu-konusma-smoke-01/report_summarys/5e3f806b751a12c399ebaca1047f8abea1edeedbab2752226424e1d3c49da53f/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-gudumlu-konusma-smoke-01/report_summarys/5e3f806b751a12c399ebaca1047f8abea1edeedbab2752226424e1d3c49da53f/part-0001.gz) |
 
 <a name="exp-12070fb07fa5c4b940f6fc56"></a>
 ## orman ahraz icine bakmak smoke private 01
@@ -390,6 +424,69 @@ Deney kodları, raporlar ve doğrulanmış dosya kopyaları. Başarısız deneyl
 | --- | --- | ---: | --- |
 | orman-ahraz-ogrenmenin-temeli-smoke-private-01 — sayısal rapor | Sayısal rapor | 382945 | [Manifest](../../research/experiments/orman-ahraz-ogrenmenin-temeli-smoke-private-01/report_summarys/7889dd0c3d6e2435349f11ba35f0c9ce1ec7ab7b3344883d981de726da0da49c/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogrenmenin-temeli-smoke-private-01/report_summarys/7889dd0c3d6e2435349f11ba35f0c9ce1ec7ab7b3344883d981de726da0da49c/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogrenmenin-temeli-smoke-private-01/report_summarys/7889dd0c3d6e2435349f11ba35f0c9ce1ec7ab7b3344883d981de726da0da49c/part-0001.gz) |
 
+<a name="exp-24d752c4729f59853f73e81a"></a>
+## orman ahraz ogretmenin etkisi smoke 00
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ogretmenin-etkisi-smoke-00 — sayısal rapor | Sayısal rapor | 1439 | [Manifest](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-00/report_summarys/eb9c0288f33850f04e4671f13e3625db0727878e19968cc6341c2a6690c84026/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-00/report_summarys/eb9c0288f33850f04e4671f13e3625db0727878e19968cc6341c2a6690c84026/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-00/report_summarys/eb9c0288f33850f04e4671f13e3625db0727878e19968cc6341c2a6690c84026/part-0001.gz) |
+
+<a name="exp-5a3c160a62747a4da33993ee"></a>
+## orman ahraz ogretmenin etkisi smoke 0b
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ogretmenin-etkisi-smoke-0b — sayısal rapor | Sayısal rapor | 1760 | [Manifest](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0b/report_summarys/c8b1b870771c3cafdbb4fd0c274d0adf3d23a0d26864f3f8634565d87ab2ac6c/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0b/report_summarys/c8b1b870771c3cafdbb4fd0c274d0adf3d23a0d26864f3f8634565d87ab2ac6c/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0b/report_summarys/c8b1b870771c3cafdbb4fd0c274d0adf3d23a0d26864f3f8634565d87ab2ac6c/part-0001.gz) |
+
+<a name="exp-a519dff73f3110c5ff550298"></a>
+## orman ahraz ogretmenin etkisi smoke 0c
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ogretmenin-etkisi-smoke-0c — sayısal rapor | Sayısal rapor | 1767 | [Manifest](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0c/report_summarys/9e1614b1f0e345a1e6f6f8542ea3dbacaeaccdab43e631fbf7059db5bc818489/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0c/report_summarys/9e1614b1f0e345a1e6f6f8542ea3dbacaeaccdab43e631fbf7059db5bc818489/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0c/report_summarys/9e1614b1f0e345a1e6f6f8542ea3dbacaeaccdab43e631fbf7059db5bc818489/part-0001.gz) |
+
+<a name="exp-7d1264fb127a087ee793c54c"></a>
+## orman ahraz ogretmenin etkisi smoke 0d
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ogretmenin-etkisi-smoke-0d — sayısal rapor | Sayısal rapor | 1648 | [Manifest](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0d/report_summarys/5be5d76d402e197c3dd23b7e1469bcb455b68c4a34c6c1c14ef946341a4415de/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0d/report_summarys/5be5d76d402e197c3dd23b7e1469bcb455b68c4a34c6c1c14ef946341a4415de/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0d/report_summarys/5be5d76d402e197c3dd23b7e1469bcb455b68c4a34c6c1c14ef946341a4415de/part-0001.gz) |
+
+<a name="exp-7cb665c9c50040b370ddacf5"></a>
+## orman ahraz ogretmenin etkisi smoke 0e
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ogretmenin-etkisi-smoke-0e — sayısal rapor | Sayısal rapor | 1649 | [Manifest](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0e/report_summarys/fef512dd3147b77e2f83e6cf5dab422690eac5e477343d839d96e3d85241e8c0/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0e/report_summarys/fef512dd3147b77e2f83e6cf5dab422690eac5e477343d839d96e3d85241e8c0/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-0e/report_summarys/fef512dd3147b77e2f83e6cf5dab422690eac5e477343d839d96e3d85241e8c0/part-0001.gz) |
+
+<a name="exp-6348a088fb05b65a3851b438"></a>
+## orman ahraz ogretmenin etkisi smoke p01
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ogretmenin-etkisi-smoke-p01 — sayısal rapor | Sayısal rapor | 32918 | [Manifest](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p01/report_summarys/1496e21638ac3bbe139eebd9076b0294912e0602cf7dfe5705569781001ea105/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p01/report_summarys/1496e21638ac3bbe139eebd9076b0294912e0602cf7dfe5705569781001ea105/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p01/report_summarys/1496e21638ac3bbe139eebd9076b0294912e0602cf7dfe5705569781001ea105/part-0001.gz) |
+
+<a name="exp-e6679c51ee4b3b92ee560269"></a>
+## orman ahraz ogretmenin etkisi smoke p02
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ogretmenin-etkisi-smoke-p02 — sayısal rapor | Sayısal rapor | 53287 | [Manifest](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p02/report_summarys/c89539e4970596f54044ae576ebb82afe35bb5ba5662a76d39a55833391243dd/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p02/report_summarys/c89539e4970596f54044ae576ebb82afe35bb5ba5662a76d39a55833391243dd/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p02/report_summarys/c89539e4970596f54044ae576ebb82afe35bb5ba5662a76d39a55833391243dd/part-0001.gz) |
+
+<a name="exp-8a0b6773956cfe9760207ff2"></a>
+## orman ahraz ogretmenin etkisi smoke p03
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ogretmenin-etkisi-smoke-p03 — sayısal rapor | Sayısal rapor | 41016 | [Manifest](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p03/report_summarys/fd174f5234ff51a4de99df0d3f7c2e7f72907c560c963d953b3c196be19b9945/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p03/report_summarys/fd174f5234ff51a4de99df0d3f7c2e7f72907c560c963d953b3c196be19b9945/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p03/report_summarys/fd174f5234ff51a4de99df0d3f7c2e7f72907c560c963d953b3c196be19b9945/part-0001.gz) |
+
+<a name="exp-3ac6b14487f12869546e2a60"></a>
+## orman ahraz ogretmenin etkisi smoke p04
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-ogretmenin-etkisi-smoke-p04 — sayısal rapor | Sayısal rapor | 48918 | [Manifest](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p04/report_summarys/3e9342b284b9d561c2b58f477bb666155774520c114aae046ad9be66fe5163ad/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p04/report_summarys/3e9342b284b9d561c2b58f477bb666155774520c114aae046ad9be66fe5163ad/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-ogretmenin-etkisi-smoke-p04/report_summarys/3e9342b284b9d561c2b58f477bb666155774520c114aae046ad9be66fe5163ad/part-0001.gz) |
+
 <a name="exp-15519328dfef4972c6515801"></a>
 ## orman ahraz tekrar ve anlama private 01
 
@@ -412,6 +509,13 @@ Deney kodları, raporlar ve doğrulanmış dosya kopyaları. Başarısız deneyl
 | Orman — Ahraz: İlk Transformer | Lab paketi | 18192 | [Manifest](../../research/experiments/orman-ahraz-transformer-01/packages/62ca095ce0d5f52393b342cd2fe73713c1a9b5f454580cd63f55fb7f4d36e495/manifest.json) · [Parça 1](../../research/experiments/orman-ahraz-transformer-01/packages/62ca095ce0d5f52393b342cd2fe73713c1a9b5f454580cd63f55fb7f4d36e495/part-0001.zip) |
 | orman-ahraz-transformer-01.json.zip | Rapor ZIP | 2046663 | [Manifest](../../research/experiments/orman-ahraz-transformer-01/report_zips/6944cdfc96c24fc54a7614aba82c06a1492329bbac23ae305ed98d1619329edd/manifest.json) · [Parça 1](../../research/experiments/orman-ahraz-transformer-01/report_zips/6944cdfc96c24fc54a7614aba82c06a1492329bbac23ae305ed98d1619329edd/part-0001.zip) |
 | orman-ahraz-transformer-01.json | Ham JSON | 2941420 | [Manifest](../../research/experiments/orman-ahraz-transformer-01/reports/7e30a59b272fe9918d55e2ea78eefcbd1f501eb32357df01263be76473818432/manifest.json) · [Parça 1](../../research/experiments/orman-ahraz-transformer-01/report_zips/6944cdfc96c24fc54a7614aba82c06a1492329bbac23ae305ed98d1619329edd/part-0001.zip) |
+
+<a name="exp-1d6297107670e5bb00426da0"></a>
+## orman ahraz yasayan ilk aday private 01
+
+| Arşiv | Tür | Boyut (byte) | Dosyalar |
+| --- | --- | ---: | --- |
+| orman-ahraz-yasayan-ilk-aday-private-01 — sayısal rapor | Sayısal rapor | 941 | [Manifest](../../research/experiments/orman-ahraz-yasayan-ilk-aday-private-01/report_summarys/ce40aea1edac803f058eca51a870edfa22b10951b1dcf8337ebe60903e4b4ed2/manifest.json) · [Ölçümler](../../research/experiments/orman-ahraz-yasayan-ilk-aday-private-01/report_summarys/ce40aea1edac803f058eca51a870edfa22b10951b1dcf8337ebe60903e4b4ed2/measurements.json) · [Parça 1](../../research/experiments/orman-ahraz-yasayan-ilk-aday-private-01/report_summarys/ce40aea1edac803f058eca51a870edfa22b10951b1dcf8337ebe60903e4b4ed2/part-0001.gz) |
 
 <a name="exp-265f8e3d38e991ec089200d7"></a>
 ## orman ahraz yeni bir baslangic smoke private 01
