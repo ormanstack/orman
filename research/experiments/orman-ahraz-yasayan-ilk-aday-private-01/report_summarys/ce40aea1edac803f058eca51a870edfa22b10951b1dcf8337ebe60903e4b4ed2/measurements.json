@@ -1,0 +1,36 @@
+{
+  "measurements": {
+    "actual_optimizer_steps": 1024,
+    "elapsed_seconds": 30.514142667059787,
+    "history": [
+      {
+        "step": 0
+      },
+      {
+        "loss_mean": 2.7771736523136497,
+        "step": 256
+      },
+      {
+        "loss_mean": 2.704961694777012,
+        "step": 512
+      },
+      {
+        "loss_mean": 2.689516535960138,
+        "step": 768
+      },
+      {
+        "loss_mean": 2.658759720623493,
+        "step": 1024
+      }
+    ],
+    "planned_optimizer_steps": 1024
+  },
+  "note": "Numeric projection only; incomplete metric coverage. Original report, training text and weights remain local. Not a reproducibility bundle.",
+  "projected_run_count": 0,
+  "run_count": 1,
+  "runs": [],
+  "schema": "orman-public-measurements-v1",
+  "source_report_sha256": "e350d2ccdbb64f4446d7cd70c77a139bfbd73d078eadc904df5f4796373cb895",
+  "state": "complete",
+  "version": "orman-ahraz-yasayan-ilk-aday-private-01"
+}
