@@ -753,6 +753,7 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **İlk kontrollü öğretim sinyali kalıcı fakat edinim eşiği altında** — Öğretim C2, eşleşmiş replay kontrolünden daha yüksek T0 bağlam etkileşimi üretti; T0 tam çift yok, T1 ilişkisel artış yok.
 - **Güçlü öğretim altı karşıt çifti birlikte edindirdi** — O-dev 6/8 T0 çiftini iki tohumda edindi ve 128 replay boyunca korudu. İki rol-bağlama ailesi çözülmedi.
 - **Karşıt marj öğretimi daha düşük sapmayla altı çifti edindirdi** — Eşit adım ve LR altında karşıt marj 6/8, pozitif CE 0/8. İki rol-bağlama ailesi ve T1 aktarımı çözülmedi.
+- **Yeni doğal sohbetlerde BPB iyileşti, bağlam ve üretim kapıları geçilmedi** — K2 güvenli sayısal dağılım güncellemesi gösterdi; yaşayan modele terfi edilmedi.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
