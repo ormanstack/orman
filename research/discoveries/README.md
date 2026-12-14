@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/d5f922ce13a073ce1a2f32e3040da125f269ce8941b3adae2d22761c94e2b892/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/7c1252a568fc2943f83a7cc57ebe4c56eade40d018d024ced5ba55e3d52190c3/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -7807,6 +7807,406 @@ En başarılı sabit Transformer tohumu eğitim sonunda daha yüksek başarıya 
 **Sınırlama:** Tek tohumun eğitim eğrisi; daha uzun eğitim veya sabit LR başarısı henüz ölçülmedi. Grokking kanıtı değildir.
 
 **Deney:** Ahraz — Anlamın Atomu / Smoke 01
+
+## Mevcut Transformer sabit ilişkileri öğrenebiliyor
+
+Dört overfit kontrolünde 12 koşunun 9’u eşiği geçti.
+
+**Kanıt:** Tek örnek 3/3, karşıolgusal ikiz 3/3, tek dünya 2/3, çoklu dünya 1/3. Çoklu dünyada 211/256, 256/256, 214/256.
+
+**Sınırlama:** Eğitim kümesi, üç tohum; görülmemiş ilişkilere genelleme kanıtı değil.
+
+**Deney:** Ahraz — Anlamın Atomu / Smoke 02
+
+## Uzun sabit-LR eğitimde tam overfit gözlendi
+
+Seed 73, iki cümlecik sırası ve iki sorgu yönünde tam eğitim doğruluğuna ulaştı.
+
+**Kanıt:** 8192 adım sonunda 256/256 eğitim örneği doğru.
+
+**Sınırlama:** Ufuk, takvim, ağırlık çürümesi ve sıra düzeni birlikte değişti; neden henüz ayrıştırılmadı.
+
+**Deney:** Ahraz — Anlamın Atomu / Smoke 02
+
+## Yapısal öğretim çekirdek Dev BPB’yi düşürdü
+
+A1, üç eşleştirilmiş tohumda A0’dan düşük seçilmiş Dev BPB verdi.
+
+**Kanıt:** Üç tohum ortalaması A0 3,2839, A1 3,2241. 133.678 parametre, 174 token.
+
+**Sınırlama:** Önek ve tur ağırlığı birlikte değişti. Dev seçimi; anlamlı Türkçe üretim veya bağımsız genelleme kanıtı değil.
+
+**Deney:** Yaşayan Ahraz — İlk Nefes / Gece Vardiyası 01
+
+## Mevcut ağırlıklardan devam Dev uyumunu iyileştirdi
+
+Replay ve Replay+Anchor-KL seçilmiş çekirdek Dev kaybında birleşik sıfırdan eğitimin önünde.
+
+**Kanıt:** Üç tohum çekirdek Dev BPB ortalamaları: Replay 3,1725; Anchor-KL 3,1590; sıfırdan 3,2266. Artım Dev ayrı raporlandı.
+
+**Sınırlama:** Toplam eğitim bütçesi ve geçmiş maruziyet eşit değil. Artım yeni kavramın ifade-bağımsız öğrenildiğini kanıtlamaz. Sonraki Lab saf çekirdek ebeveyn ve çift bütçeli kontrol kullanmalı.
+
+**Deney:** Yaşayan Ahraz — İlk Nefes / Gece Vardiyası 01
+
+## Mac üzerinde son teknik geçit doğrulandı
+
+6/6 teknik kontrol başarılı; 34,04 saniye, MLX Metal. Gerçek Try okuyucusu izole katalogda sınandı ve SIGINT sonrasında rapor korundu.
+
+**Kanıt:** 813.568 parametreli T1 model gerçek okuyucuda üretim yaptı. Tarihsel 3 checkpoint kendi tokenizer kimliğiyle doğrulandı. Ortak ham bağlam ve yanıt rezervi testi başarılı.
+
+**Sınırlama:** Teknik test; bilimsel öğrenme kanıtı değil. Canlı katalog değişmedi. Yeni rapor otomatik kayıt ve uzun Try bağlam eşliği yok; SIGINT kökeni süreçten ispatlanamaz.
+
+**Deney:** İlk Kelimeler — Smoke 02
+
+## Geniş sözlükte seyrek hedef tokenları
+
+457, 616, 768 tokenlık eklemeli sözlüklerde yeni tokenların hedef yanıt sıklığı ayrıştı.
+
+**Kanıt:** En fazla iki yanıt görünümü: 64/283, 177/442, 305/594. Frekans 3 ve 5 aynı tokenizer hashini verdi.
+
+**Sınırlama:** Sıklık, öğrenilebilirliğin doğrudan kanıtı değildir. Mevcut Brain örneklemiyle sınırlı.
+
+**Deney:** İlk Kelimeler — Smoke 02
+
+## Karşılaştırmalı hedef seçici bağlama kazandırdı
+
+Üç GV03 ebeveyni üzerinde pozitif CE ve dört aday negatif-BPB çok-sınıflı CE ile öğretim; sabit Anchor-KL beta 2,0, LR 5e-5, 256 adım. Standart replay ve eski-only şans düzeyinde kalırken karşılaştırmalı kol farklı ifadeli tercih sınavını geçti.
+
+**Kanıt:** Başlangıç, old-only ve standart replay 6/24; karşılaştırmalı 24/24. Ortanca bağlama marjı kazancı +1,8744; standart +0,1025. Doğru cevap BPB standart 1,834 ve karşılaştırmalı 2,560. Üç tohumda çift tutumu %100.
+
+**Sınırlama:** Tek döngü, 8 kurmaca ilişki/tohum, aynı nesnelerde farklı soru kalıpları; aday listeli olasılık puanlaması, doğal anlam veya serbest üretim değil. Ek hesaplama ve yaklaşık hedef bayt eşlemesi; Dev yeniden kullanıldı, bağımsız insan Exam yok.
+
+**Deney:** Anlamın Kökleri / Smoke 01
+
+## Düşük öğrenme hızı ve güçlü KL kısa süreli stabilizasyon sağladı
+
+Eski-only kontrolünde beta 2,0 / LR 5e-5 ayarı üç ebeveynin tamamında +0,025 BPB stabilizasyon kapısını geçti. Karşılaştırmalı öğrenme +0,05 kısa öğretim toleransını geçti.
+
+**Kanıt:** Old-only drift +0,0110, -0,0018, +0,0001. Karşılaştırmalı drift +0,0376, +0,0294, +0,0240. Üç tohum; 256 adım.
+
+**Sınırlama:** BPB koruması bilgilerin tek tek korunmasını garanti etmez; tek kısa döngü, yeniden kullanılan Dev ve yaklaşık bayt kontrolü. Daha uzun öğrenme ve daha çeşitli ilişkiler henüz sınanmadı.
+
+**Deney:** Anlamın Kökleri / Smoke 01
+
+## Seçici bağlama ve serbest üretim ayrıştı
+
+Karşılaştırmalı öğretim kontrollü seçim sınavında güçlü, serbest üretimde yetersiz.
+
+**Kanıt:** Birleşik karşılaştırmalı 24/24 tercih, 0/24 greedy tam üretim. İki yeni isim ailesinde 47/48 tercih; dört kat uzun standart 13/24.
+
+**Sınırlama:** Kontrollü yapay dünya; yaklaşık hesaplama ve hedef bayt eşitliği, yeniden kullanılan Dev; gerçek dil anlama veya gradyan nedeni kanıtlanmadı.
+
+**Deney:** Anlamın Kökleri / Gece Vardiyası 04
+
+## Epizodik tekrar korumayı artırdı ama dil aşındı
+
+Geçmiş paketlerin tekrarı kısa vadeli korumayı artırdı.
+
+**Kanıt:** 6. döngü ortanca koruma %75; 10. döngü %78,8 ancak çekirdek Dev kayması +0,103 BPB. Kanarya 6. döngüde 1,742–2,341 kat.
+
+**Sınırlama:** Tek kanarya ve üç tohum; 20/40 döngü koşul gereği atlandı; optimizer her döngü sıfırlandı.
+
+**Deney:** Anlamın Kökleri / Gece Vardiyası 04
+
+## Modüler ifade üretimi kontrollü dünyada gelişti
+
+Ayrı sinirsel planlayıcı ve çözücü kontrollü serbest üretimi açtı.
+
+**Kanıt:** Monolitik 0/24, karakter 12/24, BPE 17/24; kâhinle iki çözücü 24/24.
+
+**Sınırlama:** Hedef metinden çıkarılan kâhin, eşit olmayan parametreler, aynı dört yüzey eğitimde görüldü; doğal Dev 0/24.
+
+**Deney:** Anlamdan Söze / Smoke 01
+
+## İlk ayrışma kaybı tek başına çözüm olmadı
+
+Tam karşılaştırma standart CE’ye göre kelime devamını zorlaştırdı; ilk token onarımı üretimi açmadı.
+
+**Kanıt:** Tercih 6/24, 24/24, 10/24; üç kol greedy 0/24. Tam karşılaştırmalı continuation NLL 4,115/4,635/4,324 bit.
+
+**Sınırlama:** İlk token kayıp ölçeği farklı; tam karşılaştırma ebeveyne göre devam olasılığını iyileştirdi; tek mekanik neden kanıtlanmadı.
+
+**Deney:** Anlamdan Söze / Smoke 01
+
+## Bileşim dünyasında etiket bağımlılığı saptandı
+
+Tarihsel renk-konum ataması bağımsız değildi.
+
+**Kanıt:** Renk 16/24, konum 17/24, ters 4/12, bileşim 3/12; iki geçerli nesne her renkte.
+
+**Sınırlama:** Bağımsız iki-halka kanıtı değil; yeni grup koşullu tekil dünya gerekiyor.
+
+**Deney:** Anlamdan Söze / Smoke 01
+
+## Çoklu anlam yuvaları serbest üretimde olumlu sinyal verdi
+
+Üç tokenizer ailesinde çoklu temsil tekli temsilden daha yüksek aday listesiz doğruluk verdi.
+
+**Kanıt:** BPE 18/72 → 29/72; karakter 6/72 → 37/72; bayt 12/72 → 34/72.
+
+**Sınırlama:** Tekli ve çoklu yuvalarda toplam temsil kapasitesi aynı değil; dondurulmuş omurga, tekrar kullanılan Dev, kontrollü dünyalar.
+
+**Deney:** Anlamdan Söze / Gece Vardiyası 05
+
+## Ortak eğitim bilgi koruma ile dil kaybı arasında ödünleşim gösterdi
+
+Altı döngüde planlayıcı ve çözücünün ortak eğitimi daha yüksek birikimli doğruluk fakat daha yüksek Dev BPB kayması üretti.
+
+**Kanıt:** Plan-only tohum doğrulukları %37,5/%41,67/%18,75; joint %66,67/%62,5/%50. Ortanca drift -0,0298 ve +0,3399 BPB.
+
+**Sınırlama:** Mimari geçidi başarısız; 20 döngü açılmadı. Ortak eğitim ana omurgayı içermedi. Dev bağımsız değil.
+
+**Deney:** Anlamdan Söze / Gece Vardiyası 05
+
+## Uzun eğitimde doğrulama hatasının yükselmesi
+
+210.304 parametreli modelde 12/12 koşunun ölçülen en iyi Dev BPB noktası 2048 adım; 4096 adımda hata artıyor.
+
+**Kanıt:** Üç tohum medyanı: doğal tekrar 2.626→3.167, güçlü çeşitli ilişki 2.651→2.972 \(2048→4096\). 48 ikiz heldout kategori çiftinde 4→10; serbest heldout cevap medyanı her kolda 0/24.
+
+**Sınırlama:** Sadece dört ölçüm noktası, sabit veri ve tekrar kullanılan tanı sınavları; eğitim kaybı eğrisi olmadan aşırı uyum kesin mekanizma değildir. Kategori üyeliği bağlamsal anlam değildir. Anlamsal bağımsızlık doğrulanmadı.
+
+**Deney:** Sözlükten Anlama / Smoke 02
+
+## Azalan hız geç bozulmayı azaltıyor
+
+210304 parametre, 12 koşu: en iyi Dev noktası 7/12 1536, 5/12 2048. Azalan hız 3/3 tohumda güçlü ilişki referansına göre son Dev BPB düşürdü.
+
+**Kanıt:** Güçlü ilişki final Dev medyanı 2.972, azalan hız 2.807, yumuşatma 2.910; heldout kategori 10/48, 10/48, 6/48. Her kolun serbest heldout medyanı 0/24.
+
+**Sınırlama:** Sabit veri, önceki sınavlar yeniden kullanıldı. Mekanizma kanıtlanmadı; kalibrasyon ve optimizer durumu ayrıştırılmadı. Ardışık unutma deneyini temsil etmez.
+
+**Deney:** Öğrenmeyi Koruma / Smoke 01
+
+## Kalibrasyon geç bozulmanın bir bölümünü açıklıyor
+
+3 tohumda 2048→4096 ham BPB artışının sıcaklık kalibrasyonu ile giderilen oranı %61.4, %55.1, %56.8. 12 ebeveyn durumundan 11’inde yalnız kalibre BPB açısından sıfır adımlı durma tüm dallardan iyi.
+
+**Kanıt:** 36 dal, 128 adım; medyan kalibre BPB farkı devam +0.0351, fren +0.0244, yumuşatma +0.0522. 6 ağırlık kopyası, 16896 adım.
+
+**Sınırlama:** Sabit veri; optimizer dallarda sıfırlandı. Sıcaklık ayrı Dev konuşmalarına uyduruldu; anlamsal bağımsızlık doğrulanmadı. Durma, yeni bilgi edinme amacı açısından değerlendirilmedi. Kalibrasyon nedensel mekanizma kanıtı değildir.
+
+**Deney:** Homeostat / Smoke 01
+
+## Karşılaştırma bağlama marjını artırıyor fakat edinim eşiğine ulaşmıyor
+
+6 ebeveyn × 5 dal, 256 adım; gerçek Türkçe karşılaştırma kolunda 6/6 merkezli marj artışı, hiçbir model 14/16 edinim eşiğini geçmedi.
+
+**Kanıt:** Ham çift-biçim medyanı tekrar 2.5/16, CE 2/16, karşılaştırma 4.5/16, yavaş karşılaştırma 2/16. Karşılaştırma merkezli 5.5/16, eski kalibre BPB farkı -0.03787; kurmaca ham 2.5/16 merkezli 7.5/16.
+
+**Sınırlama:** Görülen öğretim biçimi ölçülmedi, EOS yardımcı hedeften hariç; gradyan normları kaydedilmedi; neden/kapasite sınırı belirlenmedi. Kalıcılık tetiklenmedi; sınavlar keşifseldir.
+
+**Deney:** Gerçek Türkçe Edinim / Smoke 01
+
+## Öğretim başarısı yüksek, yeni biçim aktarımı sınırlı
+
+210K modelde 3 tohum, uzun doz ve dengeli doz kollarında 1024 adımda görülen üç kalıbın tamamı 16/16.
+
+**Kanıt:** Yeni iki biçim medyanı 8/16 ve 9/16; küçük paket 4/8. Son uzun doz çıktılarında 3/96 tam EOS, 85/96 other\_or\_chat.
+
+**Sınırlama:** Tek paket, yeniden kullanılan sınavlar; seçenekli tanıma serbest üretim değildir. Kapasite sınırı genel olarak dışlanamaz.
+
+**Deney:** Gerçek Türkçe Edinim / Smoke 02
+
+## EOS ve bilgi ifadesi
+
+Eşleşmiş tek tohumda yardımcı hedef EOS kaybı serbest doğru+EOS üretimini artırdı.
+
+**Kanıt:** Merkezlenmiş ikiz 16/16 iki kolda; exact+EOS 2/32→12/32. DiD kosinüs marjı katman 0/1/2 EOS ile .414/.212/.170, EOS olmadan .401/.190/.145.
+
+**Sınırlama:** Tek tohum; seçenek tavan etkisi, EOS sonlanma ve açık sözlük seçim etkisi ayrıştırılmadı.
+
+**Deney:** Öğrenme ve Öğretim / Smoke 01
+
+## Pasif tekrarda KL dil kaymasını azalttı
+
+Edinim sonrası çapa ile KL=2, 256 adımda eski dil kaymasını sınırladı.
+
+**Kanıt:** KL0/KL2 retention 12/14; churn %9.375/%6.25; delta cal BPB +.05264/+.00354.
+
+**Sınırlama:** Tek tohum, pasif tekrar; yeni bilgi girişimi değil. Sızıntı sezgiseli yanlış negatif verebilir.
+
+**Deney:** Öğrenme ve Öğretim / Smoke 01
+
+## Öğretim biçimi kıyasında maruziyet karışıklığı
+
+Eşit hedef baytı kavram başına eşit örnek sayısı veya eşit kayıp maskesi sağlamadı.
+
+**Kanıt:** Her kol 81824 hedef bayt; A/B/C/BC ortalama maruziyet 515/112.31/83.25/98.25. Doğal seçim 0/16 tüm CE kollarında.
+
+**Sınırlama:** Biçim üstünlüğü nedensel olarak kurulamadı; sentetik doğal seçim gerçek sohbet değil.
+
+**Deney:** Öğrenme ve Öğretim / Smoke 01
+
+## Saf cevap eğitimi sohbet için yetersiz kaldı
+
+Dört koşunun en iyi asistan doğrulama BPB noktası 1024. adım; doğal üretim insan kullanımına hazır değil.
+
+**Kanıt:** Seed42 EOS1/.5: 2.459852/2.438894; seed137 EOS1/.5: 2.454495/2.441095. Sonraki duraklarda BPB kötüleşti.
+
+**Sınırlama:** Tek veri rejimi, tek mimari ve cevap-sadece kayıp; kapasite, veri, tokenizer ve yöntem ayrıştırılmadı. İnsan kör denetimi yok.
+
+**Deney:** Try / Saf Sohbet 01
+
+## Dil kaybı iyileşti, bağlamsal anlama doğrulanmadı
+
+Dört katmanlı mimari paketi en düşük asistan BPB ve daha az greedy tekrar verdi; bağlam duyarlılığı artmadı.
+
+**Kanıt:** Seçilen adımlarda BPB 2.447057/2.406200/2.270093/2.324900; merkezlenmiş yön 16/12/16/12 of 28; katı çift 1/1/0/2; bağlam açığı 0.042323/0.016195/0.018858/0.005727, 24/41 satır; greedy tekrar 28/12/2/12 of 60.
+
+**Sınırlama:** Tek tohum; tekrar kullanılan geliştirme ayrımı; mimari paketi birden çok değişken değiştiriyor; farklı denetimli token sayıları; bağımsız insan kör testi yok. Kapasite ve veri etkisi ayrıştırılmadı.
+
+**Deney:** Try / Dil Temeli Smoke 01
+
+## Bilgi sensörünün çelişki sınırı
+
+Nötr maruziyet ayrımı olumlu; çelişki ve yanlış ezber ayrımı yetersiz.
+
+**Kanıt:** Tek tohum, open\_sensor AUROC öğrenilen/nötr 0.892857 \(n=19\), eski/nötr 1.0 \(n=11\), eski/çelişkili 0.466667 \(n=11\), eski/yanlış 0.666667 \(n=11\). Çapa kapısı başarısız.
+
+**Sınırlama:** Küçük sınıflar, kategori dışlama ile yeniden uyarlama, bilinmeyen etiketi davranışsal vekil; bağımsız aile doğrulaması yok.
+
+**Deney:** Homeostat / Bilgi Sinyalleri Smoke 02
+
+## Küçük modelin mikro ezberleme kapasitesi doğrulandı
+
+48 boyutlu iki koşu 32/32 tam cevap ve EOS üretti; 128 boyutlu iki koşu 29/32 ve 25/32. Dört koşuda 16/16 ham karşıt cevap sıralaması.
+
+**Kanıt:** MLX Metal, 4 mikro koşu, her biri 1024 adım. Mikro kapı 2/4.
+
+**Sınırlama:** Eğitim örnekleri üzerinde ölçüldü; genelleme kanıtı değildir. Büyük modelin hatalarının sebebi ayrıştırılmadı.
+
+**Deney:** orman-ahraz-ogrenme-iletimi-smoke-01
+
+## Saf doğal cevap eğitiminde bağlam duyarlılığı sinyali
+
+2048 adım sonunda 48 boyutlu modelde karışık-gerçek girdi BPB farkı +0.30734, 128 boyutlu modelde +0.21001.
+
+**Kanıt:** İki doğal sohbet koşusu; dev kümesinde gerçek ve karıştırılmış istem karşılaştırması.
+
+**Sınırlama:** Bağlam uzunluğu ve geçerli alternatif cevaplar karıştırıcı olabilir; küçük dev kümesi, ölçüm karşılıklı bilgi veya güvenilir anlama kanıtı değildir.
+
+**Deney:** orman-ahraz-ogrenme-iletimi-smoke-01
+
+## Kök ve temsil: bağlam duyarlılığı tek başına tutarlı anlama değil
+
+24 koşu, 196608 adım. Yeni 12 karşıt birimde en iyi ham veya bayt-normalize çift doğruluk 3/12. Ek ailesi + MMI en yüksek gerçek/karışık bağlam farkını verdi, fakat serbest cevap kalitesi yetersiz.
+
+**Kanıt:** Ek ailesi + MMI: +0.4054356 ortalama yanıt BPB farkı, eşit token uzunluğunda +0.3740082 \(38 çift\). 16 keşif koşusunda BPE ortalama 1.375/12, ekli tokenizer 0.625/12 bayt-normalize çift doğruluk; eşlenmiş faktöriyel ana etki değildir.
+
+**Sınırlama:** 12 küçük karşıt birim, farklı yardımcı kayıplar, keşifsel seçim ve iki doğrulama tohumu; bağlam farkı semantik anlama kanıtı değildir.
+
+**Deney:** Kök ve Temsil / Gece 04
+
+## Yüksek maske zayıf bağlamsal sinyal verdi; konuşmayı çözmedi
+
+12 koşu, 49152 adım; en iyi bayt-normalize çift seçim yüksek ve tam maske kollarında 3/12.
+
+**Kanıt:** Yüksek maske seed42: 3/12 bayt-normalize çift, 11/12 pozitif ham etkileşim; seed73: 0/12. Tam maske seed73: 3/12, seed42: 0/12. Prefix en iyi 1/12, dropout 1/12, ters 0/12, uniform 1/12. Serbest maskeli çıktılar bozuk/tekrarlı.
+
+**Sınırlama:** İki tohum, küçük banka, dev seçimi; maskeli skor rekonstrüksiyon vekili, AR olasılıkları ile doğrudan kıyaslanamaz. Yüksek maskede 11/12 etkileşim modeli saklanan finalist değildir.
+
+**Deney:** Konuşmanın Mimarisi / Smoke 01
+
+## Karşıt kayıp küçük kontrollü pilotta anlamayı artırmadı
+
+Tek yönlü ve simetrik karşıt kayıp ile standart CE aynı başlangıçtan 512 adım sonunda benzer tutarlı seçim başarısı verdi. Eğitim öncesi model bu final bankında 3/16, üç kolun her biri ortalama 1,33/16 aldı.
+
+**Kanıt:** 9 koşu, 4608 optimizer adımı, 36 yazılmış eğitim çifti, 10 dev, 16 final. Aynı CE örnekleri ve maruziyet doğrulandı. Heldout assistant BPB başlangıç 2,427; CE 2,404; tek yön 2,387; simetrik 2,409. Dev seçili PMI 0,8 ile başlangıç 3/16; ham 2/16.
+
+**Sınırlama:** Tek ortak model başlangıcı, üç minibatch tohumu; doğal insan-negatifleri yok. Küçük yazılmış sınav, şablon örtüşmesi, geçmiş veri sızıntısı dışlanamaz. Kayıp ailesinin genelde başarısız olduğu kanıtlanmadı. Serbest üretim güvenilir değil.
+
+**Deney:** Anlamın Seçimi / Smoke 01
+
+## Güdümlü cevap seçimi sözlüksel kontrolü geçmedi
+
+İki donmuş modelle kontrollü seçimde BM25 daha başarılı; doğal cevap havuzunun referans kapsamı çok düşük.
+
+**Kanıt:** Mac raporu: 230/230 değerlendirme, sıfır optimizer adımı. Kapalı 24 soru BM25 15/24, ic-ice 5/24, tek yön 6/24. 91 doğal soruda tüm yöntemler exact 0/91; havuzda yalnız bir referans var.
+
+**Sınırlama:** Doğal alternatif cevapların bağımsız anlam denetimi yapılmadı. Exact eşleşme anlam doğruluğu değildir. Kontrollü adaylar yazılmış ve küçük örneklemdir.
+
+**Deney:** Güdümlü Konuşma / Smoke 01
+
+## Kararlı hata ve korunum çapaları sınırlı
+
+48 adayın 8’i kararlı hata filtresini geçti; anlam çapası bulunmadı.
+
+**Kanıt:** MLX Metal: 48/48 teknik kontrol; 47/48 iki varyasyonda hata eşiği; 8/48 kararlı hata, 0 güvenli anlam çapası, 6/21 dilbilgisel çapa adayı. T0 ortalama I=-0,03068 ve \|B\|=0,94491; 48 ailede 20 benzersiz cevap çifti. Optimizer adımı 0.
+
+**Sınırlama:** Şablon adayları bağımsız dilbilimsel denetimden geçmedi; tekrar eden cevap çiftleri bağımsızlık iddiasını sınırlar. M0 kalibre edilmedi; ham marj kararlılığı I ve B etkilerini karıştırabilir.
+
+**Deney:** Öğretmenin Etkisi / Smoke 0
+
+## Genel dil kaybı azalırken korunum marjları aşındı
+
+İki saf replay kolu ön-kayıtlı birleşik dev kapısını geçemedi; M0\* seçilmedi.
+
+**Kanıt:** MLX Metal 480/480 adım; metin BPB 3,03865 -&gt; 2,7353 / 2,6501; başlangıçtaki 28 güvenli dilbilgisel adaydan 20 / 14 güvenli kaldı, 0 / 2 yanlış tercihe döndü. 120. adımda \|B\| artışı iki kolda da +0,04 eşiğini aştı. BC=False, 120 adımlık LR ısınması.
+
+**Sınırlama:** Tek seed, bağımsız dilbilimsel denetim yok, metin audit eski eğitimden bağımsız olmayabilir. Kayıp ve optimizer etkileri ayrıştırılmadı; nedenler hipotezdir.
+
+**Deney:** Ebeveyn Kalibrasyonu / Smoke 01
+
+## Düşük adım ölçeği kalibrasyon kapısını geçti
+
+K4, BC=True LR=1e-5, iki sayısal kararlılık kapısını geçti; 240. adım geçici ebeveyn.
+
+**Kanıt:** MLX Metal 2400/2400 adım, tek seed. K4 başlangıç 28 çapanın 27 güvenli; 240. adım 30 güvenli çapa; sonraki 240 adımda 29/30 güvenli, sıfır tercih dönmesi. K2/K3 aynı rampada BC düzeltmesiyle daha düşük ağırlık hareketi. K1/K2 yakın. W/m/v/step=240 serileştirildi.
+
+**Sınırlama:** Tek seed, 30 güvenli aday 14 şablon grubunda, bağımsız dilbilimsel onay yok. Kaba diyalog çapası sıfır. Kalibrasyon kayıp operatörü karşılaştırması yeni öğretim verisi içermedi; genel nedensellik ispatı değil.
+
+**Deney:** Ebeveyn Kalibrasyonu / Smoke 02
+
+## Dilbilimsel düzeltmeler aday seçimini değiştirdi
+
+Düzeltme sonrası 26/33 öğretim adayı geçti; 28 yapısal kümenin 22 tanesinde güvenli örnek var, kanonik 8.
+
+**Kanıt:** Metal raporu; sıfır optimizer adımı; T1 23/33, T2 25/33 statik geçti; T1/T2 model skorlanmadı.
+
+**Sınırlama:** Yeni metinlerin bağımsız onayı, kök sızıntısı denetimi, mühürlü sınav ve nihai banka eksik.
+
+**Deney:** Öğretmenin Etkisi / Smoke 0d
+
+## Öğretim bankası teknik hedefe ulaştı, semantik kilit bekliyor
+
+35 aday I filtresini geçti; seçilen 32 aile T0/T1/T2 teknik kontrollerini geçti. 30 güvenli yapı etiketi.
+
+**Kanıt:** MLX Metal 4,292 sn; 0 optimizer adımı. 24 test T2: 20 karışık, 2 destekleyici, 1 nötr, 1 yanıltıcı BM25. numeral\_plural-05 +0,173488 → -0,014854 nat. T1/T2 model skorları hesaplanmadı.
+
+**Sınırlama:** Dilbilimsel ve kök sızıntısı denetimi tamamlanmadı; C35 alternatif geçerliliği nedeniyle dışarıda. Yapı etiketleri bağımsızlık kanıtı değil.
+
+**Deney:** Öğretmenin Etkisi / Smoke 0e
+
+## İlk kontrollü öğretim sinyali kalıcı fakat edinim eşiği altında
+
+Öğretim C2, eşleşmiş replay kontrolünden daha yüksek T0 bağlam etkileşimi üretti; T0 tam çift yok, T1 ilişkisel artış yok.
+
+**Kanıt:** Metal 1536/1536 adım, iki tohum, sekiz dev ailesi. E16 T0 ΔI +0.032147 nat, +128 replay sonrası +0.031108 \(%96.8 göreli etki\). T0 0/8, T1 ΔI -0.00344; G\_dev 8/8 güvenli. Test skorları 0.
+
+**Sınırlama:** Keşifsel, 8 aile; iki tohum bağımsız aile değildir. T1 dilbilimsel denetim eksik. Kalıcılık tam öğrenilmiş anlam değil göreli davranış etkisidir.
+
+**Deney:** Öğretmenin Etkisi / Pilot 01
+
+## Güçlü öğretim altı karşıt çifti birlikte edindirdi
+
+O-dev 6/8 T0 çiftini iki tohumda edindi ve 128 replay boyunca korudu. İki rol-bağlama ailesi çözülmedi.
+
+**Kanıt:** Metal 4864/4864 adım; O-dev T0 ΔI +0,621008 nat, +128 replay sonrası +0,581222; T1 ΔI +0,029324, kişi ailesi +0,384302; T1 doğru çift 1/8 \(A+ da 1/8, farklı aile\). Diyalog BPB 2,71493→2,83083→2,78413; G\_dev geçici marj kaybı, sıfır işaret dönüşü.
+
+**Sınırlama:** Sekiz dev, iki tohum; yüksek LR ve alpha için eşlenmiş Brain kontrolü yok; sonlu başarısızlık kapasite ispatı değil. T1 bağımsız dilbilimsel kontrol tamamlanmadı.
+
+**Deney:** Öğretmenin Etkisi / Pilot 02
+
+## Karşıt marj öğretimi daha düşük sapmayla altı çifti edindirdi
+
+Eşit adım ve LR altında karşıt marj 6/8, pozitif CE 0/8. İki rol-bağlama ailesi ve T1 aktarımı çözülmedi.
+
+**Kanıt:** Metal 2560 adım, iki tohum. KarşıtMarj I 0,36170, CE 0,19647; diyalog BPB 2,71753 vs 2,74960, KL 0,09230 vs 0,13692. 8/8 G\_dev korundu. T1 0/8. cati sade sonda 2/2 tohum, tam çift başarısız.
+
+**Sınırlama:** Dev-only; FLOP/gradyan normu eşit değil; T1 dilbilimsel denetimi eksik; kalıcılık sınanmadı. Sonlu başarısızlık mimari kapasite kanıtı değil.
+
+**Deney:** Anlamın Aktarımı / Pilot 03
 
 
 <!-- orman:index:end -->
