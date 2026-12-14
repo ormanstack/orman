@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/61b5b58360a3186d0a99ac7fe2a83c9de6713e0037d76a1e0d2ed1e7ee6b5d51/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/0270de508f474be4ab18694a5e0f3633189dbf78b7e8c341551f2084322d5ad2/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -8287,6 +8287,16 @@ S1/S2/S3 üç seed ile tamamlandı; Dev-16 üzerinde 288. adımda üç kolda da 
 **Sınırlama:** Dev-16 tekrar kullanıldı, genişlik ve head sayısı birlikte değişti, eşit FLOP değil; kapasite tavanı veya doğal cevap doğruluğu kanıtlanmadı.
 
 **Deney:** Kapasitenin Sınırları / Smoke 01
+
+## Doğal dil tahmini iyileşti, anlam genellemesi sınırlı kaldı
+
+42/42 koşu, 64.512 adım. CESonrasi ortalama new BPB 2.335835 \(Shore 2.649512\). Aralikli train strict both .472222 vs Bloklu .375; dev strict both .0625 vs .041667.
+
+**Kanıt:** Aralikli dev assignment .625, Shore .4375; 0/42 endpoint bütün koruma ölçütlerini geçti. Yeni veri 19 train, 11 dev kökü.
+
+**Sınırlama:** Tekrarlanan Dev-16, keşif niteliği; BPB ve aday eşleştirme serbest üretim veya anlama kanıtı değil. Koruma sınırını aşmak tek başına unutma kanıtı değil.
+
+**Deney:** Ahraz / Gece Vardiyası 01
 
 
 <!-- orman:index:end -->
