@@ -1,0 +1,56 @@
+{
+  "measurements": {
+    "actual_optimizer_steps": 0,
+    "candidate_count": 48,
+    "elapsed_seconds": 2.9085930000292137,
+    "grammar_safe_total": 6,
+    "historical_safe_total": 0,
+    "planned_optimizer_steps": 0,
+    "summary": {
+      "baglac-sonuc": {
+        "n": 8,
+        "safe_anchors": 0,
+        "stable_errors": 0,
+        "static_pass": 8
+      },
+      "hal-yon": {
+        "n": 8,
+        "safe_anchors": 0,
+        "stable_errors": 2,
+        "static_pass": 8
+      },
+      "kisi-iyelik": {
+        "n": 8,
+        "safe_anchors": 0,
+        "stable_errors": 2,
+        "static_pass": 8
+      },
+      "kutup": {
+        "n": 8,
+        "safe_anchors": 0,
+        "stable_errors": 1,
+        "static_pass": 8
+      },
+      "tercih-engel": {
+        "n": 8,
+        "safe_anchors": 0,
+        "stable_errors": 2,
+        "static_pass": 8
+      },
+      "zaman-gorunus": {
+        "n": 8,
+        "safe_anchors": 0,
+        "stable_errors": 1,
+        "static_pass": 8
+      }
+    }
+  },
+  "note": "Numeric projection only; incomplete metric coverage. Original report, training text and weights remain local. Not a reproducibility bundle.",
+  "projected_run_count": 0,
+  "run_count": 0,
+  "runs": [],
+  "schema": "orman-public-measurements-v1",
+  "source_report_sha256": "274d2ec7cf95d93a1a0b17b93173aa2f5ecc6aa53d42a94e699e8e3aaebf91b3",
+  "state": "complete",
+  "version": "orman-ahraz-ogretmenin-etkisi-smoke-00"
+}
