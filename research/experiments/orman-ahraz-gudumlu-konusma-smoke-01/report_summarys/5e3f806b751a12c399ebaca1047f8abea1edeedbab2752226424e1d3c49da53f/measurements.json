@@ -1,0 +1,159 @@
+{
+  "measurements": {
+    "actual_evaluations": 230,
+    "actual_optimizer_steps": 0,
+    "elapsed_seconds": 5.387391666998155,
+    "summary": {
+      "closed": {
+        "candidate_gold": 24,
+        "methods": {
+          "ic-ice-73/mean": {
+            "both": 1,
+            "exact_mrr": 0.4219246031746032,
+            "exact_top1": 5,
+            "top1_given_candidate": 0.20833333333333334
+          },
+          "ic-ice-73/pmi-0.8": {
+            "both": 0,
+            "exact_mrr": 0.3480654761904762,
+            "exact_top1": 3,
+            "top1_given_candidate": 0.125
+          },
+          "response_bm25": {
+            "both": 5,
+            "exact_mrr": 0.767013888888889,
+            "exact_top1": 15,
+            "top1_given_candidate": 0.625
+          },
+          "tek-yon-73/mean": {
+            "both": 1,
+            "exact_mrr": 0.45749007936507935,
+            "exact_top1": 6,
+            "top1_given_candidate": 0.25
+          },
+          "tek-yon-73/pmi-0.8": {
+            "both": 1,
+            "exact_mrr": 0.4291170634920635,
+            "exact_top1": 5,
+            "top1_given_candidate": 0.20833333333333334
+          }
+        },
+        "n": 24,
+        "pool_gold": 24
+      },
+      "natural_all": {
+        "candidate_gold": 1,
+        "methods": {
+          "ic-ice-73/mean": {
+            "exact_mrr": 0.0027472527472527475,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "ic-ice-73/pmi-0.8": {
+            "exact_mrr": 0.003663003663003663,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "prompt_bm25": {
+            "exact_mrr": 0.002197802197802198,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "response_bm25": {
+            "exact_mrr": 0.005494505494505495,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "tek-yon-73/mean": {
+            "exact_mrr": 0.0027472527472527475,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "tek-yon-73/pmi-0.8": {
+            "exact_mrr": 0.005494505494505495,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          }
+        },
+        "n": 91,
+        "pool_gold": 1
+      },
+      "natural_assistant": {
+        "candidate_gold": 1,
+        "methods": {
+          "ic-ice-73/mean": {
+            "exact_mrr": 0.020833333333333332,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "ic-ice-73/pmi-0.8": {
+            "exact_mrr": 0.027777777777777776,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "prompt_bm25": {
+            "exact_mrr": 0.016666666666666666,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "response_bm25": {
+            "exact_mrr": 0.041666666666666664,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "tek-yon-73/mean": {
+            "exact_mrr": 0.020833333333333332,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          },
+          "tek-yon-73/pmi-0.8": {
+            "exact_mrr": 0.041666666666666664,
+            "exact_top1": 0,
+            "top1_given_candidate": 0.0
+          }
+        },
+        "n": 12,
+        "pool_gold": 1
+      },
+      "natural_human": {
+        "candidate_gold": 0,
+        "methods": {
+          "ic-ice-73/mean": {
+            "exact_mrr": 0.0,
+            "exact_top1": 0
+          },
+          "ic-ice-73/pmi-0.8": {
+            "exact_mrr": 0.0,
+            "exact_top1": 0
+          },
+          "prompt_bm25": {
+            "exact_mrr": 0.0,
+            "exact_top1": 0
+          },
+          "response_bm25": {
+            "exact_mrr": 0.0,
+            "exact_top1": 0
+          },
+          "tek-yon-73/mean": {
+            "exact_mrr": 0.0,
+            "exact_top1": 0
+          },
+          "tek-yon-73/pmi-0.8": {
+            "exact_mrr": 0.0,
+            "exact_top1": 0
+          }
+        },
+        "n": 79,
+        "pool_gold": 0
+      }
+    }
+  },
+  "note": "Numeric projection only; incomplete metric coverage. Original report, training text and weights remain local. Not a reproducibility bundle.",
+  "projected_run_count": 0,
+  "run_count": 0,
+  "runs": [],
+  "schema": "orman-public-measurements-v1",
+  "source_report_sha256": "954b0a452f3d0ae53e478494d40043261025ac6791477a544f08676f9d19bf29",
+  "state": "complete",
+  "version": "orman-ahraz-gudumlu-konusma-smoke-01"
+}
