@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/4c8eda053de30b400362a5c840ca31fc91044b325a5240a960f17e6c081cd1f8/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/5d6ccc6ebf889ea6d6b2fbb297e041cdf07dd0666d9b4d893bab4bf4c80ec5a5/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -8207,6 +8207,16 @@ Eşit adım ve LR altında karşıt marj 6/8, pozitif CE 0/8. İki rol-bağlama 
 **Sınırlama:** Dev-only; FLOP/gradyan normu eşit değil; T1 dilbilimsel denetimi eksik; kalıcılık sınanmadı. Sonlu başarısızlık mimari kapasite kanıtı değil.
 
 **Deney:** Anlamın Aktarımı / Pilot 03
+
+## Yeni doğal sohbetlerde BPB iyileşti, bağlam ve üretim kapıları geçilmedi
+
+K2 güvenli sayısal dağılım güncellemesi gösterdi; yaşayan modele terfi edilmedi.
+
+**Kanıt:** 18/18 koşu, 13008 adım, 3 seed. Kapalı 40 diyalogda BPB 2.683755 → 2.470389; context margin -0.001386 → 0.007834 nat/token \(eşik &gt;0.05\); greedy rep2 %9.17 → %19.43, EOS %92.5 → %83.33. Teknik ve korunum PASS, öğrenme ve hijyen FAIL, kör insan incelemesi bekliyor.
+
+**Sınırlama:** BPB semantik öğrenme ölçüsü değildir. Çevrimsel negatif bağlam kontrolü uzunluk/semantik uyumu eşlemiyor. Kapalı sınav açıldı ve sonraki bağımsız değerlendirme değildir. Model kapasitesi ve tokenizer etkisi ayrıştırılmadı.
+
+**Deney:** Yaşayan Ahraz / İkinci nesil ana deney 01
 
 
 <!-- orman:index:end -->
