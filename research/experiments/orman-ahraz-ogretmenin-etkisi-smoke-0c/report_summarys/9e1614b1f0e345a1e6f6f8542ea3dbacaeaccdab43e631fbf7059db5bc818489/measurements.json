@@ -1,0 +1,73 @@
+{
+  "measurements": {
+    "actual_optimizer_steps": 0,
+    "anchor_summary": {
+      "authored": 93,
+      "baseline_preference_flips": 0,
+      "baseline_safe": 35,
+      "safe_groups": 26,
+      "static_pass": 91
+    },
+    "elapsed_seconds": 8.241696250042878,
+    "numeric_candidate_count": 37,
+    "planned_optimizer_steps": 0,
+    "summary": {
+      "baglac": {
+        "I_filter": 5,
+        "authored": 6,
+        "old_filter": 0,
+        "static_pass": 5
+      },
+      "cati": {
+        "I_filter": 6,
+        "authored": 6,
+        "old_filter": 4,
+        "static_pass": 6
+      },
+      "derece": {
+        "I_filter": 4,
+        "authored": 9,
+        "old_filter": 1,
+        "static_pass": 8
+      },
+      "kip": {
+        "I_filter": 3,
+        "authored": 19,
+        "old_filter": 3,
+        "static_pass": 12
+      },
+      "kisi": {
+        "I_filter": 5,
+        "authored": 12,
+        "old_filter": 3,
+        "static_pass": 11
+      },
+      "kutup": {
+        "I_filter": 5,
+        "authored": 13,
+        "old_filter": 2,
+        "static_pass": 8
+      },
+      "yon": {
+        "I_filter": 5,
+        "authored": 9,
+        "old_filter": 1,
+        "static_pass": 8
+      },
+      "zaman": {
+        "I_filter": 4,
+        "authored": 9,
+        "old_filter": 0,
+        "static_pass": 7
+      }
+    }
+  },
+  "note": "Numeric projection only; incomplete metric coverage. Original report, training text and weights remain local. Not a reproducibility bundle.",
+  "projected_run_count": 0,
+  "run_count": 0,
+  "runs": [],
+  "schema": "orman-public-measurements-v1",
+  "source_report_sha256": "2633f5427007f9665d53dab5353ec0c32d6dd7ff5eb4ed82d2ea785138560aba",
+  "state": "complete",
+  "version": "orman-ahraz-ogretmenin-etkisi-smoke-0c"
+}
