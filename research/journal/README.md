@@ -768,6 +768,43 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Hazır hiperboyutlu bağlama kontrollü üç adımda çalıştı** — 12 kenar, 3 adım; üç seed ve 768 dünya.
 - **Fizik ön eğitimi kodlanmış eylem köprüsünü destekledi** — Örtük konum sorgusunda fizik ön eğitimi doğrudan eğitimi geçti.
 - **Makro kütüphanesi başarıyı artırdı ama arama maliyeti arttı** — Beş aşama, üç seed, sonuca ulaşma ve maliyet ayrı.
+- **Epizodik kimlik ve açık eşitlik önyargısı birlikte genellemeyi iyileştirdi** — Sabit kodlu kontrol eğitim dünyasında başarılı, yeni dünyada başarısız.
+- **Yapay rol etiketlerinden öğrenilen kayıtlar iki farklı bağlama motorunda çalıştı** — Öğrenilmiş tagger ve deterministik kayıt birleştirme.
+- **Türkçe eylem seçimi fiziksel sonuç doğruluğunu aştı** — Fizik ön eğitimi düşük öğretim örneği rejiminde yardımcı oldu; fizik çekirdeği darboğaz adayı.
+- **Makro kütüphanesi son aşamada eşit düğüm bütçesinde avantaj gösterdi** — Sabit, öğrenilen ve rastgele makro kontrolü; 5 aşama, 3 seed.
+- **Konum başına paylaşılan puanlayıcı kontrollü fizik tahminini iyileştirdi** — Konum başına paylaşılan puanlayıcı kontrollü fizik tahminini iyileştirdi
+- **Türkçe eylem değişimine duyarlı konum tahmini ve örtük sınav kısayolu** — Türkçe eylem değişimine duyarlı konum tahmini ve örtük sınav kısayolu
+- **Paylaşımlı nesne modeli tam fizik durumunu ve sekiz adımlı takibi öğrendi** — Nesne merkezli mimari sentetik fizik durum geçişlerinde düz MLP kontrolünü geçti.
+- **Paylaşımlı nesne modeli sentetik izin ve sahiplik durumlarını öğrendi** — Fizikten aktarımlı yuvalı model sosyal mikro-dünyada tüm keşif eşiklerini geçti.
+- **L07: Kontrollü Türkçe ile dünya geçişi** — L07: Kontrollü Türkçe ile dünya geçişi
+- **Paylaşımlı grafik modeli yeni düğüm sayısına genellendi** — Paylaşımlı grafik modeli yeni düğüm sayısına genellendi
+- **Simüle öğretmenden soru sorma** — Simüle öğretmenden soru sorma
+- **İlk aktarım testinde tavan etkisi** — İlk aktarım testinde tavan etkisi
+- **W10: Dengeli izin örnekleri müdahale genellemesini güçlendirdi** — W10 dar kapsamlı ön kayıt kapısı geçti; dengeli nesne merkezli model müdahale çiftlerinde daha başarılı.
+- **T04: Donmuş kaynak az örnekte avantajlı; izin kapısı geçmedi** — 84 parametreli hedef adaptörü, 15 örnekte doğrudan 240 örneklik sıfırdan kontrolü tam durum ölçüsünde geçti; izin çiftleri zayıf.
+- **L08: Ham fiil çekim bileşimi çözülmedi** — Ham karakter eylem kimliğini tanıdı, fakat çekim işlevini yeni birleşimlere aktaramadı. Hazır etiketler üst sınır sağladı.
+- **İki akış olumsuzluk genellemesini artırdı; dünya kaybı ek kazanım vermedi** — Eylem kimliği iki akış CE ile %100; birleşik doğruluk %62,5. Düz CE %45,83. Dünya-etiket birleşimi aynı %62,5; yalnız dünya %29,17. Hiçbir kol kapıyı geçmedi.
+- **Konumsal son karakter ve yapay kök öğretimi olumsuzluk aktarımını artırdı** — Tail CE %83,33, tail+nonce %87,50 gerçek birleşik doğruluk; 256 yeni yapay kökte kutup ve çift %100. Dünya çift %84,11, dar kapı açık.
+- **Öğrenilmiş yumuşak sınır yapay köklerde güçlü, gerçek kök sınırında zayıf** — Yeni yapay kök ve çekimde cut CE kutup/çift %100. Gerçek köklerde en iyi kutup %87,83, çift %77,81, sınır %26,59; hiçbir öğrenilmiş kol birleşik kapıyı geçmedi.
+- **Sıcak enerji düzeltmesi kontrollü çıkarımı iyileştirdi** — İleri %37,24; sıcak 3 adım %54,82; +17,58 pp.
+- **Doğal karşıtlıkta sıkıştırma genelleme sağlamadı** — Geniş %17,71, ayrık K16 %2,08 yeni 32 karşıtlık.
+- **Hazır sınırlar ilişki kullanımını kolaylaştırıyor** — Oracle iki hop %100; soft-equal %49,87, surprisal %8,59.
+- **Hazır yönlendirmeyle korunum, yeni öğrenme darboğazı** — İzole bölgede önceki üç kontrollü görevde %0 düşüş.
+- **Karşıt hata çifti üstünlük göstermedi** — Karşıt çift %50,39; hata tekrarı %52,60.
+- **İsimsiz modüler temsil kontrollü bileşimde güçlü** — Sabit ve dinamik düzenleyicili %100, yoğun %26,30, düzenleyicisiz %28,91.
+- **Dinamik maskede dört yuva ve seçicilik** — Dinamik %100, 4 aktif yuva, seçicilik 0,853; sabit 0,590.
+- **Kör yeni kavram teşhisi eşik altında** — Makro F1 0,667, yeni değer sınıfı %0.
+- **Sabit olay şablonunda sıralı modeller tavana ulaştı** — Sıralı yoğun/modüler/düzenleyicisiz ve oracle %100; sırasız %0,81.
+- **Değişken dizilimde olay ve gönderim çözümü zayıf** — Kontrollü yeni dizilimde S1–S4 zor; S5 yüksek. Üç kestirme kontrolü dörtlüde sıfır.
+- **Öğrenilmiş uygunluk birleşimde zayıfladı** — Yapay dünyada deneyimden uygunluk tahmini gelişti, bellekle birleşimde nesne seçimi ve geçerlilik kümesi zayıf kaldı.
+- **Kapasite artışı yeni yüzey genellemesini tek başına çözmedi** — Yerel ölçek arttıkça iyileşme görüldü; 972K yerel referansı ancak yakaladı. Aynı stil ile yeni stil farkı büyük.
+- **Boş hedefte CE istenmeyen tercih gradyanı üretiyor** — Boş hedefte max kaydırmalı CE maksimum logiti yükseltirken BCE aşağı iter; maske boş satır gradyanını sıfırlar.
+- **Bağlamsal model çeşitli anlatımla genelliyor** — 362K bağlamsal model yeni sentetik anlatımda yüksek başarı; 972K ek kazanç göstermedi.
+- **Epistemik başarı kararsız, bellek müdahalesi ölçülemedi** — E2 en yüksek birleşik ortalama ancak seed farkı büyük; bellekli koşu başarısız.
+- **Bağlamdaki kelimeler bilgi durumunu ele veriyor** — İmkânsız ve eksik bilgi, sözcük sırasını yok sayan doğrusal bir sondada ayrılabiliyor.
+- **Epistemik genelleme anlatım değişiminde çöküyor** — Orijinal 12 checkpoint yeniden üretildi; isim değişimi bu bankada düşüş yaratmadı, yeni anlatım yarattı.
+- **Sızıntısız bilgi durumu görevinde öğrenme kapısı geçilmedi** — Sınavdan önce eğitimdeki soruları bile güvenilir biçimde çözemedi. Önce küçük ödevlerde nasıl öğrendiğini ölçmeliyiz.
+- **Hiyerarşik çıkarım tutarsızlığı azaltıyor** — Birbiriyle çelişen cevapları azalttık ama Ahraz henüz olayları yeterince anlayamıyor.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
