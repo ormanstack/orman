@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/0270de508f474be4ab18694a5e0f3633189dbf78b7e8c341551f2084322d5ad2/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/c56890121ad38cfcc8a2a14a41f9f4697958bdcb95cbc804011c405a8aba418a/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -8297,6 +8297,26 @@ S1/S2/S3 üç seed ile tamamlandı; Dev-16 üzerinde 288. adımda üç kolda da 
 **Sınırlama:** Tekrarlanan Dev-16, keşif niteliği; BPB ve aday eşleştirme serbest üretim veya anlama kanıtı değil. Koruma sınırını aşmak tek başına unutma kanıtı değil.
 
 **Deney:** Ahraz / Gece Vardiyası 01
+
+## Donmuş temsillerde ayrı uyumluluk başlığı eğitim ailelerini öğrendi ancak aktarım zayıf
+
+36 koşu, 6912 başlık adımı, decoder hash değişmedi. Doğal train ve dev arasındaki fark büyük; rastgele temsiller ve yüzey kontrolü doğal dev üzerinde benzer sonuçlar verdi.
+
+**Kanıt:** Doğal Birlesik strict-both train 47.67/48, dev 4.33/16; Shore dev 1/16, Sozcuk ve RastgeleBeyin 3.67/16. KontrolluBaglama IkiTemsil dev 6.67/32, Shore 2/32; assignment 16/32 vs Shore 20/32. Üç seed ortalaması \(Shore tek sabit referans\).
+
+**Sınırlama:** Doğal Dev-16 tekrar kullanıldı, bağımsız final değil; sentetik eşleşmelerde de aktarım zayıf. Aday seçimi, üretim değil. Başlık boyutları farklı, rastgele backbone eşit eğitim bütçesi kontrolü değil.
+
+**Deney:** Anlamın ve İfadenin Ayrılması / Smoke 01
+
+## Fark tabanlı adresleme yeni sembollere aktarıldı
+
+15 koşu, 7.680 optimizer adımı. Fark temelli 449 parametreli değerlendirici yeni sembollerde üç seed için 256/256 iki adımlı başarı verdi. Düz ağ 170.33/256, paylaşılan değerlendirici 74/256.
+
+**Kanıt:** Mac raporu complete; Fark 256/256 ortalama, karıştırılmış etiket 30.33/256, sorgusuz 34.67/256.
+
+**Sınırlama:** Açık anahtar/değer sınırları verilmişti; iki adım dışarıda zincirlendi. Parametre bütçeleri farklı. Türkçe anlam, içsel kompozisyon ve doğal konuşma kanıtı değil.
+
+**Deney:** İlişkinin Mimarisi / Smoke 01
 
 
 <!-- orman:index:end -->
