@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/0b14909536deb964428716ce8f4dd719331db25777ae577cb546ca1d3e3b01c7/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/f8389a5be344e5f168119392343164b22c6ac0e13b675c0565598c15b4ad322a/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -8357,6 +8357,376 @@ Beş aşama, üç seed, sonuca ulaşma ve maliyet ayrı.
 **Sınırlama:** Hazır sonlu DSL, sentetik görev motifleri, gerçek Türkçe değil; verimlilik üstünlüğü gösterilmedi.
 
 **Deney:** Ahraz / Gece Vardiyası 02
+
+## Epizodik kimlik ve açık eşitlik önyargısı birlikte genellemeyi iyileştirdi
+
+Sabit kodlu kontrol eğitim dünyasında başarılı, yeni dünyada başarısız.
+
+**Kanıt:** 3 seed audit yeni sembol: fixed-base/fixed %8.72; episode-identity/episode %34.38, çeldirici %18.23; aynı temsil koşulunda episode-base %8.33.
+
+**Sınırlama:** Açık benzerlik yan kanalı ve sabit üçlü biçimi; doğal dil değil. %95 geçiş eşiği karşılanmadı.
+
+**Deney:** Ahraz / Keşiflerin Köprüsü — Smoke 01
+
+## Yapay rol etiketlerinden öğrenilen kayıtlar iki farklı bağlama motorunda çalıştı
+
+Öğrenilmiş tagger ve deterministik kayıt birleştirme.
+
+**Kanıt:** 3 seed, 12 kenar 3 hop ve ters yön, 2048/10000 boyut HDC ve sözlük %100; karıştırılmış etiket %0.
+
+**Sınırlama:** Yapay ek, oracle kimlik, etiket gözetimi ve dış hop döngüsü; HDC sözlükten üstün değil.
+
+**Deney:** Ahraz / Keşiflerin Köprüsü — Smoke 01
+
+## Türkçe eylem seçimi fiziksel sonuç doğruluğunu aştı
+
+Fizik ön eğitimi düşük öğretim örneği rejiminde yardımcı oldu; fizik çekirdeği darboğaz adayı.
+
+**Kanıt:** 3 seed audit: 15 örnek örtük yeni çekim %26.82 vs doğrudan %10.29; 500 örnek %39.45 vs %33.46; eylem seçimi %95.57, ön eğitim genel doğruluk %40.89. Karşıolgusal çift %20.18 vs doğrudan %24.74.
+
+**Sınırlama:** Oracle dünya ve sorgu bilgisi, ek fizik ön eğitimi, parametreler eşit değil; +25 puan ve çift üstünlüğü eşiği geçilmedi.
+
+**Deney:** Ahraz / Keşiflerin Köprüsü — Smoke 01
+
+## Makro kütüphanesi son aşamada eşit düğüm bütçesinde avantaj gösterdi
+
+Sabit, öğrenilen ve rastgele makro kontrolü; 5 aşama, 3 seed.
+
+**Kanıt:** Son aşama doğruluk %86.67 / %95.83 / %60; ortalama düğüm 3916.6 / 1746.975 / 5148.1; primitive maliyet 3916.6 / 3166.79 / 9454.2.
+
+**Sınırlama:** Ara aşamalarda üstünlük karışık; süre farkı belirgin değil; eski görevlerin ilk 40 tanesi %100; sentetik DSL ve maliyet proxy.
+
+**Deney:** Ahraz / Keşiflerin Köprüsü — Smoke 01
+
+## Konum başına paylaşılan puanlayıcı kontrollü fizik tahminini iyileştirdi
+
+Konum başına paylaşılan puanlayıcı kontrollü fizik tahminini iyileştirdi
+
+**Kanıt:** 3 seed audit: 2048 örnek düz %42.06, paylaşımlı %99.87; 16384 düz %60.55, paylaşımlı %100. Parametreler 14681/14897.
+
+**Sınırlama:** Oracle başlangıç durumu, nesne, hedef ve eylem; tek konum tahmini; sabit sentetik bankalar.
+
+**Deney:** Ahraz / Dünyanın Çekirdeği — Smoke 01
+
+## Türkçe eylem değişimine duyarlı konum tahmini ve örtük sınav kısayolu
+
+Türkçe eylem değişimine duyarlı konum tahmini ve örtük sınav kısayolu
+
+**Kanıt:** 16384 fizik + 500 metin: eylem %100, karşıolgusal hard çift %100, uniform çift %0. Örtük soft %100, uniform %99.74.
+
+**Sınırlama:** Hazır dünya, nesne, hedef, sorgu; yapay Türkçe kalıplar. Örtük test eylem için tanısal değil; karşıolgusal test daha dar, bağımsız doğal dil kanıtı değil.
+
+**Deney:** Ahraz / Dünyanın Çekirdeği — Smoke 01
+
+## Paylaşımlı nesne modeli tam fizik durumunu ve sekiz adımlı takibi öğrendi
+
+Nesne merkezli mimari sentetik fizik durum geçişlerinde düz MLP kontrolünü geçti.
+
+**Kanıt:** 3 seed: tek adım audit düz %51.82, yuvalı %100; 8. adım serbest rollout düz %14.32, yuvalı %100. Parametreler 14367/14220.
+
+**Sınırlama:** Dört oracle yuva, tür, kapsayıcı bağlantısı ve eylem argümanları; hazır ilişkisel adresleme. Sabit sentetik dünya, keşif bankası; doğal dil değil.
+
+**Deney:** Ahraz / Nesnelerin Dünyası — Smoke 01
+
+## Paylaşımlı nesne modeli sentetik izin ve sahiplik durumlarını öğrendi
+
+Fizikten aktarımlı yuvalı model sosyal mikro-dünyada tüm keşif eşiklerini geçti.
+
+**Kanıt:** 3 seed: tam durum %98.31, izin çifti %94.92, rollout 8 %86.72. Sıfırdan yuvalı tam durum %95.70, rollout 8 %82.29. Aktarımlı düz tam durum %69.01.
+
+**Sınırlama:** Aktarım ek fizik adımları içerir; eşit toplam bütçeli aktarım etkisi değil. Basit sahiplik kuralı genel sosyal anlama değildir.
+
+**Deney:** Ahraz / Nesnelerin Dünyası — Smoke 01
+
+## L07: Kontrollü Türkçe ile dünya geçişi
+
+L07: Kontrollü Türkçe ile dünya geçişi
+
+**Kanıt:** Ara etiketli yükleyici yeni ifade biçiminde %99,48 tam durum; eylem karşıt çiftlerinde %96,62, eylemsiz %0. Doğrudan %49,35/%0,39; yalnız sonuç gözetimli %72,27/%28,00.
+
+**Sınırlama:** Hazır nesne yuva sırası, türler, ayrılmış ifadeler ve tek eylem. Farklı parametre ve ara gözetim bütçeleri. Genel Türkçe değil.
+
+**Deney:** Ahraz / Dünyanın Anlamı — Geniş Vardiya 01
+
+## Paylaşımlı grafik modeli yeni düğüm sayısına genellendi
+
+Paylaşımlı grafik modeli yeni düğüm sayısına genellendi
+
+**Kanıt:** 6 ile eğitim, 12 düğümde 9 sentetik görevde %100; 8691 parametre. Nedensellik düz %26,17, kenarsız paylaşımlı %11,72 \(6 düğüm\).
+
+**Sınırlama:** Hazır özellik/kenar ve adaylar; sabit 12 yuva ve maske, dinamik hipergraf değil. Zaman, amaç ve işbirliği güçlü hazır ipuçları.
+
+**Deney:** Ahraz / Dünyanın Anlamı — Geniş Vardiya 01
+
+## Simüle öğretmenden soru sorma
+
+Simüle öğretmenden soru sorma
+
+**Kanıt:** 12288 oyun; pasif %22,67, rastgele soru %39,89, bilgi kazancı sorusu %41,76.
+
+**Sınırlama:** Analitik politika ve oracle cevap; gerçek insan/öğrenilmiş soru politikası değil. Rastgeleye ek kazanım 1,87 puan.
+
+**Deney:** Ahraz / Dünyanın Anlamı — Geniş Vardiya 01
+
+## İlk aktarım testinde tavan etkisi
+
+İlk aktarım testinde tavan etkisi
+
+**Kanıt:** Aktarımlı ve sıfırdan paylaşımlı 6/10/12 düğüm sınavlarında %100.
+
+**Sınırlama:** Kaynak ek eğitim; aynı hedef ilişkisi. Aktarım üstünlüğü gösterilmedi.
+
+**Deney:** Ahraz / Dünyanın Anlamı — Geniş Vardiya 01
+
+## W10: Dengeli izin örnekleri müdahale genellemesini güçlendirdi
+
+W10 dar kapsamlı ön kayıt kapısı geçti; dengeli nesne merkezli model müdahale çiftlerinde daha başarılı.
+
+**Kanıt:** 3 seed, 256 ortak audit dünyası. Hedef çift %94,92 vs yanlı %47,27; tam durum %88,15 vs %44,66; ilgisiz/sham %96,35, oracle fark %100, sahipliksiz çift %0. Düz dengeli %0; düz yanlı %0,13. 48.000 adım, 12 koşu.
+
+**Sınırlama:** Sentetik sahiplik alanına müdahale; hazır durum/kimlik/eylem. Sahipliksiz kontrol OOD ablasyon. Üç seed ortak bankayı kullanıyor; genel nedensellik, Türkçe veya bağımsız final değil.
+
+**Deney:** Ahraz / Etki Lab 01 — Nedensel Müdahale
+
+## T04: Donmuş kaynak az örnekte avantajlı; izin kapısı geçmedi
+
+84 parametreli hedef adaptörü, 15 örnekte doğrudan 240 örneklik sıfırdan kontrolü tam durum ölçüsünde geçti; izin çiftleri zayıf.
+
+**Kanıt:** 3 seed, 51 koşu, 72.000 adım. Donmuş kaynak 15/60/240 tam durum %54,56/%70,18/%74,09; doğrudan sıfırdan %15,10/%36,59/%52,73; donmuş rastgele %0. İzin çiftleri %10,55/%17,58/%23,05. Oracle eşleme tam durum %96,22 ve izin %96,35; ön kayıt %85 kapısı geçmedi. Dondurulmuş çekirdek hash kontrolleri başarılı.
+
+**Sınırlama:** Aynı ilişkisel yapının farklı kategorik kodları, hazır rol/slot/alan sınırları ve bağlı haritalar. Kaynak 8192 ek örnek ve 4000 adım; toplam veri/FLOP eşit değil. Ortak audit dünyaları, ayrı kodlar. Gerçek dilsel analoji veya kalıcı öğrenme kanıtı değil.
+
+**Deney:** Ahraz / Etki Lab 02 — Yapısal Analoji
+
+## L08: Ham fiil çekim bileşimi çözülmedi
+
+Ham karakter eylem kimliğini tanıdı, fakat çekim işlevini yeni birleşimlere aktaramadı. Hazır etiketler üst sınır sağladı.
+
+**Kanıt:** 3 seed, 15 koşu, 23.400 adım. Ham karakter eylem %100, joint %29,17, tam durum %49,80, karşıt çift %28,65. Oracle joint %100, tam durum %93,36, karşıt çift %81,05. Dünya kaynak tam durum %96,22. Ön kayıt kapısı geçilmedi.
+
+**Sınırlama:** 8 kök/4 biçim, 8 dışlanmış birleşim/seed; izole fiiller, hazır dünya/argümanlar, oyuncak no-op ve uygulayıcı seçimi. Oracle etiketleri hazır, dünya kaybı eğitimde yok. Kök gradyan baskınlığı ölçülmedi; doğal Türkçe, yeni kök ve gerçek çatı açık.
+
+**Deney:** Ahraz / Etki Lab 03 — Kök ve Ek Bileşimi
+
+## İki akış olumsuzluk genellemesini artırdı; dünya kaybı ek kazanım vermedi
+
+Eylem kimliği iki akış CE ile %100; birleşik doğruluk %62,5. Düz CE %45,83. Dünya-etiket birleşimi aynı %62,5; yalnız dünya %29,17. Hiçbir kol kapıyı geçmedi.
+
+**Kanıt:** 3 seed, 21 koşu, 47.400 adım, 75,39 sn. İki akış CE tam durum %61,46, karşıt dünya çift %59,28; oracle %97,36/%95,08. 8 dışlanmış fiil biçimi/seed; 1024 dünya çifti/seed. İki akış CE ve hibrit sonuçları aynı; çift kaybı ek fayda göstermedi.
+
+**Sınırlama:** İzole 12 fiil, her seed 8 dışlanmış birleşim; tamamen yeni kök yok. Hazır dünya, argüman, aday eylem ve no-op. Dünya kaybında olumsuz eylem kimliği tanımlanamayabilir. İki akış konumsal önbilgi; gradient baskınlığı ölçülmedi. Çok dünya örneği bağımsız kelime sayısını artırmaz.
+
+**Deney:** Ahraz / Dünya-Dil Köprüsü — Smoke 01
+
+## Konumsal son karakter ve yapay kök öğretimi olumsuzluk aktarımını artırdı
+
+Tail CE %83,33, tail+nonce %87,50 gerçek birleşik doğruluk; 256 yeni yapay kökte kutup ve çift %100. Dünya çift %84,11, dar kapı açık.
+
+**Kanıt:** 27 koşu, 72.600 adım, 3 seed. Tail+nonce tam dünya %85,84, çift %84,11; oracle %98,31/%96,58. Global CE %62,50; global+nonce %79,17. Tail world known action ve hybrid joint %83,33. 8 held gerçek tip/seed.
+
+**Sınırlama:** Tekrarlanan 12 köklü küçük gerçek banka; nonce sabit 5 karakterli ve düzenli geçmiş zaman. Dünya/argüman/aday eylem/no-op hazır. Ek etiket çeşitliliği eşit değil. Kök sınırı veya nedensel gradyan baskısı kanıtlanmadı.
+
+**Deney:** Ahraz / Dünya-Dil Köprüsü — Smoke 02
+
+## Öğrenilmiş yumuşak sınır yapay köklerde güçlü, gerçek kök sınırında zayıf
+
+Yeni yapay kök ve çekimde cut CE kutup/çift %100. Gerçek köklerde en iyi kutup %87,83, çift %77,81, sınır %26,59; hiçbir öğrenilmiş kol birleşik kapıyı geçmedi.
+
+**Kanıt:** 36 koşu, 114.000 adım, 3 seed. Cut CE gerçek kutup %87,06, çift %77,45, sınır %24,71; oracle sınır gerçek kutup ve çift %100. Mid CE eski gerçek banka joint %79,17, state %91,28, pair %90,33. Yeni dünya karşıt kaybı tutarlı kazanım sağlamadı.
+
+**Sınırlama:** 53 gerçek kök ve çekimler dilbilimci denetimsiz; yeni gerçek kök testi yalnız kutup. Eski eylem bankası tekrar kullanıldı. Sınır doğruluğu, kutup tahmininden farklı. Hazır dünya/argümanlar ve bilinen eylem ile dünya kaybı.
+
+**Deney:** Dünya-Dil Köprüsü Smoke 03
+
+## Sıcak enerji düzeltmesi kontrollü çıkarımı iyileştirdi
+
+İleri %37,24; sıcak 3 adım %54,82; +17,58 pp.
+
+**Kanıt:** 3 seed; 1 adım %49,61, 10 adım %55,47, soğuk 3 adım %11,46.
+
+**Sınırlama:** Kontrollü mantık; doğal dil değil.
+
+**Deney:** Kırmızı Hedefler Geniş Vardiya 01
+
+## Doğal karşıtlıkta sıkıştırma genelleme sağlamadı
+
+Geniş %17,71, ayrık K16 %2,08 yeni 32 karşıtlık.
+
+**Kanıt:** 48 eğitimde geniş %100; yeni örnekler authored, 3 seed.
+
+**Sınırlama:** Yeni banka insan onaysız; dondurulmuş Shore temsilleri.
+
+**Deney:** Kırmızı Hedefler Geniş Vardiya 01
+
+## Hazır sınırlar ilişki kullanımını kolaylaştırıyor
+
+Oracle iki hop %100; soft-equal %49,87, surprisal %8,59.
+
+**Kanıt:** 3 seed, aynı geniş vardiya.
+
+**Sınırlama:** Hazır adaylar ve dışsal ilişki yürütme; bağımsız segmentasyon değil.
+
+**Deney:** Kırmızı Hedefler Geniş Vardiya 01
+
+## Hazır yönlendirmeyle korunum, yeni öğrenme darboğazı
+
+İzole bölgede önceki üç kontrollü görevde %0 düşüş.
+
+**Kanıt:** Oracle replay son görev geçişinde önceki görev doğrulukları aynı.
+
+**Sınırlama:** Önceki başarılar düşük olabilir; yeni öğrenme yeterli değil; gerçek sohbet değil.
+
+**Deney:** Kırmızı Hedefler Geniş Vardiya 01
+
+## Karşıt hata çifti üstünlük göstermedi
+
+Karşıt çift %50,39; hata tekrarı %52,60.
+
+**Kanıt:** 3 seed, 512 yeni örnek/seed.
+
+**Sınırlama:** Kontrollü düzeltme; gerçek insan öğretimi değil.
+
+**Deney:** Kırmızı Hedefler Geniş Vardiya 01
+
+## İsimsiz modüler temsil kontrollü bileşimde güçlü
+
+Sabit ve dinamik düzenleyicili %100, yoğun %26,30, düzenleyicisiz %28,91.
+
+**Kanıt:** Üç seed, 384.000 adım tüm paket, son audit.
+
+**Sınırlama:** Sembolik girdiler ve hazır davranış şeması; doğal dil değil, isimli kontrol güvenilir üst sınır değil.
+
+**Deney:** Anlamın Bileşimi Hakem 01
+
+## Dinamik maskede dört yuva ve seçicilik
+
+Dinamik %100, 4 aktif yuva, seçicilik 0,853; sabit 0,590.
+
+**Kanıt:** Üç seed; eski kontrollü audit 0 pp kayıp.
+
+**Sınırlama:** Sabit 32D tavan, heuristik seçim; bölme/birleştirme kabul edilmedi.
+
+**Deney:** Anlamın Bileşimi Hakem 01
+
+## Kör yeni kavram teşhisi eşik altında
+
+Makro F1 0,667, yeni değer sınıfı %0.
+
+**Kanıt:** Doğru dünya sonuçlarıyla teşhis, üç seed.
+
+**Sınırlama:** Dinamik açma işlemine bağlı değil.
+
+**Deney:** Anlamın Bileşimi Hakem 01
+
+## Sabit olay şablonunda sıralı modeller tavana ulaştı
+
+Sıralı yoğun/modüler/düzenleyicisiz ve oracle %100; sırasız %0,81.
+
+**Kanıt:** 86.400 adım, 24 koşu, üç seed; held exact. Tüm sıralı kollar tavana ulaştı.
+
+**Sınırlama:** Sabit 4+1+4 yapı ve bilinen kimlikler; doğal dil, bağımsız sınır keşfi veya modüler üstünlük kanıtı değil.
+
+**Deney:** Anlamın Bileşimi Türkçe Köprü 01 R1
+
+## Değişken dizilimde olay ve gönderim çözümü zayıf
+
+Kontrollü yeni dizilimde S1–S4 zor; S5 yüksek. Üç kestirme kontrolü dörtlüde sıfır.
+
+**Kanıt:** 50.400 adım, 21 koşu, üç seed. Modüler dörtlü S1 %27,86, S2 %7,29, S3 %11,20, S4 %13,28, S5 %91,93; hazır sınır S1 %90,89, S3 %2,60; eşleşen dizilim S3 %91,15.
+
+**Sınırlama:** Bilinen kimlikler, kontrollü şablonlar, hazır faktör hedefleri. Ayrı kolların farkı tek başına bellek kaybını kanıtlamaz. Dörtlü negatif kontroller bütün olası kestirmeleri elemez.
+
+**Deney:** Türkçe Sınav Merdiveni 01
+
+## Öğrenilmiş uygunluk birleşimde zayıfladı
+
+Yapay dünyada deneyimden uygunluk tahmini gelişti, bellekle birleşimde nesne seçimi ve geçerlilik kümesi zayıf kaldı.
+
+**Kanıt:** 3 seed, 33 koşu, 103.200 adım. Tekil uygunluk implicit top-1 %71,70, birleşik %49,57; hazır uygunluk top-1 %98,44 ve set-exact %53,47. Write/Retain sonda F1 %43,87/%28,63.
+
+**Sınırlama:** Hazır olay penceresi, sabit adres, yapay yeterlilik ve yapılandırılmış kanıt atlaması. Nedensel füzyon, kayıp ve kalibrasyon açıklamaları henüz hipotez; doğal Türkçe veya önceki W04 ağırlıklarının aktarımı değil.
+
+**Deney:** Bağlamın Sürekliliği 01
+
+## Kapasite artışı yeni yüzey genellemesini tek başına çözmedi
+
+Yerel ölçek arttıkça iyileşme görüldü; 972K yerel referansı ancak yakaladı. Aynı stil ile yeni stil farkı büyük.
+
+**Kanıt:** 3 seed, 24 ana, 54 pilot, 32.040 adım. S1–S4 quartet 13K %9,77; 972K local %10,29; context %4,75. Aynı stil 13K %53,65, 972K local %52,60; position %0.
+
+**Sınırlama:** 1200 ana adım; train-exact yok, doygunluk bilinmiyor; LR kısa pilot; eşit adım, eşit FLOP değil; sentetik kapalı kelime kümesi.
+
+**Deney:** Kapasite Hakemi 01
+
+## Boş hedefte CE istenmeyen tercih gradyanı üretiyor
+
+Boş hedefte max kaydırmalı CE maksimum logiti yükseltirken BCE aşağı iter; maske boş satır gradyanını sıfırlar.
+
+**Kanıt:** Orijinal veri ve başlangıç logitleri, 3 seed × 100 boş hedef, 300/300 işaret çatışması; maskeli örnek mikrotest sıfır.
+
+**Sınırlama:** CPU adım-0 testi; eğitim sonrası performans etkisi ölçülmedi. Eşit batch paydalı karşılaştırma yeni Lab içinde.
+
+**Deney:** BS01 CPU gradyan teşhisi
+
+## Bağlamsal model çeşitli anlatımla genelliyor
+
+362K bağlamsal model yeni sentetik anlatımda yüksek başarı; 972K ek kazanç göstermedi.
+
+**Kanıt:** 3 seed, 45 ana koşu, 324.000 adım; 362K context-div1 quartet %96,94, seed %94,92/%97,07/%98,83; local362-div1 %47,27; context972-div1 %94,99. Context train-exact %100.
+
+**Sınırlama:** Kapalı faktörler, sentetik iki olay, farklı LR, eşit adım değil eşit FLOP; doğal Türkçe ve bütünleşik sistem sınanmadı.
+
+**Deney:** Anlamın Genelleşmesi 01
+
+## Epistemik başarı kararsız, bellek müdahalesi ölçülemedi
+
+E2 en yüksek birleşik ortalama ancak seed farkı büyük; bellekli koşu başarısız.
+
+**Kanıt:** E0/E1/E2/E3 joint %11,72/%8,33/%41,67/%31,25; tüm quartet %0; E2 impossible joint 0/192. Bellek joint %0; CFR eligible 0/768.
+
+**Sınırlama:** Epistemik train-exact eksik, hedef türevli oracle, farklı parametre sayısı; bypass kanıtı yok; gerçek kalıcı hafıza değil.
+
+**Deney:** Anlamın Genelleşmesi 01
+
+## Bağlamdaki kelimeler bilgi durumunu ele veriyor
+
+İmkânsız ve eksik bilgi, sözcük sırasını yok sayan doğrusal bir sondada ayrılabiliyor.
+
+**Kanıt:** Orijinal AG01 generator, train 1536 boş örnek/seed; ridge BoW, 3 seed × 128 audit örneği %100, dört isim/stil kesitinin tamamında %100. Sorgu özdeş.
+
+**Sınırlama:** Kontrollü sentetik üretici; sözcüksel kestirme mümkün, Ahraz bunu kullandı demek değil. Sonda kapalı formda eğitildi; Ahraz ağırlıkları okunmadı.
+
+**Deney:** Belirsizlik Teşhisi 01 CPU ön kontrol
+
+## Epistemik genelleme anlatım değişiminde çöküyor
+
+Orijinal 12 checkpoint yeniden üretildi; isim değişimi bu bankada düşüş yaratmadı, yeni anlatım yarattı.
+
+**Kanıt:** 12/12 train joint %100; E2 bilinen ve yeni isim tanıdık kalıpta %100, yeni kalıpta %41,67. 3 seed impossible→kesin 192/192. E2 normal audit set/joint %68,23/%41,67; context+query=0 %100/%58,33; oracle=0 %33,33/%25. 0 optimizer adımı.
+
+**Sınırlama:** Kapalı mikro-dünya, karakter hash; genel sözlük genellemesi kanıtlanmadı. Oracle hedef-türevli, kanal sıfırlaması OOD; ezber veya nedensellik kesinleşmedi.
+
+**Deney:** Belirsizlik Teşhisi 01
+
+## Sızıntısız bilgi durumu görevinde öğrenme kapısı geçilmedi
+
+Beş kolun hiçbiri güvenilir eğitim veya dörtlü audit başarısına ulaşmadı; mimari reddi için kanıt yetersiz.
+
+**Kanıt:** 15 ana koşu, 45 LR pilotu, 103.500 adım, üç seed, 226.808 parametre. U1/U2/U3/U4/U5 train joint ort. %74,96/%36,96/%46,09/%46,77/%45,46; audit joint %19,53/%20,57/%12,11/%25,09/%22,53; tüm audit quartet %0. 0/15 train ≥%95, 1/15 ≥%85; 45/45 pilot dev quartet %0. U1 seed733 son train %91,73.
+
+**Sınırlama:** Doygunluk yok, LR seçimi ikincil ölçüte kaldı. Sentetik iki nesne, sabit faktörler, karakter hash; mimari/kapasite veya müfredat etkisi ayrışmadı.
+
+**Deney:** Belirsizliğin Öğrenilmesi 01
+
+## Hiyerarşik çıkarım tutarsızlığı azaltıyor
+
+U4 kanıt-önce ve koşullu aday çıkarımı, U3 bağımsız başlıklarının çelişkilerini önemli ölçüde azaltıyor.
+
+**Kanıt:** Üç seed ortalama audit tutarsızlık U3 %56,51 → U4 %1,22. U4 audit joint %25,09 ve quartet %0.
+
+**Sınırlama:** Yapısal çıktı kuralının sağladığı tutarlılık doğru anlamayı kanıtlamaz; U4 train %46,77. Eşit saklanan parametre, etkin serbestlik eşit değil.
+
+**Deney:** Belirsizliğin Öğrenilmesi 01
 
 
 <!-- orman:index:end -->
