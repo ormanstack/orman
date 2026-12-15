@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/c56890121ad38cfcc8a2a14a41f9f4697958bdcb95cbc804011c405a8aba418a/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/0b14909536deb964428716ce8f4dd719331db25777ae577cb546ca1d3e3b01c7/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -8317,6 +8317,46 @@ S1/S2/S3 üç seed ile tamamlandı; Dev-16 üzerinde 288. adımda üç kolda da 
 **Sınırlama:** Açık anahtar/değer sınırları verilmişti; iki adım dışarıda zincirlendi. Parametre bütçeleri farklı. Türkçe anlam, içsel kompozisyon ve doğal konuşma kanıtı değil.
 
 **Deney:** İlişkinin Mimarisi / Smoke 01
+
+## Doğrusal sembol dizilerinde yeni kimlik genellemesi başarısız
+
+Ana omurga D1-D2 kapısında durdu.
+
+**Kanıt:** 3 seed dev ortalaması: fark .079427, QK .071615; şans 1/14. 360000 toplam adım, 93 koşu.
+
+**Sınırlama:** Önceki 449 parametreli sonuçta kayıt sınırları hazırdı. D1 eğitim kaybı düştü, ancak eğitim doğruluğu ölçülmedi; ezber nedeni kesinleşmedi.
+
+**Deney:** Ahraz / Gece Vardiyası 02
+
+## Hazır hiperboyutlu bağlama kontrollü üç adımda çalıştı
+
+12 kenar, 3 adım; üç seed ve 768 dünya.
+
+**Kanıt:** HDC %100; toplama kontrolü ortalama %10.03.
+
+**Sınırlama:** Verilen rol, aday envanteri, yol temizleme ve dış hop döngüsü; öğrenilmiş doğal dil ayrıştırma veya genel kompozisyon değil.
+
+**Deney:** Ahraz / Gece Vardiyası 02
+
+## Fizik ön eğitimi kodlanmış eylem köprüsünü destekledi
+
+Örtük konum sorgusunda fizik ön eğitimi doğrudan eğitimi geçti.
+
+**Kanıt:** 3 seed audit: gerçek .45703125, doğrudan .1796875, bozuk .0416667. 15 örnek gerçek .24609375; 500 örnek doğrudan .1796875.
+
+**Sınırlama:** Oracle dünya durumları ve permüte eylem kodları; ek ön eğitim verisi; doğal Türkçe veya toplam veri verimliliği kanıtı değil.
+
+**Deney:** Ahraz / Gece Vardiyası 02
+
+## Makro kütüphanesi başarıyı artırdı ama arama maliyeti arttı
+
+Beş aşama, üç seed, sonuca ulaşma ve maliyet ayrı.
+
+**Kanıt:** Ortalama sabit .766667, kütüphane .983333; arama düğümü 171.2722 → 218.9306.
+
+**Sınırlama:** Hazır sonlu DSL, sentetik görev motifleri, gerçek Türkçe değil; verimlilik üstünlüğü gösterilmedi.
+
+**Deney:** Ahraz / Gece Vardiyası 02
 
 
 <!-- orman:index:end -->
