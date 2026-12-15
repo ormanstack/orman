@@ -764,6 +764,10 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Doğal dil tahmini iyileşti, anlam genellemesi sınırlı kaldı** — 42/42 koşu, 64.512 adım. CESonrasi ortalama new BPB 2.335835 \(Shore 2.649512\). Aralikli train strict both .472222 vs Bloklu .375; dev strict both .0625 vs .041667.
 - **Donmuş temsillerde ayrı uyumluluk başlığı eğitim ailelerini öğrendi ancak aktarım zayıf** — 36 koşu, 6912 başlık adımı, decoder hash değişmedi. Doğal train ve dev arasındaki fark büyük; rastgele temsiller ve yüzey kontrolü doğal dev üzerinde benzer sonuçlar verdi.
 - **Fark tabanlı adresleme yeni sembollere aktarıldı** — 15 koşu, 7.680 optimizer adımı. Fark temelli 449 parametreli değerlendirici yeni sembollerde üç seed için 256/256 iki adımlı başarı verdi. Düz ağ 170.33/256, paylaşılan değerlendirici 74/256.
+- **Doğrusal sembol dizilerinde yeni kimlik genellemesi başarısız** — Ana omurga D1-D2 kapısında durdu.
+- **Hazır hiperboyutlu bağlama kontrollü üç adımda çalıştı** — 12 kenar, 3 adım; üç seed ve 768 dünya.
+- **Fizik ön eğitimi kodlanmış eylem köprüsünü destekledi** — Örtük konum sorgusunda fizik ön eğitimi doğrudan eğitimi geçti.
+- **Makro kütüphanesi başarıyı artırdı ama arama maliyeti arttı** — Beş aşama, üç seed, sonuca ulaşma ve maliyet ayrı.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
