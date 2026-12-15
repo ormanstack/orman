@@ -762,6 +762,8 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Sieve: Hugging Face kararlarını sıralama sinyali** — 782 değişmemiş karar: 656 onay, 126 ret. HF: 217 onay, 52 ret. HF-only test AUC 0.86917; otomatik yönlendirme eşiği bulunmadı.
 - **Yaklaşık üç kat genişlik tek başına genellemeyi çözmedi** — İki seed, beş kol, 5760 optimizer adımı. Eşleştirilmiş reset Adam kontrollerinde genişlik etkisi tutarlı değil; tüm kollar son adımda koruma kapısını geçemedi.
 - **Doğal dil tahmini iyileşti, anlam genellemesi sınırlı kaldı** — 42/42 koşu, 64.512 adım. CESonrasi ortalama new BPB 2.335835 \(Shore 2.649512\). Aralikli train strict both .472222 vs Bloklu .375; dev strict both .0625 vs .041667.
+- **Donmuş temsillerde ayrı uyumluluk başlığı eğitim ailelerini öğrendi ancak aktarım zayıf** — 36 koşu, 6912 başlık adımı, decoder hash değişmedi. Doğal train ve dev arasındaki fark büyük; rastgele temsiller ve yüzey kontrolü doğal dev üzerinde benzer sonuçlar verdi.
+- **Fark tabanlı adresleme yeni sembollere aktarıldı** — 15 koşu, 7.680 optimizer adımı. Fark temelli 449 parametreli değerlendirici yeni sembollerde üç seed için 256/256 iki adımlı başarı verdi. Düz ağ 170.33/256, paylaşılan değerlendirici 74/256.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
