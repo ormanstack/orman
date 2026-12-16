@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/f8389a5be344e5f168119392343164b22c6ac0e13b675c0565598c15b4ad322a/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/13fa0661c6de9c6a2d049e3a1d3e013b71408d27e2c1c304b88e3dcaaa99e3df/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -8727,6 +8727,26 @@ U4 kanıt-önce ve koşullu aday çıkarımı, U3 bağımsız başlıklarının 
 **Sınırlama:** Yapısal çıktı kuralının sağladığı tutarlılık doğru anlamayı kanıtlamaz; U4 train %46,77. Eşit saklanan parametre, etkin serbestlik eşit değil.
 
 **Deney:** Belirsizliğin Öğrenilmesi 01
+
+## Sabit epistemik görev öğrenilebilir, genelleme başarısız
+
+Seçilen R0-cos-3e-4 üç seed sabit dörtlü eğitim başarısı %100; altı basamak train task-exact %100.
+
+**Kanıt:** 51/51 koşu, 774000 adım, 0 hata. M6 ladder/D0/C1/C2 eski audit quartet 0/3 seed her kol; M6 ladder tekil joint ortalama %23.35.
+
+**Sınırlama:** Kapalı sentetik dünya; audit yeni isimler ve anlatım birlikte değişiyor. Dev köprüsü ve gerçek checkpoint doğrulaması bekleniyor.
+
+**Deney:** Öğrenmenin Temelleri 01
+
+## Epistemik genelleme yeni dev üzerinde de kırılıyor
+
+33/33 checkpoint değerlendirmesi; 0 eğitim adımı; M2 ilk %45 altı, E-C seçildi.
+
+**Kanıt:** fit256 üç seed min %100; M1–M5 dev %50,35/%28,69/%25,52/%26,17/%49,31. M6 D0 dev seed %0/%0/%0,52; train quartet %100. Metal 19,59 s, 0 hata.
+
+**Sınırlama:** Yeni isim ve anlatım birlikte değişiyor; M1 yaklaşık şans düzeyinde. E-C seçim kuralı nedensellik değil; gerçek doğal Türkçe yok.
+
+**Deney:** Çekirdek Köprüsü 01
 
 
 <!-- orman:index:end -->
