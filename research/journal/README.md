@@ -805,6 +805,8 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **Epistemik genelleme anlatım değişiminde çöküyor** — Orijinal 12 checkpoint yeniden üretildi; isim değişimi bu bankada düşüş yaratmadı, yeni anlatım yarattı.
 - **Sızıntısız bilgi durumu görevinde öğrenme kapısı geçilmedi** — Sınavdan önce eğitimdeki soruları bile güvenilir biçimde çözemedi. Önce küçük ödevlerde nasıl öğrendiğini ölçmeliyiz.
 - **Hiyerarşik çıkarım tutarsızlığı azaltıyor** — Birbiriyle çelişen cevapları azalttık ama Ahraz henüz olayları yeterince anlayamıyor.
+- **Sabit epistemik görev öğrenilebilir, genelleme başarısız** — Seçilen R0-cos-3e-4 üç seed sabit dörtlü eğitim başarısı %100; altı basamak train task-exact %100.
+- **Epistemik genelleme yeni dev üzerinde de kırılıyor** — 33/33 checkpoint değerlendirmesi; 0 eğitim adımı; M2 ilk %45 altı, E-C seçildi.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
