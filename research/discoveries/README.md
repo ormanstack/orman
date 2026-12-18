@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/9fa42a27a0a6b8406ecee67361a1c7706ba09e9bd5a3d2614fcdf374ed4e750e/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/9ceb2041febe5919ef4d44d314cb3ad88cdc4ad777bdaf43590f62cd2cd35a3a/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -9137,6 +9137,26 @@ Aynı 2,28 MB Brain üzerinde 40K tek-faz kontrol 2,370 diyalog BPB ve %81,9 kur
 **Sınırlama:** Uzun 66K uyanıklık ve üst üste Infuse adımları 2.027 diyalog üzerinde dağılım kayması yarattı.
 
 **Deney:** Gece Maratonu 02 \(GM02\) — B2 &amp; B3 \(L01, T02, T05, A01\)
+
+## 40K tek-faz 4L-Transformer 3/3 tohumda bağımsız Audit Try kapısını geçti \(2,368 BPB\) ve ilk 1,08M Try adayı ihraç edildi
+
+Yeniden eğitim yapılmadan sınanan GM02 40K tek-faz ağırlıkları 3/3 tohumda hem Dev hem bağımsız Audit kapısını geçti \(ort. diyalog 2,3678 BPB, düz metin 2,2014 BPB, L02 %84,3, L08 %87,4, kurallar %81,9, T05 %100,0\) ve tohum 612 \(2,2792 BPB\) orman-model-v1 olarak ihraç edildi.
+
+**Kanıt:** 3 seed audit \(mühür 43154b96\): mono\_40k brain.bpb 2,3678 \(612: 2,2792\), txt.bpb 2,2014, rules 0,8194, t05\_missing 1,0000; model\_exports=1 \(ahraz-wk01-mono40k-seed612.zip\).
+
+**Sınırlama:** Tercih ve BPB güçlü olmasına karşın mentor\_dev serbest üretimde sayı/tarih kopyalama yerine eğitim sabiti \(220, 19 Mart\) yapıştırma kusurunu gösterdi.
+
+**Deney:** Wake Kalibrasyonu ve İlk Try Adayı \(WK01\) — B1 &amp; B3 \(L01, A01, T02, T05\)
+
+## 66K doygun ağırlık üzerine eklenen 4K–36K Brain adımı diyalog BPB'sini iyileştirmek yerine monoton biçimde 3,02–4,05'e bozdu
+
+66K Wake başlangıcından \(2,860 Audit BPB\) yürütülen 36K kalibrasyonda her ara nokta \(4K-&gt;8K-&gt;16K-&gt;24K-&gt;36K\) BPB'yi yukarı itti; Dev seçici 3/3 tohumda en erken 4K adımını seçti \(3,017 Audit BPB\), çapasız kontrol ise 4,049 BPB'ye çöktü.
+
+**Kanıt:** Tohum 612 Dev BPB izi: 0K 2,944 -&gt; 4K 3,067 -&gt; 8K 3,233 -&gt; 16K 3,495 -&gt; 24K 3,668 -&gt; 36K 3,796 \(Polyak/SWA 3,748, çapasız 4,067\).
+
+**Sınırlama:** Karışım oranı ve toplam maruziyet birlikte değiştiği için 40K başlangıç üzerinden bağımsız karışım × maruziyet kontrolü \(BS01 B2\) gereklidir.
+
+**Deney:** Wake Kalibrasyonu ve İlk Try Adayı \(WK01\) — B2 \(L01, T02\)
 
 
 <!-- orman:index:end -->
