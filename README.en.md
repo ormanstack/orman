@@ -10,15 +10,15 @@
 | --- | ---: |
 | Experiment archive groups | 312 |
 | Experiment groups with reports | 311 |
-| Original archived file size (MiB) | 7097.36 |
+| Original archived file size (MiB) | 7098.28 |
 | Unique Lab package archives | 281 |
 | Unique raw JSON report archives | 290 |
 | Unique report ZIP archives | 115 |
 | Sanitized numerical reports | 24 |
-| Measured findings in the latest Discoveries record | 840 |
+| Measured findings in the latest Discoveries record | 841 |
 | Unique separately archived models | 0 |
 
-[Latest published Discoveries record](research/discoveries/9ceb2041febe5919ef4d44d314cb3ad88cdc4ad777bdaf43590f62cd2cd35a3a/discoveries.json)
+[Latest published Discoveries record](research/discoveries/bd2d767b74a5c4738635e9a1291803f66a2c6054d7793e5df3bdecb58cc36946/discoveries.json)
 
 Only verified publications; not live Lab status.
 
