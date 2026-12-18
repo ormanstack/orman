@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/13fa0661c6de9c6a2d049e3a1d3e013b71408d27e2c1c304b88e3dcaaa99e3df/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/9fa42a27a0a6b8406ecee67361a1c7706ba09e9bd5a3d2614fcdf374ed4e750e/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -8747,6 +8747,396 @@ Seçilen R0-cos-3e-4 üç seed sabit dörtlü eğitim başarısı %100; altı ba
 **Sınırlama:** Yeni isim ve anlatım birlikte değişiyor; M1 yaklaşık şans düzeyinde. E-C seçim kuralı nedensellik değil; gerçek doğal Türkçe yok.
 
 **Deney:** Çekirdek Köprüsü 01
+
+## Düz 96-token kodlayıcıda M2 ve M6 yeni şablon OOD çöküşü
+
+Tanıdık şablonda yüksek doğruluk sağlayan düz konumsal kodlayıcı, sözcük dizilimi değişen yeni şablonlarda \(L0S1 ve L1S1\) keskin biçimde düşmektedir.
+
+**Kanıt:** 3 seed \(612, 733, 845\) mühürlü audit: B4-M2-lex0-style0 L0S0 task\_exact %99,09 iken L1S0 %85,16, L0S1 %53,12, L1S1 %45,18; M6 tüm kollarda L1S1 quartet\_joint %0,00–0,52.
+
+**Sınırlama:** Sentetik sonlu mikro-dünya şablonları; tümce-yerel rol bağlama ile olay-durum geçişi bu vardiyada ayrı mimari olarak izole edilmemişti.
+
+**Deney:** Büyük Öğrenme Vardiyası 01 — B4 \(M1/M2/M6 2x2 OOD\)
+
+## AG01 aktarımında G1 tohum kararsızlığı ve X4 sabit-sıra çöküşü
+
+X3 \(%15 replay yeni %99,48 / eski %96,74\) ve G2 \(%10 replay yeni %91,67 / eski %94,92\) dengeli korunurken, sabit LR'li G1 replay yüksek tohum farkı göstermiş ve tek dizilimli X4 OOD sınavında çökmüştür.
+
+**Kanıt:** 3 seed audit: B2-G1-replay20-T4000 ortalama %37,24 \(612: %0, 733: %11,72, 845: %100\); B1-X1-joint ortalama %63,54 \(612: %0, 733: %90,62, 845: %100\); B1-X4 tüm ortak/replay kollarında quartet %0,00.
+
+**Sınırlama:** Sabit 3e-4 öğrenme hızı ısınmasız uygulandı ve X1/X4 eğitiminde tümce-içi sıra çeşitliliği kullanılmadı.
+
+**Deney:** Büyük Öğrenme Vardiyası 01 — B1 ve B2 \(AG01 362K aktarım/korunum\)
+
+## AG01 yerel karakter-hash yolunun erken token köprülerine üstünlüğü
+
+AG01 gövdesinin girişini karakter-token gömmeleriyle erken değiştiren kollar dev kapısını geçemezken ayrık yerel hash yolunu koruyan dual-native kolu yapısal başarıyı korumuştur.
+
+**Kanıt:** 3 seed audit quartet: B7-dual-native %96,09 \(min %92,97\); B7-tok-frozen %5,21, B7-tok-scratch %6,51, B7-hash-stitch %6,77, B7-tok-finetune %8,59.
+
+**Sınırlama:** Kelime sınırları boşlukla verilmiştir; ham diziden bağımsız segmentasyon veya insan onaylı doğal Türkçe sohbet kanıtı değildir.
+
+**Deney:** Büyük Öğrenme Vardiyası 01 — B7 \(Anlam-Dil Köprüsü\)
+
+## Tümce-yerel aday işaretçili durum hücresi M2 ve M6 OOD duvarını kırdı
+
+Başlıktaki aday varlıklara iç-çarpım işaretçisiyle bağlanan ve olay tümcelerini sırayla işleyen clause-role-state modeli, düz kodlayıcının çöktüğü M2 ve M6 OOD testlerinde testte sıfır oracle ile büyük sıçrama sağladı.
+
+**Kanıt:** 3 seed \(612, 733, 845\) mühürlü audit: M2 L1S1 task\_exact %63,2 vs flat-e2e %35,0 \(+28,2 puan, L0S0 %100, L1S0 %93,4\); M6 joint L0S0 %94,5 \(dörtlü %78,1\), L1S0 %90,0 \(%59,9\), L1S1 %55,2 \(%8,9; flat-e2e %22,8/%0\). Olay tümceleri karıştırılınca L0S0 %94,5→%23,6 düştü.
+
+**Sınırlama:** B1 yüzey tümce ayıracı \(. Ardından .\) kullandı ve L1S1 dörtlü doğruluk \(%8,9\) henüz tam çözülmüş değildir; noktalamasız sınır keşfi ayrı sınanmalıdır.
+
+**Deney:** Tümce-Durum Genellemesi ve Aktarım 01 — B1 \(M2/M6 2x2 OOD\)
+
+## Ayrık tümce-sıra çeşitliliği X1 ve X4 kilidini AG01 unutması olmadan açtı
+
+DEV Lab'da sabit sözcük dizilimi nedeniyle %0–15 bandında çöken X1 ve X4 görevleri, dev/audit ile ayrık tümce-sıra çeşitliliği ve uyarlamalı replay ile AG01 S1–S4 becerisini koruyarak yüksek doğruluğa ulaştı.
+
+**Kanıt:** 3 seed audit: B2-X1-structdiv-adapt 3/3 seed %100 quartet \(eski S1–S4 %97,01\) vs rigid-replay20 %14,84; B2-X4-structdiv-adapt 2/3 seed %100 \(ort. %66,67, eski %93,36; scratch 3/3 %100\) vs rigid-replay20 %0,00.
+
+**Sınırlama:** X4'te seed 612 AG01'den başlarken %0'da kalırken scratch %100 oldu; ön eğitimli ağırlıkların bazı görevlerde başlangıç direnci gösterebildiği görüldü.
+
+**Deney:** Tümce-Durum Genellemesi ve Aktarım 01 — B2 \(AG01 362K Aktarım\)
+
+## G1 aktarımındaki tohum kararsızlığı kosinüs öğrenme hızı ile kapanmadı
+
+AG01 362K üzerinde %10 doğrusal ısınma + kosinüs düşüş ve kayıp-oranlı uyarlamalı replay uygulanmasına rağmen G1 3-olaylı zincir aktarımında %0–100 tohum ayrışması aynen sürdü.
+
+**Kanıt:** 3 seed audit target quartet: const-replay20 %40,89 \[0, 22,7, 100\], cos-replay20 %35,16 \[0, 5,5, 100\], cos-adapt-replay %34,11 \[0, 2,3, 100\]; eski S1–S4 tüm kollarda %94,5–95,7 korundu.
+
+**Sınırlama:** Yalnızca 2.500 adımda tam gövde güncellemesi sınandı; bu bulgu sorunun öğrenme hızı takviminden çok tohum bazlı temsil uyumuyla ilgili olduğunu gösterir.
+
+**Deney:** Tümce-Durum Genellemesi ve Aktarım 01 — B2 \(G1 Isınmalı Kosinüs\)
+
+## Noktalamasız sinirsel sınır kapısı M6 yeni şablon OOD’de noktalı referansı geçti
+
+Yüzey tümce ayıracı \(. Ardından .\) tamamen kaldırıldığında dahi sinirsel sınır kapılı ve aday işaretçili model M6 yeni şablon \(L0S1\) ve yeni sözlük+şablon \(L1S1\) sınavlarında noktalı referansı geride bıraktı.
+
+**Kanıt:** 3 seed \(612, 733, 845\) audit: B1-M6-nodelim-learned-seg L0S1 %62,8 \(dörtlü %12,0\), L1S1 %56,5 \(%9,4\) vs B1-M6-delim-ref L0S1 %53,8 \(%4,7\), L1S1 %52,1 \(%6,8\) ve nodelim-flat %21,9/%26,4. Karıştırma sondası %87,5→%21,1 düştü.
+
+**Sınırlama:** Kısa M2 dizisinde noktalamasız L1S1 %32,2 ile noktalı referansın \(%62,8\) gerisinde kaldı; açık uzun serbest Türkçe metinlerde sınanmadı.
+
+**Deney:** Sınırsız Anlama, Hafıza ve Epistemik Fren 01 — B1 \(Noktalamasız M2/M6\)
+
+## Öğrenilmiş yazıcılı KV karantina yanlış öğretimi sıfır yan hasarla geri aldı
+
+Uçtan uca öğrenilmiş anahtar+değer yazıcısı 512 yakın çeldiricide istisnaları %100 korudu; 16 yanlış öğretim ağırlıkta geri alınmaya çalışıldığında diğer 48 kayıt çökerken, harici KV karantinada tüm kayıtlar %100 korundu.
+
+**Kanıt:** 3 seed audit: B2-writer-pretrain tutulan anahtar %100, değer %99,7. B2-rule-H-learned 512 çeldiricide istisna %100 \(W-isobyte %54,7\). Yanlış 16 kayıt sonrası B2-poison-quarantine-H pois16 %100 / unch48 %100; B2-poison-rollback-W unch48 %31,2.
+
+**Sınırlama:** 2.500 eğitim adımı kural genellemesi \(held %11,5\) için yetersiz kaldı; 5.000 adımlık tam yakınsama kıyaslaması DAH01’de yapılacak.
+
+**Deney:** Sınırsız Anlama, Hafıza ve Epistemik Fren 01 — B2 \(Hafıza ve Karantina\)
+
+## Train-fit BPE bayt başına bitte char’ı geçti; kalibre fren %0 aşırı frenle çalıştı
+
+Onaylı yerel Brain üzerinde yalnız eğitim bölümünde öğrenilen BPE, karakter modelini UTF-8 BPB ölçütünde geçti; üçlü kalibre epistemik eğitim cevaplanabilir/eksik/çelişki ayrımında %100 başarıya ulaştı.
+
+**Kanıt:** 3 seed audit: B3-bpe-pure bpb 2,659 vs B3-char-pure bpb 2,759. B3-bpe-epistemic-cal answerable %100 \(%0 aşırı fren\), missing %100, contradiction %100; ancak morfoloji replay olmadan morph\_held %77,8→%33,3 düştü.
+
+**Sınırlama:** Epistemik ve morfoloji ölçümleri kontrollü çift tercihleridir; doğal Türkçe konuşma kalitesi 506K Archive adayı üzerinde insan değerlendirmesi gerektirir.
+
+**Deney:** Sınırsız Anlama, Hafıza ve Epistemik Fren 01 — B3 \(Onaylı Brain\)
+
+## Tam yakınsamada öğrenilmiş yazıcılı KV hafıza eşit bayt MLP’yi +19,8 puan geçti
+
+5.000 adımlık tam yakınsamada genel kuralları ağırlıkta, çakışan istisnaları öğrenilmiş yazıcılı harici KV tablosunda tutan mimari, tam eşit toplam bayttaki tek parça MLP’yi hem görülmemiş kural genellemesinde hem de 512 çeldiricili istisnada açık farkla geçti.
+
+**Kanıt:** 3 seed \(612, 733, 845\) audit: B2-rule-H-learned \(51,9 KB\) held %89,3, 512-çeldirici istisna %100 \(H-oracle ile birebir eşit\) vs B2-rule-W-isobyte \(52,7 KB\) held %69,5, istisna %96,4. B2-poison-quarantine-H 16 yanlış kaydı 0 yan hasarla %100 geri aldı.
+
+**Sınırlama:** Sonlu 2-işleç/16x16 kural evreninde ölçülmüştür; açık Türkçe kişisel varlıklar \(doğum günü, müşteri fontu\) AHT01 B2’de sınanacaktır.
+
+**Deney:** Derin Anlama, Kural Hafızası ve Kapasite Verimliliği 01 — B2 \(5K Yakınsama\)
+
+## Morfoloji tekrarı epistemik fren eğitimindeki kök-ek unutmasını çözdü; 850K BPB’de öne geçti
+
+Epistemik kalibrasyon aşamasına %20 Kartezyen morfoloji tekrarı eklenince önceki Lab’da %33,3’e düşen kök-ek başarısı geri kazanıldı; 850K BPE modeli 506K’dan daha iyi Brain BPB verdi ve salt-KV geri çekme ağırlık hasarını önledi.
+
+**Kanıt:** 3 seed audit: B3-bpe-850k-epi-replay bpb 2,563 \(506K 2,643\), morph %70,4 \(506K %81,5\), epistemik %100/%100/%100 \(%0 aşırı fren\). B3-bpe-corr-kv-only sıfır hasarla false\_rev %72,2; ağırlıkta düzeltme kontrolü morph %48,1’e ve aşırı freni %11,1’e bozdu.
+
+**Sınırlama:** Salt-KV’de true\_open \(%34,7\) modelin \[hafıza\] bağlamını açıkça okumaya eğitilmediğini gösterdi; AHT01’de doğrudan bağlam okuyucu eğitilecektir.
+
+**Deney:** Derin Anlama, Kural Hafızası ve Kapasite Verimliliği 01 — B3 \(506K vs 850K\)
+
+## 5-kelimelik geniş yerel pencere noktalamasız M6 yeni şablon genellemesini düşürdü
+
+Noktalamasız M2 L1S1 açığını kapatmak için yerel pencereyi 3 kelimeden 5 kelimeye çıkarmak M2’de yalnız +2,7 puan sağlarken, M6 yeni şablon OOD’sinde \(L0S1/L1S1\) şablon ezberine kaymaya yol açtı.
+
+**Kanıt:** 3 seed audit: B1-M6-nodelim-multiscale L0S1 %38,3, L1S1 %34,4 \(SHF01 3-kelime %62,8 / %56,5’ten keskin düşüş\); B1-M2-nodelim-multiscale L1S1 %34,9 \(SHF01 %32,2\).
+
+**Sınırlama:** Yalnızca sabit 5-kelime konvolüsyon sınandı; dar 3-kelime yerel alanın şablon genellemesi için daha doğru indüktif önyargı olduğu kaydedildi.
+
+**Deney:** Derin Anlama, Kural Hafızası ve Kapasite Verimliliği 01 — B1 \(Noktalamasız Çok-Ölçekli\)
+
+## Birleşik 850K BPE modeli tür+niyet yönlendirme, \[calc\] ve göreli takvimi %100 susma freniyle birleştirdi
+
+Aynı 850K BPE gövdesi içinde dosya türü+niyet yönlendirme \(\{txt\} için \[meeting\] vs \[socialmedia\] ayrımı dahil\), 4 işlemli \[calc\], göreli \[addtocalendar\] ve araç çağırmama kontrolü birlikte eğitildiğinde Türkçeyi ve epistemik freni bozmadan yüksek doğruluk sağladı.
+
+**Kanıt:** 3 seed \(612, 733, 845\) audit: B3-850k-unified-full no\_tool\_restraint %100,0, calendar\_rel %91,7, calendar\_clarify %100,0, calc\_4op %83,3, type\_route %68,5 \(ctx192 %81,5\), brain bpb 2,285, morph %74,1, fren %100/%100/%100.
+
+**Sınırlama:** Görülmemiş 3–4 basamaklı OOD sayılarda \[calc\] %55,6’ya ve OOD lights\_clarify %11,1’e geriledi; zor örnek odaklı D08 eğitimi DLB01’de sınanacaktır.
+
+**Deney:** Araç Yönlendirme, Hesaplama, Takvim ve Kalıcı Hafıza 01 — B1 &amp; B3
+
+## Kişisel KV hafıza okuyucusu 524 kayıtta %100 anahtar buldu; ağırlığa ezberleme YOK durumunu bozdu
+
+Doğum günü ve müşteri fontu kayıtları ağırlıklara gömülmek yerine \[hafıza\] bağlamından okumaya eğitildiğinde 512 Brain çeldiricisi arasında doğru anahtarı %100 buldu ve kayıt yokken %100 çekindi; ağırlığa gömülen kontrol kolu kayıt yokken uydurma yaptı.
+
+**Kanıt:** 3 seed audit: B2-mem-kv-512-probe retrieval\_hit %100,0, correct\_key %100,0, absent\_abstain %100,0, unseen grounded\_answer %52,8 \(B3-850k-unified-full %61,1\) vs B2-mem-weight-bake-ctrl absent\_abstain %27,8.
+
+**Sınırlama:** Görülmemiş varlıklarda okumaya dayalı yanıt %61,1 seviyesindedir; çok kayıtlı \[hafıza\] ayrımı ve paraphrase bağlam eğitimi DLB01 L02’de güçlendirilecektir.
+
+**Deney:** Araç Yönlendirme, Hesaplama, Takvim ve Kalıcı Hafıza 01 — B2 \(Kişisel Hafıza\)
+
+## Aynı 850K parametrede ctx=112/4-baş mimarisi ctx=192/8-baş’ı Türkçe BPB’de açık farkla geçti
+
+Sabit \~852K–862K parametre bütçesinde baş boyutunu 32’den 16’ya bölen ve bağlamı 192’ye uzatan yapı aynı adım bütçesinde daha yavaş yakınsarken, ctx=112/4-baş \(baş boyutu 32\) tüm 360K adım boyunca daha düşük Türkçe bayt hatası verdi.
+
+**Kanıt:** 3 seed audit: B3-850k-brain-morph-epi \(ctx=112, 4 baş\) bpb 2,255, unified bpb 2,285 vs B3-850k-ctx192-brain-morph-epi \(ctx=192, 8 baş\) bpb 2,677, unified bpb 2,638.
+
+**Sınırlama:** Yalnız 10K–12K adım bütçesinde ölçülmüştür; daha uzun ön-eğitim olmadan ctx=112/4-baş en verimli 850K omurga olarak seçildi.
+
+**Deney:** Araç Yönlendirme, Hesaplama, Takvim ve Kalıcı Hafıza 01 — B3 \(Kapasite Kıyaslaması\)
+
+## D08 kayıp-EMA örneklemesi Brain BPB ve OOD çok basamaklı aritmetiği yükseltti; paket ortalaması bulanıklığı saptandı
+
+Eşit adım bütçesinde kayıp-EMA ağırlıklı örnekleme \(D08\) B3 paraphrase kolunda tekdüze örneklemeyi hem Türkçe Brain BPB’de hem de paraphrase başarısında geçti ve birleşik modelde OOD çok basamaklı aritmetiği +20,8 puan artırdı; ancak B1’de bs=8 paket ortalaması zor/kolay örnekleri bulanıklaştırdı.
+
+**Kanıt:** 3 seed \(612, 733, 845\) audit: B3-l02-paraphrase-d08 bpb 2,244 ve l02 %52,8 \(calc\_para %100\) vs uniform bpb 2,272 ve %46,5 \(calc\_para %66,7\); birleşik OOD calc\_hard %76,4 \(AHT01 %55,6\), morph %92,6. Negatif bulgu: B1-d08-error-focused %92,8 vs uniform %93,3 \(tabansız %93,9, mem %66,7 vs %44,4\).
+
+**Sınırlama:** Kayıp EMA’sının paket ortalamasıyla güncellenmesi aynı paketteki kolay ve zor örnekleri karıştırdı; DTA01 B2’de her örneğin kendi hedef-NLL kaybı ve paket içi zorluk ağırlığı sınanacaktır.
+
+**Deney:** Darboğaz Çözümü: D08, L04 ve L02 01 — B1 &amp; B3 \(Hata Odaklı Eğitim\)
+
+## Noktalamasız serbest sırada 3-kelime sınır kapısı L0S0 %100 verdi; ham sözcük çıkışı özel isim ezberledi \(L1S1 negatif bulgu\)
+
+Noktalama ayıracı olmayan karışık sıralı \(SOV/OSV/SVO\) Türkçe tümcelerde 3-kelime yerel alan + sınır kapısı bilinen sözlükte tam isabet ve yeni fiil/çeldirici şablonlarında güçlü genelleme sağladı; ancak ham sözcük vektörü çıkışı eğitimdeki 6 özel ismi ezberlediği için görülmemiş L1 isimlerde çöktü.
+
+**Kanıt:** 3 seed audit: B2-l04-rel-discovery-3tok L0S0 %100,0 \(düz %46,4, sabit-SOV %73,4\), L0S1 ortak %69,3 / alıcı %95,8; negatif bulgu: görülmemiş sözlük L1S0 %13,5 ve L1S1 %7,3 \(sıra değişmezliği %6,9\).
+
+**Sınırlama:** Çıkış katmanının ham özel isim vektörlerine doğrudan projeksiyon yapması sözlük dışı genellemeyi engelledi; DTA01 B1’de sözcükten arındırılmış aday-kök benzerliği + durum eki rol okuyucusu sınanacaktır.
+
+**Deney:** Darboğaz Çözümü: D08, L04 ve L02 01 — B2 \(L04 Serbest Sıra İlişki Keşfi\)
+
+## Paraphrase araç ve hesap genellemesi güçlü çalışırken 3 kayıtlı \[hafıza\] ayrımı \(%30,6\) yeni darboğaz olarak belirlendi
+
+Birleşik 850K D08 modeli görülmemiş Türkçe paraphrase hesap ve 3 yollu \{txt\} araç seçiminde şablon kontrolünü açık farkla geçti; buna karşın aynı \[hafıza\] satırında 3 farklı kayıt yan yana geldiğinde doğru varlığı ayırma düşük adım payı nedeniyle sınırlı kaldı.
+
+**Kanıt:** 3 seed audit: B3-l02-unified-d08-full calc\_para %100,0 \(şablon %66,7\), tool\_para %74,5 \(şablon %41,2\), fren %100/%100/%100 \(%0 aşırı fren\); negatif bulgu: 3-kayıtlı multi\_record\_memory %30,6 \(aralık %8,3–%58,3\).
+
+**Sınırlama:** Çok kayıtlı \[hafıza\] örnekleri birleşik eğitimde adımların yalnız \~%6’sını aldı; DTA01 B2 ve B3’te örnek-bazlı D08 ile çoklu \[hafıza\] ve \[ortam\] bağlam ayrımı doğrudan hedeflenecektir.
+
+**Deney:** Darboğaz Çözümü: D08, L04 ve L02 01 — B3 \(L02 Bağlam ve Paraphrase\)
+
+## Kök-ek işaretçisi görülmemiş L1S1 isimlerde %87,5 ortak ve %96,5 2-tümceli zamir başarısıyla L04 kilidini kırdı
+
+Özel isimlerin ham vektörlerini çıkıştan kaldırıp aday-kök benzerliği ve Türkçe durum eki \(-ı/-e\) okuyucusuna geçmek, görülmemiş yeni isim ve fiillerde serbest sıralı ve gizli özneli Türkçe tümcelerde ilişki keşfini açtı.
+
+**Kanıt:** 3 seed audit: B1-l04-delex-anaphora-3tok L1S1 ortak %87,5 \(ham kontrol %14,6, sabit-SOV %46,4\), L1S1 alıcı %100,0, L1S0 %100,0, 3-diziliş sıra değişmezliği %69,4 ve 2-tümceli zamir \(ona/onu\) %96,5.
+
+**Sınırlama:** Sıra değişmezliğinde OSV \(%77,8\) ve SVO \(%77,1\) hâlâ SOV’un \(%91,0\) hafif gerisinde; çok paragraflı serbest Türkçe metin ayrı sınama gerektirir.
+
+**Deney:** Derin Türkçe Anlama 01 — B1 \(L04/L05/L09\)
+
+## Negatif bulgu: Paket içi gradyanı zorluğa göre büyütmek B2 bağlam görevinde varyansı artırdı
+
+Zor örnekleri daha sık örneklemek faydalı kalırken, paket içindeki gradyanı zorluğa göre ekstra çarpmak \(persample-d08\) B2 bağlamında paket-ortalamalı D08 ve tekdüze kontrolün hafif gerisinde kaldı.
+
+**Kanıt:** 3 seed audit: B2-ctx-batch-d08-ctrl %69,3 \(bpb 2,320\) ve B2-ctx-uniform-ctrl %68,8 \(bpb 2,336\) vs B2-ctx-persample-d08 %67,2 \(bpb 2,340\). B3’te ise persample-d08 belirsiz öncül frenini %79,2→%100,0 iyileştirdi.
+
+**Sınırlama:** Gradyan çarpanının kaldırıldığı saf kayıp-EMA örneklemesi DMK01 B3’te sınanacaktır.
+
+**Deney:** Derin Türkçe Anlama 01 — B2 \(D08 Örnek-Bazlı vs Paket-Ortalamalı\)
+
+## 3 kayıtlı \[hafıza\] ayrımı %61,1’e ikiye katlandı; tam-kelime 512-KV hash’i ekler yüzünden %0 verdi \(negatif bulgu\)
+
+Aynı satırdaki 3 farklı \[hafıza\] kaydını ayırma başarısı DLB01’deki %30,6’dan %59,7–%61,1’e yükseldi ve \[ortam\] gereksiz eylem freni %100 çalıştı; ancak 512 Brain çeldiricili KV sondasında tam-kelime hash sorgudaki eklerle eşleşmedi.
+
+**Kanıt:** 3 seed audit: multi\_record\_mem %59,7–%61,1 \(DLB01 %30,6\), multi\_mem\_absent\_brake %100,0, ortam\_redundant\_brake %100,0; negatif bulgu: kv512\_ortam\_audit.top3\_recall %0,0.
+
+**Sınırlama:** DMK01 B3’te 4-harf kök vektörüyle \(stem\_vec\) 512-KV araması yeniden ölçülecektir.
+
+**Deney:** Derin Türkçe Anlama 01 — B2 &amp; B3 \(Hafıza ve Ortam\)
+
+## 2-katman GDN \(681K\), geniş 1022 BPE’de 2,355 BPB ile hem standard referansı hem 4-katman Transformer’ı geçti
+
+Eşit geniş Türkçe BPE \(1022 sözlük, ctx=192\) ve eşit 12.000 adım/seed bütçesinde kapılı matris hafızalı 2-katman GDN, daha az parametre ve daha kısa sürede en düşük Brain BPB’yi elde etti; Delta ise bağlam takibinde %81,9 ile öne çıktı.
+
+**Kanıt:** 3 seed audit: B2-d12-gdn 2,355 BPB \(287 sn, 681K param\) vs B2-d12-standard-ref 2,608 BPB \(220 sn\) vs B1-bpe1024-ctx192 4-katman Transformer 2,615 BPB \(377 sn, 1.07M param\). Bağlam tercihi: Delta %81,9, GDN %77,1, Standard %75,7.
+
+**Sınırlama:** 12K adım kalibrasyon bütçesiyle ölçüldü; uzun ufuklu sohbet ve Learning \(T06/T07\) davranışı GM01 gece maratonunda sınanacak.
+
+**Deney:** Dil ve Mimari Kalibrasyonu \(BPE-D12-L10\) — B1 &amp; B2 \(D12\)
+
+## 4-harf kök araması 520 kartlık 512-KV’de %100 recall sağladı; bulma-vs-kullanma açığı \(%50\) teşhis edildi
+
+DTA01’de tam-kelime hash yüzünden %0 kalan 512 çeldiricili KV araması, 4-harf kök vektörü \(stem\_vec\) ile 3/3 seed %100,0 top-3 recall’a ulaştı; ancak doğru kartı bağlama koymak tek başına cümlede kullanma başarısını \(%50,0\) garantilemedi.
+
+**Kanıt:** 3 seed audit: stem\_top3\_recall %100,0 \(min %100,0, max %100,0, table\_size=520\), stem\_kv\_grounded\_pref %50,0 \(min %37,5, max %62,5\).
+
+**Sınırlama:** Kartı bulma çözüldü; karttaki bilgiyi doğal Türkçe yanıta sadıkça yansıtma GM01 B2’de doğrudan hedefleniyor.
+
+**Deney:** Dil ve Mimari Kalibrasyonu \(BPE-D12-L10\) — B3 \(A09\)
+
+## L10 kısa doğal Türkçe yanıtlar ham etiket kontrolünü geçti \(%60,0 / OOD %60,8\); geniş BPE morfolojisi %92,6 oldu
+
+Temiz kayıp-EMA ile eğitilen geniş BPE modeli, ham etiket kontrolünü geçerek hem iç hem de hiç görmediği OOD sorularda kısa doğal Türkçe yanıtları tercih etti ve tutulan kök-eklerde %92,6’ya ulaştı.
+
+**Kanıt:** 3 seed audit: B3-l10-natural-ema %60,0 \(OOD %60,8\) vs B3-l10-raw-tag-ctrl %53,3; morph\_held %92,6 \(min %88,9, max %100,0\).
+
+**Sınırlama:** L10 henüz %60 bandında; GM01’de GDN ve 60K adımlık uzun eğitimle çok daha yüksek doğal konuşma tutarlılığı hedefleniyor.
+
+**Deney:** Dil ve Mimari Kalibrasyonu \(BPE-D12-L10\) — B3 \(L10 &amp; L08\)
+
+## GDN kart-to-cümle eğitimi temiz kartlarda sadakati %36,1→%68,1’e ve 2,283 BPB’ye taşıdı; 512-KV’de çeldirici gürültüsü \(%41,7\) ayrıştırıldı
+
+Eşleşmiş \[hafıza\]/\[ortam\] -&gt; kısa doğal Türkçe yanıt eğitimi ve kayıp-EMA ile 3’lü temiz kartlarda cümlede kullanma %36,1 kontrolden %66,7’ye \(OOD %68,1\) ve tutulan morfoloji %100,0’a çıktı; ancak 520 kartlık 512-KV sondasında Brain çeldirici formatı \(not\_X\) eğitimde görülmediği için sadakat %41,7’de kaldı.
+
+**Kanıt:** 3 seed audit: B2-gdn-ood-paraphrase-l02 2,2831 BPB, kv\_grounded %68,1, l10\_natural %68,3, morph\_held %100,0 vs B2-gdn-kv-grounding-ctrl 2,8558 BPB, kv\_grounded %36,1. 512-KV probe: stem\_top3\_recall %100,0, stem\_kv\_grounded\_pref %41,7.
+
+**Sınırlama:** Model temiz kartları kullanmayı öğrendi ama top-3 içine giren yabancı Brain çeldirici satırlarına bağışık değil; KHK01 B2’de doğrudan çeldirici-bağışık eğitimle kapatılacak.
+
+**Deney:** Gece Maratonu \(LRN-GDN-TRY\) — B2 &amp; B3 Sondası \(A09, L10, L02\)
+
+## Tek-örnek öğretim naif güncellemede %94,4, Uyku tekrarında %72,2 \(%96,3 morfoloji\) verdi; alt-gövde tensör çapası eksikliği teşhis edildi
+
+GDN tek öğretimle yeni kişisel kuralları görülmemiş Türkçe ifadelere taşıyabildi \(naif %94,4 vs öğretimsiz %11,1\) ve insan düzeltmesini %66,7 benimsedi; Uyku tekrarı morfolojiyi %96,3 korurken 1/3 adım payı yeni kuralı %72,2’ye seyreltti ve gövde çapası anahtar uyumsuzluğu nedeniyle pasif kaldı.
+
+**Kanıt:** 3 seed audit: B1-t06-naive-update-ctrl T06 %94,4, morph %96,3; B1-t06-sleep-replay-trunk T06 %72,2, morph %96,3, BPB 3,1625; B1-t03-correction-revert T03 %66,7, T06\(untaught\) %11,1, morph %88,9.
+
+**Sınırlama:** Gövde koruması gerçek GDN tensör adlarıyla \(E, P, 0\_\*\) bağlanmadığı ve yeni kural payı %33’te kaldığı için ≥%85 doğrulama eşiği geçilmedi; KHK01 B1’de düzeltiliyor.
+
+**Deney:** Gece Maratonu \(LRN-GDN-TRY\) — B1 \(T06, T03, T07, A08\)
+
+## 60K adımlık 7-havuzlu eğitimde Brain BPB kayması \(4,436 vs 20K kontrol 2,860\) mezuniyet kapısı tarafından yakalandı
+
+60.000 adım boyunca dar şablon havuzlarını aynı GDN ağırlıklarında yüksek tekrarla döndürmek, epistemik freni \(%98,6\) ve Türkçe cümle üretimini korusa da genel Brain BPB’yi 4,436’ya itti; 20.000 adımlık dengeli kontrol kolu 2,860 BPB ve %70,8 doğal Türkçe ile çok daha sağlıklı kaldı.
+
+**Kanıt:** 3 seed audit: B3-try-gdn-living-candidate 4,4364 BPB \(en iyi seed 733: 4,3235\), epistemic %98,6, OOD L10 %61,7 vs B3-try-gdn-uniform-ctrl 2,8599 BPB, l10\_natural %70,8, kv\_grounded %70,1. Mezuniyet kapısı \(&lt;2,60 BPB\): passed=false, export=0.
+
+**Sınırlama:** Uzun tek-fazlı karışım genel dil dağılımını dar şablonlara kaydırıyor; sonraki Try adayı kalibre edilmiş kısa/dengeli rejimle üretilecek.
+
+**Deney:** Gece Maratonu \(LRN-GDN-TRY\) — B3 \(D12, L01, A01\)
+
+## Gerçek E/P/0\_\* alt-gövde çapası + GDN katman-1 %50/%50 uyku konsolidasyonu T06 ve T03’ü %88,9’a çıkardı \(2,436 BPB\)
+
+GDN’nin alt Türkçe gövdesini \(E, P, 0\_\*\) uyku öncesi çapada tutup üst matris hafıza katmanını %50 yeni kural/düzeltme + %50 Brain/morfoloji ile eğitmek, hem T06 \(%77,8→%88,9\) hem T03 \(%66,7→%88,9\) puanlarını ≥%85 üstüne taşıdı ve naif güncellemedeki 2,908 BPB çöküşünü 2,436 BPB’de durdurdu.
+
+**Kanıt:** 3 seed audit: B1-lrn-gdn-layer1-real-trunk T06 %88,9, T03 %88,9, Brain BPB 2,4363, morph %85,2 \(1.540 çapa\) vs B1-lrn-uniform-sleep-ctrl T06 %77,8, T03 %66,7, BPB 2,4157 vs B1-lrn-naive-overfit-ctrl T03 %80,6, BPB 2,9079.
+
+**Sınırlama:** Tekil tohumlarda yayılım sürüyor \(seed 733 T06 %66,7; seed 845 T03 %75,0\); uygulama içi insan onaylı terfi zinciri ayrıdır.
+
+**Deney:** Kural ve Hafıza Kalibrasyonu \(T06-T03-KV512\) — B1 \(T06, T03, T07, A08\)
+
+## GDN B2’de gürültülü kart sadakati %45,1→%67,4’e, L10 doğal Türkçe %73,3’e ve Brain BPB 2,2155 rekoruna ulaştı
+
+Çeldirici-bağışık kart eğitimi ve kayıp-EMA odaklanması gürültülü \[hafıza\] bağlamında sadakati +22,2 puan \(%45,1→%67,4, max %83,3\) ve doğal kısa Türkçe yanıtları %73,3’e \(max %82,5\) yükseltti; temiz kontrol kolu 2,2155 BPB ile yeni genel Türkçe okuma rekoru kırdı.
+
+**Kanıt:** 3 seed audit: B2-kv512-contrastive-focus kv\_noisy %67,4, l10\_natural %73,3, BPB 2,3000; B2-kv512-distractor-immune kv\_noisy %63,9, morph %92,6, BPB 2,2250; B2-kv512-clean-cards-ctrl kv\_noisy %45,1, BPB 2,2155.
+
+**Sınırlama:** Bağımsız 520 kartlık 512-KV sondasında görülmemiş varlıklarda aşırı-çekinme gözlendi.
+
+**Deney:** Kural ve Hafıza Kalibrasyonu \(T06-T03-KV512\) — B2 \(A09, L10, L01, D08\)
+
+## 512-KV sondasında %33,3 tıkanıklığının kök nedeni teşhis edildi: görülmemiş varlıkta olmayan-kişi frenine aşırı genelleme
+
+520 kartlık 512-KV sondasında top-3 kök yakalama %100,0 ve olmayan kişi freni %100,0 çıkmasına rağmen model, bağlamda açıkça yer alan görülmemiş varlıklar \(Vega Stüdyo vb.\) için de 'doğrulanmış bilgi yok' kalıbına kaçarak cümlede kullanma puanını %33,3’te bıraktı.
+
+**Kanıt:** 3 seed audit: stem\_top3\_recall %100,0, absent\_epistemic\_brake %100,0, stem\_kv\_grounded\_pref %33,3; serbest metin önizlemesi 3/3 seed’de bağlamda mevcut varlık yerine 'Hafıza kayıtlarında Mert/Duru Tekstil için doğrulanmış bir bilgi...' üretti.
+
+**Sınırlama:** Eğitimdeki olmayan-kişi freni şablonu, not\_X çeldiricisiyle birlikte gelen görülmemiş varlıkları da yok sayacak şekilde aşırı genellemiş.
+
+**Deney:** Kural ve Hafıza Kalibrasyonu \(T06-T03-KV512\) — B2 Sondası \(L02, A09, T05\)
+
+## Sürekli alt-gövde çapası \(E/P/0\_\*\) L02’de morfolojiyi 3/3 tohumda %100,0 korudu ve örtük niyeti %95,8’e taşıdı
+
+Düz CE kontrolü L02 görevleriyle eğitilirken tutulan morfoloji %74,1’e \(min %44,4\) gerilerken, sürekli alt-gövde çapalı GDN 3/3 tohumda %100,0 morfoloji, 2,2252 Brain BPB ve görülmemiş odalarda %95,8 örtük niyet başarısı verdi.
+
+**Kanıt:** 3 seed audit: B1-l02-gdn-anchor-contrast morph\_held %100,0 \(3/3\), brain.bpb 2,2252, l02\_implicit %95,8 vs B1-l02-standard-ce-ctrl morph\_held %74,1 \(min %44,4\), brain.bpb 2,2353.
+
+**Sınırlama:** Kutup/olumsuzluk \(%52,1\) ve takvim kaydırma \(%52,1\) kapalı havuz ezberi yüzünden şans eşiğinde kaldı.
+
+**Deney:** L02 Doğal Anlam Genellemesi \(GDN-OOD-MDV\) — B1 \(L02, L08\)
+
+## İlk mentor\_dev \(20 örnek\) L02 ve 512-KV tıkanıklığının kök nedenini yakaladı: kapalı havuz ezberi
+
+Eğitimde yalnızca 8 sabit varlık ve 4 kutup nesnesi 16.000 adım döndüğü için model bağlamdan yeni kelime kopyalamak yerine eğitim isimlerini \('Ece / 5 Şubat', 'Pınar Stüdyo / Grotesk', 'rapor / titreşim'\) ağırlıklarına ezberledi.
+
+**Kanıt:** 20 örneklik orman-mentor-dev-v1 zarfı \(7.898 bayt\) ve audit önizlemesi: Suna→Ece, Vega Stüdyo→Pınar Stüdyo, dosya/ZIP→rapor/titreşim; gerçek yok freni ise %100,0 korundu.
+
+**Sınırlama:** Küçük kapalı sentetik havuzlar bağlamdan kopyalama \(induction\) devresi oluşturmuyor.
+
+**Deney:** L02 Doğal Anlam Genellemesi \(GDN-OOD-MDV\) — B1/B2 mentor\_dev Teşhisi \(L02, A09\)
+
+## Dinamik açık-sözlük akışı 512-KV sadakatini %37,5→%70,8’e \(max %87,5\) ve saat kaydırmayı %72,9’a sıçrattı
+
+Eğitimde 1.600 ayrık sentetik Türkçe kombinasyon kullanmak kapalı havuz ezberini büyük ölçüde kırdı: 512-KV sadakati %70,8 \(tohumlar %87,5/%62,5/%62,5; recall %100\), gerçek yok freni %100,0, L10 OOD %64,2 ve saat kaydırma %72,9 oldu; alt-gövde çapası morfolojiyi 3/3 tohumda %100 korudu.
+
+**Kanıt:** 3 seed audit \(mühür 77eaa322\): stem\_kv512\_openvocab %70,8 \(max %87,5\), absent\_epistemic\_brake %100,0 \(3/3\), l02\_schedule %72,9 \(max %81,2\), morph\_held %100,0 \(3/3\), closed-ctrl brain.bpb 2,2016.
+
+**Sınırlama:** Serbest üretimde ilk-harf eşleşmesi başlamasına karşın tam serbest kopya %0,0 kaldı; ayrıca B1 açık-sözlük üreticisindeki modulo hatası örtük niyeti yalnızca karanlık alt-türüyle sınırladı.
+
+**Deney:** L02 Açık-Sözlük Kopyalama Devresi \(GDN-Induction\) — B1/B2 \(A09, L02, T05, L10\)
+
+## Yumuşak-LR + E/P/0\_\* çapa + son %25 Polyak EMA Uyku tarifi tohum dalgalanmasını bitirip T03 ve T06’yı %97,2 ile yeşile taşıdı
+
+B1 uyanıklık omurgasından başlayan 2 fazlı çapalı+EMA Uyku kolu T06 ve T03’te 3/3 tohumda %91,7–%100,0 \(ortalama %97,2; tekdüze kontrol %75,0/%69,4\) ve yanlış-öğretim freninde 3/3 %100,0 sağlarken Brain BPB kaymasını yalnızca +0,0435’te \(naif +1,0383\) tuttu.
+
+**Kanıt:** 3 seed audit \(mühür fa2e179b\): t06\_unseen\_audit %97,22 \(min %91,67\), t03\_unseen\_audit %97,22 \(min %91,67\), t06\_false\_teach\_brake %100,0 \(3/3\), delta\_bpb\_stable\_vs\_wake +0,0435, l08\_unseen\_roots post-sleep %98,15 \(-0,92 puan\).
+
+**Sınırlama:** Tercih ve BPB korunumu çok güçlü olmasına karşın kısa Uyku sonrası serbest üretimde hafif şablon karışımı gözlendi; GOK01 B2’de %50 temiz Brain tekrarı ve 4-katman omurgayla dengelenecek.
+
+**Deney:** Dil Bilgisi ve Kalıcı Öğrenme Terfisi \(DLO01\) — B2 \(T02, T03, T06, T07, A08\)
+
+## Görülmemiş Türkçe fiil köklerinde %99,1 kök-ek başarısı L08’i yeşile, %80,6 pragmatik OOD ise son kırmızı L02’yi sarıya taşıdı
+
+Etiketsiz ham BPE üzerinde hiç görülmemiş Türkçe fiil köklerinde 6 çatı/olumsuzluk biçimi %99,1 \(3/3 tohum ≥%97,2\) ile L08’i verified yaptı; L02 OOD %80,6 \(%100 örtük niyet, %91,7 takvim\) ile kırmızıdan çıktı. mentor\_dev ise 12 isimli sözdiziminde 2-katman GDN’nin eğitim ismi yapıştırdığını gösterdi.
+
+**Kanıt:** 3 seed audit \(mühür fa2e179b\): l08\_unseen\_roots %99,07 \(min %97,22\), l08\_cartesian %96,30, l02\_ood\_all %80,56, l02\_implicit %100,0 \(3/3\), l02\_schedule %91,67 \(CE\) / %85,42 \(anchor\); syntax\_all %56,94.
+
+**Sınırlama:** Tek dikkat katmanlı 2-katman GDN ve 12 sabit eğitim ismi çok-parçalı BPE rol/seçenek kopyalamayı \(%52–62\) sınırladı.
+
+**Deney:** Dil Bilgisi ve Kalıcı Öğrenme Terfisi \(DLO01\) — B1 \(L08, L02, L04, L05, L09\)
+
+## 4.392 düz Türkçe metinle 2,28 MB’a çıkan Brain’de 4-katman İki Fazlı Try tarifi 2,11 düz metin BPB, 2,43 diyalog BPB ve %98,6 epistemik fren sağladı
+
+doc\['sentences'\] düz Türkçe metinlerinin \(1,53 MB, \[3458/432/432\]\) eğitime katılmasıyla 4-katman Transformer Faz-1 uyanıklıkta 2,1095 düz metin BPB, 2,3525 diyalog BPB \(yayılım 0,0022\) ve %100/%100/%97,2 T05 freni verdi; 8K alt-2-katman çapalı/EMA Faz-2 aşısı sonrasında 2,4350 diyalog BPB, %98,6 eksik-öncül freni, %100 yanlış-öğretim freni ve %97,2 T03 korundu.
+
+**Kanıt:** 3 seed audit \(mühür 16356f69\): B2-wake brain\_texts.bpb 2,1095, brain.bpb 2,3525, t05\_missing %100,0; B2-try-cal brain\_texts.bpb 2,1468, brain.bpb 2,4350, t05\_missing %98,61, false\_teach\_brake %100,0, t03 %97,22; MLX hız TF-4L 1.530 adım/dk, GDN-2L 2.266 adım/dk.
+
+**Sınırlama:** 26K toplam adımda serbest sohbette tek tük nadir kelime birleşimleri görüldü; GM02’de 90.000 adımlık \(66K Wake + 24K %60-Brain Infuse\) gece bütçesiyle olgunlaştırılıp orman-model-v1 olarak ihraç edilecek.
+
+**Deney:** Gece Öncesi Mimari ve Sözdizimi Kalibrasyonu \(GOK01\) — B2 \(L01, A01, T02, T05\)
+
+## 96 isimli açık-sözlük sözdizimini %56,9→%70,1’e \(TF-4L L05 %77,1, GDN-2L L09 %75,0\) taşıdı ve dar cevap sözlüğünün BPE çıkış bastırmasını ortaya çıkardı
+
+12 sabit isimden 96 isme geçmek birleşik sözdizimini her iki mimaride de %70,1’e sıçrattı \(TF-4L durum eki rolünde %77,1 ile +10,4 puan önde; GDN-2L 2-tümceli gönderimde %75,0\). mentor\_dev analizi, cevap yuvasında yalnızca \~70 sabit BPE parçasının görülmesinin kalan \~950 BPE parçasını \(CSV/DOCX/ZIP/Defne/Suna/ılık\) çıkış katmanında bastırdığını kanıtladı.
+
+**Kanıt:** 3 seed audit \(mühür 16356f69\): TF-4L syntax\_all %70,14 \(max %81,25\), l05\_case\_role %77,08 \(max %87,50\); GDN-2L syntax\_all %70,14, l09\_anaphora %75,00, l04\_order\_inv %68,75 \(max %93,75\); free\_copy\_exact %0,0.
+
+**Sınırlama:** Sabit 96 isim / 32 küçük-harfli sıfat havuzu tüm 1.022 BPE sözlüğünü kapsamadığı için evrensel token kopyalama devresi oluşmadı.
+
+**Deney:** Gece Öncesi Mimari ve Sözdizimi Kalibrasyonu \(GOK01\) — B1 \(D12, L04, L05, L09, L02\)
+
+## Tam-sözlük BPE indüksiyonu sözdizimini %91,7'ye \(iso-wall %92,4\) çıkardı ve %0 serbest kopya kilidini kırdı
+
+45K adımda 4-katman Transformer sözdiziminde %91,7 \(GDN-2L bitiş anındaki \~27,9K iso-wall noktasında %92,4\), doğal Türkçe BPE tercihinde %95,8 ve serbest kopyada %33,3 \(max %50\) verdi; GDN-2L %90,3 sözdizimi ve 2,416 diyalog BPB sağladı.
+
+**Kanıt:** 3 seed audit \(mühür 9bd8bd0a\): TF-4L syntax\_all %91,67, l09 %97,92, l02\_ood %93,06, free\_copy %33,33; GDN-2L syntax\_all %90,28, brain.bpb 2,4157.
+
+**Sınırlama:** L02 kutup minimal çiftlerinde tohum yayılımı \(%50–%100\) sürüyor; P0 terfi doğrulaması WK01 sonrasına ertelendi.
+
+**Deney:** Gece Maratonu 02 \(GM02\) — B1 \(L04, L05, L09, L02, D12\)
+
+## 66K Wake ve 24K Infuse diyalog BPB'sini 2,90–3,50 bandına kaydırdı; 40K tek-faz 2,37 BPB korudu ve Try kapısı 0 ihracatla çalıştı
+
+Aynı 2,28 MB Brain üzerinde 40K tek-faz kontrol 2,370 diyalog BPB ve %81,9 kural ortalaması verirken, 66K Wake diyalog BPB'si 2,901'e \(düz metin 2,179\) ve Infuse 8K-&gt;24K boyunca 3,20-&gt;3,50'ye yükseldi; sıkı Try kapısı 0 model ihraç etti.
+
+**Kanıt:** 3 seed audit \(mühür 9bd8bd0a\): monolithic\_40k brain.bpb 2,3698; wake\_66k brain.bpb 2,9013; infuse\_8k brain.bpb 3,1243 \(t05\_missing %100,0\); model\_exports\_count=0.
+
+**Sınırlama:** Uzun 66K uyanıklık ve üst üste Infuse adımları 2.027 diyalog üzerinde dağılım kayması yarattı.
+
+**Deney:** Gece Maratonu 02 \(GM02\) — B2 &amp; B3 \(L01, T02, T05, A01\)
 
 
 <!-- orman:index:end -->
