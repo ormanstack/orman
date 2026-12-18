@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/9ceb2041febe5919ef4d44d314cb3ad88cdc4ad777bdaf43590f62cd2cd35a3a/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/bd2d767b74a5c4738635e9a1291803f66a2c6054d7793e5df3bdecb58cc36946/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -9157,6 +9157,16 @@ Yeniden eğitim yapılmadan sınanan GM02 40K tek-faz ağırlıkları 3/3 tohumd
 **Sınırlama:** Karışım oranı ve toplam maruziyet birlikte değiştiği için 40K başlangıç üzerinden bağımsız karışım × maruziyet kontrolü \(BS01 B2\) gereklidir.
 
 **Deney:** Wake Kalibrasyonu ve İlk Try Adayı \(WK01\) — B2 \(L01, T02\)
+
+## BS01 eksik bilgi çekimserliğini %22,2’den %83,3’e taşıdı; gerçek olgusal kopyalama \(%4,4\) ve A09 ifade \(%8,3\) darboğazı ayrıştırıldı
+
+168.000 adımlık 3-tohum BS01 vardiyasında Long24K kolu birleşik serbest sadakati %7,41’den %17,59’a ve doğal Türkçeyi %92,6’ya çıkardı; ancak kazanımın çekimserlikten \(%83,33\) geldiği, sayı/isim/tarih serbest kopyalamanın %4,44’te ve %100 erişimli A09 kartını cümleye dökmenin %8,33’te kaldığı netleşti.
+
+**Kanıt:** 3 seed audit: B1 40K copy %7,41 \(fact %4,44, abstain %22,22, foil %17,6\) vs Long24K copy %17,59 \(fact %4,44, abstain %83,33, foil %6,5, BPB 2,371\); B3 A09 recall %100,0, revoked isolation %100,0, retrieved\_use %8,33.
+
+**Sınırlama:** Standart dizi-ortalamalı CE kaybı şablon kelimelerini ödüllendirip tekil değer token’larını ezber sabitine bırakıyor; BS02 karşı-olgusal ikizler, değer-odaklı kayıp ve A09 karttan doğal cevaba geçişle doğrudan bu darboğazı hedefliyor.
+
+**Deney:** Yaşayan Ahraz: Bağlama Sadakat 01 \(BS01\) — B1/B2/B3/B4
 
 
 <!-- orman:index:end -->
