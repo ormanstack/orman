@@ -846,6 +846,8 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **96 isimli açık-sözlük sözdizimini %56,9→%70,1’e \(TF-4L L05 %77,1, GDN-2L L09 %75,0\) taşıdı ve dar cevap sözlüğünün BPE çıkış bastırmasını ortaya çıkardı** — Alıştırmalarda cevap olarak hep aynı 60–70 hece çıktığı için model diğer 950 heceyi cevap kutusunda yasaklı sanıyordu.
 - **Tam-sözlük BPE indüksiyonu sözdizimini %91,7'ye \(iso-wall %92,4\) çıkardı ve %0 serbest kopya kilidini kırdı** — Tüm hece kutularını çalıştıran alıştırmalar sayesinde eski %0 kopyalama kilidi açıldı.
 - **66K Wake ve 24K Infuse diyalog BPB'sini 2,90–3,50 bandına kaydırdı; 40K tek-faz 2,37 BPB korudu ve Try kapısı 0 ihracatla çalıştı** — 40 bin adımlık dengeli model 2,37 BPB ile sağlıklı kalırken 66–90 bin adım sohbet puanını 2,90 üstüne taşıdı.
+- **40K tek-faz 4L-Transformer 3/3 tohumda bağımsız Audit Try kapısını geçti \(2,368 BPB\) ve ilk 1,08M Try adayı ihraç edildi** — Çoktan seçmeli sınavda doğruyu seçse de serbest cümle kurarken bağlamdaki 330 yerine aklında kalan 220 sayısını söyleyebiliyor.
+- **66K doygun ağırlık üzerine eklenen 4K–36K Brain adımı diyalog BPB'sini iyileştirmek yerine monoton biçimde 3,02–4,05'e bozdu** — Alt katman çapası çöküşü yavaşlattı ama 66 bin adımın ezberini geri saramadı.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
