@@ -849,6 +849,7 @@ Yayınlanmış arşiv grupları ve son Discoveries kaydından derlenen araştır
 - **40K tek-faz 4L-Transformer 3/3 tohumda bağımsız Audit Try kapısını geçti \(2,368 BPB\) ve ilk 1,08M Try adayı ihraç edildi** — Çoktan seçmeli sınavda doğruyu seçse de serbest cümle kurarken bağlamdaki 330 yerine aklında kalan 220 sayısını söyleyebiliyor.
 - **66K doygun ağırlık üzerine eklenen 4K–36K Brain adımı diyalog BPB'sini iyileştirmek yerine monoton biçimde 3,02–4,05'e bozdu** — Alt katman çapası çöküşü yavaşlattı ama 66 bin adımın ezberini geri saramadı.
 - **BS01 eksik bilgi çekimserliğini %22,2’den %83,3’e taşıdı; gerçek olgusal kopyalama \(%4,4\) ve A09 ifade \(%8,3\) darboğazı ayrıştırıldı** — Uydurma oranı düştü ve Türkçe doğallığı korundu; fakat kartı %100 bulsa bile içindeki yeni sayıyı veya ismi cümleye geçirme becerisi henüz %4–8 bandında.
+- **BS02 sayı \(%87,5–%100\) ve araç \(%83,3–%87,5\) serbest kopyalama kilidini açtı; görülmemiş özel isim/tarih BPE çıkışı ayrıştırıldı** — Rakamları harf harf birleştirip hatasız kopyalamayı çözdü; şimdi aynı beceriyi ilk kez duyduğu özel isimlere, çok turlu gerçek Türkçe sohbetlere ve bilmediğinde doğru soru sormaya taşıyoruz.
 
 [Bütün bulgular ve sınırlamalar](../discoveries/README.md)
 
