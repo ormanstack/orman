@@ -6,7 +6,7 @@
 
 Gözden geçirilmiş, ölçülmüş araştırma bulguları. Bunlar model terfisi veya bağımsız yeniden üretim kanıtı değildir.
 
-[Kaynak Discoveries kaydı](../../research/discoveries/bd2d767b74a5c4738635e9a1291803f66a2c6054d7793e5df3bdecb58cc36946/discoveries.json)
+[Kaynak Discoveries kaydı](../../research/discoveries/7750e52d4164cdf20d87d767ac41b5e2238a893f98020123ba4e8df5cfd5a1af/discoveries.json)
 
 ## Daha büyük beyin her zaman daha iyi değil
 
@@ -9167,6 +9167,16 @@ Yeniden eğitim yapılmadan sınanan GM02 40K tek-faz ağırlıkları 3/3 tohumd
 **Sınırlama:** Standart dizi-ortalamalı CE kaybı şablon kelimelerini ödüllendirip tekil değer token’larını ezber sabitine bırakıyor; BS02 karşı-olgusal ikizler, değer-odaklı kayıp ve A09 karttan doğal cevaba geçişle doğrudan bu darboğazı hedefliyor.
 
 **Deney:** Yaşayan Ahraz: Bağlama Sadakat 01 \(BS01\) — B1/B2/B3/B4
+
+## BS02 sayı \(%87,5–%100\) ve araç \(%83,3–%87,5\) serbest kopyalama kilidini açtı; görülmemiş özel isim/tarih BPE çıkışı ayrıştırıldı
+
+420.000 adımlık 3-tohum BS02 vardiyasında karşı-olgusal ikiz veri ve ValFocus hedefi gerçek olgusal kopyalamayı %3,3’ten %34,2–%37,5’e, karşı-olgusal ikiz takibini %0,0’dan %30,0–%35,0’e, çıplak NumPy greedy-120 Try sayı/araç kopyalamasını %70,8’e \(%100 temiz bitiş, %100 doğal Türkçe\) taşıdı; rakam karakterlerinin birleşimsel kopyalanmasına karşın kopya yuvasında hiç görülmemiş özel isim/ay BPE parçalarının \(%0–%4,2\) çıkış matrisinde bastırıldığı kesinleşti.
+
+**Kanıt:** 3 seed audit: B1 40K fact\_copy %3,3 \(cf\_flip %0,0, num %0,0, tool %12,5\) vs ValFocus24K fact\_copy %34,2 \(cf\_flip %30,0, num %87,5, tool %83,3, nat\_tr %94,9, BPB 2,401\); B3 Card2Nat20K fact\_copy %37,5, A09 revoked\_abstain %100,0; ihracatlar BS02-FocusCopy24K-s733 ve BS02-Std24K-s733.
+
+**Sınırlama:** Tutulan özel isim/tarih BPE parçaları kopya yuvasında aktif gradyan görmediği için hece yuvarlaması yapıyor ve çıplak konuşmada eksik öncüllü soru sorma kalibrasyonu pekiştirilmeli; BS03 1.022-BPE parça kopyalama ile hafif pointer-copy kapısını yarıştırıp tek yaşayan Türkçe modelde birleştiriyor.
+
+**Deney:** Yaşayan Ahraz: Bağlama Sadakat 02 \(BS02\) — B1/B2/B3/B4
 
 
 <!-- orman:index:end -->
