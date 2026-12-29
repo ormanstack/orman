@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n33-poststop-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n33-poststop-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n33-poststop-f2-s612/report_summarys/48caf6c8b30c123f16e660350de2f97e053fe31422b3a7a0a158eda771459d31/part-0001.gz",
+      "sha256": "5359f13de6b6440a00be4a2b2b895e31d655d4659cbbf5f437a774f5ba39948d",
+      "size": 660
+    }
+  ],
+  "schema": 1,
+  "sha256": "48caf6c8b30c123f16e660350de2f97e053fe31422b3a7a0a158eda771459d31",
+  "size": 2739
+}
