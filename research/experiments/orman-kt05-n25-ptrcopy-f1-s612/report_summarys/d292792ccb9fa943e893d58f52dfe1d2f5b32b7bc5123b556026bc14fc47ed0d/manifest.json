@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n25-ptrcopy-f1-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n25-ptrcopy-f1-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n25-ptrcopy-f1-s612/report_summarys/d292792ccb9fa943e893d58f52dfe1d2f5b32b7bc5123b556026bc14fc47ed0d/part-0001.gz",
+      "sha256": "4b873167618abe63508cda02e803a9b93a4f6dae55c43371d66d75f9a13ca821",
+      "size": 658
+    }
+  ],
+  "schema": 1,
+  "sha256": "d292792ccb9fa943e893d58f52dfe1d2f5b32b7bc5123b556026bc14fc47ed0d",
+  "size": 2721
+}
