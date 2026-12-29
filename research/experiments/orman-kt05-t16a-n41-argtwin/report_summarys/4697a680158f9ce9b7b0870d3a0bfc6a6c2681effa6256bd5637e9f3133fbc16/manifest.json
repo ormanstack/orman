@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t16a-n41-argtwin.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t16a-n41-argtwin — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t16a-n41-argtwin/report_summarys/4697a680158f9ce9b7b0870d3a0bfc6a6c2681effa6256bd5637e9f3133fbc16/part-0001.gz",
+      "sha256": "584717e341a941967083d32e12123da1f1f6803a67efa57e55fd82297373acee",
+      "size": 956
+    }
+  ],
+  "schema": 1,
+  "sha256": "4697a680158f9ce9b7b0870d3a0bfc6a6c2681effa6256bd5637e9f3133fbc16",
+  "size": 5035
+}
