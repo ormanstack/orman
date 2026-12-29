@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n38-softtwin-d50-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n38-softtwin-d50-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n38-softtwin-d50-f2-s612/report_summarys/11b6eb417f3a496b2d5a6b036261f66581e5208644e40ae4c325934204767152/part-0001.gz",
+      "sha256": "1c634e1b8ce576dc829f563c38834a58a7de5ebd8b3130645cf80438c5a71835",
+      "size": 745
+    }
+  ],
+  "schema": 1,
+  "sha256": "11b6eb417f3a496b2d5a6b036261f66581e5208644e40ae4c325934204767152",
+  "size": 3878
+}
