@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n13-span-f1-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n13-span-f1-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n13-span-f1-s612/report_summarys/5b1a1de899de4f9c1956bc1ca7342047b63714b9d385680a7cd46c620391ebea/part-0001.gz",
+      "sha256": "7e723c19fa75c1d916c59d339930e84ae9e974b20439fbb27972f00a76a548e8",
+      "size": 679
+    }
+  ],
+  "schema": 1,
+  "sha256": "5b1a1de899de4f9c1956bc1ca7342047b63714b9d385680a7cd46c620391ebea",
+  "size": 3830
+}
