@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n53-bindpair.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n53-bindpair — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n53-bindpair/report_summarys/60ac68399a5459839c9250e8599bb66220bbd2d3e6ef9d4df0b8bcf781e803d8/part-0001.gz",
+      "sha256": "73484628c1d78d0ba393e5478cfa6e5e23c38bea8026b11914374633c36c8985",
+      "size": 718
+    }
+  ],
+  "schema": 1,
+  "sha256": "60ac68399a5459839c9250e8599bb66220bbd2d3e6ef9d4df0b8bcf781e803d8",
+  "size": 3872
+}
