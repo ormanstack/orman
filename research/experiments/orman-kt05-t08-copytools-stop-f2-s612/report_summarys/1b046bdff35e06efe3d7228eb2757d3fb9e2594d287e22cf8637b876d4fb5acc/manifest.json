@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t08-copytools-stop-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t08-copytools-stop-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t08-copytools-stop-f2-s612/report_summarys/1b046bdff35e06efe3d7228eb2757d3fb9e2594d287e22cf8637b876d4fb5acc/part-0001.gz",
+      "sha256": "4baaa45c93e7eb3af319430d36f361c14da6cc4178700130a2ac89e2c78a5a0c",
+      "size": 847
+    }
+  ],
+  "schema": 1,
+  "sha256": "1b046bdff35e06efe3d7228eb2757d3fb9e2594d287e22cf8637b876d4fb5acc",
+  "size": 3901
+}
