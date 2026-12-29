@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n1-cap-2t-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n1-cap-2t-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n1-cap-2t-s612/report_summarys/c6ff78e7aa02e09b9ec1ddfce097e21d9ef789a2c68cbc00a659b66a3e3083d5/part-0001.gz",
+      "sha256": "ccc7641252c3ea460c60fa199045865e79cf81ea6451db8d808b6ff29dc2c025",
+      "size": 619
+    }
+  ],
+  "schema": 1,
+  "sha256": "c6ff78e7aa02e09b9ec1ddfce097e21d9ef789a2c68cbc00a659b66a3e3083d5",
+  "size": 2701
+}
