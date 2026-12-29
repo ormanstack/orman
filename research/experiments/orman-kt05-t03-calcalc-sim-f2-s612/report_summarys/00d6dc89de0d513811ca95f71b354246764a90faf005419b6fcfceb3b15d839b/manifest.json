@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t03-calcalc-sim-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t03-calcalc-sim-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t03-calcalc-sim-f2-s612/report_summarys/00d6dc89de0d513811ca95f71b354246764a90faf005419b6fcfceb3b15d839b/part-0001.gz",
+      "sha256": "f366476fcbe90a2383f86d5292f65ea034dd23834676232bb2a67ecb0afa24d8",
+      "size": 823
+    }
+  ],
+  "schema": 1,
+  "sha256": "00d6dc89de0d513811ca95f71b354246764a90faf005419b6fcfceb3b15d839b",
+  "size": 3830
+}
