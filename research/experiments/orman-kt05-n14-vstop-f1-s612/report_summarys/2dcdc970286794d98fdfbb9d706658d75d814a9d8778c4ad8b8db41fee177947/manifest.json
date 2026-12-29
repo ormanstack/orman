@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n14-vstop-f1-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n14-vstop-f1-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n14-vstop-f1-s612/report_summarys/2dcdc970286794d98fdfbb9d706658d75d814a9d8778c4ad8b8db41fee177947/part-0001.gz",
+      "sha256": "b349b7b72112f0fee1a6c82f7019aef68770b3196c80661f457554e13041a87d",
+      "size": 665
+    }
+  ],
+  "schema": 1,
+  "sha256": "2dcdc970286794d98fdfbb9d706658d75d814a9d8778c4ad8b8db41fee177947",
+  "size": 3813
+}
