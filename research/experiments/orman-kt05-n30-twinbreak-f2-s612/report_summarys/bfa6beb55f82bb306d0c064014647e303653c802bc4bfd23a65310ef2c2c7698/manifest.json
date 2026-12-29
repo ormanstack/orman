@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n30-twinbreak-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n30-twinbreak-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n30-twinbreak-f2-s612/report_summarys/bfa6beb55f82bb306d0c064014647e303653c802bc4bfd23a65310ef2c2c7698/part-0001.gz",
+      "sha256": "67d45a2a752463f7848222e8e26670670103eef27110b7b7356be3135d9d7fe3",
+      "size": 743
+    }
+  ],
+  "schema": 1,
+  "sha256": "bfa6beb55f82bb306d0c064014647e303653c802bc4bfd23a65310ef2c2c7698",
+  "size": 3899
+}
