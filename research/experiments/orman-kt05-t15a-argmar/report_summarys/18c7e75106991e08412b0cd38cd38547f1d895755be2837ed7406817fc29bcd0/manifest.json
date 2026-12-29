@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t15a-argmar.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t15a-argmar — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t15a-argmar/report_summarys/18c7e75106991e08412b0cd38cd38547f1d895755be2837ed7406817fc29bcd0/part-0001.gz",
+      "sha256": "dd5e2c110b2336640d3196fbff6a3f4ca600b299f8be3779cf840d2e87692ab4",
+      "size": 870
+    }
+  ],
+  "schema": 1,
+  "sha256": "18c7e75106991e08412b0cd38cd38547f1d895755be2837ed7406817fc29bcd0",
+  "size": 3877
+}
