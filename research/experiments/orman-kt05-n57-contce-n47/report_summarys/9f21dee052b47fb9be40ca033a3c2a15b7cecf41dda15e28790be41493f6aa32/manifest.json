@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n57-contce-n47.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n57-contce-n47 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n57-contce-n47/report_summarys/9f21dee052b47fb9be40ca033a3c2a15b7cecf41dda15e28790be41493f6aa32/part-0001.gz",
+      "sha256": "3d92ff1cd11578637daf071a0352c0bc25cdc6a980054113473f48058ffd9512",
+      "size": 687
+    }
+  ],
+  "schema": 1,
+  "sha256": "9f21dee052b47fb9be40ca033a3c2a15b7cecf41dda15e28790be41493f6aa32",
+  "size": 2736
+}
