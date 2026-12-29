@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t05-signals-sim-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t05-signals-sim-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t05-signals-sim-f2-s612/report_summarys/1aef660d33a2f2a13e17462a72ad54f70a38e62a2e071249cc1b6be2caacb88a/part-0001.gz",
+      "sha256": "305c4130e74f35d00db4631759cef997c7bd35153171401f46045955deac1890",
+      "size": 861
+    }
+  ],
+  "schema": 1,
+  "sha256": "1aef660d33a2f2a13e17462a72ad54f70a38e62a2e071249cc1b6be2caacb88a",
+  "size": 4211
+}
