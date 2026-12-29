@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-l01-lights-sim-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-l01-lights-sim-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-l01-lights-sim-f2-s612/report_summarys/234c3ff43be45098ab50fecdf5402547e572fd142e2f83763f445b0b900d42a2/part-0001.gz",
+      "sha256": "5bcac1f0e2465128534db207e34b78a67e0adeced915e77df755e8644c03095e",
+      "size": 828
+    }
+  ],
+  "schema": 1,
+  "sha256": "234c3ff43be45098ab50fecdf5402547e572fd142e2f83763f445b0b900d42a2",
+  "size": 4250
+}
