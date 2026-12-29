@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n35-twin2t-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n35-twin2t-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n35-twin2t-f2-s612/report_summarys/3f9581e9ca6fe6e32d0797403eb42ff0455bddd93a69b0b494322ff5a1a9f373/part-0001.gz",
+      "sha256": "7c5ae773777d91364bab8ed12f2ee9877308ba04a6443df8897afe2c8c147f98",
+      "size": 742
+    }
+  ],
+  "schema": 1,
+  "sha256": "3f9581e9ca6fe6e32d0797403eb42ff0455bddd93a69b0b494322ff5a1a9f373",
+  "size": 3868
+}
