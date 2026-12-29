@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-r01-coldroots-s733-s845.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-r01-coldroots-s733-s845 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-r01-coldroots-s733-s845/report_summarys/50dd57b4bc7999925d5c01e0c41df7ec05e0c80ac3eb24ee58d94040569b25c6/part-0001.gz",
+      "sha256": "1d6a70d478cc19dc2a11509e551dfdb1dacf7f0ad7010182705fedba5d70c9f7",
+      "size": 619
+    }
+  ],
+  "schema": 1,
+  "sha256": "50dd57b4bc7999925d5c01e0c41df7ec05e0c80ac3eb24ee58d94040569b25c6",
+  "size": 2694
+}
