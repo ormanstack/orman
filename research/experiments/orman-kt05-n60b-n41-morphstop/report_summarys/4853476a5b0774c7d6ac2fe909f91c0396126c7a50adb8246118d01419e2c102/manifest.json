@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n60b-n41-morphstop.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n60b-n41-morphstop — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n60b-n41-morphstop/report_summarys/4853476a5b0774c7d6ac2fe909f91c0396126c7a50adb8246118d01419e2c102/part-0001.gz",
+      "sha256": "84c656c3ceee5c6f03610149f2cc147fbad83236b8c90c0bd046a472d54d7c85",
+      "size": 760
+    }
+  ],
+  "schema": 1,
+  "sha256": "4853476a5b0774c7d6ac2fe909f91c0396126c7a50adb8246118d01419e2c102",
+  "size": 3870
+}
