@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n43-morph.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n43-morph — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n43-morph/report_summarys/7259e74a30fc8709b731c729a7994e4486630d7a62099630b76bbd6716a2227c/part-0001.gz",
+      "sha256": "49cc5dbf42f463f23a7530e190aab5f3ff0440a90966d0159fb7a90cdbc62389",
+      "size": 706
+    }
+  ],
+  "schema": 1,
+  "sha256": "7259e74a30fc8709b731c729a7994e4486630d7a62099630b76bbd6716a2227c",
+  "size": 3857
+}
