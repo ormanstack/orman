@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n23a-n20rep-f1-s613.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n23a-n20rep-f1-s613 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n23a-n20rep-f1-s613/report_summarys/ae91b1453be769a1637a08b20acced27d327b59ea5d7526132d0eabb063e3c67/part-0001.gz",
+      "sha256": "46d914e9f39a05005097e408a67404932362a0c340db8d8763167551c91e277f",
+      "size": 626
+    }
+  ],
+  "schema": 1,
+  "sha256": "ae91b1453be769a1637a08b20acced27d327b59ea5d7526132d0eabb063e3c67",
+  "size": 2708
+}
