@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n5-arch-32t-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n5-arch-32t-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n5-arch-32t-s612/report_summarys/175c2f548765fabb391f547fac8836eaaa8074f2f8351697329874ef975e897a/part-0001.gz",
+      "sha256": "0b33972ce37bda4961ca63840f310105079ff798860d9e47585b17075d0323a9",
+      "size": 618
+    }
+  ],
+  "schema": 1,
+  "sha256": "175c2f548765fabb391f547fac8836eaaa8074f2f8351697329874ef975e897a",
+  "size": 2692
+}
