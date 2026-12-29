@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n47-cmorph.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n47-cmorph — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n47-cmorph/report_summarys/e9f96750126c727f19e4450b0396e5b5a76cbd75e237d86425e75090b6844092/part-0001.gz",
+      "sha256": "41ad4ffd6ae82d2716a99e96f5c2e459821ac46611c357059061317e8ee9b248",
+      "size": 731
+    }
+  ],
+  "schema": 1,
+  "sha256": "e9f96750126c727f19e4450b0396e5b5a76cbd75e237d86425e75090b6844092",
+  "size": 3873
+}
