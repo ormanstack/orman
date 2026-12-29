@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t07-toolsloss-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t07-toolsloss-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t07-toolsloss-f2-s612/report_summarys/31ebdafa664faaaf809102edc2b5ea4f5bc5eff57192b782bafe8897d92c23ee/part-0001.gz",
+      "sha256": "7f7036aab48523d10335d419aa362181e61b6a41d901811f94b88ca8c4164db6",
+      "size": 1000
+    }
+  ],
+  "schema": 1,
+  "sha256": "31ebdafa664faaaf809102edc2b5ea4f5bc5eff57192b782bafe8897d92c23ee",
+  "size": 6491
+}
