@@ -1,0 +1,162 @@
+{
+  "measurements": {
+    "actual_optimizer_steps": 8000,
+    "planned_optimizer_steps": 8000,
+    "tools": {
+      "downloadvideo": {
+        "metrics": {
+          "ask_exact": 0.3333333333333333,
+          "call_exact": 1.0,
+          "chat_nocall": 1.0,
+          "correct_tool": 1.0,
+          "no_false_call": 1.0,
+          "state_exact": 1.0,
+          "valid_arguments": 1.0,
+          "valid_context": 1.0
+        },
+        "n": 8,
+        "score": 0.75
+      },
+      "lights": {
+        "metrics": {
+          "ack_exact": 0.10714285714285714,
+          "ask_exact": 0.25,
+          "call_exact": 0.10714285714285714,
+          "chat_nocall": 0.375,
+          "no_false_call": 0.4375,
+          "paired_state_exact": 0.0,
+          "state_exact": 0.19642857142857142
+        },
+        "n": 56,
+        "score": 0.08928571428571429
+      },
+      "qrgenerator": {
+        "metrics": {
+          "ask_exact": 0.3333333333333333,
+          "call_exact": 0.6666666666666666,
+          "chat_nocall": 0.5,
+          "correct_tool": 0.6666666666666666,
+          "no_false_call": 0.4,
+          "state_exact": 0.6666666666666666,
+          "valid_arguments": 0.6666666666666666,
+          "valid_context": 1.0
+        },
+        "n": 8,
+        "score": 0.5
+      }
+    }
+  },
+  "note": "Numeric Full Lab projection only; not promotion or physical tool evidence.",
+  "projected_run_count": 2,
+  "run_count": 2,
+  "runs": [
+    {
+      "actual_steps": 4000,
+      "convo_health": {
+        "clean_eos_mean": 1.0,
+        "repetition_loop_mean": 0.0,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.4375,
+        "nl_disjoint_3p_exact": 0.15625,
+        "nl_disjoint_b3_strict_sent": 0.25,
+        "nl_strict_core_mean": 0.296875
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.7185034276139302
+      },
+      "planned_steps": 4000,
+      "run_index": 0,
+      "seed": 612,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 14,
+          "n": 32,
+          "score": 0.4375
+        },
+        "hop": {
+          "correct": 3,
+          "n": 16,
+          "score": 0.1875
+        },
+        "morph_neg": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "pair": {
+          "correct": 3,
+          "n": 16,
+          "score": 0.1875
+        },
+        "word": {
+          "correct": 11,
+          "n": 16,
+          "score": 0.6875
+        }
+      }
+    },
+    {
+      "actual_steps": 4000,
+      "convo_health": {
+        "clean_eos_mean": 0.9375,
+        "repetition_loop_mean": 0.0,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.25,
+        "nl_disjoint_3p_exact": 0.15625,
+        "nl_disjoint_b3_strict_sent": 0.21875,
+        "nl_strict_core_mean": 0.21875
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.7207487774429648
+      },
+      "planned_steps": 4000,
+      "run_index": 1,
+      "seed": 612,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 11,
+          "n": 32,
+          "score": 0.34375
+        },
+        "hop": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "morph_neg": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "pair": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "word": {
+          "correct": 8,
+          "n": 16,
+          "score": 0.5
+        }
+      }
+    }
+  ],
+  "schema": "orman-public-measurements-v1",
+  "source_report_sha256": "0dd73abc1261762984e08a04ae7eedeff8cfefbdd7e18315d7507b2563e80017",
+  "state": "complete",
+  "version": "orman-kt05-t14-context3-n47"
+}
