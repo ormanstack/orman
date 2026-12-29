@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n36-hopneg-stop-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n36-hopneg-stop-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n36-hopneg-stop-f2-s612/report_summarys/8089220e14da53a3e4dab879ffb7bc148006d59990178e0bb73d902a01979237/part-0001.gz",
+      "sha256": "49cb037b0087ad533b2dc15a76435a45f27015559a3e664173e6a324fad93974",
+      "size": 740
+    }
+  ],
+  "schema": 1,
+  "sha256": "8089220e14da53a3e4dab879ffb7bc148006d59990178e0bb73d902a01979237",
+  "size": 3880
+}
