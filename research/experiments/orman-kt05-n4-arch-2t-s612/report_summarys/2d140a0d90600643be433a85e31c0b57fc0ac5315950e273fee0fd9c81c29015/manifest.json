@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n4-arch-2t-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n4-arch-2t-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n4-arch-2t-s612/report_summarys/2d140a0d90600643be433a85e31c0b57fc0ac5315950e273fee0fd9c81c29015/part-0001.gz",
+      "sha256": "e659ba1ad16ca76b63b384a0ebb9d8d5a232be27308e8e4f4ce077f590d12b31",
+      "size": 635
+    }
+  ],
+  "schema": 1,
+  "sha256": "2d140a0d90600643be433a85e31c0b57fc0ac5315950e273fee0fd9c81c29015",
+  "size": 2718
+}
