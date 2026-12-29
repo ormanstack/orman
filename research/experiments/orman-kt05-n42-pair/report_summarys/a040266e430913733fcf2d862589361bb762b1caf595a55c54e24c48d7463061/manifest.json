@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n42-pair.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n42-pair — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n42-pair/report_summarys/a040266e430913733fcf2d862589361bb762b1caf595a55c54e24c48d7463061/part-0001.gz",
+      "sha256": "0e73f51c10afc4f84e1809c267142bf9c9efa274263f2127748d9b691739af25",
+      "size": 658
+    }
+  ],
+  "schema": 1,
+  "sha256": "a040266e430913733fcf2d862589361bb762b1caf595a55c54e24c48d7463061",
+  "size": 2724
+}
