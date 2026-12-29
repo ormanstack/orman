@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n44-hop.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n44-hop — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n44-hop/report_summarys/66b9d8319c90534b58e08f4b5dd4fbcc82234ae56f6c66346830daa6e841f57d/part-0001.gz",
+      "sha256": "96344b7ad6f4ac0e02c7d6a11f1f3b468fd996f666fd36721b81164be6c1fd83",
+      "size": 631
+    }
+  ],
+  "schema": 1,
+  "sha256": "66b9d8319c90534b58e08f4b5dd4fbcc82234ae56f6c66346830daa6e841f57d",
+  "size": 2713
+}
