@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n65-n41-pdial30-kl-dot.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n65-n41-pdial30-kl-dot — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n65-n41-pdial30-kl-dot/report_summarys/e297892f3a1328b653ceb54bcf748cc23b5ad1a84531f954e3d44474a8fb1270/part-0001.gz",
+      "sha256": "c19feb93e8710fb6f2b8544e1b17c42559e7c0244c9fa39e422cc662bf82d540",
+      "size": 734
+    }
+  ],
+  "schema": 1,
+  "sha256": "e297892f3a1328b653ceb54bcf748cc23b5ad1a84531f954e3d44474a8fb1270",
+  "size": 3867
+}
