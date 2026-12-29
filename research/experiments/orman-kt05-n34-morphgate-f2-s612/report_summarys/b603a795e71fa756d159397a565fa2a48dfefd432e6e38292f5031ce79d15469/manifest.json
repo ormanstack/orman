@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n34-morphgate-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n34-morphgate-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n34-morphgate-f2-s612/report_summarys/b603a795e71fa756d159397a565fa2a48dfefd432e6e38292f5031ce79d15469/part-0001.gz",
+      "sha256": "2b33162b9e6e0691c9ccc3079f25a6d3ef06a9e03e2179d17c7d23b3da04daa5",
+      "size": 665
+    }
+  ],
+  "schema": 1,
+  "sha256": "b603a795e71fa756d159397a565fa2a48dfefd432e6e38292f5031ce79d15469",
+  "size": 2738
+}
