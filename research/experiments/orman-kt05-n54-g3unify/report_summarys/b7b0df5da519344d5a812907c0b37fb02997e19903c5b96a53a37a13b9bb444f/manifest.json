@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n54-g3unify.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n54-g3unify — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n54-g3unify/report_summarys/b7b0df5da519344d5a812907c0b37fb02997e19903c5b96a53a37a13b9bb444f/part-0001.gz",
+      "sha256": "f5a5040ef1a7a46bbbb61e4cfb44631773493f3fdf316a8a516e278a1913c546",
+      "size": 737
+    }
+  ],
+  "schema": 1,
+  "sha256": "b7b0df5da519344d5a812907c0b37fb02997e19903c5b96a53a37a13b9bb444f",
+  "size": 3876
+}
