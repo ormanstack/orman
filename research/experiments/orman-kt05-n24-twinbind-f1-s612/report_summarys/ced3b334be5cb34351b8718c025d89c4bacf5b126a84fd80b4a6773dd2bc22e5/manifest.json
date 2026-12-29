@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n24-twinbind-f1-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n24-twinbind-f1-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n24-twinbind-f1-s612/report_summarys/ced3b334be5cb34351b8718c025d89c4bacf5b126a84fd80b4a6773dd2bc22e5/part-0001.gz",
+      "sha256": "f4273c75733631e9040bcf107c1c11af9f3ceacf5bf3557f9f8ee6e2012f3491",
+      "size": 608
+    }
+  ],
+  "schema": 1,
+  "sha256": "ced3b334be5cb34351b8718c025d89c4bacf5b126a84fd80b4a6773dd2bc22e5",
+  "size": 2693
+}
