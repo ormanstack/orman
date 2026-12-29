@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n50-b3twin.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n50-b3twin — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n50-b3twin/report_summarys/5517f76069039dbe51b63141169993560210224442e9b673216df7e0d0561b96/part-0001.gz",
+      "sha256": "8c1069afa0fb94f4409f8647604f8dfe0d319b701dfcbaa64955e4ea96dc0fbd",
+      "size": 735
+    }
+  ],
+  "schema": 1,
+  "sha256": "5517f76069039dbe51b63141169993560210224442e9b673216df7e0d0561b96",
+  "size": 3884
+}
