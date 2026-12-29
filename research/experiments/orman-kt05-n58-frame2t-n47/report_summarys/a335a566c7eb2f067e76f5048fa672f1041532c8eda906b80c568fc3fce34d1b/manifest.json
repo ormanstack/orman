@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n58-frame2t-n47.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n58-frame2t-n47 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n58-frame2t-n47/report_summarys/a335a566c7eb2f067e76f5048fa672f1041532c8eda906b80c568fc3fce34d1b/part-0001.gz",
+      "sha256": "cd45434483aaa9516db103a8083f1a4b11b90590dc96836c54dc137fc471a6da",
+      "size": 655
+    }
+  ],
+  "schema": 1,
+  "sha256": "a335a566c7eb2f067e76f5048fa672f1041532c8eda906b80c568fc3fce34d1b",
+  "size": 2740
+}
