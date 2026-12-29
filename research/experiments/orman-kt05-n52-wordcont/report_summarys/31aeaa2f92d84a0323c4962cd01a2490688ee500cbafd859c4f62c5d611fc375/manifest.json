@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n52-wordcont.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n52-wordcont — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n52-wordcont/report_summarys/31aeaa2f92d84a0323c4962cd01a2490688ee500cbafd859c4f62c5d611fc375/part-0001.gz",
+      "sha256": "5782b828080d4def80e5ff4a4a35b1dbb5317344ae853c737c5b78946b9a1701",
+      "size": 738
+    }
+  ],
+  "schema": 1,
+  "sha256": "31aeaa2f92d84a0323c4962cd01a2490688ee500cbafd859c4f62c5d611fc375",
+  "size": 3865
+}
