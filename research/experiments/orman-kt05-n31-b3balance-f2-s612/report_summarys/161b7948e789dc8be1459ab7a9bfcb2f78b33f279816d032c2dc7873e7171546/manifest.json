@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n31-b3balance-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n31-b3balance-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n31-b3balance-f2-s612/report_summarys/161b7948e789dc8be1459ab7a9bfcb2f78b33f279816d032c2dc7873e7171546/part-0001.gz",
+      "sha256": "9f31c193e814e223df1709d6787ed5ce801590f322acf1cce101a201a1625c41",
+      "size": 748
+    }
+  ],
+  "schema": 1,
+  "sha256": "161b7948e789dc8be1459ab7a9bfcb2f78b33f279816d032c2dc7873e7171546",
+  "size": 3882
+}
