@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t09-mediatools-stop-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t09-mediatools-stop-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t09-mediatools-stop-f2-s612/report_summarys/fcd11fa992902168b2154ab83b7c67242266b13bffa72f0ae09035ce266498ec/part-0001.gz",
+      "sha256": "bb6a4a7536d108862adad3da2904cfa878b440dd2a37897d43451da59c05686e",
+      "size": 992
+    }
+  ],
+  "schema": 1,
+  "sha256": "fcd11fa992902168b2154ab83b7c67242266b13bffa72f0ae09035ce266498ec",
+  "size": 5502
+}
