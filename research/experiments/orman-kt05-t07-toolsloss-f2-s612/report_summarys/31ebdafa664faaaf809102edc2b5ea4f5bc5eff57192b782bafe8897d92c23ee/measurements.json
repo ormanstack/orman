@@ -1,0 +1,271 @@
+{
+  "measurements": {
+    "actual_optimizer_steps": 15000,
+    "planned_optimizer_steps": 15000,
+    "tools": {
+      "addtocalendar": {
+        "metrics": {
+          "ask_exact": 0.0,
+          "call_exact": 0.0,
+          "chat_nocall": 1.0,
+          "correct_tool": 0.5,
+          "no_false_call": 0.6666666666666667,
+          "state_exact": 0.0,
+          "valid_arguments": 0.0,
+          "valid_context": 0.5
+        },
+        "n": 7,
+        "score": 0.14285714285714285
+      },
+      "calc": {
+        "metrics": {
+          "ack_exact": 0.5,
+          "ask_exact": 0.0,
+          "call_exact": 0.0,
+          "chat_nocall": 1.0,
+          "correct_tool": 1.0,
+          "no_false_call": 1.0,
+          "state_exact": 0.0,
+          "valid_arguments": 0.0,
+          "valid_context": 1.0
+        },
+        "n": 7,
+        "score": 0.14285714285714285
+      },
+      "lights": {
+        "metrics": {
+          "ack_exact": 0.0,
+          "ask_exact": 0.0,
+          "call_exact": 0.0,
+          "chat_nocall": 0.875,
+          "no_false_call": 0.9375,
+          "paired_state_exact": 0.0,
+          "state_exact": 0.3392857142857143
+        },
+        "n": 56,
+        "score": 0.125
+      },
+      "meeting": {
+        "metrics": {
+          "ask_exact": 0.3333333333333333,
+          "call_exact": 0.75,
+          "chat_nocall": 1.0,
+          "correct_tool": 0.75,
+          "no_false_call": 0.8,
+          "state_exact": 0.75,
+          "valid_arguments": 0.75,
+          "valid_context": 0.75
+        },
+        "n": 9,
+        "score": 0.6666666666666666
+      },
+      "presentation": {
+        "metrics": {
+          "ask_exact": 0.6666666666666666,
+          "call_exact": 0.5,
+          "chat_nocall": 1.0,
+          "correct_tool": 0.5,
+          "no_false_call": 1.0,
+          "state_exact": 0.5,
+          "valid_arguments": 0.5,
+          "valid_context": 1.0
+        },
+        "n": 9,
+        "score": 0.6666666666666666
+      },
+      "socialmedia": {
+        "metrics": {
+          "ask_exact": 0.6666666666666666,
+          "call_exact": 0.75,
+          "chat_nocall": 1.0,
+          "correct_tool": 0.75,
+          "no_false_call": 1.0,
+          "state_exact": 0.75,
+          "valid_arguments": 0.75,
+          "valid_context": 1.0
+        },
+        "n": 9,
+        "score": 0.7777777777777778
+      },
+      "storyboard": {
+        "metrics": {
+          "ask_exact": 0.3333333333333333,
+          "call_exact": 0.75,
+          "chat_nocall": 0.5,
+          "correct_tool": 0.75,
+          "no_false_call": 0.6,
+          "state_exact": 0.75,
+          "valid_arguments": 0.75,
+          "valid_context": 1.0
+        },
+        "n": 9,
+        "score": 0.5555555555555556
+      }
+    }
+  },
+  "note": "Numeric Full Lab projection only; not promotion or physical tool evidence.",
+  "projected_run_count": 3,
+  "run_count": 3,
+  "runs": [
+    {
+      "actual_steps": 5000,
+      "convo_health": {
+        "clean_eos_mean": 0.9375,
+        "repetition_loop_mean": 0.0625,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.125,
+        "nl_disjoint_3p_exact": 0.0,
+        "nl_disjoint_b3_strict_sent": 0.03125,
+        "nl_strict_core_mean": 0.046875
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.5538490692604952
+      },
+      "planned_steps": 5000,
+      "run_index": 0,
+      "seed": 612,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 7,
+          "n": 32,
+          "score": 0.21875
+        },
+        "hop": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "morph_neg": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "pair": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "word": {
+          "correct": 3,
+          "n": 16,
+          "score": 0.1875
+        }
+      }
+    },
+    {
+      "actual_steps": 5000,
+      "convo_health": {
+        "clean_eos_mean": 0.9375,
+        "repetition_loop_mean": 0.0625,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.1875,
+        "nl_disjoint_3p_exact": 0.0,
+        "nl_disjoint_b3_strict_sent": 0.03125,
+        "nl_strict_core_mean": 0.1015625
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.5496362413843794
+      },
+      "planned_steps": 5000,
+      "run_index": 1,
+      "seed": 612,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 7,
+          "n": 32,
+          "score": 0.21875
+        },
+        "hop": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "morph_neg": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "pair": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "word": {
+          "correct": 3,
+          "n": 16,
+          "score": 0.1875
+        }
+      }
+    },
+    {
+      "actual_steps": 5000,
+      "convo_health": {
+        "clean_eos_mean": 0.9375,
+        "repetition_loop_mean": 0.0625,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.1875,
+        "nl_disjoint_3p_exact": 0.0,
+        "nl_disjoint_b3_strict_sent": 0.0625,
+        "nl_strict_core_mean": 0.140625
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.5454193085367744
+      },
+      "planned_steps": 5000,
+      "run_index": 2,
+      "seed": 612,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 8,
+          "n": 32,
+          "score": 0.25
+        },
+        "hop": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "morph_neg": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "pair": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "word": {
+          "correct": 3,
+          "n": 16,
+          "score": 0.1875
+        }
+      }
+    }
+  ],
+  "schema": "orman-public-measurements-v1",
+  "source_report_sha256": "c93389f0e6b8d9ea168f76fc71e9c993ab17dd325bd551ab87cb30519536f744",
+  "state": "complete",
+  "version": "orman-kt05-t07-toolsloss-f2-s612"
+}
