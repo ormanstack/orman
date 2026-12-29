@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t06-all15-sim-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t06-all15-sim-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t06-all15-sim-f2-s612/report_summarys/1ced1e02b1ba858b7a40ffc76132d211cd71774eca5477442d365036ccd8bde3/part-0001.gz",
+      "sha256": "23c8bca2b97e66fda2f3d7b1df691e2788141ca1ae215cfb350f4e53c1345cf9",
+      "size": 1243
+    }
+  ],
+  "schema": 1,
+  "sha256": "1ced1e02b1ba858b7a40ffc76132d211cd71774eca5477442d365036ccd8bde3",
+  "size": 8610
+}
