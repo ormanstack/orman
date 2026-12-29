@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t11-clights.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t11-clights — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t11-clights/report_summarys/9f7db6d76bf0a684180b0b40a8f64c2113303a1dd523ecf998083a132ed2a095/part-0001.gz",
+      "sha256": "5ee3703bef18e34787e61dadd7b2c9feb370c43b862ffd963606c89aeb52c22f",
+      "size": 847
+    }
+  ],
+  "schema": 1,
+  "sha256": "9f7db6d76bf0a684180b0b40a8f64c2113303a1dd523ecf998083a132ed2a095",
+  "size": 4261
+}
