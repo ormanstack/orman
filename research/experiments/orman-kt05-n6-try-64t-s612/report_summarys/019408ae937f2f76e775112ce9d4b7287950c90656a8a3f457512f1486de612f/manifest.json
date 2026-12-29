@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n6-try-64t-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n6-try-64t-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n6-try-64t-s612/report_summarys/019408ae937f2f76e775112ce9d4b7287950c90656a8a3f457512f1486de612f/part-0001.gz",
+      "sha256": "2f62d740d3ccc656b2d29ef2c6ae547e5bc36b464626f88fd407c252aff35871",
+      "size": 623
+    }
+  ],
+  "schema": 1,
+  "sha256": "019408ae937f2f76e775112ce9d4b7287950c90656a8a3f457512f1486de612f",
+  "size": 3789
+}
