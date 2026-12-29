@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t12-ccopy.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t12-ccopy — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t12-ccopy/report_summarys/85e2a3273bbf6ffd26d39b448001d2cb819d4da28584bdf9ca028b58afe21d4a/part-0001.gz",
+      "sha256": "32155770b9a226b31072eccca9fa23423eb89cf703a810b9dc707ef7bdbe77ec",
+      "size": 941
+    }
+  ],
+  "schema": 1,
+  "sha256": "85e2a3273bbf6ffd26d39b448001d2cb819d4da28584bdf9ca028b58afe21d4a",
+  "size": 5016
+}
