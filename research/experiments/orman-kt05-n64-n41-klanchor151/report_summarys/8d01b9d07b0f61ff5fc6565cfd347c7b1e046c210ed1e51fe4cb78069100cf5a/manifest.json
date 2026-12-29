@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n64-n41-klanchor151.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n64-n41-klanchor151 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n64-n41-klanchor151/report_summarys/8d01b9d07b0f61ff5fc6565cfd347c7b1e046c210ed1e51fe4cb78069100cf5a/part-0001.gz",
+      "sha256": "c653f76519936e8366f360eb884570f39e556a9527695ee4bb90f25cc94de872",
+      "size": 672
+    }
+  ],
+  "schema": 1,
+  "sha256": "8d01b9d07b0f61ff5fc6565cfd347c7b1e046c210ed1e51fe4cb78069100cf5a",
+  "size": 2751
+}
