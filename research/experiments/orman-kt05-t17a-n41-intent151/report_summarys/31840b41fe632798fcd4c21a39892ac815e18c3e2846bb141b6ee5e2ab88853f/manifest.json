@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t17a-n41-intent151.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t17a-n41-intent151 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t17a-n41-intent151/report_summarys/31840b41fe632798fcd4c21a39892ac815e18c3e2846bb141b6ee5e2ab88853f/part-0001.gz",
+      "sha256": "4a52f411719829b2652a698b11be5f6808c23f9580d8215b83723bbf91d902bd",
+      "size": 880
+    }
+  ],
+  "schema": 1,
+  "sha256": "31840b41fe632798fcd4c21a39892ac815e18c3e2846bb141b6ee5e2ab88853f",
+  "size": 3912
+}
