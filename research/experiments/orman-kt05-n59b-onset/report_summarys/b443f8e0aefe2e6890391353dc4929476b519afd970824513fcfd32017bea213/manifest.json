@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n59b-onset.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n59b-onset — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n59b-onset/report_summarys/b443f8e0aefe2e6890391353dc4929476b519afd970824513fcfd32017bea213/part-0001.gz",
+      "sha256": "6c4ed9559b498ae6b11365926a6d43e9019c3f5253edd25866929cde56823fa7",
+      "size": 665
+    }
+  ],
+  "schema": 1,
+  "sha256": "b443f8e0aefe2e6890391353dc4929476b519afd970824513fcfd32017bea213",
+  "size": 2735
+}
