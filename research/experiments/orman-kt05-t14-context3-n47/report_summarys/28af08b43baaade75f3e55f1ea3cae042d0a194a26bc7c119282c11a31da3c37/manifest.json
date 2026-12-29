@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t14-context3-n47.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t14-context3-n47 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t14-context3-n47/report_summarys/28af08b43baaade75f3e55f1ea3cae042d0a194a26bc7c119282c11a31da3c37/part-0001.gz",
+      "sha256": "ed868da0933e1908c243f8f3a3d49950bc89357f31874f0eeb85862f967205b0",
+      "size": 877
+    }
+  ],
+  "schema": 1,
+  "sha256": "28af08b43baaade75f3e55f1ea3cae042d0a194a26bc7c119282c11a31da3c37",
+  "size": 3913
+}
