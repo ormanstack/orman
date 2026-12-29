@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n8b-span-16t-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n8b-span-16t-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n8b-span-16t-s612/report_summarys/69844477447d95f0b3274e40bae069c8c93be62114c272eaaaffa31f1b5f92d7/part-0001.gz",
+      "sha256": "00001e6a0adec84ed8cd2c99eb055d769258d3ff5711c5ef8dd5c3532606062f",
+      "size": 728
+    }
+  ],
+  "schema": 1,
+  "sha256": "69844477447d95f0b3274e40bae069c8c93be62114c272eaaaffa31f1b5f92d7",
+  "size": 4947
+}
