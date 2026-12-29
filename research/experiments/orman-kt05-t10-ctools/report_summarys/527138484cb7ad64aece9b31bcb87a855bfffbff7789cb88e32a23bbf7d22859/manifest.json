@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t10-ctools.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t10-ctools — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t10-ctools/report_summarys/527138484cb7ad64aece9b31bcb87a855bfffbff7789cb88e32a23bbf7d22859/part-0001.gz",
+      "sha256": "74506cde5f7473538d614f7755e8b7d645cb1b8e26eff873af461bdae1ed2f55",
+      "size": 1293
+    }
+  ],
+  "schema": 1,
+  "sha256": "527138484cb7ad64aece9b31bcb87a855bfffbff7789cb88e32a23bbf7d22859",
+  "size": 9820
+}
