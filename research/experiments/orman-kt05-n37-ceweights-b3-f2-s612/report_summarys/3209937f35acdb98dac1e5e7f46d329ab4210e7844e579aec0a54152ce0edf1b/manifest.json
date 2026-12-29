@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n37-ceweights-b3-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n37-ceweights-b3-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n37-ceweights-b3-f2-s612/report_summarys/3209937f35acdb98dac1e5e7f46d329ab4210e7844e579aec0a54152ce0edf1b/part-0001.gz",
+      "sha256": "6f01cc746aafb69d379cab3312255473a0a326c16e89238002474d4da431f135",
+      "size": 726
+    }
+  ],
+  "schema": 1,
+  "sha256": "3209937f35acdb98dac1e5e7f46d329ab4210e7844e579aec0a54152ce0edf1b",
+  "size": 3843
+}
