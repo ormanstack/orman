@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n41-mar15k-stop-twin-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n41-mar15k-stop-twin-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n41-mar15k-stop-twin-f2-s612/report_summarys/b6359bbbb21c56830ad29ec1138a8e2ff7ea76cc5ef85efd6d3b80cd14acd1db/part-0001.gz",
+      "sha256": "088bb7ec1c7aa98c0a5b7fcd018fdebdb3fef84f5e21a5e05a6b7215e6a8b0c0",
+      "size": 747
+    }
+  ],
+  "schema": 1,
+  "sha256": "b6359bbbb21c56830ad29ec1138a8e2ff7ea76cc5ef85efd6d3b80cd14acd1db",
+  "size": 3880
+}
