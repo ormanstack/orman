@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n55-ablate.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n55-ablate — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n55-ablate/report_summarys/d9647ace15a04636579762295e9d6b302a7c831b8e359c3ce44461c31ad650e9/part-0001.gz",
+      "sha256": "2b3094a75025dddfd2ca2629ae493fa314f7edf20e474bbacc87b3c36d68a34a",
+      "size": 664
+    }
+  ],
+  "schema": 1,
+  "sha256": "d9647ace15a04636579762295e9d6b302a7c831b8e359c3ce44461c31ad650e9",
+  "size": 2734
+}
