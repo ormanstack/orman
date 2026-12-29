@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-f2-root-50e6-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-f2-root-50e6-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-f2-root-50e6-s612/report_summarys/58fa280421b8538d7c26551f043c5fbbd95661e273916a78f990676267110076/part-0001.gz",
+      "sha256": "998efa0d2fce89b35dcd21632cb8357217389acb73bb492053f449ec29c2466e",
+      "size": 559
+    }
+  ],
+  "schema": 1,
+  "sha256": "58fa280421b8538d7c26551f043c5fbbd95661e273916a78f990676267110076",
+  "size": 1582
+}
