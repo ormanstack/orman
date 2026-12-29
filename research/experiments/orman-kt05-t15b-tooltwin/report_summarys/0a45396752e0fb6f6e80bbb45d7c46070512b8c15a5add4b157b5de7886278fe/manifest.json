@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t15b-tooltwin.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t15b-tooltwin — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t15b-tooltwin/report_summarys/0a45396752e0fb6f6e80bbb45d7c46070512b8c15a5add4b157b5de7886278fe/part-0001.gz",
+      "sha256": "d5b962795beb77d3781e37bea9b95c42a5834c867f5f0af6372ccdd648d84a80",
+      "size": 876
+    }
+  ],
+  "schema": 1,
+  "sha256": "0a45396752e0fb6f6e80bbb45d7c46070512b8c15a5add4b157b5de7886278fe",
+  "size": 3887
+}
