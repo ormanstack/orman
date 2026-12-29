@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n48-chop.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n48-chop — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n48-chop/report_summarys/cc844f4159ca07baec1a111f840d4aac427f4690a0de925f0d55dbbde2d37455/part-0001.gz",
+      "sha256": "10656cd46193684a87f17da9991fb12ef320c5ea6a5081a96ceabbd187ba533d",
+      "size": 656
+    }
+  ],
+  "schema": 1,
+  "sha256": "cc844f4159ca07baec1a111f840d4aac427f4690a0de925f0d55dbbde2d37455",
+  "size": 2731
+}
