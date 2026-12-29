@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n40-mar15k-mg-f2-s733.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n40-mar15k-mg-f2-s733 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n40-mar15k-mg-f2-s733/report_summarys/aff2cd321b258d3c31090931dad995bc16832d3eea1ecdf5f270887bc07aef27/part-0001.gz",
+      "sha256": "a834f0584f2de1c6605c8b4e7d95085e0cfc293013178c9aeb85546c97d455ae",
+      "size": 676
+    }
+  ],
+  "schema": 1,
+  "sha256": "aff2cd321b258d3c31090931dad995bc16832d3eea1ecdf5f270887bc07aef27",
+  "size": 2750
+}
