@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n2-mech-8t-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n2-mech-8t-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n2-mech-8t-s612/report_summarys/36c4976586b36fec55562a100453fda317bf361958f53a21bc992c54563c97b1/part-0001.gz",
+      "sha256": "535f7f897977f2e9c53409d830fb4cdb2c932cce9787f90a33267ebcbfceae58",
+      "size": 720
+    }
+  ],
+  "schema": 1,
+  "sha256": "36c4976586b36fec55562a100453fda317bf361958f53a21bc992c54563c97b1",
+  "size": 4940
+}
