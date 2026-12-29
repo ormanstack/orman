@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t01-txtdocx-sim-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t01-txtdocx-sim-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t01-txtdocx-sim-f2-s612/report_summarys/b3a3c05f6ef08e7baa9f31ceae2c5bde4ef48126d84744a4b9a4e11386a9e9cb/part-0001.gz",
+      "sha256": "daf1dbc97e3790ea09855b005e973134aa08b85a8119134ff26a68bb8c407ee0",
+      "size": 882
+    }
+  ],
+  "schema": 1,
+  "sha256": "b3a3c05f6ef08e7baa9f31ceae2c5bde4ef48126d84744a4b9a4e11386a9e9cb",
+  "size": 4582
+}
