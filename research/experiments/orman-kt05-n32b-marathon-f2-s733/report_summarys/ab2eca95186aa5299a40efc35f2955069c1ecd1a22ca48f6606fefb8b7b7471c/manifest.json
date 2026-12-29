@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n32b-marathon-f2-s733.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n32b-marathon-f2-s733 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n32b-marathon-f2-s733/report_summarys/ab2eca95186aa5299a40efc35f2955069c1ecd1a22ca48f6606fefb8b7b7471c/part-0001.gz",
+      "sha256": "4d2c647ebc15b111eb1237085141b5cb04dc59760ebcc04d347a491b235cbad0",
+      "size": 681
+    }
+  ],
+  "schema": 1,
+  "sha256": "ab2eca95186aa5299a40efc35f2955069c1ecd1a22ca48f6606fefb8b7b7471c",
+  "size": 2746
+}
