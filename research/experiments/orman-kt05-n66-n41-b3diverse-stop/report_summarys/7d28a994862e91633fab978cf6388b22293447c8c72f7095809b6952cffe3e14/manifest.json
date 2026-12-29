@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n66-n41-b3diverse-stop.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n66-n41-b3diverse-stop — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n66-n41-b3diverse-stop/report_summarys/7d28a994862e91633fab978cf6388b22293447c8c72f7095809b6952cffe3e14/part-0001.gz",
+      "sha256": "cb8105f6b84b46f55539c1ccd115b9e74614d3a676519c5e100cd24791f909fa",
+      "size": 724
+    }
+  ],
+  "schema": 1,
+  "sha256": "7d28a994862e91633fab978cf6388b22293447c8c72f7095809b6952cffe3e14",
+  "size": 3884
+}
