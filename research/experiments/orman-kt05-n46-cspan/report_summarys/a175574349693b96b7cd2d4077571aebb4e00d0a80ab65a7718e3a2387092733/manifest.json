@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n46-cspan.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n46-cspan — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n46-cspan/report_summarys/a175574349693b96b7cd2d4077571aebb4e00d0a80ab65a7718e3a2387092733/part-0001.gz",
+      "sha256": "63d548b479fa67169c41b3d9e74458d954e35447f93bfcc173196f42d33acfd0",
+      "size": 663
+    }
+  ],
+  "schema": 1,
+  "sha256": "a175574349693b96b7cd2d4077571aebb4e00d0a80ab65a7718e3a2387092733",
+  "size": 2731
+}
