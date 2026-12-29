@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n51-vstop.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n51-vstop — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n51-vstop/report_summarys/2e77d5f79b3a911a11737d384f0fa0698834f528c36f90220132564a1c3165ba/part-0001.gz",
+      "sha256": "2da8726c8558e254ed2b86cf9a9639e01efefc9a1ad67a2513879e008abfc315",
+      "size": 732
+    }
+  ],
+  "schema": 1,
+  "sha256": "2e77d5f79b3a911a11737d384f0fa0698834f528c36f90220132564a1c3165ba",
+  "size": 3863
+}
