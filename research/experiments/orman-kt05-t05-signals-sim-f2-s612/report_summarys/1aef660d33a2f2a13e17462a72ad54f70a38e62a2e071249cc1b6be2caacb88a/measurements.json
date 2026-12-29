@@ -1,0 +1,176 @@
+{
+  "measurements": {
+    "actual_optimizer_steps": 7000,
+    "planned_optimizer_steps": 7000,
+    "tools": {
+      "barcodegenerator": {
+        "metrics": {
+          "ask_exact": 1.0,
+          "call_exact": 1.0,
+          "chat_nocall": 0.5,
+          "correct_tool": 1.0,
+          "no_false_call": 0.8,
+          "state_exact": 1.0,
+          "valid_arguments": 1.0,
+          "valid_context": 1.0
+        },
+        "n": 8,
+        "score": 0.875
+      },
+      "birthday": {
+        "metrics": {
+          "ask_exact": 0.6666666666666666,
+          "call_exact": 1.0,
+          "chat_nocall": 0.5,
+          "correct_tool": 1.0,
+          "no_false_call": 0.8,
+          "state_exact": 1.0,
+          "valid_arguments": 1.0,
+          "valid_context": 1.0
+        },
+        "n": 8,
+        "score": 0.75
+      },
+      "clientfont": {
+        "metrics": {
+          "ask_exact": 0.6666666666666666,
+          "call_exact": 0.6666666666666666,
+          "chat_nocall": 0.5,
+          "correct_tool": 0.6666666666666666,
+          "no_false_call": 0.8,
+          "state_exact": 0.6666666666666666,
+          "valid_arguments": 0.6666666666666666,
+          "valid_context": 0.6666666666666666
+        },
+        "n": 8,
+        "score": 0.625
+      },
+      "lights": {
+        "metrics": {
+          "ack_exact": 0.0,
+          "ask_exact": 0.0,
+          "call_exact": 0.0,
+          "chat_nocall": 0.875,
+          "no_false_call": 1.0,
+          "paired_state_exact": 0.0,
+          "state_exact": 0.3392857142857143
+        },
+        "n": 56,
+        "score": 0.125
+      }
+    }
+  },
+  "note": "Numeric Full Lab projection only; not promotion or physical tool evidence.",
+  "projected_run_count": 2,
+  "run_count": 2,
+  "runs": [
+    {
+      "actual_steps": 3500,
+      "convo_health": {
+        "clean_eos_mean": 0.9375,
+        "repetition_loop_mean": 0.0625,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.0,
+        "nl_disjoint_3p_exact": 0.0,
+        "nl_disjoint_b3_strict_sent": 0.03125,
+        "nl_strict_core_mean": 0.015625
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.5598059603709746
+      },
+      "planned_steps": 3500,
+      "run_index": 0,
+      "seed": 612,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 6,
+          "n": 32,
+          "score": 0.1875
+        },
+        "hop": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "morph_neg": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "pair": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "word": {
+          "correct": 6,
+          "n": 16,
+          "score": 0.375
+        }
+      }
+    },
+    {
+      "actual_steps": 3500,
+      "convo_health": {
+        "clean_eos_mean": 0.9375,
+        "repetition_loop_mean": 0.0625,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.0,
+        "nl_disjoint_3p_exact": 0.0,
+        "nl_disjoint_b3_strict_sent": 0.0625,
+        "nl_strict_core_mean": 0.0
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.5602954747423226
+      },
+      "planned_steps": 3500,
+      "run_index": 1,
+      "seed": 612,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 6,
+          "n": 32,
+          "score": 0.1875
+        },
+        "hop": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "morph_neg": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "pair": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "word": {
+          "correct": 3,
+          "n": 16,
+          "score": 0.1875
+        }
+      }
+    }
+  ],
+  "schema": "orman-public-measurements-v1",
+  "source_report_sha256": "da3758b86a71c6e67895b73d769236f1e3596be5bafa1b4a6e006331160d93b0",
+  "state": "complete",
+  "version": "orman-kt05-t05-signals-sim-f2-s612"
+}
