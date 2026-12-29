@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t04-media3d-sim-f2-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t04-media3d-sim-f2-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t04-media3d-sim-f2-s612/report_summarys/cea58f334fd58dc38e90dd50504cca0b91a816667cf2b4a96283615874312708/part-0001.gz",
+      "sha256": "cb3edb0de78b656111de468c4b06d339e8d0fc875887c7ab303944d21f26617e",
+      "size": 861
+    }
+  ],
+  "schema": 1,
+  "sha256": "cea58f334fd58dc38e90dd50504cca0b91a816667cf2b4a96283615874312708",
+  "size": 4137
+}
