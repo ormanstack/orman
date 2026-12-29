@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t13-gtools.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t13-gtools — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t13-gtools/report_summarys/562cb5d7e2a38aeb4a256c301adb46e031081edeb681ed7ccad2fc5628e889fd/part-0001.gz",
+      "sha256": "f1555bedaa44ac2859e9354238dd9344e3ad8e566f684f51300dde5abf49c7c1",
+      "size": 891
+    }
+  ],
+  "schema": 1,
+  "sha256": "562cb5d7e2a38aeb4a256c301adb46e031081edeb681ed7ccad2fc5628e889fd",
+  "size": 4170
+}
