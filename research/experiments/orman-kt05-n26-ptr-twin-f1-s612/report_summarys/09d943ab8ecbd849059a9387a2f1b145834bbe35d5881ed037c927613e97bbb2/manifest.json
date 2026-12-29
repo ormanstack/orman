@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n26-ptr-twin-f1-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n26-ptr-twin-f1-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n26-ptr-twin-f1-s612/report_summarys/09d943ab8ecbd849059a9387a2f1b145834bbe35d5881ed037c927613e97bbb2/part-0001.gz",
+      "sha256": "7474c0a06697e4cd690efa695ca38384b007c7c81a6fcd38b87e12afc07401c2",
+      "size": 726
+    }
+  ],
+  "schema": 1,
+  "sha256": "09d943ab8ecbd849059a9387a2f1b145834bbe35d5881ed037c927613e97bbb2",
+  "size": 3858
+}
