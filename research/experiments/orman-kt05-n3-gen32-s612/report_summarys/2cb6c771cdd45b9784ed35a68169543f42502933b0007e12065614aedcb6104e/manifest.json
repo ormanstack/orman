@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n3-gen32-s612.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n3-gen32-s612 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n3-gen32-s612/report_summarys/2cb6c771cdd45b9784ed35a68169543f42502933b0007e12065614aedcb6104e/part-0001.gz",
+      "sha256": "7aec9063f99d057738e8ec867d78be3dd2cd3cd26f6322c43a9581399071b111",
+      "size": 668
+    }
+  ],
+  "schema": 1,
+  "sha256": "2cb6c771cdd45b9784ed35a68169543f42502933b0007e12065614aedcb6104e",
+  "size": 3815
+}
