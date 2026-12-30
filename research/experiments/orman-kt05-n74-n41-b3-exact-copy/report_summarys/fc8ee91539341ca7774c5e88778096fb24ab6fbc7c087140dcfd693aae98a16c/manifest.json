@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n74-n41-b3-exact-copy.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n74-n41-b3-exact-copy — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n74-n41-b3-exact-copy/report_summarys/fc8ee91539341ca7774c5e88778096fb24ab6fbc7c087140dcfd693aae98a16c/part-0001.gz",
+      "sha256": "4fd66850bab9ce5092d717e3ee678a28f2a35bd28a2f466c6eb5b1f887a0967e",
+      "size": 673
+    }
+  ],
+  "schema": 1,
+  "sha256": "fc8ee91539341ca7774c5e88778096fb24ab6fbc7c087140dcfd693aae98a16c",
+  "size": 2739
+}
