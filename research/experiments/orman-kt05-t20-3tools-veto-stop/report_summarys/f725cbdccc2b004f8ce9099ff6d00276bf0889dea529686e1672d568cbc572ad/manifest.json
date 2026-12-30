@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t20-3tools-veto-stop.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t20-3tools-veto-stop — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t20-3tools-veto-stop/report_summarys/f725cbdccc2b004f8ce9099ff6d00276bf0889dea529686e1672d568cbc572ad/part-0001.gz",
+      "sha256": "19a6722beb47a2e160f0af4f6e316472343bc1c58cbc851cdf6fbc2c305547fd",
+      "size": 997
+    }
+  ],
+  "schema": 1,
+  "sha256": "f725cbdccc2b004f8ce9099ff6d00276bf0889dea529686e1672d568cbc572ad",
+  "size": 6196
+}
