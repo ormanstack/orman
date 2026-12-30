@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n71-n41-b3div-data.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n71-n41-b3div-data — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n71-n41-b3div-data/report_summarys/f26f1f1214d0299b88732e241cc874c8df63b00d2834845fd377c55ba43bf5e5/part-0001.gz",
+      "sha256": "2a55c3e749926ead37a0b2fa488d3ea435a44296914ea3ae49c2a9f75662288a",
+      "size": 673
+    }
+  ],
+  "schema": 1,
+  "sha256": "f26f1f1214d0299b88732e241cc874c8df63b00d2834845fd377c55ba43bf5e5",
+  "size": 2737
+}
