@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n67-n41-pairbind-kl.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n67-n41-pairbind-kl — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n67-n41-pairbind-kl/report_summarys/a1c98974ea920e097f286f255137aeaea6d5e0d9f4c3209bb228c03b306797cd/part-0001.gz",
+      "sha256": "43817ab4af6b81f9ab3f2ad1181fb5613772c1c89acbc0f7d5ce902532c9d720",
+      "size": 714
+    }
+  ],
+  "schema": 1,
+  "sha256": "a1c98974ea920e097f286f255137aeaea6d5e0d9f4c3209bb228c03b306797cd",
+  "size": 3878
+}
