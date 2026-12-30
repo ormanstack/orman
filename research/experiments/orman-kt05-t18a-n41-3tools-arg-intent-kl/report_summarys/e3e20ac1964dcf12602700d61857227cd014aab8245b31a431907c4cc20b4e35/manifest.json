@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t18a-n41-3tools-arg-intent-kl.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t18a-n41-3tools-arg-intent-kl — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t18a-n41-3tools-arg-intent-kl/report_summarys/e3e20ac1964dcf12602700d61857227cd014aab8245b31a431907c4cc20b4e35/part-0001.gz",
+      "sha256": "2e21d1e4da6c47dacb06aea70ec0ab4890300653c0f690f57f1c5ca22c47e993",
+      "size": 937
+    }
+  ],
+  "schema": 1,
+  "sha256": "e3e20ac1964dcf12602700d61857227cd014aab8245b31a431907c4cc20b4e35",
+  "size": 5043
+}
