@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n72-n41-jsdiv-iso.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n72-n41-jsdiv-iso — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n72-n41-jsdiv-iso/report_summarys/5ca152eb8db49aa5a4bf75fa555c6ea033d4c5169a0dc63389b9b15a53be2946/part-0001.gz",
+      "sha256": "959feacb78218f70ddac34eda49a5946cda23ccadd50c237e0cb3152b9ba4f25",
+      "size": 673
+    }
+  ],
+  "schema": 1,
+  "sha256": "5ca152eb8db49aa5a4bf75fa555c6ea033d4c5169a0dc63389b9b15a53be2946",
+  "size": 2745
+}
