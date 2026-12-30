@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n77-n41-kl05-nlu.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n77-n41-kl05-nlu — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n77-n41-kl05-nlu/report_summarys/94c8f64179cf2e96daefe737f6949becd6292a7cfa7032ae13fdbe23771b12cd/part-0001.gz",
+      "sha256": "9aa1aac4b3b5ffe709562b1ca500fda23f5e6a0de77cb1a8a976c88c149cfc43",
+      "size": 674
+    }
+  ],
+  "schema": 1,
+  "sha256": "94c8f64179cf2e96daefe737f6949becd6292a7cfa7032ae13fdbe23771b12cd",
+  "size": 2734
+}
