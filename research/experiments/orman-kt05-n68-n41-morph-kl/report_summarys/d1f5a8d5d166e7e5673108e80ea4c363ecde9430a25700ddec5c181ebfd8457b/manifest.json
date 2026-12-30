@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n68-n41-morph-kl.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n68-n41-morph-kl — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n68-n41-morph-kl/report_summarys/d1f5a8d5d166e7e5673108e80ea4c363ecde9430a25700ddec5c181ebfd8457b/part-0001.gz",
+      "sha256": "52e07310a5146d99e256023034762a426885d63cf8a62eaf1f1872f2be112f69",
+      "size": 718
+    }
+  ],
+  "schema": 1,
+  "sha256": "d1f5a8d5d166e7e5673108e80ea4c363ecde9430a25700ddec5c181ebfd8457b",
+  "size": 3877
+}
