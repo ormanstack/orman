@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n82a-assistant-mask.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n82a-assistant-mask — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n82a-assistant-mask/report_summarys/7cbb60571afc2ff6f6d751ab691bec5c4f17d832738cbc416dd04aea3bf05f94/part-0001.gz",
+      "sha256": "1840bf178d5aac8458fe40512806d374c029b8fdf7d6ec08e4681ebb0c9be55a",
+      "size": 684
+    }
+  ],
+  "schema": 1,
+  "sha256": "7cbb60571afc2ff6f6d751ab691bec5c4f17d832738cbc416dd04aea3bf05f94",
+  "size": 2755
+}
