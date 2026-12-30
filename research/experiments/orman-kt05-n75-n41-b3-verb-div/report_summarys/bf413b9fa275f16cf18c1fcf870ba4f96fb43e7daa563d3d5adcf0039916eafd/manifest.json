@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n75-n41-b3-verb-div.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n75-n41-b3-verb-div — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n75-n41-b3-verb-div/report_summarys/bf413b9fa275f16cf18c1fcf870ba4f96fb43e7daa563d3d5adcf0039916eafd/part-0001.gz",
+      "sha256": "e9d3a6db98a7be753e05f7faf47e9e65b68c3314a35bcd9077a17b54161d176f",
+      "size": 671
+    }
+  ],
+  "schema": 1,
+  "sha256": "bf413b9fa275f16cf18c1fcf870ba4f96fb43e7daa563d3d5adcf0039916eafd",
+  "size": 2741
+}
