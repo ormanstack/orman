@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n78-clean-b3-kl-eos.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n78-clean-b3-kl-eos — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n78-clean-b3-kl-eos/report_summarys/aa2ae5ae77388919a13a1f8320e402d98ab18db7b141741944297ae92060ab97/part-0001.gz",
+      "sha256": "295ed22f481f6161cf571ad5ec28480b2f48d0d3615cc41b997e56c711079ecb",
+      "size": 741
+    }
+  ],
+  "schema": 1,
+  "sha256": "aa2ae5ae77388919a13a1f8320e402d98ab18db7b141741944297ae92060ab97",
+  "size": 3883
+}
