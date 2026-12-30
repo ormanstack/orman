@@ -1,0 +1,120 @@
+{
+  "measurements": {
+    "actual_optimizer_steps": 20000,
+    "planned_optimizer_steps": 20000,
+    "tools": {}
+  },
+  "note": "Numeric Full Lab projection only; not promotion or physical tool evidence.",
+  "projected_run_count": 2,
+  "run_count": 2,
+  "runs": [
+    {
+      "actual_steps": 10000,
+      "convo_health": {
+        "clean_eos_mean": 1.0,
+        "repetition_loop_mean": 0.0,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.3125,
+        "nl_disjoint_3p_exact": 0.09375,
+        "nl_disjoint_b3_strict_sent": 0.0625,
+        "nl_strict_core_mean": 0.2890625
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.5709749407394038
+      },
+      "planned_steps": 10000,
+      "run_index": 0,
+      "seed": 845,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 9,
+          "n": 32,
+          "score": 0.28125
+        },
+        "hop": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "morph_neg": {
+          "correct": 7,
+          "n": 16,
+          "score": 0.4375
+        },
+        "pair": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "word": {
+          "correct": 4,
+          "n": 16,
+          "score": 0.25
+        }
+      }
+    },
+    {
+      "actual_steps": 10000,
+      "convo_health": {
+        "clean_eos_mean": 1.0,
+        "repetition_loop_mean": 0.0,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.3125,
+        "nl_disjoint_3p_exact": 0.0625,
+        "nl_disjoint_b3_strict_sent": 0.09375,
+        "nl_strict_core_mean": 0.203125
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.5541948052660246
+      },
+      "planned_steps": 10000,
+      "run_index": 1,
+      "seed": 845,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 10,
+          "n": 32,
+          "score": 0.3125
+        },
+        "hop": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "morph_neg": {
+          "correct": 6,
+          "n": 16,
+          "score": 0.375
+        },
+        "pair": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "word": {
+          "correct": 9,
+          "n": 16,
+          "score": 0.5625
+        }
+      }
+    }
+  ],
+  "schema": "orman-public-measurements-v1",
+  "source_report_sha256": "d9d0a39c2e7a6b4a66d414cf053b3594dec420614267b26e1393510f24d293b8",
+  "state": "complete",
+  "version": "orman-kt05-s845-ptr-warmroot-10k"
+}
