@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-t19-three-tools-audit.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-t19-three-tools-audit — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-t19-three-tools-audit/report_summarys/2add9a2731cb67e8a51ae901ba05aa36c266baa908e323fcc45b7ed62ed43864/part-0001.gz",
+      "sha256": "af634120de0f37da174e63946616d286b7ade5d1bd40b3f20b6233589e7c7d33",
+      "size": 933
+    }
+  ],
+  "schema": 1,
+  "sha256": "2add9a2731cb67e8a51ae901ba05aa36c266baa908e323fcc45b7ed62ed43864",
+  "size": 5016
+}
