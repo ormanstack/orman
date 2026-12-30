@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n80-chatmem-anchor-morph.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n80-chatmem-anchor-morph — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n80-chatmem-anchor-morph/report_summarys/3f7a2d997e28dfde6ba7b4f1e923dbecac6b8e7b09e9d1cdc2603c59083227b8/part-0001.gz",
+      "sha256": "c5a0f268b43d0c0e3d2653bdb1282eeda46f12f1bb677d34ebf0a2c13fa1dc34",
+      "size": 732
+    }
+  ],
+  "schema": 1,
+  "sha256": "3f7a2d997e28dfde6ba7b4f1e923dbecac6b8e7b09e9d1cdc2603c59083227b8",
+  "size": 3879
+}
