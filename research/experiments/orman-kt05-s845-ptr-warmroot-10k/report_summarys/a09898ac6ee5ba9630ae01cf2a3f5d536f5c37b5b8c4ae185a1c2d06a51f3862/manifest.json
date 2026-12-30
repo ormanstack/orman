@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-s845-ptr-warmroot-10k.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-s845-ptr-warmroot-10k — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-s845-ptr-warmroot-10k/report_summarys/a09898ac6ee5ba9630ae01cf2a3f5d536f5c37b5b8c4ae185a1c2d06a51f3862/part-0001.gz",
+      "sha256": "53c30b612dead74fec1c3d1956380086aa41b1e6f59cf680cdda2748cc168293",
+      "size": 669
+    }
+  ],
+  "schema": 1,
+  "sha256": "a09898ac6ee5ba9630ae01cf2a3f5d536f5c37b5b8c4ae185a1c2d06a51f3862",
+  "size": 2743
+}
