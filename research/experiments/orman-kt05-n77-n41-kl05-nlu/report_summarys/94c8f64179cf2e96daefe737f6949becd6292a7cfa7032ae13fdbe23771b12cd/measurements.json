@@ -1,0 +1,120 @@
+{
+  "measurements": {
+    "actual_optimizer_steps": 6000,
+    "planned_optimizer_steps": 6000,
+    "tools": {}
+  },
+  "note": "Numeric Full Lab projection only; not promotion or physical tool evidence.",
+  "projected_run_count": 2,
+  "run_count": 2,
+  "runs": [
+    {
+      "actual_steps": 3000,
+      "convo_health": {
+        "clean_eos_mean": 1.0,
+        "repetition_loop_mean": 0.0,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.0,
+        "nl_disjoint_3p_exact": 0.03125,
+        "nl_disjoint_b3_strict_sent": 0.0,
+        "nl_strict_core_mean": 0.03125
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.647265884577053
+      },
+      "planned_steps": 3000,
+      "run_index": 0,
+      "seed": 612,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 11,
+          "n": 32,
+          "score": 0.34375
+        },
+        "hop": {
+          "correct": 3,
+          "n": 16,
+          "score": 0.1875
+        },
+        "morph_neg": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "pair": {
+          "correct": 2,
+          "n": 16,
+          "score": 0.125
+        },
+        "word": {
+          "correct": 12,
+          "n": 16,
+          "score": 0.75
+        }
+      }
+    },
+    {
+      "actual_steps": 3000,
+      "convo_health": {
+        "clean_eos_mean": 1.0,
+        "repetition_loop_mean": 0.0,
+        "role_leak_mean": 0.0
+      },
+      "nl_track_summary": {
+        "nl_disjoint_2p_exact": 0.15625,
+        "nl_disjoint_3p_exact": 0.03125,
+        "nl_disjoint_b3_strict_sent": 0.0625,
+        "nl_strict_core_mean": 0.15625
+      },
+      "old_dev_bpb": {
+        "non_hf_dialogue": 1.6362049067042732
+      },
+      "planned_steps": 3000,
+      "run_index": 1,
+      "seed": 612,
+      "skills": {
+        "b3": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "bind": {
+          "correct": 10,
+          "n": 32,
+          "score": 0.3125
+        },
+        "hop": {
+          "correct": 5,
+          "n": 16,
+          "score": 0.3125
+        },
+        "morph_neg": {
+          "correct": 1,
+          "n": 16,
+          "score": 0.0625
+        },
+        "pair": {
+          "correct": 0,
+          "n": 16,
+          "score": 0.0
+        },
+        "word": {
+          "correct": 9,
+          "n": 16,
+          "score": 0.5625
+        }
+      }
+    }
+  ],
+  "schema": "orman-public-measurements-v1",
+  "source_report_sha256": "b202b3f24e0829a1d586a77582b10c069ae1c8615778a4ba7c585bc4d76550bb",
+  "state": "complete",
+  "version": "orman-kt05-n77-n41-kl05-nlu"
+}
