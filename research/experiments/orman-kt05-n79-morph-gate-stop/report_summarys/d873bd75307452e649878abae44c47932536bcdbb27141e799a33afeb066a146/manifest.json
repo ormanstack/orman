@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n79-morph-gate-stop.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n79-morph-gate-stop — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n79-morph-gate-stop/report_summarys/d873bd75307452e649878abae44c47932536bcdbb27141e799a33afeb066a146/part-0001.gz",
+      "sha256": "dbcf57b97f18ae6db6f0e7d4ac7146a0babb3227c967df2859518e25eaddfdd1",
+      "size": 721
+    }
+  ],
+  "schema": 1,
+  "sha256": "d873bd75307452e649878abae44c47932536bcdbb27141e799a33afeb066a146",
+  "size": 3878
+}
