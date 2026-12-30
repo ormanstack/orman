@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n81-chatmem-data-ablation.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n81-chatmem-data-ablation — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n81-chatmem-data-ablation/report_summarys/7d573ded9a0d7539e42cec5c57fb7e249d2dd54f9c09391bba2578566a10b8ad/part-0001.gz",
+      "sha256": "41fcd4f1a1f8c1fe5303cb9611d9fa75136670dc180ac7549f9c3c96181161cb",
+      "size": 700
+    }
+  ],
+  "schema": 1,
+  "sha256": "7d573ded9a0d7539e42cec5c57fb7e249d2dd54f9c09391bba2578566a10b8ad",
+  "size": 2759
+}
