@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n76-n41-twin-js12.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n76-n41-twin-js12 — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n76-n41-twin-js12/report_summarys/2d4b54de453810528ddd1b135bed32403f7b8c20f0003018d73be99c1a0ce985/part-0001.gz",
+      "sha256": "8ca49a2e58c46bd15c6775f9d41a4f33a77922835cac3801ac10e398ca4665be",
+      "size": 662
+    }
+  ],
+  "schema": 1,
+  "sha256": "2d4b54de453810528ddd1b135bed32403f7b8c20f0003018d73be99c1a0ce985",
+  "size": 2735
+}
