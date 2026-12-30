@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n70-n41-bridgefoil.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n70-n41-bridgefoil — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n70-n41-bridgefoil/report_summarys/b344fcc0756133571673f464d8846381d4e4c474fee9f7b36558b03ac73b15bb/part-0001.gz",
+      "sha256": "64c03506665afa1520d1969bd4d0fac1980f2375709e027d758a43e558efce36",
+      "size": 683
+    }
+  ],
+  "schema": 1,
+  "sha256": "b344fcc0756133571673f464d8846381d4e4c474fee9f7b36558b03ac73b15bb",
+  "size": 2742
+}
