@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-f3-n82b-dialogue-night.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-f3-n82b-dialogue-night — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-f3-n82b-dialogue-night/report_summarys/22be954f99b88a02635eeca36443c6513cd4ff3dcfc8b60e64a8b8990b32406f/part-0001.gz",
+      "sha256": "6b75cbc85ad525e89c52f9a4eba374d8e3ea8003ae96e64b37f5c3fbfd2c985b",
+      "size": 818
+    }
+  ],
+  "schema": 1,
+  "sha256": "22be954f99b88a02635eeca36443c6513cd4ff3dcfc8b60e64a8b8990b32406f",
+  "size": 9340
+}
