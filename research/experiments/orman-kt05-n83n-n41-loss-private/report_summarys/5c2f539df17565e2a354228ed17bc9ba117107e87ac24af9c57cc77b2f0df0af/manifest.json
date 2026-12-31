@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n83n-n41-loss-private.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n83n-n41-loss-private — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n83n-n41-loss-private/report_summarys/5c2f539df17565e2a354228ed17bc9ba117107e87ac24af9c57cc77b2f0df0af/part-0001.gz",
+      "sha256": "682356bcebe32ea75e18b84c8e9e63ad1fcb01fc0395919b5cf9a1919afbdd02",
+      "size": 631
+    }
+  ],
+  "schema": 1,
+  "sha256": "5c2f539df17565e2a354228ed17bc9ba117107e87ac24af9c57cc77b2f0df0af",
+  "size": 2730
+}
