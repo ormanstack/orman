@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n83m-n41-micro-sft-private.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n83m-n41-micro-sft-private — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n83m-n41-micro-sft-private/report_summarys/49a72c3268feb5eeb22af1a86dcf5b55d8d6b5df1a0278c235a38c6cca14e471/part-0001.gz",
+      "sha256": "1be7d562b9695927c3204c42d7549723115bddc0e12ff4ca182da3966f245c80",
+      "size": 670
+    }
+  ],
+  "schema": 1,
+  "sha256": "49a72c3268feb5eeb22af1a86dcf5b55d8d6b5df1a0278c235a38c6cca14e471",
+  "size": 2744
+}
