@@ -1,0 +1,16 @@
+{
+  "encoding": "gzip",
+  "filename": "orman-kt05-n83i-dialogue-gradient-private.json",
+  "kind": "report_summary",
+  "name": "orman-kt05-n83i-dialogue-gradient-private — sayısal rapor",
+  "parts": [
+    {
+      "path": "research/experiments/orman-kt05-n83i-dialogue-gradient-private/report_summarys/044d5573d581fb9cbf53abed276fdff7f328055984ee572b8d1bd0a1b14220b8/part-0001.gz",
+      "sha256": "d495d4750dbfa60ea63087e541f03c3cab6f41df1d8a7572dc8d2b64addf9f17",
+      "size": 646
+    }
+  ],
+  "schema": 1,
+  "sha256": "044d5573d581fb9cbf53abed276fdff7f328055984ee572b8d1bd0a1b14220b8",
+  "size": 2743
+}
